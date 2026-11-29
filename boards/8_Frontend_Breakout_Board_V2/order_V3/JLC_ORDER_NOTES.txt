@@ -1,0 +1,98 @@
+JLC ORDER NOTES · Frontend Breakout Board V2 (board file edited 29 Nov 2026, 16:06 CST) · order files V3 made 29 Nov 2026, 16:07 CST
+Manufacturing requirements only. JLC reads the order form and the two remark boxes; it does not read text files inside the Gerber ZIP.
+Not uploaded, not ordered. Order files V3 are for breakout V2 and replace order files V2 (breakout V1, 26 Nov 2026).
+V2 against V1: a second Schottky diode D4 and a third 10 uF capacitor C3 (bench 5 V input), J6 turned a quarter turn, C2 / R3 / D2 moved, new legend. Same board size, stack, holes and rules.
+
+=== FILES TO UPLOAD ===
+PCB:        Frontend_Breakout_V2_Gerbers_Drill_upload.zip  (13 files: 11 Gerbers, 2 drill files)
+            = the files of Frontend_Breakout_V2_Gerbers_Drill.zip (16 files, the full export) without the two drill-map drawings
+            (-PTH-drl_map.gbr, -NPTH-drl_map.gbr) and the .gbrjob file, which are not board layers. Every other file is byte-identical.
+Assembly:   Frontend_Breakout_V2_BOM_JLC.csv   (11 lines, 19 parts)
+            Frontend_Breakout_V2_CPL_JLC.csv   (19 placements, all top)
+For the engineer, on request: Frontend_Breakout_V2_Pin1_Table.csv, Frontend_Breakout_V2_pin1_top.pdf, Frontend_Breakout_V2_assembly_top.pdf.
+
+=== ORDER FORM CHOICES (cart.jlcpcb.com/quote) ===
+Base material FR-4, 4 layers, 96 x 98 mm, one design, Single PCB (no panel needed: larger than 70 x 70 mm). Thickness 1.6 mm.
+Outer copper 1 oz, inner copper 0.5 oz. Standard 4-layer stack-up (JLC04161H-7628 or JLC default); no impedance control.
+Surface finish: ENIG (J1, J2 are 0.4 mm pitch and need flat pads; our choice for the order, as in order files V2).
+Solder mask green, white legend. Via covering: tented. Min via hole 0.30 mm / 0.55 mm pad. No blind or buried vias, no via in pad.
+Layer order: -F_Cu.gbr = L1, -In1_Cu.gbr = L2 (GND), -In2_Cu.gbr = L3 (GND + one 5 V track), -B_Cu.gbr = L4.
+Confirm production file: yes. PCB assembly: Standard (0.4 mm pitch connectors, through-hole parts), top side. Confirm parts placement: yes.
+
+=== PCB REMARK (paste into the PCB remark box; 191 of 200 characters) ===
+4 layers, FR-4, 1.6 mm, 1 oz outer / 0.5 oz inner, ENIG. Min track/space 0.15/0.15 mm, vias 0.30 mm hole / 0.55 mm pad, tented. 4 plated slots 0.6 mm wide (USB-C shell). No impedance control.
+
+=== ASSEMBLY REMARK (paste into the PCBA remark box; 467 of 500 characters) ===
+Standard PCBA, top side only, 19 parts. J1, J2 (C2692097 DF40C-70DP) are 0.4 mm pitch. Through-hole, fit from the top, solder on the bottom: J3, J4 (C56434801, 2x35 header), J6, J7, J8. J5 (C165948 USB-C) has 4 shell tabs in plated slots. Polarised, cathode at: D1 X 92.600 Y -92.600; D4 X 106.500 Y -96.400 (both SS34, cathode = south pad); D2 X 99.500 Y -101.438; D3 X 138.537 Y -173.600. Header pin 1 = square pad. Please confirm parts placement before production.
+
+=== FULL MANUFACTURING DATA ===
+Minimum track / space 0.15 / 0.15 mm; copper to board edge 0.30 mm.
+Plated holes (-PTH.drl): 353 vias 0.30 mm, 1 via 0.40 mm, 150 holes 1.00 mm (pin headers J3, J4, J6, J7, J8) and 4 plated slots 0.60 mm wide (2 x 0.60 x 1.20 mm, 2 x 0.60 x 1.70 mm; shell tabs of J5).
+Non-plated holes (-NPTH.drl): 2 x 0.65 mm (locating pegs of J5) and 4 x 3.20 mm (mounting holes).
+Legend: text heights 0.80 to 1.20 mm with 0.12 to 0.20 mm strokes. 157 texts are under 1.0 mm high, all carried over from V1 (the 140 header pin
+  labels are 0.85 mm); everything added in V2 is 1.0 mm / 0.15 mm or larger. 97 legend lines are 0.12 mm wide (83 lines of library footprint outlines and the strokes
+  of the reference R4): please widen them to your minimum.
+The USB-C connector J5 sits at the north board edge; its outline on the legend reaches past the board edge on purpose (edge connector).
+The rectangle on the legend between and around J1 / J2 (22.59 x 25.42 mm) is the outline of the board that plugs onto J1 / J2; it is not a part and not a cut.
+
+=== ASSEMBLY DATA ===
+Single-sided Standard PCBA, 19 placements, 11 BOM lines. H1-H4 are mounting holes: no part.
+The placement file is in the coordinates of the Gerbers (Mid Y = minus KiCad Y). Mid X / Mid Y is where the origin of YOUR library footprint has to sit;
+Rotation is the angle at which your library footprint lands on the board pads (your library footprints from easyeda.com/api/products/<C>/components):
+  C2692097   CONN-SMD_DF40C-70DP-0.4V-51        read 2026-11-29 16:04 CST; equal to the read of 2026-11-26 14:55 CST
+  C56434801  BY ANALOGY: HDR-TH_70P-P2.54-V-F-R analogy with the footprint of C56435498 (HDR-TH_70P-P2.54-V-F-R2-C35-S2.54), entry of 2026-11-26 14:55 CST; read 2026-11-29 16:04 CST: Component not found (no library footprint)
+  C165948    USB-C_SMD-TYPE-C-31-M-12_1         read 2026-11-29 16:04 CST; equal to the read of 2026-11-26 14:55 CST
+  C492401    HDR-TH_2P-P2.54-V-M                read 2026-11-29 16:04 CST; equal to the read of 2026-11-26 14:55 CST
+  C42431787  HDR-TH_4P-P2.54-V-M                read 2026-11-29 16:04 CST; equal to the read of 2026-11-26 14:55 CST
+  C8678      SMA_L4.3-W2.6-LS5.2-RD             read 2026-11-29 16:04 CST; equal to the read of 2026-11-26 14:55 CST
+  C2297      LED0805-R-RD                       read 2026-11-29 16:04 CST; equal to the read of 2026-11-26 14:55 CST
+  C84256     LED0805-RD                         read 2026-11-29 16:04 CST; equal to the read of 2026-11-26 14:55 CST
+  C23186     R0603                              read 2026-11-29 16:04 CST; equal to the read of 2026-11-26 14:55 CST
+  C21190     R0603                              read 2026-11-29 16:04 CST; equal to the read of 2026-11-26 14:55 CST
+  C15850     C0805                              read 2026-11-29 16:04 CST; equal to the read of 2026-11-26 14:55 CST
+Changed against the placement file of order files V2 (breakout V1):
+  C2  C15850      order files V2:   92.600   -96.000   270 deg   ->     92.600   -97.350   270 deg
+  C3  C15850      new in V2                                  ->    109.500   -93.350   270 deg
+  D2  C2297       order files V2:   99.000   -95.050   180 deg   ->     99.500  -100.500    90 deg
+  D4  C8678       new in V2                                  ->    106.500   -94.400    90 deg
+  J6  C492401     order files V2:  106.500   -90.270   270 deg   ->    107.770   -89.000     0 deg
+  R3  C21190      order files V2:   95.700   -95.050     0 deg   ->     99.500   -97.225   270 deg
+The other 13 rows are the same as in order files V2.
+THE TWO SCHOTTKY DIODES D1 AND D4 (C8678, SS34, SMA): one per 5 V input. Your library pad 1 is the cathode (K). Both diodes sit at 90 deg with the
+  cathode on board pad 1, and for both the cathode is the SOUTH pad and the anode the NORTH pad:
+  D1  cathode X 92.600 Y -92.600 (net VIN_5V)   anode X 92.600 Y -88.600 (net 5V_USB, towards the USB-C connector J5)
+  D4  cathode X 106.500 Y -96.400 (net VIN_5V)   anode X 106.500 Y -92.400 (net 5V_BENCH, towards the pin header J6)
+  The two cathode pads are joined by one straight 0.8 mm track at Y -96.400. The legend bar of each diode footprint marks the cathode.
+J3, J4 (C56434801, 2 x 35 pin header): your library has no footprint for this part number. Angle 270 deg and the centre of the 70-pad field are given by analogy with
+  your footprint HDR-TH_70P-P2.54-V-F-R2-C35-S2.54 (C56435498, the same maker's 2 x 35 socket; your 2 x 20 pin headers C25503140 and C42431816 use the same row and pin-1 convention).
+  Pin 1 is the square pad at the north-west corner of each header.
+J5 (C165948): your footprint lands on the 12 signal pads and the 4 shell slots at 180 deg, worst error 0.09 mm (the board's shell slots are 0.07 mm off your footprint's; within the slot clearance).
+J6 (C492401, 1 x 2 pin header): turned a quarter turn in V2. Pin 1 (square pad, +5 V) is the WEST pin, pin 2 (GND) the east pin.
+D2 (C2297, green): your library pad 1 is the ANODE; D3 (C84256, red): your library pad 1 is the cathode. Both sit with the cathode on board pad 1 (D2: the south pad).
+Pin 1 / cathode positions (X, Y as in the CPL):
+  D1   90 deg     92.600    -92.600   cathode (board pad 1)                  net /VIN_5V            (C8678)
+  D2   90 deg     99.500   -101.438   cathode (board pad 1)                  net GND                (C2297)
+  D3  180 deg    138.537   -173.600   cathode (board pad 1)                  net GND                (C84256)
+  D4   90 deg    106.500    -96.400   cathode (board pad 1)                  net /VIN_5V            (C8678)
+  J1  270 deg     92.610   -120.200   pin 1 (Hirose numbering, board pad 1)  net /ASIC6_DATA1       (C2692097)
+  J2  270 deg    110.110   -120.200   pin 1 (Hirose numbering, board pad 1)  net /STIM_CHB_SHARED   (C2692097)
+  J3  270 deg     70.200    -83.820   pin 1 (square pad)                     net /ASIC6_DATA1       (C56434801)
+  J4  270 deg    127.270    -83.820   pin 1 (square pad)                     net /STIM_CHB_SHARED   (C56434801)
+  J5  180 deg    103.250    -85.695   pad A1 (GND end of the pad row)        net GND                (C165948)
+  J6    0 deg    106.500    -89.000   pin 1 (square pad)                     net /5V_BENCH          (C492401)
+  J7    0 deg     58.000    -80.200   pin 1 (square pad)                     net GND                (C42431787)
+  J8  180 deg    142.010    -80.200   pin 1 (square pad)                     net GND                (C42431787)
+Every BOM line must be fitted; please do not substitute a part without asking.
+
+=== PARTS (live JLC stock read 2026-11-29 16:07 CST, for 5 boards; status by the orderable figure: short = under the need, tight = under twice the need) ===
+  C15850     CL21A106KAYNNNE          need  15   orderable 7734088   Basic     in stock
+  C8678      SS34                     need  10   orderable 1892677   Basic     in stock
+  C2297      KT-0805G                 need   5   orderable 2561143   Basic     in stock
+  C84256     NCD0805R1                need   5   orderable 3021247   Basic     in stock
+  C2692097   DF40C-70DP-0.4V(51)      need  10   orderable -42       Extended  out of stock
+  C56434801  YXY-PZ2.54-2X35PIN-DIP   need  10   orderable 100       Extended  in stock
+  C165948    TYPE-C-31-M-12           need   5   orderable 369798    Extended  in stock
+  C492401    PZ254V-11-02P            need   5   orderable 804988    Extended  in stock
+  C42431787  PZ2.54-1X4P-H25          need  10   orderable 16069     Extended  in stock
+  C23186     0603WAF5101T5E           need  10   orderable 15759412  Basic     in stock
+  C21190     0603WAF1001T5E           need  10   orderable 28894063  Basic     in stock

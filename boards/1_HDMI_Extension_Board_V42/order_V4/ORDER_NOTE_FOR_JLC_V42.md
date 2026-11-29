@@ -31,7 +31,7 @@ Coordinates in this note are X, Y in mm as in the Gerber, drill and placement fi
    | 100 Ω differential | L3 | 0.177 / 0.20 mm | L2 and L4 |
 
    - The filled copy of your template `Required_impedance_control.xlsx` is inside the Gerber ZIP: ten differential rows (signal layer, reference layer, width, spacing, target, where on the board). The table above groups the same rows.
-   - Please adjust line width in production if needed to hit target, and tell us if you do.
+   - If a line width has to change to hit a target, please ask us before changing it (same as the remark on the order form).
    - **Copper thieving:** do not add any within 1.0 mm of an impedance-controlled pair, on any layer. The routing layers L1/L3/L6 are lightly filled (about 13 / 9 / 14 %; L6 has a local ground pour of about 530 mm² under and around U700, in the top-left corner) against about 93 % on L2/L4/L5. If balancing copper is needed for flatness, please propose it before production.
 
 3. **Short sections that are intentionally not at the impedance target:**

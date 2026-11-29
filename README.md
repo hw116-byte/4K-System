@@ -19,7 +19,7 @@ This repository holds only the latest version of each board. The earlier site
 **Review page: [Boards for fab review](https://hw116-byte.github.io/4K-System/fab-review/)** opens every board's native KiCad schematic
 (all sheets) and PCB in the browser, with the parts list and every file.
 
-`boards/` is a copy of the workspace's Final Versions folder (26 Nov 2026): the latest version of every board with its order files.
+`boards/` is a copy of the workspace's Final Versions folder (29 Nov 2026): the latest version of every board with its order files.
 Its [START_HERE.md](boards/START_HERE.md) lists versions, order files and open points per board.
 
 | Folder | Board | Version |
@@ -29,9 +29,9 @@ Its [START_HERE.md](boards/START_HERE.md) lists versions, order files and open p
 | [3_FPGA_LDO_Option_A_Plan_A_V24_Plan_B_V26](boards/3_FPGA_LDO_Option_A_Plan_A_V24_Plan_B_V26) | FPGA-LDO PCB Option A, Plan A and Plan B | layout V24 + test frame V4 / V26 + frame V6 |
 | [4_ASIC_Boards_V15](boards/4_ASIC_Boards_V15) | ASIC top and bottom boards (PCBWay) | V15 |
 | [5_Direct_LDO_Carrier_V6](boards/5_Direct_LDO_Carrier_V6) | G-chip Direct LDO Carrier (built) | V6 |
-| [6_Option_B_Router_V3_and_LDO_Board_V3](boards/6_Option_B_Router_V3_and_LDO_Board_V3) | Option B router and LDO board (Plan A and Plan B) | router V3 layout V1 · LDO board V3 layout V6 |
+| [6_Option_B_Router_V3_and_LDO_Board_V3](boards/6_Option_B_Router_V3_and_LDO_Board_V3) | Option B router and LDO board (Plan A and Plan B) | router V3 layout V1 · LDO board V3 layout V7 |
 | [7_4K_Direct_LDO_Carrier_V7_Layout_V9](boards/7_4K_Direct_LDO_Carrier_V7_Layout_V9) | 4K Direct LDO Carrier | V7 · layout V9 |
-| [8_Frontend_Breakout_Board_V1](boards/8_Frontend_Breakout_Board_V1) | Frontend Breakout Board | V1 · order_V2 |
+| [8_Frontend_Breakout_Board_V2](boards/8_Frontend_Breakout_Board_V2) | Frontend Breakout Board | V2 · order_V3 |
 
 Each folder has the KiCad project, a schematic PDF, a KiCad ZIP and the
 fab/assembly files (Gerbers, BOM, placement). Open the `.kicad_pro` file with
