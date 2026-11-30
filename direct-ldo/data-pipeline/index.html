@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>G-chip Direct LDO Carrier · data pipeline checklist</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23126a71'/%3E%3Ctext x='20' y='28' text-anchor='middle' fill='white' font-size='22' font-family='Arial'%3E4K%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../fab-review/assets/fab.css?v=20261130-p3">
+<style>
+main.pin-page{max-width:1300px}
+h2{font-size:20px;font-weight:600;margin:34px 0 4px}
+h2+p{margin:0 0 12px;color:var(--muted);font-size:14px;line-height:1.45;max-width:1000px}
+.version{font-size:13px;color:var(--accent);margin:8px 0 0}
+.headrow{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;flex-wrap:wrap}
+.downloads{display:flex;gap:6px;flex-wrap:wrap}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--edge);margin-top:20px}
+.facts div{padding:11px 14px;border-right:1px solid var(--line)} .facts div:last-child{border-right:0}
+.facts b{display:block;font-size:19px;font-weight:600} .facts span{font-size:12.5px;color:var(--muted);line-height:1.4;display:block}
+.short{background:#f6faf9;border:1px solid #c8dcdb;padding:11px 15px;margin:16px 0 0;font-size:15px;line-height:1.55;max-width:1100px}
+.short b{color:var(--accent)}
+.key{display:flex;gap:16px;font-size:13px;color:var(--muted);margin:0 0 8px;flex-wrap:wrap;align-items:center}
+table.pt{border-collapse:collapse;width:100%;font-size:14px}
+.pt th{text-align:left;border-bottom:1px solid var(--edge);padding:7px 9px;font-weight:600;background:#f6faf9;white-space:nowrap}
+.pt td{border-bottom:1px solid var(--line);padding:7px 9px;vertical-align:top;line-height:1.45}
+.pt tr.g td{background:#f3f5f5;font-weight:600;font-size:12.5px;color:var(--muted);padding:5px 9px}
+.pt td.sig{font-weight:600;width:190px}
+.pt td.n{width:26px;color:var(--muted);font-size:12.5px}
+.pt td.ck{width:24px}
+.pt td.ck input{width:16px;height:16px;accent-color:var(--accent);margin:2px 0 0}
+.pt td.cost{font-size:13px;color:var(--muted);width:210px}
+.pt td.where{width:120px}
+.st{display:inline-block;font-size:12px;font-weight:600;border-radius:3px;padding:2px 7px;white-space:nowrap;border:1px solid #9aa7ab;color:var(--ink);background:#f1f3f3}
+.st.ok{border-color:var(--accent);color:#fff;background:var(--accent)}
+.st.part{border-color:var(--accent);color:var(--accent);background:#e4f1f0}
+.w{display:inline-block;font-size:12px;font-weight:600;border-radius:3px;padding:2px 7px;white-space:nowrap}
+.w.x{background:var(--accent);color:#fff}
+.w.c{background:#fff;border:1px solid var(--ink);color:var(--ink)}
+.w.cx{background:#e4f1f0;border:1px solid var(--accent);color:var(--accent)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+ul.open{font-size:14.5px;line-height:1.6;margin:0;padding-left:20px}
+ul.open li{margin-bottom:4px}
+table.bud{border-collapse:collapse;font-size:14px;width:100%}
+.bud th,.bud td{border-bottom:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top;line-height:1.4}
+.bud th{background:#f6faf9;border-bottom:1px solid var(--edge);font-weight:600}
+.bud td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
+.note{font-size:13px;color:var(--muted);margin:8px 0 0;line-height:1.45}
+@media(max-width:900px){.two,.facts{grid-template-columns:1fr}.pt td.sig,.pt td.cost{width:auto}}
+</style></head><body>
+<header class="bar"><a class="brand" href="../../">4K neural recording · System overview</a>
+<nav aria-label="Site links"><a class="bar-link" href="../programming/">FPGA programming</a><a class="bar-link" href="../tested/">What has been tested</a><a class="bar-link" href="../pinout/">Pinout</a><a class="bar-link" href="../bench-report/">Full bench report</a></nav></header>
+<main class="pin-page">
+<div class="headrow"><div><p class="crumb"><a href="../../fab-review/g-chip-direct-ldo-v6/">G-chip Direct LDO Carrier</a> · data pipeline</p>
+<h1>Data pipeline checklist</h1>
+<p class="sub">Every step from the chip's wires to sorted spikes, and which steps can move from the computer onto the XEM8305's FPGA.</p>
+<p class="version">Checklist V1 · edited 30 Nov 2026, 11:59 CST · FPGA design V2 · built 30 Nov 2026, 09:40 CST</p></div>
+<div class="downloads"><a class="dl" href="../programming/">FPGA programming list</a><a class="dl ghost" href="../tested/">What has been tested ↗</a></div></div>
+
+<div class="facts">
+<div><b>33 steps</b><span>in 7 stages, from capture to proving the result</span></div>
+<div><b>20 on the XEM</b><span>steps the FPGA can run on every sample; 4 more run there with values learned on the computer</span></div>
+<div><b>9 on the computer</b><span>need the whole recording, learning, a person, or the bench</span></div>
+<div><b>4 started</b><span>running the chip and capture work on the board; frame finding and decoding work on the Mac</span></div>
+</div>
+
+<div class="short"><b>In short.</b> For the FPGA, arithmetic is almost free: it can do about 9,000 multiply-adds for every sample of one chip. What runs out first is <b>fast memory per channel</b>: 1.3 KB per channel for one chip, 162 bytes for eight. So everything that works sample by sample on one channel (filters, noise level, detection, snippets, binned counts, impedance) belongs on the XEM. Learning which spikes belong to which neuron needs the whole recording and stays on the computer; the FPGA then labels new spikes with the templates the computer learned.</div>
+
+<h2>The budget, from first principles</h2>
+<p>XEM8305 with the XCAU15P FPGA. One chip is the G-chip Direct LDO Carrier; eight chips is the 4K Direct LDO Carrier, same XEM8305.</p>
+<div class="two">
+<div><table class="bud"><thead><tr><th>Quantity</th><th>1 chip (512 ch)</th><th>8 chips (4,096 ch)</th></tr></thead><tbody>
+<tr><td>Samples in, per second (31.25 kS/s per channel)</td><td class="num">16 million</td><td class="num">128 million</td></tr>
+<tr><td>Multiply-adds per sample (576 multipliers at 250 MHz)</td><td class="num">9,000</td><td class="num">1,125</td></tr>
+<tr><td>Fast on-chip memory per channel (648 KB block memory)</td><td class="num">1.3 KB</td><td class="num">162 bytes</td></tr>
+<tr><td>Raw data held in the 1 GiB DDR4, 16 bits per value</td><td class="num">33 s</td><td class="num">4 s</td></tr>
+<tr><td>Raw data rate, 16 bits / 12 bits packed</td><td class="num">32 / 24 MB/s</td><td class="num">256 / 192 MB/s</td></tr>
+</tbody></table>
+<p class="note">Totals from the V2 build report (576 multipliers, 144 memory blocks of 36 kbit) and the <a href="https://docs.opalkelly.com/xem8305/specifications/">XEM8305 specifications</a> (1 GiB DDR4, 16-bit; 32 MiB boot flash). 250 MHz is the clock the V2 recorder already meets timing at. The DDR4 speed and the real USB 3 rate are not stated there and still need measuring.</p></div>
+<div><table class="bud"><thead><tr><th>What leaves the XEM</th><th>1 chip</th><th>8 chips</th></tr></thead><tbody>
+<tr><td>Raw data, every sample</td><td class="num">32 MB/s</td><td class="num">256 MB/s</td></tr>
+<tr><td>Low-frequency signal (LFP), downsampled to about 2 kHz</td><td class="num">2 MB/s</td><td class="num">16 MB/s</td></tr>
+<tr><td>Spikes with a 32-sample snippet, at 50 per channel per second</td><td class="num">1.8 MB/s</td><td class="num">15 MB/s</td></tr>
+<tr><td>Spike times and unit labels only</td><td class="num">0.2 MB/s</td><td class="num">1.6 MB/s</td></tr>
+<tr><td>Spike counts in 1 ms bins</td><td class="num">0.5 MB/s</td><td class="num">4 MB/s</td></tr>
+</tbody></table>
+<p class="note">50 spikes per channel per second is a deliberately high guess that includes background spikes from many neurons. Moving detection onto the XEM cuts the eight-chip stream by more than ten times, which matters because 256 MB/s is close to what USB 3 can carry.</p></div>
+</div>
+
+<h2>What can move to the XEM</h2>
+<p>The test applied to every step below.</p>
+<div class="two">
+<div><ul class="open">
+<li><b>Moves to the XEM</b> when all four hold: it uses only recent samples (streaming); it uses one channel or its neighbors (local); it is a fixed recipe with no repeated passes; its memory fits the per-channel budget above.</li>
+<li><b>Worth moving</b> when it also does one of these: shrinks the data, has to react within a millisecond (closed loop), or must run on every sample.</li>
+</ul></div>
+<div><ul class="open">
+<li><b>Stays on the computer</b> when it needs the whole recording, learns from the data (clustering, drift), needs a person's judgment, or is research code that changes every week.</li>
+<li><b>Learn on the computer, run on the XEM:</b> the computer works out the channel map, bad channels, filter settings and spike templates, and loads them into the FPGA over the JTAG cable.</li>
+</ul></div>
+</div>
+
+<h2>Checklist</h2>
+<div class="key"><span><span class="w x">XEM</span> runs on the FPGA</span><span><span class="w cx">Computer → XEM</span> learned on the computer, runs on the FPGA</span><span><span class="w c">Computer</span> stays on the computer</span><span><span class="st ok">Working</span></span><span><span class="st part">On the Mac</span> works, but not yet on the FPGA</span><span><span class="st">Not built</span></span><span>Ticks are saved in your browser only.</span></div>
+<table class="pt" id="ck"><thead><tr><th></th><th>#</th><th>Step</th><th>What it does</th><th>Where</th><th>Cost on the XEM (1 chip / 8 chips)</th><th>Status</th></tr></thead><tbody>
+
+<tr class="g"><td colspan="7">1 · Acquire</td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">1</td><td class="sig">Clock, resets, settings</td><td>Run the chip: 32 MHz clock, chip and front-end resets, load the 2,124 settings bits per side.</td><td class="where"><span class="w x">XEM</span></td><td class="cost">Logic only. Control from the computer over JTAG.</td><td><span class="st ok">Working</span> clock and resets; settings not tried</td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">2</td><td class="sig">Capture the data lines</td><td>Sample D1–D8, SYNC and READ with the FPGA's own 250 MHz clock, without stopping.</td><td class="where"><span class="w x">XEM</span></td><td class="cost">Logic only.</td><td><span class="st ok">Working</span> as 0.26 ms snapshots</td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">3</td><td class="sig">Find frames and the data window</td><td>Lock onto SYNC and READ; find where the 48 data clocks start (13 clocks after READ at power-up, 15 after a chip reset).</td><td class="where"><span class="w x">XEM</span></td><td class="cost">Logic only.</td><td><span class="st part">On the Mac</span></td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">4</td><td class="sig">Decode</td><td>Turn 48 clocks × 8 lines into 512 twelve-bit values per frame.</td><td class="where"><span class="w x">XEM</span></td><td class="cost">Logic only; one frame of buffer, 1 KB per chip.</td><td><span class="st part">On the Mac</span></td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">5</td><td class="sig">Timestamps and sync</td><td>Number every frame; record pulses from other lab equipment (behavior, cameras) against that count.</td><td class="where"><span class="w x">XEM</span></td><td class="cost">One counter. Needs a spare input pin (to be checked on the carrier).</td><td><span class="st">Not built</span></td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">6</td><td class="sig">Health check</td><td>Flag lost sync, wrong group length, dropped frames, stuck or saturated channels; keep a noise level per channel.</td><td class="where"><span class="w x">XEM</span></td><td class="cost">About 1 multiply-add per sample; 8 bytes per channel.</td><td><span class="st">Not built</span></td></tr>
+
+<tr class="g"><td colspan="7">2 · Clean up the signal</td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">7</td><td class="sig">Channel map and scale</td><td>Know which value is which electrode; subtract each channel's offset and convert counts to microvolts.</td><td class="where"><span class="w cx">Computer → XEM</span></td><td class="cost">1 multiply-add per sample; 4 bytes per channel. Map and gain not known yet.</td><td><span class="st">Not built</span></td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">8</td><td class="sig">Mask bad channels</td><td>Leave broken or open electrodes out of the reference and detection.</td><td class="where"><span class="w cx">Computer → XEM</span></td><td class="cost">1 bit per channel. List comes from the impedance test and health check.</td><td><span class="st">Not built</span></td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">9</td><td class="sig">Common reference</td><td>Subtract the average of all channels, or of each 16-channel module, to remove noise every channel shares.</td><td class="where"><span class="w x">XEM</span></td><td class="cost">2 additions per sample; one frame of buffer.</td><td><span class="st">Not built</span></td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">10</td><td class="sig">Stimulation blanking</td><td>Ignore samples for a short time after each stimulation pulse. The FPGA knows exactly when it stimulates.</td><td class="where"><span class="w x">XEM</span></td><td class="cost">Logic only.</td><td><span class="st">Not built</span></td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">11</td><td class="sig">Spike-band filter</td><td>Keep 300 Hz to 6 kHz, where spikes are.</td><td class="where"><span class="w x">XEM</span></td><td class="cost">About 10 multiply-adds per sample; 24 bytes per channel (4th-order IIR). A 63-tap FIR would need 126 bytes per channel: fine for 1 chip, 78 % of all memory for 8.</td><td><span class="st">Not built</span></td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">12</td><td class="sig">Low-frequency band (LFP)</td><td>Keep below about 300 Hz and send it at about 2 kHz instead of 31.25 kHz.</td><td class="where"><span class="w x">XEM</span></td><td class="cost">About 10 multiply-adds per sample; 24 bytes per channel. Cuts this stream 16 times.</td><td><span class="st">Not built</span></td></tr>
+
+<tr class="g"><td colspan="7">3 · Detect spikes</td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">13</td><td class="sig">Noise level per channel</td><td>Track each channel's typical size with a running median estimate, so the threshold follows the noise.</td><td class="where"><span class="w x">XEM</span></td><td class="cost">A few operations per sample; 4 bytes per channel.</td><td><span class="st">Not built</span></td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">14</td><td class="sig">Detector</td><td>Spike when the signal dips below about −4.5 × the noise level; or the energy operator (NEO), x[n]² − x[n−1]·x[n+1].</td><td class="where"><span class="w x">XEM</span></td><td class="cost">Up to 2 multiply-adds per sample; 4 bytes per channel.</td><td><span class="st">Not built</span></td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">15</td><td class="sig">Peak and dead time</td><td>Find the peak within about 0.5 ms; ignore the channel for about 1 ms after.</td><td class="where"><span class="w x">XEM</span></td><td class="cost">Logic only; 2 bytes per channel.</td><td><span class="st">Not built</span></td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">16</td><td class="sig">Snippet</td><td>Save about 1 ms around each spike: 32 samples, about 10 before the peak and 22 after.</td><td class="where"><span class="w x">XEM</span></td><td class="cost">64 bytes per channel: 32 KB for 1 chip (5 %), 256 KB for 8 (40 %).</td><td><span class="st">Not built</span></td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">17</td><td class="sig">One spike, many electrodes</td><td>A neuron shows up on neighboring electrodes; keep one event and note the neighbors.</td><td class="where"><span class="w cx">Computer → XEM</span></td><td class="cost">Logic only, but needs the channel map (step 7).</td><td><span class="st">Not built</span></td></tr>
+
+<tr class="g"><td colspan="7">4 · Sort spikes into neurons</td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">18</td><td class="sig">Learn the neurons</td><td>Cluster a few minutes of spikes into units and make a template for each (Kilosort, or the professor's method).</td><td class="where"><span class="w c">Computer</span></td><td class="cost">Needs the whole recording and repeated passes; runs on a GPU.</td><td><span class="st">Not built</span></td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">19</td><td class="sig">Drift correction</td><td>Follow the probe slowly moving in the brain; update the templates every few minutes.</td><td class="where"><span class="w c">Computer</span></td><td class="cost">Needs minutes of data across the whole probe.</td><td><span class="st">Not built</span></td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">20</td><td class="sig">Label each spike</td><td>Compare each snippet with its channel's 1–4 templates; tag the closest unit, or "unsorted".</td><td class="where"><span class="w cx">Computer → XEM</span></td><td class="cost">128 multiply-adds per spike. Templates: 128 KB for 1 chip (20 %); 1 MB for 8 chips, so they go in the DDR4.</td><td><span class="st">Not built</span></td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">21</td><td class="sig">Check the units</td><td>A person keeps, merges or drops units.</td><td class="where"><span class="w c">Computer</span></td><td class="cost">Human judgment.</td><td><span class="st">Not built</span></td></tr>
+
+<tr class="g"><td colspan="7">5 · Send and store</td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">22</td><td class="sig">Raw stream</td><td>Every sample to the computer over USB 3, while the detector is being proven.</td><td class="where"><span class="w x">XEM</span></td><td class="cost">32 / 256 MB/s. Needs Opal Kelly's FrontPanel files.</td><td><span class="st">Not built</span></td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">23</td><td class="sig">Event stream</td><td>Spike time, channel, unit label and snippet.</td><td class="where"><span class="w x">XEM</span></td><td class="cost">About 1.8 / 15 MB/s with snippets.</td><td><span class="st">Not built</span></td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">24</td><td class="sig">Binned counts and spike-band power</td><td>Spikes per channel per 1 ms (or 10 ms), and the signal power in the spike band.</td><td class="where"><span class="w x">XEM</span></td><td class="cost">1 multiply-add per sample; 6 bytes per channel. The usual input to decoding.</td><td><span class="st">Not built</span></td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">25</td><td class="sig">Large buffer</td><td>Hold data in the XEM's 1 GiB DDR4 while the computer is busy.</td><td class="where"><span class="w x">XEM</span></td><td class="cost">33 s of raw data for 1 chip, 4 s for 8.</td><td><span class="st">Not built</span></td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">26</td><td class="sig">Recording file</td><td>Save the streams with the chip settings, channel map and start time.</td><td class="where"><span class="w c">Computer</span></td><td class="cost">—</td><td><span class="st">Not built</span></td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">27</td><td class="sig">Live view</td><td>Traces, spike rasters and a map of activity while recording.</td><td class="where"><span class="w c">Computer</span></td><td class="cost">—</td><td><span class="st">Not built</span></td></tr>
+
+<tr class="g"><td colspan="7">6 · Beyond recording</td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">28</td><td class="sig">Impedance measurement</td><td>Drive the test signal and measure each electrode's response at that frequency.</td><td class="where"><span class="w x">XEM</span></td><td class="cost">2 multiply-adds per sample; 8 bytes per channel. How the chip runs the test is still to be asked.</td><td><span class="st">Not built</span></td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">29</td><td class="sig">Spike-triggered stimulation</td><td>Stimulate within a millisecond of a chosen neuron firing.</td><td class="where"><span class="w x">XEM</span></td><td class="cost">Logic only. Only the FPGA can react this fast; the computer path adds USB and operating-system delays.</td><td><span class="st">Not built</span></td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">30</td><td class="sig">Decoding behavior</td><td>Turn binned counts into, for example, movement.</td><td class="where"><span class="w c">Computer</span></td><td class="cost">Small matrix sums every 10–50 ms. Can move to the XEM later if delay matters.</td><td><span class="st">Not built</span></td></tr>
+
+<tr class="g"><td colspan="7">7 · Prove it</td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">31</td><td class="sig">Same answer on both</td><td>Run the FPGA's fixed-point recipe on the computer too, on the same raw recording; outputs must match bit for bit.</td><td class="where"><span class="w c">Computer</span></td><td class="cost">—</td><td><span class="st">Not built</span></td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">32</td><td class="sig">Known signals in</td><td>Sine test (like the 2 Nov SpikeGadgets recording) and synthetic spikes on an input; check gain, channel order and detection.</td><td class="where"><span class="w c">Computer</span></td><td class="cost">Bench test.</td><td><span class="st">Not built</span></td></tr>
+<tr><td class="ck"><input type="checkbox"></td><td class="n">33</td><td class="sig">Long run</td><td>Record for an hour; count dropped frames; measure spike-to-stimulation delay.</td><td class="where"><span class="w c">Computer</span></td><td class="cost">Bench test.</td><td><span class="st">Not built</span></td></tr>
+</tbody></table>
+
+<div class="two">
+<div><h2>Memory check, eight chips</h2>
+<p>Everything on the XEM at once, per channel, against the 162-byte budget.</p>
+<ul class="open">
+<li>Filters (spike band and LFP): 48 bytes</li>
+<li>Snippet history: 64 bytes</li>
+<li>Noise level, detector, dead time, health, scale, binned counts, impedance: about 36 bytes</li>
+<li><b>Total about 148 bytes:</b> fits, with templates in the DDR4. For one chip the same list uses about 11 % of the memory.</li>
+</ul></div>
+<div><h2>To settle</h2>
+<p>Choices for the professor and the chip's designer.</p>
+<ul class="open">
+<li>Reuse the professor's detector (shown on simulated 12,288-channel data)? His code has not been requested yet.</li>
+<li>Filter band, threshold multiplier, snippet length, dead time.</li>
+<li>Label spikes on the XEM, or keep all sorting on the computer?</li>
+<li>Keep raw data always, or only until the detector is trusted?</li>
+<li>Channel map and microvolts per count (chip's designer).</li>
+</ul></div>
+</div>
+
+<p class="hint" style="margin-top:22px">Sources: chip figures (31.25 kS/s per channel, 0.3 Hz–10 kHz, 4–5 µVrms noise) from the lab's ASIC reference; FPGA resources from the design V2 build report; board figures from the <a href="https://docs.opalkelly.com/xem8305/specifications/">XEM8305 specifications</a>; noise-based threshold after <a href="https://doi.org/10.1162/089976604774201631">Quiroga et al. 2004</a>; clustering with <a href="https://github.com/MouseLand/Kilosort">Kilosort</a>. Costs are estimates for planning, not measured designs.</p>
+</main>
+<script>
+(function(){var k='gchip-pipeline-checklist-v1',s={};try{s=JSON.parse(localStorage.getItem(k)||'{}')}catch(e){}
+document.querySelectorAll('#ck input[type=checkbox]').forEach(function(b,i){b.checked=!!s[i];b.setAttribute('aria-label','Step '+(i+1)+' done');b.addEventListener('change',function(){s[i]=b.checked;try{localStorage.setItem(k,JSON.stringify(s))}catch(e){}})});})();
+</script>
+</body></html>

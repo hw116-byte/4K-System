@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>G-chip Direct LDO Carrier · FPGA programming</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23126a71'/%3E%3Ctext x='20' y='28' text-anchor='middle' fill='white' font-size='22' font-family='Arial'%3E4K%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../fab-review/assets/fab.css?v=20261130-p3">
+<style>
+main.pin-page{max-width:1300px}
+h2{font-size:20px;font-weight:600;margin:34px 0 4px}
+h2+p{margin:0 0 12px;color:var(--muted);font-size:14px;line-height:1.45;max-width:1000px}
+.version{font-size:13px;color:var(--accent);margin:8px 0 0}
+.headrow{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;flex-wrap:wrap}
+.downloads{display:flex;gap:6px;flex-wrap:wrap}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--edge);margin-top:20px}
+.facts div{padding:11px 14px;border-right:1px solid var(--line)} .facts div:last-child{border-right:0}
+.facts b{display:block;font-size:19px;font-weight:600} .facts span{font-size:12.5px;color:var(--muted)}
+.short{background:#f6faf9;border:1px solid #c8dcdb;padding:11px 15px;margin:16px 0 0;font-size:15px;line-height:1.55;max-width:1100px}
+.short b{color:var(--accent)}
+.key{display:flex;gap:16px;font-size:13px;color:var(--muted);margin:0 0 8px;flex-wrap:wrap;align-items:center}
+table.pt{border-collapse:collapse;width:100%;font-size:14px}
+.pt th{text-align:left;border-bottom:1px solid var(--edge);padding:7px 9px;font-weight:600;background:#f6faf9;white-space:nowrap}
+.pt td{border-bottom:1px solid var(--line);padding:7px 9px;vertical-align:top;line-height:1.45}
+.pt tr.g td{background:#f3f5f5;font-weight:600;font-size:12.5px;color:var(--muted);padding:5px 9px}
+.pt td.sig{font-weight:600;width:260px}
+.pt td.stc{width:150px}
+.pt code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px}
+.st{display:inline-block;font-size:12px;font-weight:600;border-radius:3px;padding:2px 7px;white-space:nowrap;border:1px solid #9aa7ab;color:var(--ink);background:#f1f3f3}
+.st.ok{border-color:var(--accent);color:#fff;background:var(--accent)}
+.st.part{border-color:var(--accent);color:var(--accent);background:#e4f1f0}
+.st.dec{border-color:var(--ink);color:var(--ink);background:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+ul.open,ol.open{font-size:14.5px;line-height:1.6;margin:0;padding-left:20px}
+ul.open li,ol.open li{margin-bottom:4px}
+.flow{display:flex;align-items:stretch;gap:0;margin:6px 0 0;flex-wrap:wrap}
+.flow div{flex:1;min-width:130px;border:1px solid var(--edge);padding:9px 11px;font-size:13.5px;line-height:1.4;background:#fff}
+.flow div+div{border-left:0}
+.flow div b{display:block;font-size:14px;margin-bottom:2px}
+.flow div.have{background:var(--accent);border-color:var(--accent);color:#fff}
+.flow div.mac{background:#e4f1f0}
+.flow div span{font-size:12px}
+@media(max-width:900px){.two,.facts{grid-template-columns:1fr}.pt td.sig{width:auto}}
+</style></head><body>
+<header class="bar"><a class="brand" href="../../">4K neural recording · System overview</a>
+<nav aria-label="Site links"><a class="bar-link" href="../data-pipeline/">Data pipeline</a><a class="bar-link" href="../tested/">What has been tested</a><a class="bar-link" href="../pinout/">Pinout</a><a class="bar-link" href="../bench-report/">Full bench report</a><a class="bar-link" href="../datasheet/">Carrier datasheet</a></nav></header>
+<main class="pin-page">
+<div class="headrow"><div><p class="crumb"><a href="../../fab-review/g-chip-direct-ldo-v6/">G-chip Direct LDO Carrier</a> · FPGA programming</p>
+<h1>FPGA programming: what we have and what we don't</h1>
+<p class="sub">Everything the FPGA on the Opal Kelly XEM8305 has to do to record from the G-chip, and how far each part has come.</p>
+<p class="version">List V1 · edited 30 Nov 2026, 11:48 CST · FPGA design V2 · built 30 Nov 2026, 09:40 CST</p></div>
+<div class="downloads"><a class="dl" href="../tested/">What has been tested</a><a class="dl ghost" href="../bench-report/">Full bench report ↗</a></div></div>
+
+<div class="facts">
+<div><b>12 working</b><span>on the real board with the G-chip</span></div>
+<div><b>4 in between</b><span>3 built but never run on the board; 1 works only with a workaround</span></div>
+<div><b>13 not built</b><span>planned; most of them are the step from snapshots to recording</span></div>
+<div><b>8 open questions</b><span>for the chip's designer, Opal Kelly and the spike-detection side</span></div>
+</div>
+
+<div class="short"><b>In short.</b> We can build a design on the Mac, load it, run the chip and read its 512 channels correctly, but only as a 0.26 ms snapshot over the JTAG cable. To record, the FPGA must decode the chip's data itself and stream it over USB 3. That is the next design (V3). Sending settings, stimulation and the impedance test come after it, and some of them wait on answers from the chip's designer.</div>
+
+<h2>Where the data goes</h2>
+<p>Recording path. Dark: working on the board today. Light: working today, but on the Mac. White: not built.</p>
+<div class="flow">
+<div class="have"><b>Chip</b><span>512 channels, 12 bits each, 31,250 frames/s</span></div>
+<div class="have"><b>Capture</b><span>8 data lines sampled at 250 MHz</span></div>
+<div class="mac"><b>Find frame + decode</b><span>works on the Mac; move into the FPGA</span></div>
+<div><b>Health check</b><span>frame counter, lost-sync flag</span></div>
+<div><b>Buffer</b><span>rides out short USB pauses</span></div>
+<div><b>USB 3</b><span>about 32 MB/s to the computer</span></div>
+<div><b>Record + view</b><span>file with settings and time; live view</span></div>
+</div>
+
+<h2>Full list</h2>
+<div class="key"><span><span class="st ok">Working</span> on the real board</span><span><span class="st part">Built, not tried</span> in the design, simulated, never run on the board</span><span><span class="st part">Partly</span> works with a workaround</span><span><span class="st">Not built</span></span><span><span class="st dec">Decided</span> a choice already made</span></div>
+<table class="pt"><thead><tr><th>Item</th><th>Status</th><th>What we have, or what is missing</th></tr></thead><tbody>
+
+<tr class="g"><td colspan="3">Tools and workflow</td></tr>
+<tr><td class="sig">Build a design on the Mac</td><td class="stc"><span class="st ok">Working</span></td><td>Vivado 2026.1 runs on the Mac. Designs V1 and V2 built with no errors; timing met.</td></tr>
+<tr><td class="sig">Test a design before the board</td><td class="stc"><span class="st ok">Working</span></td><td>Simulation with a model of the chip: 45 of 45 checks pass for V2.</td></tr>
+<tr><td class="sig">Load a design into the FPGA</td><td class="stc"><span class="st ok">Working</span></td><td>From the Lab Tools app over the JTAG cable on carrier J4, about 3 s.</td></tr>
+<tr><td class="sig">Board check</td><td class="stc"><span class="st ok">Working</span></td><td>Lab Tools reads the FPGA's ID, temperature and core voltages, and tests the cable path, before loading.</td></tr>
+<tr><td class="sig">Lab Tools controls</td><td class="stc"><span class="st ok">Working</span></td><td>One button each: clock on/off, chip reset, front-end reset, send settings, snapshot. Practice mode without a board. Every real-board action is written to a bench log.</td></tr>
+<tr><td class="sig">Keep the design through power-off</td><td class="stc"><span class="st">Not built</span></td><td>The XEM8305 has flash memory for this; not set up. Today the FPGA is blank after each power-up and has to be loaded again. The flash design should start with the chip idle and stimulation off.</td></tr>
+
+<tr class="g"><td colspan="3">Running the chip</td></tr>
+<tr><td class="sig">32 MHz clock to the chip</td><td class="stc"><span class="st ok">Working</span></td><td>The chip runs from it, with no reset and no settings sent. Clock off and on twice: the chip stops and resumes at once.</td></tr>
+<tr><td class="sig">Chip reset</td><td class="stc"><span class="st ok">Working</span></td><td>65.5 ms pulse, 4 times. After the first, the data sat two clocks later in each group, then stayed put.</td></tr>
+<tr><td class="sig">Front-end reset</td><td class="stc"><span class="st ok">Working</span></td><td>65.5 ms pulse, 2 times. Values settle near 2048 afterwards, the check the chip's designer suggested.</td></tr>
+<tr><td class="sig">Send settings to the chip</td><td class="stc"><span class="st part">Built, not tried</span></td><td>Loads the 2,124 settings bits per side from a Lab Tools file at 500 kHz. Which bit goes on the wire first is not confirmed.</td></tr>
+<tr><td class="sig">Impedance test line</td><td class="stc"><span class="st part">Built, not tried</span></td><td>The design can switch IMP_TEST; never switched on the board. The measuring steps around it are not written.</td></tr>
+<tr><td class="sig">Stimulation</td><td class="stc"><span class="st part">Built, not tried</span></td><td>Sequencer taken over from the lab's earlier FPGA_512 firmware, locked off on purpose. Waits on the stimulation clock (32 or 60 kHz) and a safety interlock.</td></tr>
+
+<tr class="g"><td colspan="3">Reading the data</td></tr>
+<tr><td class="sig">Snapshot recorder</td><td class="stc"><span class="st ok">Working</span></td><td>65,536 samples at the FPGA's own 250 MHz: 8 frames, 0.26 ms. 12 of 12 snapshots clean on the real chip.</td></tr>
+<tr><td class="sig">Frame and group timing counters</td><td class="stc"><span class="st ok">Working</span></td><td>The FPGA measures SYNC and READ spacing: exactly 1024 and 64 clocks.</td></tr>
+<tr><td class="sig">Decoder</td><td class="stc"><span class="st ok">Working</span></td><td>On the Mac: finds the frame start and the data window by itself and gives 512 values per frame. The format is from the bench, not yet confirmed by the chip's designer.</td></tr>
+<tr><td class="sig">Returned clock from the chip</td><td class="stc"><span class="st part">Partly</span></td><td>Works as a signal, but as a clock the FPGA counts about 1.4 % extra edges. V2 works around it. Cause not found; needs one oscilloscope look.</td></tr>
+<tr><td class="sig">Continuous capture</td><td class="stc"><span class="st">Not built</span></td><td>Capture without stopping, instead of one snapshot at a time.</td></tr>
+<tr><td class="sig">Decoder inside the FPGA</td><td class="stc"><span class="st">Not built</span></td><td>Move the Mac decoder into the FPGA. It must find the data start itself, since a chip reset moves it by two clocks.</td></tr>
+<tr><td class="sig">Health check</td><td class="stc"><span class="st">Not built</span></td><td>Frame counter, lost-sync flag and wrong-group-length flag, so a bad or gapped recording shows up.</td></tr>
+<tr><td class="sig">Buffer</td><td class="stc"><span class="st">Not built</span></td><td>Holds frames while the computer is briefly busy.</td></tr>
+<tr><td class="sig">USB 3 streaming</td><td class="stc"><span class="st">Not built</span></td><td>About 32 MB/s for one chip at 16 bits per value. Needs Opal Kelly's FrontPanel files, from the Opal Kelly account the board was bought under, and their software on the Mac.</td></tr>
+
+<tr class="g"><td colspan="3">On the computer</td></tr>
+<tr><td class="sig">Snapshot files</td><td class="stc"><span class="st ok">Working</span></td><td>Each snapshot saves frames, one row per clock and raw samples as CSV files in Lab Tools.</td></tr>
+<tr><td class="sig">Control over the JTAG cable</td><td class="stc"><span class="st dec">Decided</span></td><td>Settings, resets and clock stay on the JTAG cable; USB 3 carries only the recording.</td></tr>
+<tr><td class="sig">Recording file</td><td class="stc"><span class="st">Not built</span></td><td>A file format for long recordings, saving the chip settings and start time with the data.</td></tr>
+<tr><td class="sig">Live view</td><td class="stc"><span class="st">Not built</span></td><td>Traces on screen while recording.</td></tr>
+
+<tr class="g"><td colspan="3">Later</td></tr>
+<tr><td class="sig">Channel map and scale</td><td class="stc"><span class="st">Not built</span></td><td>Which of the 512 values is which electrode, and how many microvolts one count is.</td></tr>
+<tr><td class="sig">Real signal in</td><td class="stc"><span class="st">Not built</span></td><td>Every value so far is the chip at rest. A test signal on an input would check gain and channel order.</td></tr>
+<tr><td class="sig">Timestamps and sync with other equipment</td><td class="stc"><span class="st">Not built</span></td><td>Line up recordings with behavior, cameras or other lab equipment. A spare carrier pin for it is still to be checked.</td></tr>
+<tr><td class="sig">Spike detection</td><td class="stc"><span class="st">Not built</span></td><td>The professor's stage after the decoder. Still to agree: where it joins, and whether to keep raw data, spikes or both.</td></tr>
+<tr><td class="sig">All 8 chips (4K system)</td><td class="stc"><span class="st">Not built</span></td><td>The same design on the XEM8310 through the HDMI Extension Board: about 192 MB/s with 12-bit packing, after one chip records.</td></tr>
+</tbody></table>
+
+<div class="two">
+<div><h2>Open questions</h2>
+<p>Answers that unblock items above.</p>
+<ul class="open">
+<li><b>Chip's designer:</b> data format (READ 2 clocks wide, 13 empty clocks, 48 data clocks, lowest bit first).</li>
+<li><b>Chip's designer:</b> settings bit order, and the clock edge the chip uses.</li>
+<li><b>Chip's designer:</b> reset polarity and length (the design uses high, 65.5 ms).</li>
+<li><b>Chip's designer:</b> stimulation clock, 32 or 60 kHz.</li>
+<li><b>Chip's designer:</b> what drives the returned clock, and how strongly.</li>
+<li><b>Chip's designer:</b> how the impedance test is run.</li>
+<li><b>Opal Kelly:</b> FrontPanel files, and whether their software runs on Apple-silicon Macs.</li>
+<li><b>Spike detection:</b> where it joins the readout; raw data, spikes or both.</li>
+</ul></div>
+<div><h2>Suggested order</h2>
+<p>One chip first, then all eight.</p>
+<ol class="open">
+<li>Design V3: continuous capture, decoder in the FPGA, health check, buffer, USB 3.</li>
+<li>Send settings on the board, and confirm the bit order.</li>
+<li>Recording file and live view in Lab Tools.</li>
+<li>Design kept in flash, starting safe.</li>
+<li>Real signal in; channel map and scale.</li>
+<li>Impedance test, then stimulation.</li>
+<li>Spike detection, timestamps, all 8 chips.</li>
+</ol></div>
+</div>
+
+<p class="hint" style="margin-top:22px">Sources: the <a href="../bench-report/">bench test report of 30 Nov 2026</a> and <a href="../tested/">what has been tested</a>. Counts on this page are of the rows in the full list.</p>
+</main></body></html>
