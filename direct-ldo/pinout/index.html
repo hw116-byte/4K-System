@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>G-chip Direct LDO Carrier · pinout</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23126a71'/%3E%3Ctext x='20' y='28' text-anchor='middle' fill='white' font-size='22' font-family='Arial'%3E4K%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="../../fab-review/assets/fab.css?v=20261127-p2">
+<link rel="stylesheet" href="../../fab-review/assets/fab.css?v=20261130-p3">
 <style>
 :root{--out:#126a71;--out-bg:#e4f1f0;--in:#3f4fa0;--in-bg:#e8ebf7;--pwr:#172a32;--none:#f1f3f3}
 main.pin-page{max-width:1500px}
@@ -24,7 +24,7 @@ h2+p{margin:0 0 12px;color:var(--muted);font-size:14px;line-height:1.45;max-widt
 .conn{border:1px solid var(--edge);padding:12px 14px 10px;background:#fbfcfc;overflow-x:auto}
 .conn .rowlab{font-size:12px;color:var(--muted);margin:2px 0}
 .pins{display:grid;grid-template-columns:repeat(25,minmax(34px,1fr));gap:3px;min-width:920px}
-.p{height:112px;border:1px solid var(--edge);border-radius:3px;background:var(--none);display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:4px 0;font-size:11.5px;color:#7b8a8f;cursor:default}
+.p{height:126px;border:1px solid var(--edge);border-radius:3px;background:var(--none);display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:4px 0;font-size:11.5px;color:#7b8a8f;cursor:default}
 .p b{font-weight:600;font-size:12px}
 .p .n{writing-mode:vertical-rl;transform:rotate(180deg);font-weight:600;letter-spacing:.2px;white-space:nowrap}
 .p small{font-size:10px}
@@ -55,46 +55,54 @@ ol.steps{margin:0;padding-left:20px;font-size:14px;line-height:1.6}
 pre.xdc{border:1px solid var(--edge);background:#fbfcfc;padding:12px 14px;font:12.5px/1.5 ui-monospace,Menlo,Consolas,monospace;overflow:auto;max-height:420px;margin:0}
 ul.open{font-size:14px;line-height:1.6;margin:0;padding-left:20px;max-width:1000px}
 #copied{font-size:13px;color:var(--accent);min-width:60px}
+.st{display:inline-block;font-size:12px;font-weight:600;border-radius:3px;padding:2px 7px;white-space:nowrap;border:1px solid var(--edge);color:var(--muted);background:#fff}
+.st.ok{border-color:var(--accent);color:#fff;background:var(--accent)}
+.st.part{border-color:var(--accent);color:var(--accent);background:#e4f1f0}
+.p .tk{font-size:11px;font-weight:700;line-height:1;height:12px}
+.status{border:1px solid var(--edge);border-left:4px solid var(--accent);padding:12px 16px;margin:18px 0 0;font-size:14.5px;line-height:1.5;max-width:1100px}
+.status b{color:var(--accent)}
 @media(max-width:900px){.two,.facts{grid-template-columns:1fr}}
 </style>
 </head><body>
 <header class="bar"><a class="brand" href="../../">4K neural recording · System overview</a>
-<nav aria-label="Site links"><a class="bar-link" href="../../fab-review/g-chip-direct-ldo-v6/">Board files</a><a class="bar-link" href="../datasheet/">Carrier datasheet</a><a class="bar-link" href="../../fab-review/">Boards for fab review</a></nav></header>
+<nav aria-label="Site links"><a class="bar-link" href="../../fab-review/g-chip-direct-ldo-v6/">Board files</a><a class="bar-link" href="../tested/">What has been tested</a><a class="bar-link" href="../datasheet/">Carrier datasheet</a><a class="bar-link" href="../../fab-review/">Boards for fab review</a></nav></header>
 <main class="pin-page">
 <div class="headrow"><div><p class="crumb"><a href="../../fab-review/g-chip-direct-ldo-v6/">G-chip Direct LDO Carrier</a> · pinout</p>
 <h1>Pinout for programming</h1>
 <p class="sub">Where each of the chip's 23 lines lands on the FPGA (Opal Kelly XEM8305), for whoever writes the FPGA design.</p>
-<p class="version">Carrier V6 · edited 31 Oct 2026, 20:17 CST · pinout page V1 · 27 Nov 2026</p></div>
-<div class="downloads"><a class="dl" href="../datasheet/Direct_LDO_Carrier_V6_XEM8305.xdc" download>Constraints file (.xdc)</a><a class="dl" href="../datasheet/Direct_LDO_Carrier_V6_pin_map.csv" download>Pin map (.csv)</a><a class="dl ghost" href="../datasheet/" target="_top">Full datasheet ↗</a></div></div>
+<p class="version">Carrier V6 · edited 31 Oct 2026, 20:17 CST · pinout page V2 · 30 Nov 2026, with the bench status of each line</p></div>
+<div class="downloads"><a class="dl" href="../datasheet/Direct_LDO_Carrier_V6_XEM8305.xdc" download>Constraints file (.xdc)</a><a class="dl" href="../datasheet/Direct_LDO_Carrier_V6_pin_map.csv" download>Pin map (.csv)</a><a class="dl" href="../bench-report/files/gchip_bringup_V2.bit" download>FPGA design V2 (.bit)</a><a class="dl ghost" href="../tested/" target="_top">What has been tested ↗</a><a class="dl ghost" href="../datasheet/" target="_top">Full datasheet ↗</a></div></div>
 
 <div class="facts">
 <div><b>XCAU15P</b><span>FPGA on the XEM8305 (XCAU15P-2FFVB676E)</span></div>
 <div><b>Bank 64</b><span>all 23 lines are on this one bank</span></div>
 <div><b>1.5 V</b><span>use <code>LVCMOS15</code> on every pin</span></div>
 <div><b>12 out · 11 in</b><span>FPGA → chip · chip → FPGA</span></div>
-<div><b>AD21</b><span>returned clock CLK32MHZ, on a global-clock pin</span></div>
+<div><b>13 of 23 tested</b><span>on the bench, 30 Nov 2026; 1 partly, 9 not yet</span></div>
 </div>
 
+<div class="status"><b>Bench status, 30 Nov 2026.</b> An FPGA design for this board now exists (bring-up design V2) and has run the G-chip through this carrier. The 10 data and marker lines read correctly in 12 of 12 snapshots, and the clock and both reset lines work. The settings, stimulation and IMP_TEST lines have not been driven yet. <a href="../tested/" target="_top">What has been tested</a> · <a href="../bench-report/" target="_top">full bench report</a></div>
+
 <h2>Connector J1 (carrier → LDO board)</h2>
-<p>50-pin Hirose DF40C. Drawn by pin number, not to scale: odd numbers in one row, even numbers in the other. Click a pin to find it in the table.</p>
+<p>50-pin Hirose DF40C. Drawn by pin number, not to scale: odd numbers in one row, even numbers in the other. Click a pin to find it in the table. A tick marks a line tested on the bench; a tilde marks one tested in part.</p>
 <div class="key"><span><i style="background:var(--out-bg);border-color:var(--out)"></i>FPGA → chip (output)</span><span><i style="background:var(--in-bg);border-color:var(--in)"></i>chip → FPGA (input)</span><span><i style="background:var(--pwr)"></i>+3.3 V</span><span><i style="background:#cfd6d8;border-color:#9aa7ab"></i>GND</span><span><i style="background:var(--none);border-color:var(--edge)"></i>not connected</span></div>
 <div class="conn"><div class="rowlab">Odd pins 1 – 49</div><div class="pins" id="odd"></div><div class="rowlab" style="margin-top:8px">Even pins 2 – 50</div><div class="pins" id="even"></div></div>
 
 <h2>Pin table</h2>
 <p>Click a ball or a port name to copy it. The port names are the ones in the constraints file below.</p>
 <div class="tools"><input id="q" type="search" placeholder="Filter: signal, ball, pin number…"><button data-dir="" aria-pressed="true">All 23</button><button data-dir="out" aria-pressed="false">FPGA → chip (12)</button><button data-dir="in" aria-pressed="false">Chip → FPGA (11)</button><span class="hint" style="margin-left:8px">Order:</span><button data-sort="group" aria-pressed="true">By function</button><button data-sort="j1" aria-pressed="false">By J1 pin</button><button data-sort="ball" aria-pressed="false">By FPGA ball</button><span id="copied"></span></div>
-<table class="pt"><thead><tr><th>Signal</th><th>Direction</th><th>FPGA ball</th><th>Port in the design</th><th>FPGA pin name</th><th>J1 pin</th><th>XEM MC1 pin</th><th>What it does</th></tr></thead><tbody id="rows"></tbody></table>
+<table class="pt"><thead><tr><th>Signal</th><th>Direction</th><th>FPGA ball</th><th>Port in the design</th><th>FPGA pin name</th><th>J1 pin</th><th>XEM MC1 pin</th><th>On the bench, 30 Nov</th><th>What it does</th></tr></thead><tbody id="rows"></tbody></table>
 
 <div class="two">
 <div><h2>Loading the FPGA</h2>
-<p>The FPGA is blank after every power-up, so a design has to be loaded each time.</p>
+<p>The FPGA is blank after every power-up, so a design has to be loaded each time (about 3 seconds from Lab Tools). The XEM8305 also has a flash memory that can load a design at power-on (<a href="https://docs.opalkelly.com/xem8305/flash-memory/" target="_blank" rel="noopener">Opal Kelly flash memory page</a>); that is not set up.</p>
 <table class="pt small"><thead><tr><th>Port</th><th>What it is</th><th>Use it with</th></tr></thead><tbody>
-<tr><td class="sig">J4 (USB-C, on the carrier)</td><td>JTAG, through an FT232H</td><td>Lab Tools → <b>FPGA board</b> (Mac), or Vivado after <code>program_ftdi</code></td></tr>
-<tr><td class="sig">USB 3 (on the XEM8305)</td><td>Opal Kelly FrontPanel: loads a design and carries the chip's data to the PC</td><td>FrontPanel SDK (not installed on the lab Mac)</td></tr>
+<tr><td class="sig">J4 (USB-C, on the carrier)</td><td>JTAG, through an FT232H</td><td>Lab Tools → <b>FPGA board</b> (Mac). <b>Used for every test on 30 Nov 2026.</b> Or Vivado after <code>program_ftdi</code> (not tried)</td></tr>
+<tr><td class="sig">USB 3 (on the XEM8305)</td><td>Opal Kelly FrontPanel: loads a design and carries the chip's data to the PC</td><td>FrontPanel SDK (not installed on the lab Mac; this path is not used by design V2 and is untested)</td></tr>
 <tr><td class="sig">J3 (barrel jack)</td><td>12 V power in</td><td>Current-limited supply</td></tr>
 </tbody></table>
 <h2>In Lab Tools (Mac)</h2>
-<ol class="steps"><li>Power the board with 12 V and plug USB-C into J4.</li><li>Open Lab Tools and press <b>FPGA board</b> in the top bar.</li><li>Press <b>Run all steps</b>, or one at a time: <b>Check</b>, <b>Test</b>, <b>Load</b> (choose the <code>.bit</code> file), <b>Read</b>.</li><li><b>Practice</b> runs the same steps on a pretend FPGA, with no hardware.</li></ol></div>
+<ol class="steps"><li>Power the board with 12 V and plug USB-C into J4.</li><li>Open Lab Tools and press <b>FPGA board</b> in the top bar.</li><li>Choose <b>Real board</b>, then press <b>Run all steps</b>, or one at a time: <b>Check</b>, <b>Test</b>, <b>Load</b>, <b>Read</b>. Load uses design V2 unless another <code>.bit</code> file is chosen.</li><li>Step 5, <b>Run the chip</b>: <b>Clock on</b>, then <b>Snapshot</b>. The files go to <code>Lab Tools/data</code>.</li><li><b>Practice</b> runs the same steps on a pretend FPGA, with no hardware.</li></ol></div>
 <div><h2>Test points on the carrier</h2>
 <p>Check these with a meter before the LDO board goes on.</p>
 <table class="pt small"><thead><tr><th>Point</th><th>Rail</th><th>Expect</th></tr></thead><tbody>
@@ -108,7 +116,7 @@ ul.open{font-size:14px;line-height:1.6;margin:0;padding-left:20px;max-width:1000
 </div>
 
 <h2>Constraints file</h2>
-<p>Paste into the Vivado project, or download it above. Add the FrontPanel host pins separately (Opal Kelly's sample file). <button id="copyxdc" style="margin-left:6px">Copy all</button></p>
+<p>Paste into the Vivado project, or download it above. Built with Vivado 2026.1 on 29 and 30 Nov 2026: no errors. Add the FrontPanel host pins separately (Opal Kelly's sample file). <button id="copyxdc" style="margin-left:6px">Copy all</button></p>
 <pre class="xdc" id="xdc"># Direct LDO Carrier V6 -&gt; Opal Kelly XEM8305 (XCAU15P-2FFVB676E), Bank 64 at 1.5 V
 # Made 23 Nov 2026 from the V6 netlist (J1/MC1, board edited 31 Oct 2026, 20:17 CST) and the Opal Kelly XEM8305 pin list
 # (https://pins.opalkelly.com/pin_list/XEM8305). All 23 balls cross-checked.
@@ -150,18 +158,29 @@ create_clock -period 31.250 -name asic_clk32 [get_ports asic_clk32mhz]
 # set_input_delay constraints. Capture on the falling edge of asic_clk32 (see the datasheet, section 8).
 </pre>
 
-<h2>Not known or not checked yet</h2>
+<h2>What the chip sends (seen on the bench)</h2>
+<p>From 12 snapshots on 30 Nov 2026. Not yet confirmed by the chip's designer.</p>
 <ul class="open">
-<li>No FPGA design for this board exists yet. A safe-idle design (all 12 outputs low, reads the 11 inputs) is written but not built: it needs a PC with Vivado.</li>
-<li>The constraints file has not been run in Vivado.</li>
-<li>Timing of D1–D8, READ and SYNC against CLK32MHZ is not specified by any source. Measure it, then add input-delay constraints.</li>
-<li>Whether the chip treats CHIP_RESET and FE_RESET low as "in reset" is not confirmed.</li>
-<li>Loading a design from Lab Tools has only run on a pretend FPGA. Checking the board and testing the loading path ran on the real board on 25 Nov 2026.</li>
+<li>A frame is 1024 clocks: 16 groups of 64. <b>READ</b> rises at the start of each group and is high for 2 clocks. <b>SYNC</b> rises with READ at the start of a frame and is high for 30 clocks.</li>
+<li>In each group every line D1–D8 carries 48 data clocks and 16 empty ones. The data starts 13 clocks after the READ rise after power-up, and 15 clocks after it once the chip has been reset.</li>
+<li>The 48 clocks are four 12-bit numbers, lowest bit first, interleaved. A frame holds 512 values.</li>
+<li>The lines hold still for at least 18.75 ns of each 31.25 ns clock.</li>
+<li><b>Do not clock the capture from CLK32MHZ on this carrier.</b> The FPGA counted about 1.4 % extra edges on it. Design V2 samples all lines with the FPGA's own clock.</li>
 </ul>
-<p class="hint" style="margin-top:22px">Sources: carrier V6 netlist (J1 ↔ MC1) joined with the <a href="https://pins.opalkelly.com/pin_list/XEM8305" target="_blank" rel="noopener">Opal Kelly XEM8305 pin list</a> (read 23 Nov 2026); all 23 balls cross-checked. Details in the <a href="../datasheet/" target="_top">carrier datasheet</a>, sections 5 to 8.</p>
+
+<h2>Not known or not tested yet</h2>
+<ul class="open">
+<li>The four settings lines (SPI), the four stimulation lines and IMP_TEST have never been driven on the real board. Their pins come from the same checked pin map, but no test has confirmed them.</li>
+<li>The order of the settings bits on the wires is not confirmed.</li>
+<li>Why CLK32MHZ miscounts as a clock is not found (no oscilloscope measurement).</li>
+<li>The USB 3 path (FrontPanel) is not used yet, so a recording is 0.26 ms at a time over JTAG.</li>
+<li>Which of the 512 values is which electrode, and how long the reset pulses must be (65.5 ms was used).</li>
+</ul>
+<p class="hint" style="margin-top:22px">Sources: carrier V6 netlist (J1 ↔ MC1) joined with the <a href="https://pins.opalkelly.com/pin_list/XEM8305" target="_blank" rel="noopener">Opal Kelly XEM8305 pin list</a> (read 23 Nov 2026); all 23 balls cross-checked. Details in the <a href="../datasheet/" target="_top">carrier datasheet</a>, sections 5 to 8. Bench status from the <a href="../bench-report/" target="_top">bench test report of 30 Nov 2026</a>.</p>
 </main>
 <script>
-const DATA = [{"sig": "D1", "dir": "in", "port": "asic_d1", "j1": 4, "mc1": 85, "ball": "AF22", "pin": "B64_L7N", "what": "Recording data line 1 of 8 (serial ADC bits).", "group": "Recording data"}, {"sig": "D2", "dir": "in", "port": "asic_d2", "j1": 6, "mc1": 83, "ball": "AE22", "pin": "B64_L7P", "what": "Recording data line 2.", "group": "Recording data"}, {"sig": "D3", "dir": "in", "port": "asic_d3", "j1": 8, "mc1": 81, "ball": "AE23", "pin": "B64_L8N", "what": "Recording data line 3.", "group": "Recording data"}, {"sig": "D4", "dir": "in", "port": "asic_d4", "j1": 10, "mc1": 79, "ball": "AD23", "pin": "B64_L8P", "what": "Recording data line 4.", "group": "Recording data"}, {"sig": "D5", "dir": "in", "port": "asic_d5", "j1": 38, "mc1": 47, "ball": "AA20", "pin": "B64_L21P", "what": "Recording data line 5.", "group": "Recording data"}, {"sig": "D6", "dir": "in", "port": "asic_d6", "j1": 40, "mc1": 45, "ball": "AC17", "pin": "B64_L22N", "what": "Recording data line 6.", "group": "Recording data"}, {"sig": "D7", "dir": "in", "port": "asic_d7", "j1": 42, "mc1": 43, "ball": "AB17", "pin": "B64_L22P", "what": "Recording data line 7.", "group": "Recording data"}, {"sig": "D8", "dir": "in", "port": "asic_d8", "j1": 44, "mc1": 41, "ball": "AA17", "pin": "B64_L23N", "what": "Recording data line 8.", "group": "Recording data"}, {"sig": "READ", "dir": "in", "port": "asic_read", "j1": 46, "mc1": 39, "ball": "Y17", "pin": "B64_L23P", "what": "Group marker from the ASIC: high on the cycle that starts each 64-cycle READ slot.", "group": "Recording data"}, {"sig": "SYNC", "dir": "in", "port": "asic_sync", "j1": 34, "mc1": 51, "ball": "AA19", "pin": "B64_L20P", "what": "Frame marker from the ASIC.", "group": "Recording data"}, {"sig": "CLK32MHZ", "dir": "in", "port": "asic_clk32mhz", "j1": 36, "mc1": 67, "ball": "AD21", "pin": "B64_L11P_GC", "what": "Clock returned by the ASIC. Capture D1\u2013D8 and READ with it. On a global-clock pin.", "group": "Recording data"}, {"sig": "CLKH", "dir": "out", "port": "asic_clkh", "j1": 12, "mc1": 77, "ball": "AC23", "pin": "B64_L9N", "what": "Master clock to the ASIC (intended 32 MHz).", "group": "Clock and reset"}, {"sig": "CHIP_RESET", "dir": "out", "port": "asic_chip_reset", "j1": 14, "mc1": 75, "ball": "AC22", "pin": "B64_L9P", "what": "Whole-chip reset, active high.", "group": "Clock and reset"}, {"sig": "FE_RESET", "dir": "out", "port": "asic_fe_reset", "j1": 20, "mc1": 69, "ball": "AE21", "pin": "B64_L11N_GC", "what": "Amplifier (front-end) reset, high = reset.", "group": "Clock and reset"}, {"sig": "IMP_TEST", "dir": "out", "port": "asic_imp_test", "j1": 18, "mc1": 71, "ball": "AA22", "pin": "B64_L10P", "what": "Impedance-test control. Hold low unless testing.", "group": "Clock and reset"}, {"sig": "SPI_CLK", "dir": "out", "port": "asic_spi_clk", "j1": 22, "mc1": 49, "ball": "AB20", "pin": "B64_L21N", "what": "Settings clock, shared by both settings data lines.", "group": "Settings (SPI)"}, {"sig": "SPI_LATCH", "dir": "out", "port": "asic_spi_latch", "j1": 24, "mc1": 65, "ball": "AC21", "pin": "B64_L12N_GC", "what": "Settings latch: one high pulse after the last bit.", "group": "Settings (SPI)"}, {"sig": "SPI_DINL", "dir": "out", "port": "asic_spi_dinl", "j1": 26, "mc1": 63, "ball": "AB21", "pin": "B64_L12P_GC", "what": "Settings data, left half of the chip.", "group": "Settings (SPI)"}, {"sig": "SPI_DINR", "dir": "out", "port": "asic_spi_dinr", "j1": 28, "mc1": 57, "ball": "Y21", "pin": "B64_L19N", "what": "Settings data, right half of the chip (carries the 12-bit gain/DAC suffix).", "group": "Settings (SPI)"}, {"sig": "STIM_START", "dir": "out", "port": "asic_stim_start", "j1": 27, "mc1": 73, "ball": "AB22", "pin": "B64_L10N", "what": "Stimulation start pulse. Low at idle.", "group": "Stimulation"}, {"sig": "STIM_CLK", "dir": "out", "port": "asic_stim_clk", "j1": 29, "mc1": 55, "ball": "Y20", "pin": "B64_L19P", "what": "Stimulation timing clock.", "group": "Stimulation"}, {"sig": "STIM_EN", "dir": "out", "port": "asic_stim_en", "j1": 31, "mc1": 53, "ball": "AB19", "pin": "B64_L20N", "what": "Stimulation enable. Low at idle.", "group": "Stimulation"}, {"sig": "STIM_CHB", "dir": "out", "port": "asic_stim_chb", "j1": 33, "mc1": 37, "ball": "AA18", "pin": "B64_L24N", "what": "Charge-balance phase. Low at idle.", "group": "Stimulation"}], J1 = {"1": "+3V3", "2": "+3V3", "49": "GND", "50": "GND"};
+const DATA = [{"sig": "D1", "dir": "in", "port": "asic_d1", "j1": 4, "mc1": 85, "ball": "AF22", "pin": "B64_L7N", "what": "Recording data line 1 of 8 (serial ADC bits).", "group": "Recording data", "st": "ok", "note": "Read correctly in 12 of 12 snapshots."}, {"sig": "D2", "dir": "in", "port": "asic_d2", "j1": 6, "mc1": 83, "ball": "AE22", "pin": "B64_L7P", "what": "Recording data line 2.", "group": "Recording data", "st": "ok", "note": "Read correctly in 12 of 12 snapshots."}, {"sig": "D3", "dir": "in", "port": "asic_d3", "j1": 8, "mc1": 81, "ball": "AE23", "pin": "B64_L8N", "what": "Recording data line 3.", "group": "Recording data", "st": "ok", "note": "Read correctly in 12 of 12 snapshots."}, {"sig": "D4", "dir": "in", "port": "asic_d4", "j1": 10, "mc1": 79, "ball": "AD23", "pin": "B64_L8P", "what": "Recording data line 4.", "group": "Recording data", "st": "ok", "note": "Read correctly in 12 of 12 snapshots."}, {"sig": "D5", "dir": "in", "port": "asic_d5", "j1": 38, "mc1": 47, "ball": "AA20", "pin": "B64_L21P", "what": "Recording data line 5.", "group": "Recording data", "st": "ok", "note": "Read correctly in 12 of 12 snapshots."}, {"sig": "D6", "dir": "in", "port": "asic_d6", "j1": 40, "mc1": 45, "ball": "AC17", "pin": "B64_L22N", "what": "Recording data line 6.", "group": "Recording data", "st": "ok", "note": "Read correctly in 12 of 12 snapshots."}, {"sig": "D7", "dir": "in", "port": "asic_d7", "j1": 42, "mc1": 43, "ball": "AB17", "pin": "B64_L22P", "what": "Recording data line 7.", "group": "Recording data", "st": "ok", "note": "Read correctly in 12 of 12 snapshots."}, {"sig": "D8", "dir": "in", "port": "asic_d8", "j1": 44, "mc1": 41, "ball": "AA17", "pin": "B64_L23N", "what": "Recording data line 8.", "group": "Recording data", "st": "ok", "note": "Read correctly in 12 of 12 snapshots."}, {"sig": "READ", "dir": "in", "port": "asic_read", "j1": 46, "mc1": 39, "ball": "Y17", "pin": "B64_L23P", "what": "Group marker from the chip: rises at the start of each 64-clock group and is high for 2 clocks (measured 30 Nov 2026).", "group": "Recording data", "st": "ok", "note": "Rises every 64 clocks, 2 clocks wide, in 12 of 12 snapshots."}, {"sig": "SYNC", "dir": "in", "port": "asic_sync", "j1": 34, "mc1": 51, "ball": "AA19", "pin": "B64_L20P", "what": "Frame marker from the chip: rises with READ at the start of each 1024-clock frame, high for 30 clocks (measured 30 Nov 2026).", "group": "Recording data", "st": "ok", "note": "Rises every 1024 clocks, 30 clocks wide, in 12 of 12 snapshots."}, {"sig": "CLK32MHZ", "dir": "in", "port": "asic_clk32mhz", "j1": 36, "mc1": 67, "ball": "AD21", "pin": "B64_L11P_GC", "what": "Clock returned by the chip, on a global-clock pin. Do not capture with it on this carrier: sample with the FPGA's own clock (see the bench status).", "group": "Recording data", "st": "part", "note": "Runs, and reads correctly as a signal. Used as a clock, the FPGA counts about 1.4 % extra edges."}, {"sig": "CLKH", "dir": "out", "port": "asic_clkh", "j1": 12, "mc1": 77, "ball": "AC23", "pin": "B64_L9N", "what": "Master clock to the ASIC (intended 32 MHz).", "group": "Clock and reset", "st": "ok", "note": "32 MHz from the FPGA. The chip runs from it and returns it."}, {"sig": "CHIP_RESET", "dir": "out", "port": "asic_chip_reset", "j1": 14, "mc1": 75, "ball": "AC22", "pin": "B64_L9P", "what": "Whole-chip reset, active high.", "group": "Clock and reset", "st": "ok", "note": "65.5 ms high pulse, 4 times. The chip reacts and keeps running."}, {"sig": "FE_RESET", "dir": "out", "port": "asic_fe_reset", "j1": 20, "mc1": 69, "ball": "AE21", "pin": "B64_L11N_GC", "what": "Amplifier (front-end) reset, high = reset.", "group": "Clock and reset", "st": "ok", "note": "65.5 ms high pulse, 2 times. Clear effect on the values."}, {"sig": "IMP_TEST", "dir": "out", "port": "asic_imp_test", "j1": 18, "mc1": 71, "ball": "AA22", "pin": "B64_L10P", "what": "Impedance-test control. Hold low unless testing.", "group": "Clock and reset", "st": "no", "note": "Held low. Never driven high."}, {"sig": "SPI_CLK", "dir": "out", "port": "asic_spi_clk", "j1": 22, "mc1": 49, "ball": "AB20", "pin": "B64_L21N", "what": "Settings clock, shared by both settings data lines.", "group": "Settings (SPI)", "st": "no", "note": "Held low. Settings have not been sent yet."}, {"sig": "SPI_LATCH", "dir": "out", "port": "asic_spi_latch", "j1": 24, "mc1": 65, "ball": "AC21", "pin": "B64_L12N_GC", "what": "Settings latch: one high pulse after the last bit.", "group": "Settings (SPI)", "st": "no", "note": "Held low. Settings have not been sent yet."}, {"sig": "SPI_DINL", "dir": "out", "port": "asic_spi_dinl", "j1": 26, "mc1": 63, "ball": "AB21", "pin": "B64_L12P_GC", "what": "Settings data, left half of the chip.", "group": "Settings (SPI)", "st": "no", "note": "Held low. Settings have not been sent yet."}, {"sig": "SPI_DINR", "dir": "out", "port": "asic_spi_dinr", "j1": 28, "mc1": 57, "ball": "Y21", "pin": "B64_L19N", "what": "Settings data, right half of the chip (carries the 12-bit gain/DAC suffix).", "group": "Settings (SPI)", "st": "no", "note": "Held low. Settings have not been sent yet."}, {"sig": "STIM_START", "dir": "out", "port": "asic_stim_start", "j1": 27, "mc1": 73, "ball": "AB22", "pin": "B64_L10N", "what": "Stimulation start pulse. Low at idle.", "group": "Stimulation", "st": "no", "note": "Held low. Stimulation is locked in the design."}, {"sig": "STIM_CLK", "dir": "out", "port": "asic_stim_clk", "j1": 29, "mc1": 55, "ball": "Y20", "pin": "B64_L19P", "what": "Stimulation timing clock.", "group": "Stimulation", "st": "no", "note": "Held low. Stimulation is locked in the design."}, {"sig": "STIM_EN", "dir": "out", "port": "asic_stim_en", "j1": 31, "mc1": 53, "ball": "AB19", "pin": "B64_L20N", "what": "Stimulation enable. Low at idle.", "group": "Stimulation", "st": "no", "note": "Held low. Stimulation is locked in the design."}, {"sig": "STIM_CHB", "dir": "out", "port": "asic_stim_chb", "j1": 33, "mc1": 37, "ball": "AA18", "pin": "B64_L24N", "what": "Charge-balance phase. Low at idle.", "group": "Stimulation", "st": "no", "note": "Held low. Stimulation is locked in the design."}], J1 = {"1": "+3V3", "2": "+3V3", "49": "GND", "50": "GND"};
+const ST = {ok: ['Tested', 'ok'], part: ['Partly', 'part'], no: ['Not tested', '']};
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 if (new URLSearchParams(location.search).has('embed')) document.body.classList.add('embed');
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -171,7 +190,8 @@ function pinBox(n) {
   const cls = d ? d.dir : other === 'GND' ? 'gnd' : other ? 'pwr' : '';
   const name = d ? d.sig : other || '';
   const tip = d ? `J1 pin ${n}: ${d.sig}, ${d.dir === 'out' ? 'FPGA → chip' : 'chip → FPGA'}, ball ${d.ball}` : `J1 pin ${n}: ${other || 'not connected'}`;
-  return `<div class="p ${cls}" data-j1="${n}" title="${esc(tip)}"><b>${n}</b><span class="n">${esc(name)}</span><small>${d ? d.ball : ''}</small></div>`;
+  const tk = d ? (d.st === 'ok' ? '✓' : d.st === 'part' ? '~' : '') : '';
+  return `<div class="p ${cls}" data-j1="${n}" title="${esc(tip + (d ? '. Bench: ' + d.note : ''))}"><b>${n}</b><span class="n">${esc(name)}</span><small>${d ? d.ball : ''}</small><span class="tk">${tk}</span></div>`;
 }
 $('#odd').innerHTML = Array.from({length: 25}, (_, i) => pinBox(2 * i + 1)).join('');
 $('#even').innerHTML = Array.from({length: 25}, (_, i) => pinBox(2 * i + 2)).join('');
@@ -179,15 +199,15 @@ let dir = '', sort = 'group';
 function ballKey(b) { const m = b.match(/^([A-Z]+)(\d+)$/); return m[1].padStart(2, ' ') + m[2].padStart(2, '0'); }
 function draw() {
   const q = $('#q').value.trim().toLowerCase();
-  let list = DATA.filter(d => (!dir || d.dir === dir) && (!q || [d.sig, d.port, d.ball, d.pin, 'j1.' + d.j1, 'mc1.' + d.mc1, d.what, d.group].join(' ').toLowerCase().includes(q)));
+  let list = DATA.filter(d => (!dir || d.dir === dir) && (!q || [d.sig, d.port, d.ball, d.pin, 'j1.' + d.j1, 'mc1.' + d.mc1, d.what, d.group, ST[d.st][0], d.note].join(' ').toLowerCase().includes(q)));
   if (sort === 'j1') list = [...list].sort((a, b) => a.j1 - b.j1);
   if (sort === 'ball') list = [...list].sort((a, b) => ballKey(a.ball).localeCompare(ballKey(b.ball)));
   let out = '', group = null;
   for (const d of list) {
-    if (sort === 'group' && d.group !== group) { group = d.group; out += `<tr class="g"><td colspan="8">${esc(group)}</td></tr>`; }
-    out += `<tr data-j1="${d.j1}"><td class="sig">${esc(d.sig)}</td><td><span class="tag ${d.dir}">${d.dir === 'out' ? 'FPGA → chip' : 'chip → FPGA'}</span></td><td><code class="c">${d.ball}</code></td><td><code class="c">${d.port}</code></td><td><code>${d.pin}</code></td><td>${d.j1}</td><td>${d.mc1}</td><td>${esc(d.what)}</td></tr>`;
+    if (sort === 'group' && d.group !== group) { group = d.group; out += `<tr class="g"><td colspan="9">${esc(group)}</td></tr>`; }
+    out += `<tr data-j1="${d.j1}"><td class="sig">${esc(d.sig)}</td><td><span class="tag ${d.dir}">${d.dir === 'out' ? 'FPGA → chip' : 'chip → FPGA'}</span></td><td><code class="c">${d.ball}</code></td><td><code class="c">${d.port}</code></td><td><code>${d.pin}</code></td><td>${d.j1}</td><td>${d.mc1}</td><td><span class="st ${ST[d.st][1]}" title="${esc(d.note)}">${ST[d.st][0]}</span><div class="hint" style="margin-top:3px;max-width:260px">${esc(d.note)}</div></td><td>${esc(d.what)}</td></tr>`;
   }
-  $('#rows').innerHTML = out || '<tr><td colspan="8" class="hint">Nothing matches.</td></tr>';
+  $('#rows').innerHTML = out || '<tr><td colspan="9" class="hint">Nothing matches.</td></tr>';
 }
 function say(t) { $('#copied').textContent = t; clearTimeout(say.t); say.t = setTimeout(() => $('#copied').textContent = '', 1600); }
 async function copy(text, what) { try { await navigator.clipboard.writeText(text); say('Copied ' + what); } catch (e) { say('Copy not allowed here'); } }
