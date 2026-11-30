@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meeting prep · 30 Nov 2026</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23126a71'/%3E%3Ctext x='20' y='28' text-anchor='middle' fill='white' font-size='22' font-family='Arial'%3E4K%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../../fab-review/assets/fab.css?v=20261130-p3">
+<style>
+main.pin-page{max-width:1200px}
+h2{font-size:20px;font-weight:600;margin:34px 0 4px}
+h2+p{margin:0 0 12px;color:var(--muted);font-size:14px;line-height:1.45;max-width:1000px}
+.version{font-size:13px;color:var(--accent);margin:8px 0 0}
+.headrow{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;flex-wrap:wrap}
+.downloads{display:flex;gap:6px;flex-wrap:wrap}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--edge);margin-top:20px}
+.facts div{padding:11px 14px;border-right:1px solid var(--line)} .facts div:last-child{border-right:0}
+.facts b{display:block;font-size:19px;font-weight:600} .facts span{font-size:12.5px;color:var(--muted);line-height:1.4;display:block}
+.short{background:#f6faf9;border:1px solid #c8dcdb;padding:11px 15px;margin:16px 0 0;font-size:15px;line-height:1.55;max-width:1100px}
+.short b{color:var(--accent)}
+table.pt{border-collapse:collapse;width:100%;font-size:14px}
+.pt th{text-align:left;border-bottom:1px solid var(--edge);padding:7px 9px;font-weight:600;background:#f6faf9;white-space:nowrap}
+.pt td{border-bottom:1px solid var(--line);padding:7px 9px;vertical-align:top;line-height:1.45}
+.pt td.when{width:120px;white-space:nowrap;color:var(--muted);font-size:13px}
+.pt td.n{width:30px;color:var(--muted);font-weight:600}
+.pt td.q{font-weight:600;width:44%}
+.pt code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px}
+.st{display:inline-block;font-size:12px;font-weight:600;border-radius:3px;padding:2px 7px;white-space:nowrap;border:1px solid #9aa7ab;color:var(--ink);background:#f1f3f3}
+.st.ok{border-color:var(--accent);color:#fff;background:var(--accent)}
+.st.part{border-color:var(--accent);color:var(--accent);background:#e4f1f0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+ul.open,ol.open{font-size:14.5px;line-height:1.6;margin:0;padding-left:20px}
+ul.open li,ol.open li{margin-bottom:4px}
+.links{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+@media(max-width:900px){.two,.facts{grid-template-columns:1fr}.pt td.q{width:auto}}
+@media print{header.bar,.downloads{display:none}}
+</style></head><body>
+<header class="bar"><a class="brand" href="../../../">4K neural recording · System overview</a>
+<nav aria-label="Site links"><a class="bar-link" href="../../../direct-ldo/tested/">What has been tested</a><a class="bar-link" href="../../../direct-ldo/programming/">FPGA programming</a><a class="bar-link" href="../../../direct-ldo/data-pipeline/">Data pipeline</a></nav></header>
+<main class="pin-page">
+<div class="headrow"><div><p class="crumb">Meetings · 30 November 2026</p>
+<h1>Meeting prep: programming the FPGA board</h1>
+<p class="sub">What was done since the last meeting, what is still open, and the questions to settle today. The board: Opal Kelly XEM8305 on the G-chip Direct LDO Carrier, running one G-chip.</p>
+<p class="version">Prep V1 · edited 30 Nov 2026, 12:58 CST</p></div>
+<div class="downloads"><a class="dl" href="../../../direct-ldo/bench-report/">Bench test report</a><a class="dl ghost" href="../../../direct-ldo/tested/">What has been tested ↗</a></div></div>
+
+<div class="facts">
+<div><b>12 of 12</b><span>snapshots of the real chip's data read back clean through the FPGA</span></div>
+<div><b>13 of 23 lines</b><span>tested and working; the settings, stimulation and impedance-test lines are not yet</span></div>
+<div><b>Decoder in the FPGA</b><span>built today and checked in simulation; not yet run on the board</span></div>
+<div><b>Continuous recording</b><span>waiting for Opal Kelly's FrontPanel kit (USB 3)</span></div>
+</div>
+
+<div class="short"><b>In short.</b> Vivado now runs on the Mac, a design built there loads onto the XEM8305 in 3 seconds over the carrier's JTAG port, and the FPGA reads the G-chip's 512 channels correctly. Gerald's quick check passes: after a front-end reset the values sit near 2048. Today the decoding was moved into the FPGA itself (recorder V1), ready for continuous recording over USB 3 once Opal Kelly approves the FrontPanel download. Still untested on the board: sending settings, stimulation and the impedance test.</div>
+
+<h2>What has been done</h2>
+<p>In order. Times are CST.</p>
+<table class="pt"><tbody>
+<tr><td class="when">29 Nov</td><td>Vivado 2026.1 runs on the Mac (through a Linux set-up). The first bring-up design for the XEM8305 compiled with timing met. Lab Tools got an <b>FPGA board</b> sheet: check the board, load a design, run the chip, one button each.</td><td><span class="st ok">Done</span></td></tr>
+<tr><td class="when">30 Nov, 09:29</td><td>First load on the real board, over the JTAG cable in carrier J4: 3 seconds, the FPGA starts.</td><td><span class="st ok">Done</span></td></tr>
+<tr><td class="when">09:31</td><td>First chip data through the FPGA. The chip runs from the FPGA's 32 MHz clock and sends SYNC, READ and data with no settings and no reset.</td><td><span class="st ok">Done</span></td></tr>
+<tr><td class="when">09:45</td><td>Design V2 samples every line with the FPGA's own 250 MHz clock and gives clean data: exactly 1024 clocks per frame and 64 per group, values near 2048.</td><td><span class="st ok">Done</span></td></tr>
+<tr><td class="when">10:00</td><td>Chip reset 4 times, front-end reset 2 times, clock off and on 2 times: the chip keeps running each time. All in the bench report.</td><td><span class="st ok">Done</span></td></tr>
+<tr><td class="when">10:55</td><td>On the website: what has been tested, pinout V2 (bench status of every line), carrier datasheet V2, bench test report.</td><td><span class="st ok">Live</span></td></tr>
+<tr><td class="when">11:05</td><td>Gerald's quick check (reset the amplifier, record, values near 2048): passes. Median 2053 to 2062; 92 s after the reset 502 of 512 values are within 100 counts of 2048.</td><td><span class="st ok">Passes</span></td></tr>
+<tr><td class="when">12:10</td><td>On the website: the FPGA programming list (what we have and don't) and the data pipeline checklist (33 steps from chip to sorted spikes, which can run on the XEM).</td><td><span class="st ok">Live</span></td></tr>
+<tr><td class="when">12:40</td><td><b>Recorder V1:</b> the decoder now runs inside the FPGA. It finds each frame and where the data sit, gives 512 values per frame with a frame number and health flags, and keeps 128 frames. Simulation 61 of 61 checks pass, identical to the Mac's decoding; timing met. Lab Tools has a new <b>128 frames</b> button that checks the FPGA against the Mac.</td><td><span class="st part">Built, not on the board</span></td></tr>
+<tr><td class="when">12:55</td><td>Checked both carriers for a free line to take a sync signal from other lab equipment: none on the G-chip carrier V6; two unused FPGA pins (J9, E11) on the 4K carrier V7, not routed.</td><td><span class="st ok">Checked</span></td></tr>
+</tbody></table>
+
+<div class="two">
+<div><h2>Not done yet</h2>
+<ul class="open">
+<li>Recorder V1 on the real board (the 128-frame check).</li>
+<li>Continuous recording over USB 3: needs the FrontPanel kit from Opal Kelly's Pins portal (account and the board's order details).</li>
+<li>Sending settings to the chip, and the bit order on the wire.</li>
+<li>Stimulation (locked in the design) and the impedance test.</li>
+<li>The design stored in the XEM's flash, starting safe at power-up.</li>
+<li>A real signal into the chip; the channel map and microvolts per count.</li>
+</ul></div>
+<div><h2>Proposed next steps</h2>
+<ol class="open">
+<li>Run recorder V1's 128-frame check on the board.</li>
+<li>USB 3 streaming as soon as the FrontPanel kit arrives.</li>
+<li>Send settings on the bench; confirm the bit order.</li>
+<li>Safe start-up from flash.</li>
+<li>Spike detection on the FPGA, next to the raw stream until it is trusted.</li>
+<li>Stimulation and the impedance test, once the chip's procedures are known.</li>
+</ol></div>
+</div>
+
+<h2>Questions for Gerald</h2>
+<p>About the chip. The FPGA's decoder is built on what the bench showed; these confirm it or change it.</p>
+<table class="pt"><thead><tr><th></th><th>Question</th><th>What we have seen or assumed</th></tr></thead><tbody>
+<tr><td class="n">1</td><td class="q">Is this the data format: READ 2 clocks wide, SYNC 30 wide, 13 empty clocks after READ, then 48 data clocks, four 12-bit words per line, lowest bit first?</td><td>That is what the bench showed and what both decoders use. Old lab files disagree (11–13 empty clocks; one says highest bit first).</td></tr>
+<tr><td class="n">2</td><td class="q">After a chip reset the data start 2 clocks later (15 instead of 13 after READ) and stay there. Is that expected?</td><td>Seen once on the bench. The FPGA now follows it by itself, but we want to know why.</td></tr>
+<tr><td class="n">3</td><td class="q">Are CHIP_RESET and FE_RESET active high, and is 65.5 ms a good length? What is the right start-up order (settings, reset, clock)?</td><td>High, 65.5 ms used today; the chip reacted to both.</td></tr>
+<tr><td class="n">4</td><td class="q">Which settings bit goes on the wire first, and on which SPI_CLK edge does the chip take it? Which settings file should we start with?</td><td>The design sends row 1 of the Lab Tools file first, 500 kHz. Not tried on the board yet.</td></tr>
+<tr><td class="n">5</td><td class="q">Which of the 512 values is which electrode, and how many microvolts is one count?</td><td>Unknown. Today: channel = line × 64 + group × 4 + word.</td></tr>
+<tr><td class="n">6</td><td class="q">Are these values normal: about 10 of 512 far from 2048 after a reset (largest 2443), and lines D4 and D8 about 50 counts higher than the rest?</td><td>Seen in every snapshot today.</td></tr>
+<tr><td class="n">7</td><td class="q">What drives the returned clock pin (CLK32MHZ), and how strongly?</td><td>The FPGA counts about 1.4 % extra edges on it (glitches shorter than 4 ns). The data are fine because the FPGA samples with its own clock.</td></tr>
+<tr><td class="n">8</td><td class="q">Is the stimulation clock 32 kHz or 60 kHz? What pulse sequence and what safety limits?</td><td>Old firmware 32 kHz, design slides 60 kHz. Stimulation stays locked until settled.</td></tr>
+<tr><td class="n">9</td><td class="q">How is the impedance test run with IMP_TEST, and what should we measure?</td><td>The line can be switched; nothing else written.</td></tr>
+<tr><td class="n">10</td><td class="q">For the quick check: record during the reset, or after it?</td><td>Our first recording starts about 4 s after the reset pulse.</td></tr>
+</tbody></table>
+
+<h2>Questions for the group</h2>
+<p>Choices that set what gets built next.</p>
+<table class="pt"><thead><tr><th></th><th>Question</th><th>Why it matters</th></tr></thead><tbody>
+<tr><td class="n">11</td><td class="q">Can we use the professor's spike detector (shown on simulated 12,288-channel data)? Where does it join: the FPGA's decoded frames, 512 values at 31,250 frames per second?</td><td>The FPGA has room for detection; reusing working code saves time.</td></tr>
+<tr><td class="n">12</td><td class="q">Keep raw data always, spikes only, or both until the detector is trusted?</td><td>Raw is 32 MB/s per chip; for 8 chips it is close to the USB 3 limit.</td></tr>
+<tr><td class="n">13</td><td class="q">Sort spikes on the FPGA with templates made on the computer, or keep all sorting on the computer?</td><td>Labeling on the FPGA is cheap; learning the templates stays on the computer either way.</td></tr>
+<tr><td class="n">14</td><td class="q">Who has the Opal Kelly account and order number for the XEM8305?</td><td>The FrontPanel kit (USB 3) needs a Pins account approved with the order details.</td></tr>
+<tr><td class="n">15</td><td class="q">Do experiments need sync with other equipment (cameras, behavior)?</td><td>If yes, the 4K carrier V7 needs a layout change to bring out two free FPGA pins.</td></tr>
+<tr><td class="n">16</td><td class="q">Once USB 3 works, keep control on the JTAG cable or move everything to one USB cable?</td><td>One cable is simpler; JTAG works today.</td></tr>
+<tr><td class="n">17</td><td class="q">Can we have an oscilloscope or logic analyzer for one bench session?</td><td>Settles the settings bit order and the returned-clock glitches at once.</td></tr>
+</tbody></table>
+
+<h2>Pages to show</h2>
+<div class="links">
+<a class="dl" href="../../../direct-ldo/tested/">What has been tested</a>
+<a class="dl" href="../../../direct-ldo/bench-report/">Bench test report</a>
+<a class="dl" href="../../../direct-ldo/pinout/">Pinout</a>
+<a class="dl" href="../../../direct-ldo/programming/">FPGA programming list</a>
+<a class="dl" href="../../../direct-ldo/data-pipeline/">Data pipeline checklist</a>
+<a class="dl ghost" href="../../../direct-ldo/datasheet/">Carrier datasheet</a>
+</div>
+<p class="hint" style="margin-top:22px">Sources: the bench test report and the records of 29–30 November 2026. The chip's data format is as seen on the bench and is not yet confirmed by the chip's designer.</p>
+</main></body></html>
