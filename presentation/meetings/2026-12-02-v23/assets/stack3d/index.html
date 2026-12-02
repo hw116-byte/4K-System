@@ -1,0 +1,69 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Board stack 3D</title><link rel="icon" href="data:,">
+<style>
+:root{--ink:#111;--muted:#555;--line:#e3e3e3;--paper:#fff}
+html,body{margin:0;height:100%;background:var(--paper);font-family:Arial,Helvetica,sans-serif;color:var(--ink);overflow:hidden}
+#stage{position:absolute;inset:0}canvas{width:100%;height:100%;display:block;touch-action:none}
+.lab{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font-size:15px;pointer-events:none;background:#fffd;border:1px solid var(--line);border-radius:3px;padding:4px 9px}
+.lab b{font-weight:600}.lab span{color:var(--muted)}
+#state{position:absolute;left:12px;bottom:10px;font-size:13px;color:var(--muted)}
+#loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:15px}
+#pause{position:absolute;right:10px;bottom:8px;font:600 12px Arial;border:1px solid var(--line);background:#fff;border-radius:3px;padding:4px 9px;cursor:pointer}
+</style>
+<script type="importmap">{"imports":{"three":"../../../2026-11-11-v1/assets/overview-3d/vendor/three.module.js"}}</script>
+</head><body>
+<div id="stage"><canvas id="c" aria-label="3D view: XEM8305, G-chip Direct LDO Carrier and LDO board plugging together. Drag to rotate."></canvas><div id="loading">Loading boards…</div>
+<div class="lab" id="l-xem"><b>XEM8305</b> <span>· FPGA · USB 3 to the Mac</span></div>
+<div class="lab" id="l-car"><b>G-chip Direct LDO Carrier</b> <span>· 12 V in</span></div>
+<div class="lab" id="l-ldo"><b>LDO board</b> <span>· G-chip plugs in here</span></div>
+<div id="state"></div><button id="pause">Pause</button></div>
+<script type="module">
+import * as THREE from 'three';
+import {GLTFLoader} from '../../../2026-11-11-v1/assets/overview-3d/vendor/GLTFLoader.js';
+import {OrbitControls} from '../../../2026-11-11-v1/assets/overview-3d/vendor/OrbitControls.js';
+import {mergeGeometries} from '../../../2026-11-11-v1/assets/overview-3d/vendor/BufferGeometryUtils.js';
+const BASE='../../../2026-11-11-v1/assets/overview-3d/assets/';
+const canvas=document.getElementById('c'),stage=document.getElementById('stage');
+const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});renderer.setPixelRatio(Math.min(devicePixelRatio||1,2));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=.95;
+const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(30,1,1,5000);
+scene.add(new THREE.HemisphereLight(0xffffff,0x8c9b97,1.6));const sun=new THREE.DirectionalLight(0xffffff,1.6);sun.position.set(80,180,100);scene.add(sun);const fill=new THREE.DirectionalLight(0xffffff,.6);fill.position.set(-120,60,-80);scene.add(fill);
+const controls=new OrbitControls(camera,canvas);controls.enableDamping=true;controls.enablePan=false;
+// same geometry helpers as the system overview viewer (presentation/meetings/2026-11-11-v1/assets/overview-3d/viewer.js)
+function ring(points){const p=new THREE.Path();points.forEach((v,i)=>i?p.lineTo(...v):p.moveTo(...v));p.closePath();return p}
+function shape(points,holes=[]){const s=new THREE.Shape();points.forEach((p,i)=>i?s.lineTo(...p):s.moveTo(...p));s.closePath();s.holes=holes.map(ring);return s}
+const palette={capacitor:'#b5a486',resistor:'#34373c',ic:'#2d333a',connector:'#d6d5c8',crystal:'#b8c2c8',inductor:'#3b4245',ferrite:'#454c4d',led:'#d9c09e',diode:'#39373a'};
+function simpleBoard(model,color){const g=new THREE.Group(),b=model.board,holes=(b.holes||[]).map(h=>Array.from({length:28},(_,i)=>{const a=-i*Math.PI*2/28;return [h.center[0]+Math.cos(a)*h.diameter/2,h.center[1]+Math.sin(a)*h.diameter/2]}));const geo=new THREE.ExtrudeGeometry(shape(b.outline,holes),{depth:b.thickness,bevelEnabled:false,curveSegments:12});geo.translate(0,0,-b.thickness/2);g.add(new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color,roughness:.8,metalness:.07})));
+ const bodies=new Map();for(const c of model.components||[]){if(!c.body)continue;const col=c.body.color||palette[c.body.kind]||'#b1b4b1',bg=new THREE.BoxGeometry(...c.body.size);bg.rotateZ(THREE.MathUtils.degToRad(c.body.rotation_z||0));bg.translate(...c.body.center);if(!bodies.has(col))bodies.set(col,[]);bodies.get(col).push(bg.toNonIndexed())}for(const [col,list] of bodies){const mg=mergeGeometries(list,false);if(mg)g.add(new THREE.Mesh(mg,new THREE.MeshStandardMaterial({color:col,roughness:.65})))}return g}
+function compact(root){root.updateMatrixWorld(true);const out=new THREE.Group(),batches=new Map();root.traverse(o=>{if(!o.isMesh)return;const mats=Array.isArray(o.material)?o.material:[o.material];if(mats.length!==1)return;let m=mats[0];if(m.transparent&&m.opacity>=.99){m=m.clone();m.transparent=false}const g=o.geometry.clone().applyMatrix4(o.matrixWorld),key=[m.type,m.color?.getHex(),m.metalness,m.roughness,m.opacity,m.transparent,m.map?.uuid||'',m.side,Object.keys(g.attributes).sort().join(','),!!g.index].join('|');if(!batches.has(key))batches.set(key,{m,geoms:[]});batches.get(key).geoms.push(g)});for(const {m,geoms} of batches.values()){const g=geoms.length===1?geoms[0]:mergeGeometries(geoms,false);if(g)out.add(new THREE.Mesh(g,m));else geoms.forEach(one=>out.add(new THREE.Mesh(one,m)))}return out}
+const root=new THREE.Group();scene.add(root);
+const APART={xem:22,ldo:-24};const parts={};
+const [gl,model]=await Promise.all([new GLTFLoader().loadAsync(BASE+'direct-ldo-carrier-v6.glb'),fetch(BASE+'assembly-model.json').then(r=>r.json())]);
+const carrier=compact(gl.scene);carrier.scale.setScalar(1000);carrier.position.set(-127.5,-.8,-67.5);const cp=new THREE.Group();cp.add(carrier);root.add(cp);
+const asm=new THREE.Group();asm.rotation.x=-Math.PI/2;root.add(asm);
+for(const b of model.boards){if(b.id==='carrier')continue;const g=simpleBoard(b.model,b.id==='xem'?'#244d73':'#356447');const t=b.seated_transform;g.position.set(...t.translation);g.rotation.set(...t.rotation_xyz.map(THREE.MathUtils.degToRad));asm.add(g);parts[b.id]={g,z0:t.translation[2]}}
+document.getElementById('loading').remove();
+const anchor={xem:new THREE.Vector3(),car:new THREE.Vector3(),ldo:new THREE.Vector3()};
+function place(k){for(const id of ['xem','ldo'])parts[id].g.position.z=parts[id].z0+APART[id]*k}
+function fit(){const w=stage.clientWidth,h=stage.clientHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix()}
+addEventListener('resize',fit);fit();
+place(1);const box=new THREE.Box3().setFromObject(root),c=box.getCenter(new THREE.Vector3()),r=box.getSize(new THREE.Vector3()).length()/2;
+controls.target.copy(c);const dir=new THREE.Vector3(1.0,.3,1.3).normalize();
+function refit(){const sz=box.getSize(new THREE.Vector3()),tv=Math.tan(THREE.MathUtils.degToRad(camera.fov/2)),th=tv*camera.aspect,halfH=sz.y/2+3,halfW=Math.max(sz.x,sz.z)/2+3;
+ const d=Math.max(halfH/tv,halfW/th)*1.0+Math.max(sz.x,sz.z)/2.4;camera.position.copy(c).addScaledVector(dir,d);controls.update()}
+refit();addEventListener('resize',refit);
+// loop: apart 1.6 s → plug together 2.2 s → together 3 s → apart 1.8 s; slow turn unless dragged
+const T=[1.6,2.2,3.0,1.8],TT=T.reduce((a,b)=>a+b);let t0=performance.now(),paused=false,dragging=false,spin=0;
+controls.addEventListener('start',()=>dragging=true);controls.addEventListener('end',()=>dragging=false);
+document.getElementById('pause').onclick=e=>{paused=!paused;e.target.textContent=paused?'Play':'Pause';t0=performance.now()-(window._tl||0)*1000};
+const ease=u=>u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2,st=document.getElementById('state');
+function k_at(tl){if(tl<T[0])return 1;if(tl<T[0]+T[1])return 1-ease((tl-T[0])/T[1]);if(tl<T[0]+T[1]+T[2])return 0;return ease((tl-T[0]-T[1]-T[2])/T[3])}
+const labels={xem:document.getElementById('l-xem'),car:document.getElementById('l-car'),ldo:document.getElementById('l-ldo')};
+function scr(obj,which){const b=new THREE.Box3().setFromObject(obj),p=b.getCenter(new THREE.Vector3());p.x=b.max.x;p.y=which==='top'?b.max.y:which==='bottom'?b.min.y:p.y;p.project(camera);return [(p.x*.5+.5)*stage.clientWidth,(-p.y*.5+.5)*stage.clientHeight]}
+function placeLabels(){const a=scr(parts.xem.g,'top'),b=scr(cp,'mid'),c=scr(parts.ldo.g,'bottom');a[1]-=16;c[1]+=16;b[1]=Math.max(b[1],a[1]+34);c[1]=Math.max(c[1],b[1]+34);
+ for(const [el,q] of [[labels.xem,a],[labels.car,b],[labels.ldo,c]]){el.style.left=(q[0]+60)+'px';el.style.top=q[1]+'px'}}
+let last=performance.now();
+function frame(now){const dt=(now-last)/1000;last=now;if(!paused){window._tl=((now-t0)/1000)%TT;if(!dragging){spin+=dt*0.18;root.rotation.y=Math.sin(spin)*0.55}}
+ const k=k_at(window._tl||0);place(k);st.textContent=k>0.98?'Apart':k<0.02?'Plugged together':(k<0.5?'Plugging in…':'Separating…');
+ controls.update();renderer.render(scene,camera);placeLabels();requestAnimationFrame(frame)}
+requestAnimationFrame(frame);
+</script></body></html>
