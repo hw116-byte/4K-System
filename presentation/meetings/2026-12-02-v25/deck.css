@@ -1,0 +1,227 @@
+/* 25 Nov 2026 deck · V1 additions (black and white) */
+.cost td:last-child{text-align:left;white-space:normal;color:var(--muted)}
+.cost th:last-child{text-align:left}
+.cost td:nth-child(2){text-align:left;white-space:normal;color:var(--muted)}
+.cost th:nth-child(2){text-align:left}
+
+.placeholder.wide{max-width:none;width:100%;height:100%;min-height:360px}
+.pic{gap:10px}
+.cap{font-size:17px;color:var(--muted)}
+.pic svg{width:100%;height:auto;max-height:100%}
+
+.status{border-collapse:collapse;width:100%;max-width:1300px;font-size:24px}
+.status th{text-align:left;font-size:14px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;padding:0 24px 10px 0}
+.status td{border-top:1px solid var(--line);padding:15px 24px 15px 0;color:var(--muted)}
+.status td:first-child{color:var(--ink);font-weight:600}
+.status td:nth-child(2){color:var(--ink);white-space:nowrap}
+
+.choice{display:grid;grid-template-columns:1fr 1fr;gap:48px;max-width:1300px;margin-top:40px}
+.choice div{border-top:1.5px solid var(--ink);padding-top:12px}
+.choice h2{margin:0;font-size:16px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.choice p{margin:6px 0 0;font-size:22px;color:var(--muted)}
+
+.split.flash{grid-template-columns:minmax(0,.75fr) minmax(0,1.9fr)}
+.split.flash .pic img{height:100%;min-height:0;object-fit:contain}
+
+.split.router,.split.carrier{grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr)}
+svg .hd{font:600 15px Arial,Helvetica,sans-serif;letter-spacing:.08em;fill:var(--muted)}
+svg .t1{font:600 26px Arial,Helvetica,sans-serif;fill:var(--ink)}
+svg .t2{font:20px Arial,Helvetica,sans-serif;fill:var(--muted)}
+svg .t3{font:16px Arial,Helvetica,sans-serif;fill:var(--muted)}
+svg .or{font:italic 22px Arial,Helvetica,sans-serif;fill:var(--muted)}
+svg .box{fill:#fff;stroke:var(--ink);stroke-width:2}
+svg .asic rect{fill:var(--ink)}
+svg .ln{fill:none;stroke:var(--ink);stroke-width:2}
+svg .used{fill:var(--ink)}
+svg .free{fill:#fff;stroke:var(--ink);stroke-width:1.5}
+svg .rule{stroke:var(--line);stroke-width:1.5}
+
+.desic{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:56px;align-items:center}
+.desic .photo{margin:0;height:100%;min-height:0;display:flex;justify-content:center}
+.desic .photo img{height:100%;width:100%;min-height:0;object-fit:contain}
+.how{font-size:19px;color:var(--muted);margin:18px 0 0;line-height:1.5}
+.how b{color:var(--ink)}
+.inv .status{font-size:22px}
+.inv .status td{padding:11px 24px 11px 0}
+.open-link{display:inline-block;margin-top:22px;font-size:18px;font-weight:600;border:1px solid var(--ink);padding:9px 16px;border-radius:3px;text-decoration:none}
+.open-link:hover{background:var(--ink);color:#fff}
+
+/* V3 · Option B boards slide */
+.split.optb{grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr)}
+.pair{display:grid;grid-template-columns:1.5fr .75fr;gap:36px;min-height:0;height:100%;align-items:stretch}
+.pair .pic{margin:0;min-height:0;height:100%;display:flex;flex-direction:column;justify-content:center}
+.pair .pic img{width:100%;flex:1;min-height:0;object-fit:contain}
+
+/* V4 · concrete Option B slide, wire bonding, three next-step columns */
+.optb2{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:44px;align-items:center}
+.optb2 .pair{height:100%;grid-template-columns:1.4fr .7fr}
+.spec{font-size:19px}
+.spec th{font-size:13px}
+.spec td{padding:11px 18px 11px 0;white-space:normal!important}
+.spec td:first-child{white-space:nowrap}
+.spec td b{color:var(--ink)}
+.nextcols.three{grid-template-columns:1fr 1fr 1fr;gap:48px}
+.nextcols .bullets li{font-size:24px}
+.pic img[src*="direct_ldo_v6"]{flex:1 1 0;min-height:0;height:0}
+
+/* V6 · two carriers, interactive Option B page */
+.carriers{flex:1;min-height:0;display:grid;grid-template-columns:1.25fr 1fr;gap:48px}
+.carriers .col{min-height:0;display:flex;flex-direction:column;gap:10px;border-top:1.5px solid var(--ink);padding-top:12px}
+.carriers h2{margin:0;font-size:22px;font-weight:600}
+.carriers .sub{margin:0;font-size:17px;color:var(--muted)}
+.carriers figure{margin:0;min-height:0;display:flex;flex-direction:column;gap:4px}
+.carriers img{width:100%;height:100%;min-height:0;object-fit:contain}
+.carriers .photos{flex:1;min-height:0;display:grid;grid-template-columns:.62fr 1fr;gap:14px}
+.carriers .jlc{min-height:0;display:grid;grid-template-rows:1fr 1fr;gap:10px}
+.carriers .jlc figure,.carriers .photos>figure{min-height:0}
+.carriers .jlc img,.carriers .photos>figure img{flex:1;height:0}
+.carriers .sch{flex:1;min-height:0;border:1px solid var(--line)}
+.carriers .sch img{flex:1;height:0;background:#fff}
+.carriers .bullets li{font-size:19px;padding:7px 0}
+.optb2 .optbframe{height:100%;min-height:0}
+.optb2{grid-template-columns:minmax(0,.72fr) minmax(0,1.6fr);gap:28px;align-items:stretch}
+.optb2 .spec{align-self:center}
+.optb2 .spec{font-size:17px}
+
+.optb2 .spec td,.optb2 .spec th{padding:8px 12px 8px 0}
+.optb2 .spec{font-size:16px}
+.carriers .bullets{margin:4px 0 0}
+.carriers .bullets li{font-size:18px;padding:5px 0;line-height:1.3}
+
+.specs{align-self:center;display:flex;flex-direction:column;gap:18px}
+.specs h2{margin:0 0 4px;font-size:15px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;border-top:1.5px solid var(--ink);padding-top:8px}
+.specs ul{margin:0;padding:0;list-style:none}
+.specs li{font-size:18px;color:var(--muted);padding:4px 0;border-bottom:1px solid var(--line)}
+.specs li b,.specs p b{color:var(--ink)}
+.specs p{margin:0;font-size:17px;color:var(--muted);line-height:1.5}
+.carriers .bullets li{padding:6px 0 6px 24px}
+.carriers .bullets li::before{top:15px;width:8px;height:8px}
+.carriers .photos{grid-template-columns:.55fr 1fr}
+
+/* V7 · full-slide tabbed viewers */
+.vslide h1{margin-bottom:6px}
+.vstatus{margin:0 0 10px;font-size:17px;color:var(--muted)}
+.vstatus b{color:var(--ink)}
+.vtabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.vtabs button{font:inherit;font-size:15px;padding:6px 12px;border:1px solid var(--line);background:#fff;border-radius:3px;cursor:pointer;color:var(--ink)}
+.vtabs button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.vframe{flex:1;min-height:0}
+.vframe iframe{border:1px solid var(--line)}
+.vframe iframe{background:#fff}
+.cover .bullets li{padding-top:10px;padding-bottom:10px}
+.cover .bullets li::before{top:22px}
+
+/* V12 · 2 Dec 2026: FPGA recording slides (black and white) */
+.chain2{grid-template-columns:minmax(0,.75fr) minmax(0,1.6fr)}
+.chain svg{width:100%;height:auto}
+.chain .cb rect{fill:#fff;stroke:var(--ink);stroke-width:2}
+.chain .cb.dark rect{fill:var(--ink)}
+.chain .cb.dark text{fill:#fff}
+.chain .ch{font:600 28px Arial,Helvetica,sans-serif;fill:var(--ink);text-anchor:middle}
+.chain .cs{font:21px Arial,Helvetica,sans-serif;fill:var(--muted);text-anchor:middle}
+.chain .cb.dark .cs{fill:#ddd}
+.chain .cn{font:18px Arial,Helvetica,sans-serif;fill:var(--muted);text-anchor:middle}
+.chain .cl{stroke:var(--ink);stroke-width:2}
+.specs ul li{font-size:21px;padding:9px 0}
+.week{font-size:23px;max-width:1400px}
+.week td:first-child{width:120px;white-space:nowrap}
+.week td:nth-child(2){color:var(--muted);white-space:normal}
+.week td b{color:var(--ink)}
+.live{grid-template-columns:minmax(0,.62fr) minmax(0,1.8fr)}
+.live .steps li{font-size:22px}
+.chips{grid-template-columns:minmax(0,1.5fr) minmax(0,.9fr)}
+.cmp{font-size:21px}
+.cmp td{padding:12px 20px 12px 0}
+.cmp td:nth-child(2),.cmp td:nth-child(3){color:var(--ink);white-space:normal}
+.chips .specs p{font-size:20px;border-bottom:1px solid var(--line);padding:8px 0}
+.saline{grid-template-columns:minmax(0,.7fr) minmax(0,1.5fr)}
+.sal{width:100%;height:auto;max-height:100%}
+.sal .bx{fill:#fff;stroke:var(--ink);stroke-width:.9}
+.sal .bath{fill:#ececec;stroke:var(--ink);stroke-width:.9}
+.sal .h{font:600 13px Arial,Helvetica,sans-serif;fill:var(--ink)}
+.sal .s{font:11px Arial,Helvetica,sans-serif;fill:var(--muted)}
+.sal .sig{fill:none;stroke:var(--ink);stroke-width:1.8}
+.sal .gnd{fill:none;stroke:var(--ink);stroke-width:1.8;stroke-dasharray:6 3}
+.sal .cab{stroke:#888;stroke-width:1}
+.sal .shank{stroke:var(--ink);stroke-width:2.2}
+.sal .shield{fill:none;stroke:#999;stroke-width:.9;stroke-dasharray:4 3}
+.nextcols .bullets li{font-size:20px}
+.carriers .sch img{object-fit:contain}
+.live .steps{columns:1}
+.carriers .sch img[src*="carrier_v7_d1"]{max-width:496px;max-height:318px;margin:auto}
+
+/* V13 · board review slide */
+.review .tag{font-style:normal;font-size:.72em;font-weight:600;color:var(--ink);border:1px solid var(--ink);border-radius:3px;padding:1px 7px;margin-left:12px;white-space:nowrap;vertical-align:2px}
+.review .steps li{padding:13px 0}
+.rnote{margin:22px 0 0;font-size:20px;color:var(--muted)}
+
+/* V14 · saline results slide */
+.saline2{grid-template-columns:minmax(0,.5fr) minmax(0,1.95fr);gap:32px}
+.saline2 .pic img{height:100%;min-height:0;object-fit:contain}
+
+/* V16 · carrier and Mac app slides */
+.carrierok{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}
+.carrierok .pic img{height:100%;min-height:0;object-fit:contain}
+.macapp{grid-template-columns:minmax(0,.62fr) minmax(0,1.6fr)}
+
+/* V17 · FPGA programming with 3D, live streaming video */
+.fpga2{flex:1;min-height:0;display:grid;grid-template-rows:auto minmax(0,1fr);gap:10px}
+.fpga2 .chain{height:auto;margin:0 auto;width:min(100%,960px)}
+.fpga2 .chain svg{width:100%;height:auto;max-height:180px}
+.fpga2 .s3d iframe{border:1px solid var(--line)}
+.livevid{grid-template-columns:minmax(0,.55fr) minmax(0,1.7fr);gap:36px;align-items:stretch}
+.livevid .pic img{height:100%;min-height:0;object-fit:contain}
+
+/* V18 · what the FPGA program does */
+.prog{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;align-items:center}
+.prog h2{margin:0 0 6px;font-size:16px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.prog .steps{columns:1}
+.prog .steps li{font-size:18px;padding:8px 0;line-height:1.3}
+.rus{display:flex;flex-direction:column}
+.ru{display:grid;grid-template-columns:150px minmax(0,1fr) 62px;grid-template-rows:auto auto;column-gap:14px;align-items:center;border-top:1px solid var(--line);padding:9px 0}
+.rl{font-size:18px;font-weight:600}
+.rt{height:14px;background:#eee;border-radius:2px;overflow:hidden}
+.rt i{display:block;height:100%;background:var(--ink)}
+.rp{font-size:20px;font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+.rd{grid-column:2 / 4;font-size:14px;color:var(--muted);margin-top:3px}
+.rnote2{margin:14px 0 0;font-size:16px;color:var(--muted)}
+.rnote2 b{color:var(--ink)}
+.ask{margin:14px 0 0;padding:12px 18px;border:1.5px solid var(--ink);border-radius:4px;font-size:21px;color:var(--muted)}
+.ask b{color:var(--ink)}
+
+/* V19 · more specific program slide */
+.prog3{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,.78fr);gap:34px;align-items:start}
+.prog3 h2{margin:0 0 4px;font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;border-top:1.5px solid var(--ink);padding-top:7px}
+.flist{list-style:none;margin:0;padding:0}
+.flist li{font-size:15.5px;line-height:1.3;color:var(--muted);padding:5px 0;border-bottom:1px solid var(--line)}
+.flist li b{color:var(--ink);font-weight:600}
+.prog3 .ru{grid-template-columns:118px minmax(0,1fr) 52px;padding:7px 0}
+.prog3 .rl{font-size:15px}
+.prog3 .rp{font-size:16px}
+.prog3 .rd{font-size:12.5px}
+.prog3 .rnote2{font-size:13.5px}
+.ask{font-size:19px;padding:10px 16px;margin-top:10px}
+
+/* V20 · basic program slide + link to the details page */
+.prog4{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.85fr);gap:44px;align-items:center}
+.prog4 h2{margin:0 0 6px;font-size:15px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;border-top:1.5px solid var(--ink);padding-top:8px}
+.blist{list-style:none;margin:0;padding:0}
+.blist li{font-size:20px;line-height:1.3;color:var(--muted);padding:9px 0;border-bottom:1px solid var(--line)}
+.blist li b{color:var(--ink);font-weight:600}
+.blist li.dim{font-size:16px;border-bottom:none}
+.prog4 .open-link{margin-top:20px;font-size:17px}
+.prog4 .ru{grid-template-columns:128px minmax(0,1fr) 56px;padding:8px 0}
+.prog4 .rl{font-size:16px}.prog4 .rp{font-size:17px}.prog4 .rd{font-size:13px}.prog4 .rnote2{font-size:14px}
+
+/* V23 · live video switch: all 512 channels / 24 channels */
+.vidbox{gap:8px}
+.vidtabs{display:flex;gap:6px}
+.vidtabs button{font:inherit;font-size:15px;padding:6px 12px;border:1px solid var(--line);background:#fff;border-radius:3px;cursor:pointer;color:var(--ink)}
+.vidtabs button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.livevid .vidbox img{flex:1;min-height:0;height:0}
+
+/* V25 · Lab Tools download link */
+.links2{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-top:20px}
+.links2 .open-link{margin-top:0}
+.open-link.dl{background:var(--ink);color:#fff}
+.open-link.dl:hover{background:#333}

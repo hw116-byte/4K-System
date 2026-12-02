@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FPGA Program Details</title><link rel="icon" href="data:,">
+<style>
+:root{--ink:#111;--muted:#555;--line:#e3e3e3;--soft:#f6f6f6;--paper:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 Arial,Helvetica,sans-serif}
+header.top{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
+header.top .in{max-width:1120px;margin:0 auto;padding:10px 24px;display:flex;gap:18px;align-items:center;flex-wrap:wrap;font-size:13px}
+header.top b{font-size:14px}
+header.top nav{display:flex;gap:14px;flex-wrap:wrap}
+header.top a{color:var(--muted);text-decoration:none}header.top a:hover{color:var(--ink)}
+main{max-width:1120px;margin:0 auto;padding:28px 24px 64px}
+h1{font-size:40px;letter-spacing:-1px;line-height:1.1;margin:0 0 6px}
+.ver{color:var(--muted);font-size:14px;margin:0 0 18px}
+.lead{font-size:18px;color:var(--muted);max-width:860px;margin:0 0 18px}
+.ask{border:1.5px solid var(--ink);border-radius:4px;padding:12px 18px;font-size:18px;color:var(--muted);margin:0 0 26px}
+.ask b{color:var(--ink)}
+h2{font-size:26px;margin:44px 0 6px;padding-top:12px;border-top:1.5px solid var(--ink);letter-spacing:-.3px}
+h3{font-size:18px;margin:26px 0 6px}
+p{margin:6px 0 10px;max-width:900px}
+.muted{color:var(--muted)}
+.nums{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin:18px 0 8px}
+.nums div{border-top:1px solid var(--line);padding-top:8px}
+.nums b{display:block;font-size:24px}
+.nums span{font-size:13px;color:var(--muted)}
+.chain svg{width:100%;height:auto;max-width:980px}
+.chain .cb rect{fill:#fff;stroke:var(--ink);stroke-width:2}
+.chain .cb.dark rect{fill:var(--ink)}.chain .cb.dark text{fill:#fff}
+.chain .ch{font:600 28px Arial,Helvetica,sans-serif;fill:var(--ink);text-anchor:middle}
+.chain .cs{font:21px Arial,Helvetica,sans-serif;fill:var(--muted);text-anchor:middle}
+.chain .cb.dark .cs{fill:#ddd}
+.chain .cn{font:18px Arial,Helvetica,sans-serif;fill:var(--muted);text-anchor:middle}
+.chain .cl{stroke:var(--ink);stroke-width:2}
+table{border-collapse:collapse;width:100%;margin:8px 0 14px;font-size:14.5px}
+th{text-align:left;font-size:12px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;padding:6px 14px 6px 0;border-bottom:1.5px solid var(--ink)}
+td{border-bottom:1px solid var(--line);padding:7px 14px 7px 0;vertical-align:top}
+td:first-child{white-space:nowrap;font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+code{font:13.5px Menlo,Consolas,monospace;background:var(--soft);padding:1px 5px;border-radius:3px}
+.tag{display:inline-block;font-size:11.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;border:1px solid var(--ink);border-radius:3px;padding:0 6px;margin-right:6px;white-space:nowrap}
+.tag.open{border-style:dashed;color:var(--muted);border-color:var(--muted)}
+ol.steps{padding-left:22px;margin:6px 0 12px}ol.steps li{margin:4px 0}
+ul.plain{padding-left:20px;margin:6px 0 12px}ul.plain li{margin:4px 0}
+.bar{display:inline-block;width:120px;height:9px;background:#eee;vertical-align:middle;margin-right:8px;border-radius:2px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.src{font-size:13px;color:var(--muted)}
+.src code{font-size:12px}
+@media (max-width:820px){.nums{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr}h1{font-size:30px}td:first-child{white-space:normal}}
+</style></head><body>
+<header class="top"><div class="in"><b>FPGA program · full details</b>
+<nav><a href="#status">Status</a><a href="#startup">Chip start-up</a><a href="#fpga">On the FPGA</a><a href="#registers">Registers</a><a href="#usb">USB 3</a><a href="#resources">Resources</a><a href="#mac">On the Mac</a><a href="https://claude.ai/artifact/4HFu961QymF5h1taRQ6vxi" target="_blank" rel="noopener">Download Lab Tools ↗</a><a href="#next">What we could add</a><a href="#sources">Sources</a><a href="../index.html#slide-4">← Back to the deck</a></nav></div></header>
+<main>
+<h1>FPGA program · full details</h1>
+<p class="ver">V1 · edited 2 Dec 2026, 07:05 CST · recorder V1 on the Opal Kelly XEM8305 (XCAU15P) on the G-chip Direct LDO Carrier V6, and the Lab Tools app on the Mac</p>
+<p class="lead">Everything implemented so far for reading the G-chip through our own FPGA board: what runs on the FPGA, what runs on the Mac, what has been tested on the real board, and how much of the FPGA it uses.</p>
+<p class="ask"><b>All comments on the program are very welcome.</b> Most of the FPGA is still free, so we can add as many functions as possible. Tell us what you would like it to do.</p>
+
+<div class="chain"><svg viewBox="0 0 1180 240" role="img" aria-label="G-chip, LDO board, carrier, XEM8305, Mac">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#111" stroke-width="1.6"/></marker></defs>
+<g class="cb"><rect x="0" y="40" width="190" height="110" rx="6"/><text class="ch" x="95" y="86">G-chip</text><text class="cs" x="95" y="118">512 channels</text></g>
+<g class="cb"><rect x="247" y="40" width="190" height="110" rx="6"/><text class="ch" x="342" y="86">LDO board</text><text class="cs" x="342" y="118">1.5 V rails</text></g>
+<g class="cb"><rect x="494" y="40" width="190" height="110" rx="6"/><text class="ch" x="589" y="86">Carrier</text><text class="cs" x="589" y="118">12 V in</text></g>
+<g class="cb dark"><rect x="741" y="40" width="190" height="110" rx="6"/><text class="ch" x="836" y="86">XEM8305</text><text class="cs" x="836" y="118">our recorder</text></g>
+<g class="cb"><rect x="988" y="40" width="190" height="110" rx="6"/><text class="ch" x="1083" y="86">Mac</text><text class="cs" x="1083" y="118">Lab Tools</text></g>
+<line class="cl" x1="192" y1="95" x2="243" y2="95" marker-end="url(#ar)"/><line class="cl" x1="439" y1="95" x2="490" y2="95" marker-end="url(#ar)"/><line class="cl" x1="686" y1="95" x2="737" y2="95" marker-end="url(#ar)"/><line class="cl" x1="933" y1="95" x2="984" y2="95" marker-end="url(#ar)"/>
+<text class="cn" x="836" y="190">sample 250 MHz · decode · buffer</text><text class="cn" x="1083" y="190">USB 3 · 32.5 MB/s</text><text class="cn" x="342" y="190">J1 / J2 plugs</text><text class="cn" x="589" y="190">design from flash</text>
+</svg></div>
+
+<div class="nums">
+<div><b>512</b><span>channels</span></div><div><b>12-bit</b><span>values</span></div><div><b>31,250</b><span>frames per second</span></div>
+<div><b>32.5 MB/s</b><span>over USB 3</span></div><div><b>0</b><span>frames lost in normal runs</span></div><div><b>3.4 %</b><span>of the FPGA's logic used</span></div>
+</div>
+
+<h2 id="status">Status</h2>
+<table>
+<tr><th>Function</th><th>Status</th><th>Evidence</th></tr>
+<tr><td>Chip clock (CLKH) and the chip's returned clock</td><td><span class="tag">Tested</span></td><td>30 Nov: the chip runs from the clock alone</td></tr>
+<tr><td>CHIP_RESET and FE_RESET pulses</td><td><span class="tag">Tested</span></td><td>30 Nov: both have an effect · 1 Dec: one chip reset put the test chip's frames in step</td></tr>
+<tr><td>Reading D1–D8, READ, SYNC</td><td><span class="tag">Tested</span></td><td>30 Nov: 12 of 12 snapshots clean</td></tr>
+<tr><td>Decoder inside the FPGA</td><td><span class="tag">Tested</span></td><td>30 Nov 16:16: 128 frames, 8 of 8 compared frames identical to the Mac's decoding</td></tr>
+<tr><td>USB 3 stream</td><td><span class="tag">Tested</span></td><td>1 Dec: test pattern at full speed with every value right; chip recordings with 0 frames dropped</td></tr>
+<tr><td>Live view in Lab Tools</td><td><span class="tag">Tested</span></td><td>1 Dec: 16 s from the real chip, nothing lost</td></tr>
+<tr><td>Starting from the XEM8305 flash</td><td><span class="tag">Tested</span></td><td>1 Dec 12:28: 12 V off and on, JTAG cable out, the design answered and recorded</td></tr>
+<tr><td>Saline sine test</td><td><span class="tag">Tested</span></td><td>1 Dec 15:44: 1 kHz on 381 of 512 channels; confirms the channel order</td></tr>
+<tr><td>Automatic chip reset (Lab Tools)</td><td><span class="tag open">Built in</span></td><td>Run on the pretend board only; gets its real test the next time a chip starts out of step</td></tr>
+<tr><td>Chip settings loader (SPI, L and R)</td><td><span class="tag open">Built in</span></td><td>Never sent to a chip yet; bit order and clock edge to confirm with Gerald</td></tr>
+<tr><td>Stimulation sequencer</td><td><span class="tag open">Built in</span></td><td>Locked behind a key; never run on the board</td></tr>
+<tr><td>IMP_TEST line</td><td><span class="tag open">Built in</span></td><td>Held low; never driven on the board</td></tr>
+<tr><td>Known limit: Mac pauses</td><td><span class="tag open">Open</span></td><td>A pause of more than about 8 ms on the Mac can drop a burst of frames; every one is counted. Fix: buffer in the XEM8305's 1 GiB DDR4 (not started)</td></tr>
+<tr><td>Known limit: µV scale</td><td><span class="tag open">Open</span></td><td>Saline result is consistent with 6.67 µV per count, but the 1 mVpp input was at the generator's floor; a run through a 1000:1 divider will calibrate it</td></tr>
+</table>
+
+<h2 id="startup">Why the test G-chip showed nothing at first</h2>
+<p><b>In short:</b> the chip's frame counter can start in any position. The first chip happened to start in step; the test G-chip did not. One chip reset lines it up.</p>
+<table>
+<tr><th></th><th>Test G-chip before the reset</th><th>After one CHIP_RESET</th></tr>
+<tr><td>Returned clock, READ, data</td><td>Normal: READ every 64 clocks, 48 data clocks</td><td>Same</td></tr>
+<tr><td>SYNC</td><td>After 1, 1, 1, 4, 2, 2, 5 … groups</td><td>Every 16 groups (1,024 clocks)</td></tr>
+<tr><td>Whole frames over USB 3</td><td>0 in 1 s, so the live view stayed empty</td><td>32,263 in 1 s, 0 dropped</td></tr>
+</table>
+<ol class="steps">
+<li><b>What happened:</b> the FPGA starts a new frame at every SYNC. With SYNC coming every 1–5 groups instead of every 16th, no frame ever had its 16 groups, so nothing reached the screen. The chip itself was running.</li>
+<li><b>Why:</b> the chip's frame counter starts in an arbitrary state. The designer's start-up order is chip settings, then resets, then the clock; we were only turning the clock on. The first chip (on the setup since 30 Nov) happened to start in step, so it worked from the clock alone.</li>
+<li><b>Fix:</b> one CHIP_RESET pulse. After it the chip stayed in step, even through a clock stop and restart. No sign of damage.</li>
+<li><b>Now:</b> when Lab Tools starts the chip clock it checks that the clock comes back and that whole frames arrive (at least 1,000 in 0.1 s). If not, it sends one 70 ms CHIP_RESET and checks again, for both USB 3 record and Live view.</li>
+</ol>
+<p class="muted">Separate, earlier the same morning: the first chip returned no clock at all because it was not seated firmly; reseating it fixed that.</p>
+
+<h2 id="fpga">On the FPGA</h2>
+<p class="muted">Recorder V1, written in plain Verilog for the XCAU15P. Five modules: <code>gchip_jtag_top</code> (clocks, pins, USB), <code>gchip_core</code> (registers, chip control, snapshot recorders), <code>gchip_decoder</code>, <code>gchip_stream</code>, <code>gchip_usb</code>. The settings loader and the stimulation sequencer are the lab's own 2026 FPGA_512 modules, unchanged.</p>
+
+<h3>1 · Clocks</h3>
+<table>
+<tr><th>Clock</th><th class="n">Frequency</th><th>Made from · used for</th></tr>
+<tr><td>System</td><td class="n">156.25 MHz</td><td>The XEM8305's fabric oscillator (LVDS)</td></tr>
+<tr><td>Chip clock CLKH</td><td class="n">32.000 MHz</td><td>156.25 × 32 ÷ 5 = 1,000 MHz in the clock manager, ÷ 31.25. Sent to the chip; runs the registers and control</td></tr>
+<tr><td>Sampling clock</td><td class="n">250 MHz</td><td>1,000 MHz ÷ 4 from the same clock manager. Samples the chip's lines and runs the decoder</td></tr>
+<tr><td>Returned chip clock</td><td class="n">32 MHz</td><td>CLK32MHZ from the chip. Watched and counted only: used as a clock it gave about 1.4 % extra edges</td></tr>
+<tr><td>USB 3 interface</td><td class="n">100.8 MHz</td><td>Opal Kelly's host interface (second clock manager)</td></tr>
+</table>
+
+<h3>2 · Sampling and decoding</h3>
+<ol class="steps">
+<li>All 11 lines from the chip (D1–D8, READ, SYNC, the returned clock) are sampled at 250 MHz, about 7.8 samples per chip clock. One sample per chip clock is kept, taken at an adjustable point after each FPGA clock edge (the lines change 4–6 samples after the edge).</li>
+<li>Lock onto READ (a group is the 64 clocks from one READ to the next) and SYNC (the group in which SYNC rises is group 0): 16 groups make a frame of 1,024 clocks.</li>
+<li>Find where the 48 data clocks start, by itself, every 4 frames: 13 clocks after READ at power-up, 15 after a chip reset. A frame with a 1 outside the data window is flagged.</li>
+<li>Four 12-bit words per line per group, lowest bit first: 8 lines × 16 groups × 4 words = 512 values per frame.</li>
+</ol>
+
+<h3>3 · Health checks on every frame</h3>
+<ul class="plain">
+<li>Frame number (the timestamp, 31,250 per second)</li>
+<li>Groups not 64 clocks long, frames not 16 groups long, times the data start moved</li>
+<li>READ and SYNC present, decoder locked</li>
+<li>Values stuck at 0 or 4095</li>
+<li>Frames dropped just before this one</li>
+</ul>
+
+<h3>4 · Stream and USB 3</h3>
+<p>Each decoded frame becomes one packet of 520 sixteen-bit words (1,040 bytes). A frame is written only if the whole packet fits, otherwise it is dropped and counted, so data are never silently lost.</p>
+<table>
+<tr><th>Words</th><th>Content</th></tr>
+<tr><td>1</td><td><code>A5C3</code> start marker</td></tr>
+<tr><td>2–513</td><td>512 values, 12 bits each</td></tr>
+<tr><td>514</td><td><code>5A3C</code> end marker</td></tr>
+<tr><td>515–516</td><td>Frame number, low and high</td></tr>
+<tr><td>517</td><td>Flags: frame valid, SYNC present, group lengths right, all 16 groups, data start moved, a 1 outside the data window, test pattern</td></tr>
+<tr><td>518</td><td>Values at 0 or 4095</td></tr>
+<tr><td>519</td><td>Frames dropped just before this one</td></tr>
+<tr><td>520</td><td>Values in the packet</td></tr>
+</table>
+<p>The packets go through a 256 KB buffer (131,072 words, about 8 ms of stream), then a small 8 KB buffer, to Opal Kelly's block pipe in 4,096-byte blocks: 31,250 frames per second = 32.5 MB/s. Turning the stream off empties both buffers, so each recording starts with a whole packet.</p>
+
+<h3>5 · Test pattern</h3>
+<p>Frames made inside the FPGA at 31.25 kHz without the chip: channel <i>c</i> in frame <i>n</i> = (7<i>n</i> + <i>c</i>) mod 4096. Checks the USB path and the Mac's side alone.</p>
+
+<h3>6 · Chip control and safety</h3>
+<ul class="plain">
+<li>Chip clock on or off; CHIP_RESET and FE_RESET as a level or a timed pulse (default 65.5 ms); IMP_TEST level</li>
+<li>Every output to the chip starts low and nothing moves until the computer writes a register</li>
+<li>Stimulation needs the key <code>A5</code>; any other value forces all four stimulation pins low at once, even mid-sequence</li>
+</ul>
+
+<h3>7 · Checking memories</h3>
+<ul class="plain">
+<li>128 decoded frames with 4 header words each, captured on request</li>
+<li>Fast snapshot: 65,536 raw samples of the lines at 250 MHz</li>
+<li>Original snapshot: 16,384 samples taken on the chip's returned clock</li>
+</ul>
+
+<h3>8 · Built in, not yet run on a chip</h3>
+<ul class="plain">
+<li>Settings loader: two SPI lines (L and R), up to 4,096 bits each, then SPI_LATCH (a G-chip table has 2,124 bits per side)</li>
+<li>Stimulation sequencer: number of pulses, armed by the key</li>
+</ul>
+
+<h3>9 · Power-on</h3>
+<p>The USB 3 build is written into the XEM8305's FPGA flash (ISSI IS25WP256D) and loads by itself at power-on, as long as the JTAG cable is unplugged.</p>
+
+<h3 id="registers">10 · Registers (over the JTAG cable)</h3>
+<table>
+<tr><th>Addr</th><th>Name</th><th>What it does</th></tr>
+<tr><td>00</td><td>ID</td><td>Reads <code>47435201</code> ("GC", recorder, 01)</td></tr>
+<tr><td>01</td><td>CTRL</td><td>CLKH on · FE_RESET level · IMP_TEST level · CHIP_RESET level</td></tr>
+<tr><td>02</td><td>PULSE</td><td>Pulse CHIP_RESET or FE_RESET; reads whether a pulse is running</td></tr>
+<tr><td>03</td><td>PULSE_LEN</td><td>Pulse length in 32 MHz clocks (default 65.5 ms)</td></tr>
+<tr><td>04</td><td>SPI_CTRL</td><td>Start the settings loader, rewind; reads busy</td></tr>
+<tr><td>05</td><td>SPI_COUNT</td><td>Bits to send, 0–4,096</td></tr>
+<tr><td>06 · 07</td><td>SPI_L · SPI_R</td><td>Next byte for the L line · the R line</td></tr>
+<tr><td>08</td><td>STIM_KEY</td><td><code>A5</code> arms stimulation; anything else forces the pins low</td></tr>
+<tr><td>09</td><td>STIM_GO</td><td>Number of pulses, starts if armed; reads busy</td></tr>
+<tr><td>0A</td><td>CAP_CTRL</td><td>Take a snapshot (wait for SYNC first, which recorder); choose which memory is read out</td></tr>
+<tr><td>0B</td><td>STATUS</td><td>Returned clock alive, SYNC and READ seen; the lines now</td></tr>
+<tr><td>0C</td><td>CLK_COUNT</td><td>Edges counted on the returned clock</td></tr>
+<tr><td>0D</td><td>PERIODS</td><td>Clocks between SYNC rises and between READ rises</td></tr>
+<tr><td>0E</td><td>SCRATCH</td><td>For testing the path</td></tr>
+<tr><td>0F</td><td>FPERIODS</td><td>The same at 250 MHz (8,000 per frame, 500 per group when right)</td></tr>
+<tr><td>10</td><td>DEC_CTRL</td><td>Sample point; find the data start by itself, or a fixed start</td></tr>
+<tr><td>11</td><td>DEC_CAP</td><td>Capture the next 128 decoded frames (and a matching fast snapshot)</td></tr>
+<tr><td>12</td><td>DEC_STATUS</td><td>Data start in use, found, locked, READ and SYNC present</td></tr>
+<tr><td>13</td><td>FRAMES</td><td>Frames decoded since start (the timestamp)</td></tr>
+<tr><td>14</td><td>BAD</td><td>Groups not 64 clocks long · frames not 16 groups long</td></tr>
+<tr><td>15</td><td>OFF_CHG</td><td>Times the data start moved</td></tr>
+<tr><td>16</td><td>CAP_FIRST</td><td>Frame number of the first captured frame</td></tr>
+<tr><td>17</td><td>STREAM_CTRL</td><td>Stream on · test pattern · empty the buffer and zero the counts</td></tr>
+<tr><td>18</td><td>STREAM_LEVEL</td><td>Words waiting in the stream buffer</td></tr>
+<tr><td>19</td><td>STREAM_PKTS</td><td>Packets put in the buffer</td></tr>
+<tr><td>1A</td><td>STREAM_DROPS</td><td>Frames dropped because the buffer had no room</td></tr>
+</table>
+
+<h3 id="usb">11 · Over USB 3 alone (no JTAG cable)</h3>
+<table>
+<tr><th>Endpoint</th><th>What it does</th></tr>
+<tr><td>WireIn 00</td><td>Bit 0 stream on · 1 test pattern · 2 zero the counts · 8 chip clock on · 9 FE_RESET · 10 CHIP_RESET</td></tr>
+<tr><td>WireOut 20</td><td>ID <code>47435201</code></td></tr>
+<tr><td>WireOut 21</td><td>Returned clock moving, CLKH, resets, READ and SYNC present, data start found and value, locked, IMP_TEST, the lines now</td></tr>
+<tr><td>WireOut 22 · 23 · 24</td><td>Frames decoded · packets · frames dropped</td></tr>
+<tr><td>WireOut 25</td><td>Words in the stream buffer · words waiting for the pipe</td></tr>
+<tr><td>Pipe A0</td><td>The stream: packets of 520 words, 4,096-byte blocks</td></tr>
+</table>
+
+<h2 id="resources">FPGA resources used</h2>
+<p class="muted">Vivado 2026.1, routed design of the build that is in the flash (1 Dec 2026, 12:22). Device XCAU15P-FFVB676-2E.</p>
+<table>
+<tr><th>Resource</th><th class="n">Used</th><th class="n">Available</th><th class="n">Share</th><th></th></tr>
+<tr><td>Logic (LUTs)</td><td class="n">2,631</td><td class="n">77,760</td><td class="n">3.38 %</td><td><span class="bar"><i style="width:3.38%"></i></span></td></tr>
+<tr><td>· as logic</td><td class="n">2,599</td><td class="n">77,760</td><td class="n">3.34 %</td><td></td></tr>
+<tr><td>· as memory</td><td class="n">32</td><td class="n">40,320</td><td class="n">0.08 %</td><td></td></tr>
+<tr><td>Flip-flops</td><td class="n">4,611</td><td class="n">155,520</td><td class="n">2.96 %</td><td><span class="bar"><i style="width:2.96%"></i></span></td></tr>
+<tr><td>Carry chains (CARRY8)</td><td class="n">121</td><td class="n">9,720</td><td class="n">1.24 %</td><td></td></tr>
+<tr><td>Logic blocks (CLBs) touched</td><td class="n">822</td><td class="n">9,720</td><td class="n">8.46 %</td><td></td></tr>
+<tr><td>Block RAM tiles</td><td class="n">114</td><td class="n">144</td><td class="n">79.17 %</td><td><span class="bar"><i style="width:79.17%"></i></span></td></tr>
+<tr><td>· 36 Kb blocks · 18 Kb blocks</td><td class="n">111 · 6</td><td class="n">144 · 288</td><td class="n"></td><td></td></tr>
+<tr><td>DSP blocks (multipliers)</td><td class="n">0</td><td class="n">576</td><td class="n">0 %</td><td><span class="bar"><i style="width:0.6%"></i></span></td></tr>
+<tr><td>I/O pins</td><td class="n">72</td><td class="n">228</td><td class="n">31.58 %</td><td><span class="bar"><i style="width:31.58%"></i></span></td></tr>
+<tr><td>Clock buffers (BUFGCE)</td><td class="n">6</td><td class="n">84</td><td class="n">7.14 %</td><td></td></tr>
+<tr><td>Clock managers (MMCM)</td><td class="n">2</td><td class="n">3</td><td class="n">66.67 %</td><td><span class="bar"><i style="width:66.67%"></i></span></td></tr>
+</table>
+<p><b>Timing met.</b> Worst setup slack +0.883 ns, worst hold slack +0.015 ns, 0 failing of 12,749 paths.</p>
+<p><b>Block RAM is the one that is filling up.</b> It holds the 256 KB stream buffer and the three checking memories above. The checking memories can be trimmed when they are no longer needed; longer buffering can move to the 1 GiB DDR4 on the XEM8305.</p>
+
+<h2 id="mac">On the Mac · Lab Tools</h2>
+<p class="ask"><b>Download Lab Tools for Mac:</b> <a href="https://claude.ai/artifact/4HFu961QymF5h1taRQ6vxi" target="_blank" rel="noopener">Lab Tools for Mac</a> (download page with the three install steps; built 2 Dec 2026, 00:14 CST, 115 MB, Apple silicon). Open it while signed in to the lab's Claude organization.</p>
+<h3>FPGA board sheet</h3>
+<ol class="steps">
+<li><b>Check the board</b>: finds the FPGA and reads its ID, supply voltages and temperature. Changes nothing.</li>
+<li><b>Test the loading path</b>: erases the FPGA, writes three patterns and reads them back.</li>
+<li><b>Load a design</b>: a Vivado .bit for the XCAU15P, over JTAG or USB. <b>Keep on board…</b> writes it into the flash.</li>
+<li><b>Read the chip lines</b>: the 11 lines from the chip.</li>
+<li><b>Run the chip</b>: Clock on/off · Reset chip · Reset front end · Send settings… · Snapshot · 128 frames · USB 3 record (length menu, 1 s = 33 MB) · USB 3 test · Live view.</li>
+</ol>
+<p>Practice and Real board switch: Practice runs every step against a pretend XEM8305, with no hardware.</p>
+
+<h3>Helper programs</h3>
+<table>
+<tr><th>Program</th><th>Commands</th></tr>
+<tr><td>fpgaJtag</td><td><code>check</code> · <code>pathtest</code> · <code>load FILE</code> · <code>read</code> · <code>chip</code> · <code>clock on|off</code> · <code>reset chip|fe</code> · <code>imp on|off</code> · <code>spi FILE</code> · <code>frames</code> (over the carrier's J4 USB-C, FTDI FT232H)</td></tr>
+<tr><td>fpgaUsb</td><td><code>check</code> · <code>load FILE</code> · <code>status</code> · <code>record OUT.bin SECONDS</code> · <code>--test</code> (Opal Kelly FrontPanel 6.1.0 library)</td></tr>
+<tr><td>fpgaFlash</td><td><code>info</code> · <code>write FILE.bit</code> (writes, then reads it all back and compares) · <code>verify</code> · <code>erase</code></td></tr>
+<tr><td>fpgaStream</td><td>Feeds the Live tab from the USB 3 stream, in the chip's column order (the lab's probe maps)</td></tr>
+</table>
+
+<h3>Live tab</h3>
+<ul class="plain">
+<li>Top switch: Simulator · Real chip · <b>FPGA board</b> (the Live tab reads the XEM8305's USB 3 port)</li>
+<li>Views: Map (all 512) · Shank (one page of the probe) · Picked (your list) · Neurons; the selected channel in detail underneath</li>
+<li>Display options: spike band 300–6000 Hz, 500–9900 Hz, LFP below 300 Hz or raw · gain · scale · map window 5–2,000 ms · trace window 50 ms–3.5 s · colour by noise · freeze</li>
+<li>Record this: saves while live; the bottom line says samples per second and whether anything was lost</li>
+<li><b>Automatic chip reset</b>: when the frames start out of step, Lab Tools sends a chip reset by itself (see <a href="#startup">why</a>)</li>
+<li><b>Neuron list</b>: which channels look like they have a neuron; channels that cannot be judged (flat, clipped, jumping, mains hum, board pickup, too quiet) are listed apart with the reason</li>
+<li><b>Channel window</b>: spectrum, spike-band events and their shapes, spectrogram</li>
+</ul>
+<p class="muted">The real board can only be used from a window opened by the Lab Tools app; started any other way, every helper refuses the board. Checks: <code>sh tests/run_all.sh</code> (FPGA checks 116 of 116 on 1 Dec, 14:20).</p>
+
+<h2 id="next">What we could add</h2>
+<p>Ideas so far, before your comments:</p>
+<ul class="plain">
+<li><b>DDR4 buffer</b> (1 GiB on the XEM8305) so a pause on the Mac never drops frames</li>
+<li><b>Spike detection on the FPGA</b>: filtering, thresholds and snippets per channel; arithmetic is not the limit (576 multipliers free), on-chip memory per channel is</li>
+<li><b>Chip settings</b> from Lab Tools' tables, once the bit order is confirmed</li>
+<li><b>Stimulation</b>, after a bench test with no animal</li>
+<li><b>More chips</b>: the same decoder for the 4K system's eight chips</li>
+</ul>
+<p>The 33-step <a href="../../../../direct-ldo/data-pipeline/">data pipeline checklist</a> lists what could move onto the XEM (20 steps), what is learned on the computer then run on the XEM (4), and what stays on the computer (9).</p>
+<p class="ask"><b>All comments on the program are very welcome.</b> Tell us which functions you would like, and we will add as many as possible.</p>
+
+<h2 id="sources">Sources</h2>
+<ul class="plain src">
+<li>FPGA source: <code>~/kicad_work/GCHIP_RECORDER_V1/rtl/</code> (gchip_jtag_top.v, gchip_core.v, gchip_decoder.v, gchip_stream.v, gchip_usb.v)</li>
+<li>Resources and timing: <code>build/utilization_usb_flash.txt</code>, <code>build/timing_usb_flash.txt</code> (1 Dec 2026, 12:22)</li>
+<li>Mac side: <code>Lab Tools/support/stream_plotter_mac/</code> (mac/fpga_jtag.py, fpga_usb.py, fpga_flash.py, fpga_stream.py; source/live_tab.py, fpga_tab.py)</li>
+<li>Bench results: 2026-11-30_FPGA_Work 04_ (bench report), 08_ (recorder V1); 2026-12-01_FPGA_Work 01_–05_, 09_ (saline)</li>
+<li>Opal Kelly: <a href="https://docs.opalkelly.com/xem8305/clock-oscillators/">XEM8305 clock oscillators</a> · <a href="https://docs.opalkelly.com/xem8305/flash-memory/">flash memory</a> · <a href="https://docs.opalkelly.com/fphdl/frontpanel-hdl-usb-3-0/">FrontPanel HDL USB 3.0</a> · <a href="https://docs.opalkelly.com/xem8305/specifications/">specifications</a></li>
+</ul>
+</main></body></html>
