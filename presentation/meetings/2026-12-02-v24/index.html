@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weekly Update 2 Dec</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css?v=12">
+<link rel="stylesheet" href="deck.css?v=24">
+<script defer src="app.js?v=1"></script>
+</head>
+<body>
+<header class="bar">
+  <div class="brand">Weekly update · 2 December 2026<small id="version">V24 · edited 1 Dec 2026, 22:05 CST</small></div>
+  <nav aria-label="Presentation controls"><button id="notes" aria-pressed="false">Notes</button><button id="full">Fullscreen</button><button id="prev" aria-label="Previous slide">←</button><span id="counter">1 / 6</span><button id="next" aria-label="Next slide">→</button></nav>
+</header>
+<main>
+
+<!-- 1 · Cover -->
+<section class="slide cover active" data-notes="This week I worked on the FPGA programming, and I am happy to announce that the G-chip Direct LDO Carrier works: power, the FPGA, the chip clock, all 512 channels and USB 3, and it starts by itself from its flash. Based on that, I made a native MacBook app, Lab Tools, built from the lab's original programming. With it I can stream the data live and test the chips: we read two G-chips, and in the saline sine test the 1 kilohertz sine shows on 381 of the 512 channels. Last, all eight 4K boards are on the review site, and I would like your comments and a test-pad plan for each board before we send them to fab.">
+  <h1>Weekly update</h1>
+  <p class="date">2 December 2026</p>
+  <ul class="bullets">
+    <li><b>FPGA programming</b> · our own recorder design for the XEM8305, built on the Mac</li>
+    <li><b>G-chip Direct LDO Carrier works</b> · power, FPGA, chip clock, all 512 channels, USB 3, starts from flash</li>
+    <li><b>Native Mac app</b> · Lab Tools, built from the lab's original programming; no Windows PC</li>
+    <li><b>Live streaming</b> · all 512 channels at 31,250 frames/s, nothing lost</li>
+    <li><b>Chips tested</b> · two G-chips read · saline 1 kHz sine on 381 of 512 channels</li>
+    <li><b>Board review before fab</b> · all 8 boards online · pick test-pad Plan A or B</li>
+  </ul>
+</section>
+
+<!-- 2 · FPGA programming -->
+<section class="slide" data-notes="I worked on the FPGA programming. This is the chain: the G-chip on its LDO board, the G-chip Direct LDO Carrier with 12 volts in, and the XEM8305 with our recorder inside, which samples the chip with its own 250 megahertz clock, decodes every frame and sends it over USB 3 to the Mac at 32.5 megabytes per second. The 3D view below shows how the boards plug together: the XEM8305 on top of the carrier, and the LDO board underneath, where the G-chip plugs in. You can drag it to turn it.">
+  <h1>FPGA programming</h1>
+  <div class="fpga2">
+    <figure class="pic chain">
+      <svg viewBox="0 0 1180 240" role="img" aria-label="G-chip, LDO board, carrier, XEM8305, Mac">
+        <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#111" stroke-width="1.6"/></marker></defs>
+        <g class="cb"><rect x="0" y="40" width="190" height="110" rx="6"/><text class="ch" x="95" y="86">G-chip</text><text class="cs" x="95" y="118">512 channels</text></g>
+        <g class="cb"><rect x="247" y="40" width="190" height="110" rx="6"/><text class="ch" x="342" y="86">LDO board</text><text class="cs" x="342" y="118">1.5 V rails</text></g>
+        <g class="cb"><rect x="494" y="40" width="190" height="110" rx="6"/><text class="ch" x="589" y="86">Carrier</text><text class="cs" x="589" y="118">12 V in</text></g>
+        <g class="cb dark"><rect x="741" y="40" width="190" height="110" rx="6"/><text class="ch" x="836" y="86">XEM8305</text><text class="cs" x="836" y="118">our recorder</text></g>
+        <g class="cb"><rect x="988" y="40" width="190" height="110" rx="6"/><text class="ch" x="1083" y="86">Mac</text><text class="cs" x="1083" y="118">Lab Tools</text></g>
+        <line class="cl" x1="192" y1="95" x2="243" y2="95" marker-end="url(#ar)"/>
+        <line class="cl" x1="439" y1="95" x2="490" y2="95" marker-end="url(#ar)"/>
+        <line class="cl" x1="686" y1="95" x2="737" y2="95" marker-end="url(#ar)"/>
+        <line class="cl" x1="933" y1="95" x2="984" y2="95" marker-end="url(#ar)"/>
+        <text class="cn" x="836" y="190">sample 250 MHz · decode · buffer</text>
+        <text class="cn" x="1083" y="190">USB 3 · 32.5 MB/s</text>
+        <text class="cn" x="342" y="190">J1 / J2 plugs</text>
+        <text class="cn" x="589" y="190">design from flash</text>
+      </svg>
+    </figure>
+    <div class="frame s3d"><iframe data-src="assets/stack3d/index.html?v=4" title="3D: XEM8305, G-chip Direct LDO Carrier and LDO board plugging together"></iframe></div>
+  </div>
+</section>
+
+<!-- 3 · Live streaming -->
+<section class="slide" data-notes="I am happy to announce that the G-chip Direct LDO Carrier works. On the left is the board with the XEM8305. On the right is Lab Tools, the native Mac app, streaming from it live: all 512 channels over the XEM8305's USB 3 port, about 31,000 samples per second, nothing lost. This clip is the saline recording of 1 December played back through the same Live view, first all 512 channels in the Map view, 5 milliseconds per cell, so you can see the 1 kilohertz sine on every responding channel; the second button shows 24 of the cleanest channels over 50 milliseconds. The bottom panel is channel 452.">
+  <h1>Live streaming</h1>
+  <div class="split livevid">
+    <figure class="pic"><img data-zoom src="assets/direct_ldo_v6_received.jpg" alt="The G-chip Direct LDO Carrier with the XEM8305 mounted"><figcaption class="cap">G-chip Direct LDO Carrier with the XEM8305</figcaption></figure>
+    <figure class="pic vidbox">
+      <div class="vidtabs" role="group" aria-label="Live view"><button aria-pressed="true" data-src="assets/live_streaming_all512.webp" data-cap="Lab Tools Live view, Map · all 512 channels, 5 ms per cell: the 1 kHz saline sine · FPGA board over USB 3, 1 Dec recording played back">All 512 channels</button><button aria-pressed="false" data-src="assets/live_streaming_24ch.webp?v=2" data-cap="Lab Tools Live view, Picked · 24 channels, 50 ms window: the 1 kHz saline sine · FPGA board over USB 3, 1 Dec recording played back">24 channels</button></div>
+      <img data-zoom id="livevid" src="assets/live_streaming_all512.webp" alt="Lab Tools Live view streaming from the FPGA board over USB 3"><figcaption class="cap" id="livecap">Lab Tools Live view, Map · all 512 channels, 5 ms per cell: the 1 kHz saline sine · FPGA board over USB 3, 1 Dec recording played back</figcaption>
+      <script>document.querySelectorAll('.vidtabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.vidtabs button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.getElementById('livevid').src=b.dataset.src;document.getElementById('livecap').textContent=b.dataset.cap});</script>
+    </figure>
+  </div>
+</section>
+
+<!-- 4 · What the FPGA program does -->
+<section class="slide" data-notes="Here are the basics of the program. On the FPGA it makes the chip's 32 megahertz clock, samples the chip's lines at 250 megahertz on its own clock, decodes every frame inside the FPGA into 512 twelve-bit values, checks every frame so nothing is ever lost silently, streams it all over USB 3 at 32.5 megabytes per second, and starts by itself from the flash. The settings loader and stimulation are built in but not yet run on a chip. On the Mac, Lab Tools checks and loads the FPGA over JTAG or USB, keeps the design in the flash, shows the live view and records, resets the chip by itself when its frames start out of step, and has a neuron list and a channel window. It uses 3.4 percent of the logic and none of the DSP blocks; block RAM is at 79 percent, mostly the USB buffer and checking memories. One thing worth explaining is on that page too: the test G-chip showed nothing at first because its frame counter started out of step, so its SYNC came too early; one chip reset fixed it, and Lab Tools now sends that reset by itself. Everything else, every register, the packet format, the clocks, the status of each function and the full resource table, is on the full-details page linked here. All comments are very welcome so we can add as many functions as possible.">
+  <h1>What the FPGA program does</h1>
+  <div class="prog4">
+    <div><h2>On the FPGA · XEM8305</h2>
+      <ul class="blist">
+          <li><b>Chip clock</b> · 32 MHz</li>
+          <li><b>Samples the chip at 250 MHz</b> · on the FPGA's own clock</li>
+          <li><b>Decodes inside the FPGA</b> · 512 × 12-bit values per frame</li>
+          <li><b>Checks every frame</b> · nothing lost silently</li>
+          <li><b>USB 3 stream</b> · 32.5 MB/s to the Mac</li>
+          <li><b>Starts from flash</b></li>
+          <li class="dim">Settings and stimulation built in, not yet run on a chip</li>
+      </ul></div>
+    <div><h2>On the Mac · Lab Tools</h2>
+      <ul class="blist">
+          <li><b>Check and load the FPGA</b> · over JTAG or USB</li>
+          <li><b>Keep the design in flash</b></li>
+          <li><b>Live view and recording</b></li>
+          <li><b>Automatic chip reset</b></li>
+          <li><b>Neuron list</b> · and channel window</li>
+      </ul>
+      <a class="open-link" href="program/index.html" target="_blank" rel="noopener">Full details of everything implemented ↗</a></div>
+    <div class="res"><h2>FPGA resources used</h2>
+      <div class="rus">
+          <div class="ru"><span class="rl">Logic (LUTs)</span><span class="rt"><i style="width:3.4%"></i></span><span class="rp">3.4 %</span><span class="rd">2,631 of 77,760</span></div>
+          <div class="ru"><span class="rl">Flip-flops</span><span class="rt"><i style="width:3.0%"></i></span><span class="rp">3.0 %</span><span class="rd">4,611 of 155,520</span></div>
+          <div class="ru"><span class="rl">Block RAM</span><span class="rt"><i style="width:79.2%"></i></span><span class="rp">79 %</span><span class="rd">114 of 144 · USB buffer + checking memories</span></div>
+          <div class="ru"><span class="rl">DSP blocks</span><span class="rt"><i style="width:0.6%"></i></span><span class="rp">0 %</span><span class="rd">0 of 576</span></div>
+          <div class="ru"><span class="rl">I/O pins</span><span class="rt"><i style="width:31.6%"></i></span><span class="rp">32 %</span><span class="rd">72 of 228</span></div>
+          <div class="ru"><span class="rl">Clock managers</span><span class="rt"><i style="width:66.7%"></i></span><span class="rp">67 %</span><span class="rd">2 of 3</span></div>
+      </div>
+      <p class="rnote2"><b>Timing met</b> · 0.88 ns to spare at 250 MHz · XCAU15P, Vivado 2026.1, routed design of 1 Dec</p>
+    </div>
+  </div>
+  <p class="ask"><b>All comments on the program are very welcome</b> · 96 % of the logic and every DSP block are free, so we can add as many functions as possible</p>
+</section>
+
+<!-- 5 · Saline sine test -->
+<section class="slide" data-notes="We ran the saline sine test: the Keysight 33600A set to a 1 kilohertz sine, 1 millivolt peak to peak, 50 ohm load, with a 50 ohm terminator, so about 500 microvolts peak in the saline. We recorded through our FPGA board in Lab Tools for 32 seconds with no frames lost. The tone comes out at 999.998 hertz, so our frame rate is right. I measured it the same way as the 2 November tests, a lock-in at the tone in half-second windows, with the same scale of 6.67 microvolts per count. Over the last two seconds 381 of the 512 channels respond above 80 microvolts, median 359. Shanks 3 and 4 respond almost completely, and 125 of their channels sit together at about 570 microvolts, close to the 500 microvolt input; shanks 1 and 2 respond about half. No channel is frozen or clipped. The map also checks the channel order: in the new order neighbouring contacts show similar amplitudes, a rank correlation of 0.52, while the old order looks random. So the microvolt scale looks right, but this is not a calibration yet: 1 millivolt peak to peak is the generator's lowest setting, where Keysight's spec allows plus or minus 1 millivolt, and the signal only became steady about 16 seconds in and was still growing when the recording stopped. Next time: 1 volt peak to peak through a 1000 to 1 divider, with the generator's output load set to high impedance, for a longer run.">
+  <h1>Saline sine test · 1 kHz</h1>
+  <div class="split saline2">
+    <div class="specs">
+      <ul>
+        <li>Input <b>1 kHz, 1 mVpp</b> (500 µV peak), 50 Ω terminated · 999.998 Hz seen · <b>0 frames lost</b></li>
+        <li><b>381 of 512</b> channels respond (≥ 80 µV) · median <b>359 µV</b></li>
+        <li>Shanks 3–4 nearly all · <b>125 channels at ≈ 570 µV</b>, about the input · shanks 1–2 about half</li>
+        <li><b>Channel order confirmed</b> · neighbouring contacts agree; the old order looks random</li>
+        <li>µV scale <b>looks right, not calibrated</b> · 1 mVpp is the generator's floor (± 1 mVpp); still rising at the end</li>
+      </ul>
+    </div>
+    <figure class="pic"><img data-zoom src="assets/saline_sine_test_1544_map_traces.png" alt="Saline sine test: probe map of the 1 kHz amplitude and raw traces of five channels"><figcaption class="cap">Lab Tools recording, 1 Dec 15:44 · same method and µV scale as the 2 Nov tests</figcaption></figure>
+  </div>
+</section>
+
+<!-- 6 · Board review before fab -->
+<section class="slide" data-notes="Here are all the 4K boards, each on its latest version. On the review site every board has its KiCad schematic and PCB viewable in the browser, plus the BOM and the order files. There are eight: the HDMI Extension Board, the Frontend FPGA Board, the FPGA-LDO Board for Option A, the ASIC top and bottom boards, the G-chip Direct LDO Carrier, which was built on 23 November, the router and LDO board for Option B, the 4K Direct LDO Carrier and the Frontend Breakout Board. The Frontend, the FPGA-LDO board and the Option B LDO board each have two test-pad versions: Plan A puts the pads on the board face, Plan B uses plated half holes on the edge. We will order one plan per board, so please tell me which you prefer, and any comments on any of the boards. Then we send them to fab.">
+  <h1>Board review before fab</h1>
+  <div class="center">
+    <div class="nextcols review">
+      <div><h2>All 4K boards · latest versions</h2>
+        <ol class="steps">
+          <li><span><b>HDMI Extension Board</b></span></li>
+          <li><span><b>Frontend FPGA Board</b><em class="tag">Plan A / B</em></span></li>
+          <li><span><b>FPGA-LDO Board</b> (Option A)<em class="tag">Plan A / B</em></span></li>
+          <li><span><b>ASIC Top and Bottom Boards</b></span></li>
+          <li><span><b>G-chip Direct LDO Carrier</b> · built on 23 Nov</span></li>
+          <li><span><b>Router and LDO Board</b> (Option B)<em class="tag">Plan A / B</em></span></li>
+          <li><span><b>4K Direct LDO Carrier</b></span></li>
+          <li><span><b>Frontend Breakout Board</b></span></li>
+        </ol></div>
+      <div><h2>Before we send to fab</h2>
+        <ol class="steps">
+          <li><span>Pick <b>one test-pad plan</b> per board · <b>Plan A</b> pads on the board face · <b>Plan B</b> half holes on the edge</span></li>
+          <li><span><b>Comments</b> on any board</span></li>
+          <li><span>Send to <b>fab</b></span></li>
+        </ol>
+        <p class="rnote">Each board: KiCad schematic and PCB in the browser · BOM · order files</p>
+        <a class="open-link" href="https://hw116-byte.github.io/4K-System/fab-review/" target="_blank" rel="noopener">hw116-byte.github.io/4K-System/fab-review ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+<aside id="speaker" hidden><strong>Speaker notes</strong><p></p></aside>
+</body></html>
