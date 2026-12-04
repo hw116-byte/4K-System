@@ -1,0 +1,133 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wireless system in 3D V1</title><link rel="icon" href="data:,">
+<style>
+/* look copied from the 4K-System site (overview-3d viewer) and the wireless study page */
+*{box-sizing:border-box}html,body{min-height:100%}body{margin:0;color:#172a32;background:#fff;font:13px Arial,Helvetica,sans-serif}button{font:inherit;cursor:pointer;background:#fff;color:#172a32;border:1px solid #c8d3d6;border-radius:3px;padding:6px 10px}button.active,button[aria-pressed=true],button:hover{border-color:#126a71;color:#126a71}
+.bar{min-height:54px;background:#fff;border-bottom:1px solid #e0e6e7;display:flex;align-items:center;justify-content:space-between;gap:6px 12px;flex-wrap:wrap;padding:9px 22px;font-size:13px}.brand{font-weight:600;color:#126a71;text-decoration:none}.bar span{color:#53656b}
+.controls{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:7px;border-bottom:1px solid #e0e6e7}.approach,.tools{display:flex;gap:5px;flex-wrap:wrap}
+#stage{height:calc(100vh - 170px);min-height:380px;position:relative;background:#eef2f2;overflow:hidden}canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}canvas.pick{cursor:pointer}
+#loading{position:absolute;top:12px;left:12px;background:#fffe;padding:8px 10px;pointer-events:none}
+#labels{position:absolute;inset:0;pointer-events:none;font-size:12px}#labels span{position:absolute;transform:translate(-50%,-115%);padding:3px 6px;background:#ffffffe6;color:#126a71;border:1px solid #c8d3d6;border-radius:3px;white-space:nowrap;font-weight:600}#labels span.selected{background:#126a71;color:#fff;border-color:#126a71;font-size:13px;z-index:2}#labels span.part{color:#53656b;font-weight:400;font-size:11px;padding:2px 5px}
+#tip{position:absolute;pointer-events:none;background:#172a32;color:#fff;padding:4px 7px;border-radius:3px;font-size:12px;white-space:nowrap;transform:translate(12px,12px)}
+#card{position:absolute;left:12px;bottom:12px;max-width:min(400px,calc(100% - 24px));background:#fff;border:1px solid #c8d3d6;border-top:3px solid #126a71;padding:11px 32px 11px 13px;box-shadow:0 4px 16px #172a3218}#card span{display:block;color:#126a71;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.04em}#card strong{display:block;font-size:19px;margin:4px 0 5px}#card p{margin:3px 0 0;color:#53656b;line-height:1.4}#card p b{color:#172a32;font-weight:600}#card-close{position:absolute;top:5px;right:5px;border:0;padding:2px 7px;font-size:16px;color:#53656b}
+#legend{position:absolute;right:12px;top:12px;background:#fff;border:1px solid #c8d3d6;padding:8px 10px;color:#53656b;font-size:12px;line-height:1.7}#legend i{display:inline-block;width:11px;height:11px;margin-right:6px;vertical-align:-1px;border:1px solid #53656b}
+.caption{color:#53656b;font-size:12px;padding:7px 10px;border-top:1px solid #e0e6e7;border-bottom:1px solid #e0e6e7;line-height:1.5}
+main{padding:18px 22px 40px;max-width:1100px}h2{font-size:17px;margin:0 0 10px}table{border-collapse:collapse;width:100%;font-size:13px}th,td{text-align:left;vertical-align:top;padding:7px 10px;border-bottom:1px solid #e0e6e7;line-height:1.4}th{color:#53656b;font-weight:600}main p{color:#53656b;line-height:1.5;max-width:860px}main p b{color:#172a32}a{color:#126a71}
+@media(max-width:700px){#legend{display:none}.bar{padding:9px 12px}main{padding:16px 12px 36px}}
+</style>
+<script>if(new URLSearchParams(location.search).get('embed'))document.documentElement.classList.add('embed')</script>
+<style>.embed .bar,.embed main,.embed .caption{display:none}.embed #stage{height:calc(100vh - 46px);min-height:0}</style>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script></head><body>
+<header class="bar"><a class="brand" href="index.html">4K neural recording · Wireless system in 3D V1</a><span>Backpack board V1 · board edited 3 Dec 2026, 22:07 CST · lead and cell are example sizes</span></header>
+<div class="controls"><div class="approach" role="group" aria-label="View"><button data-view="all" aria-pressed="true">Whole system</button><button data-view="head" aria-pressed="false">Head</button><button data-view="pack" aria-pressed="false">Backpack</button><button data-view="top" aria-pressed="false">Backpack from above</button></div><div class="tools"><button id="names" aria-pressed="true">Show names</button><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="fit">Fit view</button></div></div>
+<div id="stage"><canvas id="canvas" aria-label="Interactive 3D view of the wireless system. Drag to rotate, scroll to zoom."></canvas><div id="loading">Loading boards…</div><div id="labels"></div><div id="tip" hidden></div>
+<div id="legend"><div><i style="background:#176849"></i>Real board model (KiCad)</div><div><i style="background:#aab3b6"></i>Cell (example size)</div><div><i style="background:#3b4548"></i>Lead (example, shortened)</div></div>
+<aside id="card"><button id="card-close" aria-label="Close">×</button><span id="card-kicker"></span><strong id="card-name"></strong><p id="card-role"></p></aside></div>
+<div class="caption">Boards are the real KiCad models: Wireless Backpack Board V1 (routed, edited 3 Dec 2026, 22:07 CST) and the head as on the wireless study page (router V3 and LDO board V3 placement models, edited 24 Nov 2026, 16:13 CST; Frontend V14; ASIC boards V15). The lead and the cell are plain shapes with example sizes. Drag to rotate · scroll to zoom · click a part.</div>
+<main>
+<h2>What is in the picture</h2>
+<table><thead><tr><th>Part</th><th>Drawn from</th><th>Status</th></tr></thead><tbody>
+<tr><td><b>Head</b>: router, four ASIC boards, LDO board, Frontend FPGA board</td><td>Real KiCad board models</td><td>Unchanged by the wireless design. The probes and their bonding are not drawn.</td></tr>
+<tr><td><b>Micro-HDMI lead</b></td><td>Plain shape: two plugs and a 3 mm cable</td><td>No lead chosen. Drawn 60 mm between the boards; the real one will be longer.</td></tr>
+<tr><td><b>Backpack board V1</b>, 30 × 44 mm</td><td>Real KiCad board model with its copper</td><td>All 68 parts placed and routed. 54 have their real 3D shape. The USB-C socket, battery plug and on/off switch are plain blocks (KiCad has no model for them). The 11 test pads are flat copper circles.</td></tr>
+<tr><td><b>Cell</b>, 1200 mAh</td><td>Plain block, 34 × 50 × 6 mm</td><td>A common size for 1200 mAh; no cell picked. Drawn under the board and kept out from under the antenna (my choice, not confirmed). Its two wires to the battery plug are not drawn.</td></tr>
+</tbody></table>
+<p style="margin-top:14px"><b>Not drawn:</b> the animal, the harness or case that holds the backpack, the cell's wires, and the probes on the head. The board is drawn 1.6 mm thick (KiCad's default); the thickness has not been chosen.</p>
+<p><a href="index.html">Back to the Wireless Backpack Board V1 page</a></p>
+</main>
+<script type="module">
+import * as THREE from 'three';
+import {GLTFLoader} from './vendor/GLTFLoader.js';
+import {OrbitControls} from './vendor/OrbitControls.js';
+import {mergeGeometries} from './vendor/BufferGeometryUtils.js';
+const INFO={
+ all:{name:'Wireless system',kicker:'Head + lead + backpack',role:'<b>Head:</b> the same boards as with the cable.<br><b>Lead:</b> plugs into the head’s Micro-HDMI socket where the cable goes today.<br><b>Backpack:</b> radio module, charger and supplies on one board, on top of one cell.'},
+ router:{name:'Router V3',kicker:'Head · V3 placement · edited 24 Nov 2026, 16:13 CST',role:'Carries the four ASIC boards. 22.7 × 17.6 mm.'},
+ ldo:{name:'LDO board V3',kicker:'Head · V3 placement · edited 24 Nov 2026, 16:13 CST',role:'Regulators for the chips. Sits under the router and the Frontend.'},
+ frontend:{name:'Frontend FPGA Board',kicker:'Head · layout V14 · edited 20 Nov 2026, 16:26 CST',role:'The FPGA that talks to the eight chips. Its Micro-HDMI socket is where the backpack lead plugs in. Needs new firmware for wireless use.'},
+ asic:{name:'ASIC boards · top and bottom',kicker:'Head · V15 · edited 19 Nov 2026',role:'Four boards, two chips each. Two plug above the router and two below.'},
+ lead:{name:'Micro-HDMI lead',kicker:'Example · not chosen · shortened in the picture',role:'Carries 5 V to the head, clock and commands to the head, and data back: three wire pairs. Unplug it and plug in the normal cable to record over the cable instead.'},
+ pack:{name:'Wireless Backpack Board V1',kicker:'V1 · board edited 3 Dec 2026, 22:07 CST · routed',role:'30 × 44 mm. Radio module (Wi-Fi), USB-C charger, 3.3 V supply, 5 V supply for the head, line driver chips, on/off switch. All parts on the top side. Not an order file yet.'},
+ cell:{name:'Cell, 1200 mAh',kicker:'Example size · no cell picked',role:'34 × 50 × 6 mm, about 24 g. Sits under the board. About 1 hour per session is the target (estimate, not measured).'}};
+const $=id=>document.getElementById(id),stage=$('stage'),canvas=$('canvas');
+const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(35,1,.1,4000);
+const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.5));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=.95;
+scene.add(new THREE.HemisphereLight(0xffffff,0x8c9b97,1.6));const sun=new THREE.DirectionalLight(0xffffff,1.6);sun.position.set(80,180,100);scene.add(sun);const fill=new THREE.DirectionalLight(0xffffff,.6);fill.position.set(-120,60,-80);scene.add(fill);
+const controls=new OrbitControls(camera,canvas);controls.addEventListener('change',render);controls.minDistance=.8;controls.maxDistance=2500;controls.zoomToCursor=true;controls.zoomSpeed=2.2;
+const loader=new GLTFLoader();
+const highlight=new THREE.Box3Helper(new THREE.Box3(),0xe9a72e);highlight.visible=false;scene.add(highlight);
+const root=new THREE.Group();scene.add(root);
+const pickables=[],marks=[],G={};let ready=false,selected=null,showAll=true,flight=null,boxCache=null,view='all';
+function render(){renderer.render(scene,camera);drawLabels()}
+function resize(){const w=stage.clientWidth,h=stage.clientHeight;if(!w||!h)return;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();render()}
+new ResizeObserver(resize).observe(stage);
+// merge a KiCad board model into a few meshes (one per material) so it draws fast
+function compact(src){src.updateMatrixWorld(true);const out=new THREE.Group(),batches=new Map();src.traverse(o=>{if(!o.isMesh)return;const mats=Array.isArray(o.material)?o.material:[o.material];if(mats.length!==1)return;let m=mats[0];if(m.transparent&&m.opacity>=.99){m=m.clone();m.transparent=false}const g=o.geometry.clone().applyMatrix4(o.matrixWorld),key=[m.type,m.color?.getHex(),m.metalness,m.roughness,m.opacity,m.transparent,m.map?.uuid||'',m.side,Object.keys(g.attributes).sort().join(','),!!g.index].join('|');if(!batches.has(key))batches.set(key,{m,geoms:[]});batches.get(key).geoms.push(g)});for(const {m,geoms} of batches.values()){const g=geoms.length===1?geoms[0]:mergeGeometries(geoms,false);if(g)out.add(new THREE.Mesh(g,m));else geoms.forEach(one=>out.add(new THREE.Mesh(one,m)))}return out}
+function nativeBoard(model,rotation,y){const b=model.clone();b.scale.setScalar(1000);b.rotation.y=rotation;b.position.set(0,y,0);return b}
+function tag(obj,key,label,anchor,below=false){obj.userData={key,label,anchor,below};pickables.push(obj);G[key]=obj;return obj}
+function solid(geo,color,edges=true){const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color,roughness:.75,metalness:.05}));if(edges)m.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color:0x53656b})));return m}
+function box(color,x0,x1,y0,y1,z0,z1){const m=solid(new THREE.BoxGeometry(x1-x0,y1-y0,z1-z0),color);m.position.set((x0+x1)/2,(y0+y1)/2,(z0+z1)/2);return m}
+async function build(){
+ const files=['router-v3-placement','ldo-board-v3-placement','frontend-14l-v14','asic-bottom-v15','asic-top-v15','backpack-v1'];
+ const gl=await Promise.all(files.map(f=>loader.loadAsync('models/'+f+'.glb')));
+ const [R,L,F,AB,AT,P]=gl.map(g=>compact(g.scene));
+ // ---- head: the same stack as on the wireless study page ("today")
+ const add=(key,obj,label,anchor,below)=>{const h=new THREE.Group();h.add(obj);root.add(h);return tag(h,key,label,anchor,below)};
+ add('router',nativeBoard(R,0,1.5),'Router',[1,.85]);
+ add('ldo',nativeBoard(L,0,-1.6),'LDO board',[.9,.9],true);
+ add('frontend',nativeBoard(F,Math.PI,1.5),'Frontend FPGA',[.5,.6]);
+ const asics=new THREE.Group();[[AT,-3.1],[AB,-.8],[AB,4.6],[AT,6.9]].forEach(([m,y])=>asics.add(nativeBoard(m,Math.PI,y)));
+ root.add(tag(asics,'asic','ASIC boards',[.9,.12]));
+ root.updateMatrixWorld(true);
+ // ---- where the head's Micro-HDMI socket is: Frontend J3 sits at (-1.0, -22.1) mm in its model, 1.8 mm inside the board edge; the board is turned half round
+ const SX=1.0,HEAD_EDGE=22.1+1.805,PLUG_Y=1.5+1.59+1.5;      // socket centre line; plug centre 1.5 mm above the board top
+ const GAP=60;                                               // drawn distance between the two board edges (the real lead is longer)
+ // ---- backpack board: model coordinates are the KiCad sheet's (board corner at 100, 100 mm; J1 centre x 116, front edge z 144)
+ const TZ=HEAD_EDGE+GAP+144,TX=SX+116,TY=1.5;
+ const pb=P.clone();pb.scale.setScalar(1000);pb.rotation.y=Math.PI;pb.position.set(TX,TY,TZ);
+ const pack=new THREE.Group();pack.add(pb);root.add(tag(pack,'pack','Backpack board',[.5,.55]));
+ const W=(bx,by,h=0)=>new THREE.Vector3(TX-(100+bx),TY+1.6+h,TZ-(100+by));          // board frame (mm) -> world
+ for(const [t,bx,by,h] of [['Radio module',19,8,3.2],['Antenna',19,-3,1],['USB-C (charging)',3,13.5,3.3],['Battery plug',4,24.9,5],['On/off switch',28.5,39,1.6],['Micro-HDMI socket',16,42,3.2],['5 V supply for the head',5,39.5,2.2],['3.3 V supply',25.5,26,1.8]])marks.push({text:t,v:W(bx,by,h),of:'pack'});
+ // ---- cell under the board, flush with the board's rear edge so it is not under the antenna
+ const cx=TX-115,zr=TZ-100;const cell=new THREE.Group();cell.add(box(0xaab3b6,cx-17,cx+17,TY-6.3,TY-.3,zr-50,zr));root.add(tag(cell,'cell','Cell 1200 mAh',[0,.3],true));
+ // ---- lead: a plug at each socket and a cable between them
+ const lead=new THREE.Group(),z0=HEAD_EDGE+.8,z1=HEAD_EDGE+GAP-.8,PL=15;
+ lead.add(box(0x3b4548,SX-4.6,SX+4.6,PLUG_Y-3,PLUG_Y+3,z0,z0+PL));lead.add(box(0x3b4548,SX-4.6,SX+4.6,PLUG_Y-3,PLUG_Y+3,z1-PL,z1));
+ const curve=new THREE.CatmullRomCurve3([new THREE.Vector3(SX,PLUG_Y,z0+PL-1),new THREE.Vector3(SX,PLUG_Y-.6,z0+PL+6),new THREE.Vector3(SX,PLUG_Y-2.2,(z0+z1)/2),new THREE.Vector3(SX,PLUG_Y-.6,z1-PL-6),new THREE.Vector3(SX,PLUG_Y,z1-PL+1)]);
+ lead.add(solid(new THREE.TubeGeometry(curve,48,1.5,14,false),0x3b4548,false));
+ root.add(tag(lead,'lead','Micro-HDMI lead',[.5,.5]));
+ root.updateMatrixWorld(true);ready=true;
+}
+const ray=new THREE.Raycaster(),ndc=new THREE.Vector2();
+function zoomBy(f){flight=null;const v=camera.position.clone().sub(controls.target);const d=Math.max(controls.minDistance,Math.min(controls.maxDistance,v.length()*f));camera.position.copy(controls.target).add(v.setLength(d));controls.update();render()}
+function zoomToPoint(x,y){const r=canvas.getBoundingClientRect();ndc.set((x-r.left)/r.width*2-1,-(y-r.top)/r.height*2+1);ray.setFromCamera(ndc,camera);const hit=ray.intersectObjects(pickables,true)[0];if(!hit)return;const dir=camera.position.clone().sub(hit.point),d=Math.max(6,dir.length()*.35);const toPos=hit.point.clone().add(dir.setLength(d));flight={t0:performance.now(),fromPos:camera.position.clone(),fromT:controls.target.clone(),toPos,toT:hit.point.clone()};requestAnimationFrame(fly)}
+function boxesOf(objs){return objs.map(o=>new THREE.Box3().setFromObject(o)).filter(b=>!b.isEmpty())}
+function frame(boxes,dir,animate=true,up=new THREE.Vector3(0,1,0)){const bounds=boxes.reduce((a,b)=>a.union(b),new THREE.Box3());if(bounds.isEmpty())return;const center=bounds.getCenter(new THREE.Vector3()),d0=dir.clone().normalize(),q=new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().lookAt(d0,new THREE.Vector3(),up)).invert(),tanV=Math.tan(camera.fov*Math.PI/360),tanH=tanV*camera.aspect;let d=0;for(const b of boxes)for(const x of [b.min.x,b.max.x])for(const y of [b.min.y,b.max.y])for(const z of [b.min.z,b.max.z]){const p=new THREE.Vector3(x,y,z).sub(center).applyQuaternion(q);d=Math.max(d,p.z+Math.abs(p.x)/tanH,p.z+Math.abs(p.y)/tanV)}d*=1.15;const toPos=center.clone().addScaledVector(d0,d);camera.near=Math.max(.05,d/2000);camera.far=d*20+800;camera.updateProjectionMatrix();if(!animate){controls.target.copy(center);camera.position.copy(toPos);controls.update();render();return}flight={t0:performance.now(),fromPos:camera.position.clone(),fromT:controls.target.clone(),toPos,toT:center};requestAnimationFrame(fly)}
+function fly(now){if(!flight)return;const k=Math.min(1,(now-flight.t0)/650),e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;camera.position.lerpVectors(flight.fromPos,flight.toPos,e);controls.target.lerpVectors(flight.fromT,flight.toT,e);controls.update();render();if(k<1)requestAnimationFrame(fly);else flight=null}
+const VIEWS={all:{keys:['router','ldo','frontend','asic','lead','pack','cell'],dir:[-1,.55,.15]},head:{keys:['router','ldo','frontend','asic'],dir:[-1,.6,.35]},pack:{keys:['pack','cell'],dir:[-.8,.7,-.45]},top:{keys:['pack'],dir:[0,1,-.02]}};
+function show(v,animate=true){view=v;const V=VIEWS[v];document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===v)));select(null);frame(boxesOf(V.keys.map(k=>G[k])),new THREE.Vector3(...V.dir),animate)}
+function place(e,v,below){const p=v.clone().project(camera);if(p.z<-1||p.z>1)return false;e.style.left=((p.x+1)*stage.clientWidth/2)+'px';e.style.top=((1-p.y)*stage.clientHeight/2)+'px';if(below)e.style.transform='translate(-50%,15%)';return true}
+function drawLabels(){const overlay=$('labels');overlay.replaceChildren();if(!ready)return;
+ for(const o of pickables){const isSel=selected===o;if(!isSel&&!showAll)continue;const b=new THREE.Box3().setFromObject(o),a=o.userData.anchor;const v=new THREE.Vector3(b.min.x+(b.max.x-b.min.x)*a[0],o.userData.below?b.min.y-1:b.max.y+.5,b.min.z+(b.max.z-b.min.z)*a[1]);const e=document.createElement('span');e.textContent=isSel?INFO[o.userData.key].name:o.userData.label;if(isSel)e.className='selected';if(o.userData.key==='pack'&&!isSel&&partsShown())continue;if(place(e,v,o.userData.below))overlay.appendChild(e)}
+ if(showAll&&partsShown())for(const m of marks){const e=document.createElement('span');e.className='part';e.textContent=m.text;if(place(e,m.v,false))overlay.appendChild(e)}}
+// part names on the backpack board appear once it is close enough to read them
+function partsShown(){return camera.position.distanceTo(controls.target)<150&&G.pack&&new THREE.Box3().setFromObject(G.pack).distanceToPoint(controls.target)<25}
+function pickAt(x,y){const r=canvas.getBoundingClientRect();ndc.set((x-r.left)/r.width*2-1,-(y-r.top)/r.height*2+1);ray.setFromCamera(ndc,camera);if(!boxCache)boxCache=pickables.map(o=>[o,new THREE.Box3().setFromObject(o).expandByScalar(.6)]);let best=null,bd=Infinity;for(const [o,b] of boxCache){if(!ray.ray.intersectBox(b,new THREE.Vector3()))continue;const h=ray.intersectObject(o,true)[0];if(h&&h.distance<bd){bd=h.distance;best=o}}return best}
+function showCard(info){$('card-kicker').textContent=info.kicker;$('card-name').textContent=info.name;$('card-role').innerHTML=info.role;$('card').hidden=false}
+function select(o){selected=o;if(!o){highlight.visible=false;showCard(INFO.all);render();return}highlight.box.setFromObject(o).expandByScalar(.4);highlight.visible=true;showCard(INFO[o.userData.key]);render()}
+let down=null;canvas.addEventListener('pointerdown',e=>{down={x:e.clientX,y:e.clientY};flight=null});
+canvas.addEventListener('pointerup',e=>{if(!down||Math.hypot(down.x-e.clientX,down.y-e.clientY)>5){down=null;return}down=null;select(pickAt(e.clientX,e.clientY))});
+let hoverPending=false;canvas.addEventListener('pointermove',e=>{if(e.buttons||hoverPending)return;hoverPending=true;requestAnimationFrame(()=>{hoverPending=false;const o=ready?pickAt(e.clientX,e.clientY):null,tip=$('tip');canvas.classList.toggle('pick',!!o);if(o){const r=stage.getBoundingClientRect();tip.textContent=INFO[o.userData.key].name;tip.style.left=(e.clientX-r.left)+'px';tip.style.top=(e.clientY-r.top)+'px';tip.hidden=false}else tip.hidden=true})});
+canvas.addEventListener('pointerleave',()=>{$('tip').hidden=true});
+$('card-close').onclick=()=>{if(selected)select(null);else $('card').hidden=true};
+$('names').onclick=()=>{showAll=!showAll;$('names').setAttribute('aria-pressed',String(showAll));render()};
+$('zin').onclick=()=>zoomBy(.6);$('zout').onclick=()=>zoomBy(1/.6);canvas.addEventListener('dblclick',e=>zoomToPoint(e.clientX,e.clientY));
+$('fit').onclick=()=>show(view);
+document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>show(b.dataset.view));
+// the site overview embeds this page and picks the view from its cards
+window.addEventListener('message',e=>{if(e.origin!==location.origin)return;const d=e.data||{};if(d.type==='wireless-set-view'&&VIEWS[d.value]&&G.pack)show(d.value)});
+window.sysViewer={show,state:()=>({ready,view,calls:renderer.info.render.calls,tris:renderer.info.render.triangles}),box:k=>{const b=new THREE.Box3().setFromObject(G[k]);return [b.min.toArray().map(v=>+v.toFixed(1)),b.max.toArray().map(v=>+v.toFixed(1))]}};
+resize();
+try{await build();$('loading').hidden=true;document.body.dataset.ready='1';show('all',false)}catch(err){console.error(err);$('loading').textContent='Unable to load models: '+err.message}
+</script>
+</body></html>

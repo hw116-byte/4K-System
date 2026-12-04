@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wireless Backpack Board V1</title>
+<style>
+:root{--ink:#172a32;--teal:#126a71;--stage:#eef2f2;--line:#d5dede;--mute:#5b6d73}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.5}
+main{max-width:1180px;margin:0 auto;padding:36px 28px 80px}
+h1{font-size:30px;margin:0 0 4px}h2{font-size:19px;margin:38px 0 10px;color:var(--teal)}
+.ver{color:var(--mute);font-size:14px;margin-bottom:18px}
+.short{background:var(--stage);border-radius:10px;padding:16px 20px;margin:14px 0 6px}
+.short ul{margin:6px 0 0;padding-left:20px}.short b{color:var(--teal)}
+.stage{background:var(--stage);border:1px solid var(--line);border-radius:10px;overflow:auto;height:640px;position:relative}
+.stage img{display:block;width:2600px;max-width:none;background:#fff}
+.bar{display:flex;gap:8px;margin:8px 0;align-items:center;font-size:14px;color:var(--mute)}
+button,a.btn{font:inherit;font-size:14px;border:1px solid var(--teal);color:var(--teal);background:#fff;border-radius:7px;padding:6px 12px;cursor:pointer;text-decoration:none}
+button:hover,a.btn:hover{background:var(--teal);color:#fff}
+table{border-collapse:collapse;width:100%;font-size:14.5px}th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-weight:600}td:first-child{white-space:nowrap;font-weight:600}
+.dl{display:flex;gap:10px;flex-wrap:wrap}
+.flow{display:flex;gap:0;align-items:stretch;flex-wrap:wrap;margin:12px 0}
+.flow div{flex:1;min-width:150px;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:4px;background:#fff}
+.flow div b{display:block;color:var(--teal);margin-bottom:4px}.flow div small{color:var(--mute)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:14px;align-items:start;margin:12px 0}.two figure{margin:0;border:1px solid var(--line);border-radius:10px;background:#fff;padding:8px}.two img{width:100%;height:auto;display:block;border-radius:6px}.two figcaption{color:var(--mute);font-size:13px;padding:6px 4px 2px}
+.four{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;align-items:start;margin:12px 0}.four figure{margin:0;border:1px solid var(--line);border-radius:10px;background:#fff;padding:8px}.four img{width:100%;height:auto;display:block}.four figcaption{color:var(--mute);font-size:13px;padding:6px 4px 2px}.note{color:var(--mute);font-size:13px;margin:4px 0 12px}
+</style></head><body><main>
+<p class="note"><a href="../index.html?approach=wireless">← System overview</a></p>
+<h1>Wireless Backpack Board</h1>
+<div class="ver">V1 · schematic edited 3 Dec 2026, 22:07 CST · board edited 3 Dec 2026, 22:07 CST · every line routed, double-check fixes in, KiCad check 0 errors</div>
+<div class="short"><b>In short</b>
+<ul>
+<li>A small board that plugs into the head's Micro-HDMI socket where the cable goes today. The head itself is not changed.</li>
+<li>It powers the head from one rechargeable cell, asks the head FPGA for data, and sends it to the computer by Wi-Fi.</li>
+<li>To record over the cable instead, unplug the backpack lead and plug in the normal cable. Full raw data, as today.</li>
+<li>Design decided 3 Dec: radio module only, no second FPGA on the backpack. Cell: 1200 mAh.</li>
+<li>The board is 30 × 44 mm, about 7 to 8 g. With the 1200 mAh cell the animal carries about 32 g plus the lead.</li>
+<li>Routing is complete and the double-check fixes are in (3 Dec, 22:07; 10 of 12 in full). KiCad check: 0 errors, 0 open connections, board matches the schematic. Not an order file yet: JLC has not confirmed the smallest vias.</li>
+</ul>
+<p><a class="btn" href="system3d.html">See the whole system in 3D: head, lead, backpack board and cell</a></p></div>
+
+<h2>How it works</h2>
+<div class="flow">
+<div><b>Head (unchanged)</b>8 chips, FPGA picks and packs the data<br><small>new FPGA firmware needed</small></div>
+<div><b>Micro-HDMI lead</b>5 V to the head, clock and commands in, data out<br><small>3 wire pairs, same socket as the cable</small></div>
+<div><b>Backpack board</b>Radio module (Wi-Fi + Bluetooth), battery charger, 3.3 V and 5 V supplies<br><small>this schematic</small></div>
+<div><b>Computer</b>Receives by Wi-Fi; you choose which channels come as full raw<br><small>software not written yet</small></div>
+</div>
+
+<h2>Double-check fixes, 3 Dec 2026</h2>
+<p>The fixes from the double check are in the schematic and the board: 10 of the 12 in full, 1 in part (10), 1 not possible (8). 10 parts added, 68 in total. Board size is unchanged.</p>
+<div class="four">
+<figure><img src="fix_usb.png" alt="Top layer at the USB-C socket after the fixes"><figcaption><b>USB corner.</b> New: a capacitor and a protection diode on the USB 5 V (above the socket), one protection diode on each data line (below it).</figcaption></figure>
+<figure><img src="fix_sense.png" alt="Top layer under the radio module after the fixes"><figcaption><b>Under the radio module.</b> The battery and head sense parts now sit 2 mm from their module pins.</figcaption></figure>
+<figure><img src="fix_5v.png" alt="Top layer at the 5 V supply after the fixes"><figcaption><b>5 V supply.</b> Re-placed: a capacitor right at the chip, a second input capacitor at the inductor, more ground vias.</figcaption></figure>
+</div>
+<p class="note">Squares are 1 mm.</p>
+<table>
+<tr><th>#</th><th>Fix</th><th>What was done</th></tr>
+<tr><td>1</td><td>Battery level reading</td><td>R9 1 MΩ, R10 330 kΩ: the module sees 0.74 to 1.04 V instead of 1.4 to 2.0 V.</td></tr>
+<tr><td>2</td><td>Head sense</td><td>R16 10 kΩ to ground: 0.86 V with the head on, 0 V when unplugged.</td></tr>
+<tr><td>3</td><td>On/off line</td><td>R17 100 kΩ pull-down, so the board cannot switch itself on.</td></tr>
+<tr><td>4</td><td>USB 5 V</td><td>C18 10 µF 25 V and clamp diode D3 at the socket. <b>Different from the proposal:</b> C8 stays; C18 is added beside it.</td></tr>
+<tr><td>5</td><td>USB data protection</td><td>D4 and D5, one small diode per data line. <b>Different from the proposal:</b> the single USBLC6 chip does not fit beside the socket.</td></tr>
+<tr><td>6</td><td>5 V supply stability</td><td>C16 220 pF across R13.</td></tr>
+<tr><td>7</td><td>5 V supply layout</td><td>U9, L2 and their parts re-placed; C19 at the chip's output pins, C17 at the inductor's input, 2 ground vias per output capacitor.</td></tr>
+<tr><td>8</td><td>Via in the USB CC2 pad</td><td><b>Not done.</b> The pad is boxed in by the 5 V via and a data line, so the via stays in the pad. It needs the same filled vias as the 18 at the Micro-HDMI socket.</td></tr>
+<tr><td>9</td><td>Sense capacitors far from the module</td><td><b>Pin change:</b> battery sense moved from module pin IO1 to IO9, head sense from IO2 to IO10. Both are on the module's bottom row, so the parts sit at the pins. IO1 and IO2 are now unused.</td></tr>
+<tr><td>10</td><td>Start-up pin IO0</td><td>R18 10 kΩ pull-up added. <b>Not done:</b> a ground pad beside the programming pads TP5 and TP6 (no room); the ground pad stays TP11.</td></tr>
+<tr><td>11</td><td>Printed marks</td><td>"+" and "−" at the battery plug, "BAT", "ON", "OFF", "BACKPACK V1". Which end of the switch is ON follows the wiring; not checked against the switch drawing.</td></tr>
+<tr><td>12</td><td>Ground vias near the antenna</td><td>A row of 6 ground vias along the rear edge under the module.</td></tr>
+<tr><td>KiCad check</td><td colspan="2">0 errors, 0 open connections. 68 of 68 parts match the schematic. The same 6 printed-outline warnings as before.</td></tr>
+<tr><td>New parts at JLC</td><td colspan="2">All in stock, read 3 Dec 2026, 21:24 to 21:25 CST. Lowest: D3 ESD5Z5.0T1G (C82044), 16,149 in stock at 22:04. Nothing ordered.</td></tr>
+</table>
+<p class="note">Two choices are still open: protection against a battery plugged in backwards, and how charging should behave. Neither is changed.</p>
+
+<h2>Routing, section 3: USB and the slow lines</h2>
+<p>Everything that was left: USB data, the enable and sense lines, the status light and the test pads. The table shows these lines as they are now, after the fixes above.</p>
+<div class="two">
+<figure><img src="usb_F.png" alt="Top layer at the USB-C socket"><figcaption><b>Top, USB corner.</b> The two USB data lines run side by side from the socket to the radio module. The long line beside the module's pads is the head 5 V enable.</figcaption></figure>
+<figure><img src="edge_F.png" alt="Top layer at the right side of the radio module"><figcaption><b>Top, right side.</b> The two serial lines run down the board edge. Test pads sit in a row under the module.</figcaption></figure>
+</div>
+<p class="note">The whole board, layer by layer: <a href="copper.html">open the copper layers</a>.</p>
+<table>
+<tr><td>USB data</td><td>Socket to module on the top layer. Each line has a short branch to its protection diode below the socket; one branch runs 7 mm on the bottom layer. Not tuned for impedance; the module's USB runs at 12 Mbit/s.</td></tr>
+<tr><td>USB CC lines</td><td>CC1 goes up to R3 on the top layer. CC2 is boxed in by the data lines, so it has a small via in its pad and runs 6 mm on the bottom layer to R4.</td></tr>
+<tr><td>Head 5 V enable</td><td>Top layer under the module beside its left pads, down the left side, then 14 mm on the bottom layer under the head 5 V track. Two vias.</td></tr>
+<tr><td>Head 1.8 V sense</td><td>Socket pin 1 runs 10 mm on the bottom layer to R2, R16 and C4, which sit at module pin IO10. Two vias.</td></tr>
+<tr><td>Battery sense</td><td>R9, R10 and C10 sit at module pin IO9. The on/off line reaches them on the bottom layer (two vias).</td></tr>
+<tr><td>TXD0, RXD0</td><td>Top layer only, down the right board edge, no vias.</td></tr>
+<tr><td>Status light</td><td>Top layer from the module, 18 mm on the bottom layer to R8 at the front edge. Two vias.</td></tr>
+<tr><td>JTAG test pads</td><td>TMS and TDO have a via in the socket pad and leave on the bottom layer between the socket's two shell pins. TCK and TDI go up between the two protection chips, then to the bottom layer.</td></tr>
+<tr><td>Small vias</td><td>5 more of the 0.25 mm land / 0.15 mm hole kind (USB CC2 pad, four JTAG lines), 18 in total. JLC has not confirmed them for this 4-layer board.</td></tr>
+<tr><td>Parts moved</td><td>Test pads TP2 to TP10 moved to where their lines come out. R3 and R4 (USB CC resistors) moved to above and below the USB socket. C4 and D2 turned 180°. Test pads' keep-clear ring reduced from 0.5 to 0.25 mm so they fit 1.6 mm apart. No pin was changed; the schematic is unchanged.</td></tr>
+<tr><td>Changed in section 1</td><td>Ground vias of R3, R4, C4, D2 and TP11 moved with their parts (each still has its own via).</td></tr>
+<tr><td>KiCad check</td><td>0 errors, 0 open connections. 68 of 68 parts match the schematic. 6 warnings, all printed outlines: 4 cut by the board edge, 2 touching each other.</td></tr>
+</table>
+
+<h2>Routing, section 2: the three head pairs and SPI</h2>
+<p>The data path between the head and the radio module.</p>
+<div class="two">
+<figure><img src="port_F.png" alt="Top layer at the Micro-HDMI socket"><figcaption><b>Top, at the socket.</b> The command pair (middle) runs straight up through its protection chip to its driver. The clock pair (right) and the receive pair (left) come up through small vias just behind the protection chips.</figcaption></figure>
+<figure><img src="port_B.png" alt="Bottom layer at the Micro-HDMI socket"><figcaption><b>Bottom, same place.</b> The clock and receive pairs leave the socket's inner pad row through a via in each pad and fan out to either side.</figcaption></figure>
+</div>
+<table>
+<tr><td>Command pair (pins 9 / 11)</td><td>Top layer only, no vias, 5.1 mm each, both sides the same length.</td></tr>
+<tr><td>Clock pair (pins 6 / 8)</td><td>Via in each socket pad, bottom layer, one more via behind the protection chip. 11.1 and 8.6 mm: one side is 2.5 mm longer because the driver's two pins are on opposite sides of the chip. Not a problem at this speed.</td></tr>
+<tr><td>Receive pair (pins 12 / 14)</td><td>Same pattern, mirrored. The receiver chip wants its + pin on the left and the socket has it on the right, so the two lines swap sides on the bottom layer. No extra vias, no pin change.</td></tr>
+<tr><td>SPI to the radio module</td><td>Command and clock go straight up on the top layer. Data has to cross them, so it dips to the bottom layer for 6.7 mm (two vias).</td></tr>
+<tr><td>Track and via sizes</td><td>Tracks 0.15 mm with at least 0.15 mm spacing. Vias at the socket and protection chips: 0.25 mm land, 0.15 mm hole (8 more of the kind used for the ground pins; JLC has not confirmed them for this 4-layer board). Line impedance is not tuned: the pairs are 5 to 12 mm long and the planned SPI speed is about 20 MHz (firmware not written).</td></tr>
+<tr><td>Changed to make room</td><td>Schematic: the protection chips' channels were reassigned so each pair meets the channel straight above its pins (same chips, same protection, no socket pin changed). Board: both protection chips, the three line driver chips and their capacitors moved by up to 1 mm. Two ground vias in the socket pads moved to the far end of their pads.</td></tr>
+<tr><td>KiCad check</td><td>At the end of section 2: 0 errors, 25 connections still open (all closed in section 3).</td></tr>
+</table>
+
+<h2>Routing, section 1: ground and power</h2>
+<p>Ground and the supplies. The pictures show the board as it is now, with all three sections.</p>
+<div class="four">
+<figure><a href="copper.html#F"><img src="copper_F.svg" alt="Top copper layer"></a><figcaption><b>Top.</b> Parts and short supply connections. Each capacitor sits at the pin it serves.</figcaption></figure>
+<figure><a href="copper.html#In1"><img src="copper_In1.svg" alt="Layer 2, ground"></a><figcaption><b>Layer 2.</b> Solid ground, not cut by any track.</figcaption></figure>
+<figure><a href="copper.html#In2"><img src="copper_In2.svg" alt="Layer 3, 3.3 V"></a><figcaption><b>Layer 3.</b> Solid 3.3 V.</figcaption></figure>
+<figure><a href="copper.html#B"><img src="copper_B.svg" alt="Bottom copper layer"></a><figcaption><b>Bottom.</b> Battery and USB 5 V runs inside a ground fill.</figcaption></figure>
+</div>
+<p class="note">Click a layer to open it large.</p>
+<table>
+<tr><td>Ground</td><td>Every ground pad has its own via straight down to the ground layer: 58 ground vias.</td></tr>
+<tr><td>Battery</td><td>On the bottom layer, 0.6 to 0.8 mm wide: charger to battery plug, battery plug to the 5 V supply, battery plug to the 3.3 V supply. Two vias at each end.</td></tr>
+<tr><td>5 V to the head</td><td>0.5 mm wide on the top layer from the 5 V supply to Micro-HDMI pin 19, narrowed only at the 0.25 mm pin.</td></tr>
+<tr><td>USB 5 V</td><td>0.6 mm wide on the bottom layer from the USB-C socket to the charger.</td></tr>
+<tr><td>Micro-HDMI ground pins</td><td>Five small vias inside the pads (0.25 mm land, 0.15 mm hole). This is how the HDMI Extension Board V42 connects the same socket; the pads leave no room beside them. JLC has not confirmed this via size for this 4-layer board.</td></tr>
+<tr><td>Board rules changed</td><td>Smallest via and hole limits set to the HDMI Extension Board's values (via 0.25 mm, hole 0.15 mm) for those five vias and for the radio module's 0.2 mm ground holes.</td></tr>
+<tr><td>Parts moved</td><td>A few small parts around the charger, the 3.3 V supply and the 5 V supply moved or turned so each sits at its pin. Board size is unchanged.</td></tr>
+</table>
+
+<h2>Board size and weight</h2>
+<div class="two">
+<figure><img src="placement_angle.png" alt="3D view of the board"><figcaption>3D view from KiCad. The USB-C socket, battery plug and switch are plain blocks (KiCad has no 3D model for them).</figcaption></figure>
+<figure><img src="placement_plan.svg" alt="Plan with the seven blocks"><figcaption>Plan, drawn from the board file. Colours are the schematic's seven blocks.</figcaption></figure>
+</div>
+<table>
+<tr><td>Board</td><td>30 × 44 mm, rounded corners, 4 copper layers (my assumption). All parts on the top side, so the bottom is flat and can lie on the cell.</td></tr>
+<tr><td>With the antenna</td><td>30 × 50 mm. The radio module's antenna hangs 6 mm over the rear edge, as Espressif recommends, so nothing on the board blocks it.</td></tr>
+<tr><td>Height</td><td>About 6 mm: 1 mm board plus the battery plug, about 5 mm (approximate; not yet checked against the JST drawing). The radio module is 3.1 mm.</td></tr>
+<tr><td>Weight</td><td>About 7 to 8 g (estimated from sizes and material densities; not weighed).</td></tr>
+<tr><td>On the animal</td><td>Board about 8 g + 1200 mAh cell about 24 g = about 32 g, plus the lead to the head and the harness (not estimated). A common 1200 mAh cell is about 34 × 50 × 6 mm (typical size, no cell picked), so the board fits on top of it.</td></tr>
+<tr><td>Where things are</td><td>Front edge: Micro-HDMI to the head. Left edge: USB-C and battery plug. Right edge: on/off switch. Rear: antenna.</td></tr>
+</table>
+
+<h2>Schematic</h2>
+<div class="bar"><button onclick="z(0.8)">Smaller</button><button onclick="z(1.25)">Larger</button><button onclick="fit()">Fit width</button>
+<span>Scroll to move around. Each block has its note box (what it does, where the circuit came from) right beside it.</span></div>
+<div class="stage" id="st"><img id="sch" src="schematic.svg" alt="Wireless Backpack Board V1 schematic"></div>
+
+<h2>Downloads</h2>
+<div class="dl">
+<a class="btn" href="Wireless_Backpack_V1_schematic.pdf">Schematic PDF</a>
+<a class="btn" href="Wireless_Backpack_V1_KiCad.zip">KiCad project with the board (ZIP)</a>
+<a class="btn" href="Wireless_Backpack_V1_BOM.csv">Parts list with JLC numbers (CSV)</a>
+</div>
+
+<h2>The seven blocks</h2>
+<table>
+<tr><th>Block</th><th>What it does</th><th>Main part</th></tr>
+<tr><td>A · Head port</td><td>Micro-HDMI socket to the head, static protection, "head is plugged in" sense line</td><td>Molex 467651001, TPD4E02B04</td></tr>
+<tr><td>B · Line drivers</td><td>Turns the radio module's 3.3 V signals into the low-voltage pairs the head uses, and back</td><td>SN65LVDS1 ×2, SN65LVDS2</td></tr>
+<tr><td>C · Radio module</td><td>Talks to the head, sends data by Wi-Fi, switches the head on and off, reads the battery</td><td>ESP32-S3-WROOM-1-N16R8</td></tr>
+<tr><td>D · USB-C</td><td>Charges the battery (up to 500 mA, about 3 hours for the 1200 mAh cell) and programs the radio module</td><td>MCP73831</td></tr>
+<tr><td>E · Battery</td><td>Battery plug, on/off switch (it switches the supplies on and off; no battery current flows through it), battery level measurement</td><td>JST PH plug, slide switch</td></tr>
+<tr><td>F · 3.3 V supply</td><td>Feeds the radio module and line drivers</td><td>TLV62569</td></tr>
+<tr><td>G · 5 V supply</td><td>Feeds the head through Micro-HDMI pin 19, switched by the radio module</td><td>TPS61023</td></tr>
+</table>
+
+<h2>Lines on the Micro-HDMI lead</h2>
+<table>
+<tr><th>Pins</th><th>With the cable today</th><th>With the backpack</th></tr>
+<tr><td>19</td><td>5 V from the HDMI Extension Board</td><td>5 V from the backpack battery</td></tr>
+<tr><td>6 / 8</td><td>Clock to the head</td><td>Clock to the head (from the radio module)</td></tr>
+<tr><td>9 / 11</td><td>Commands to the head</td><td>Commands to the head (which channels to send)</td></tr>
+<tr><td>12 / 14</td><td>Sync to the head</td><td>Data from the head (direction reversed by firmware)</td></tr>
+<tr><td>3 / 5</td><td>Fast data lane from the head (all raw data)</td><td>Not used</td></tr>
+<tr><td>1</td><td>Head voltage reference</td><td>"Head is on" sense</td></tr>
+<tr><td>2, 15, 17, 18</td><td>FPGA programming (JTAG)</td><td>Test pads only</td></tr>
+</table>
+
+<h2>Checked</h2>
+<table>
+<tr><td>KiCad electrical check</td><td>0 errors, 0 warnings</td></tr>
+<tr><td>Connections</td><td>All 68 parts and 71 nets match the intended wiring list (scripted check)</td></tr>
+<tr><td>Parts</td><td>Every part is in stock at JLC, read 3 Dec 2026, 12:27 to 13:03 CST (the 10 new parts 21:24 to 21:25). Nothing ordered.</td></tr>
+</table>
+
+<h2>Power and run time (estimate, nothing measured)</h2>
+<table>
+<tr><th>Case</th><th>Head at 5 V</th><th>Total from battery</th><th>1000 mAh</th><th>1200 mAh</th></tr>
+<tr><td>Low</td><td>0.15&nbsp;A</td><td>1.5 W</td><td>2.2 h</td><td>2.6 h</td></tr>
+<tr><td>Expected</td><td>0.24&nbsp;A</td><td>2.1 W</td><td>1.5 h</td><td>1.8 h</td></tr>
+<tr><td>High, recording</td><td>0.42&nbsp;A</td><td>3.5 W</td><td>0.9 h</td><td>1.1 h</td></tr>
+<tr><td>High, all stimulators</td><td>0.50&nbsp;A</td><td>4.0 W</td><td>0.8 h</td><td>0.95 h</td></tr>
+</table>
+<p>Total = head + backpack. A 1000 mAh cell weighs about 20 g, 1200 mAh about 24 g. A 1-hour session is realistic. <b>Chosen cell size: 1200 mAh.</b> The head numbers come from the 16 Nov whole-head budget (<a href="../datasheet/">System Datasheet V1</a>, A2.6), which is itself an estimate.</p>
+
+<h2>Not known yet</h2>
+<table>
+<tr><td>Head current at 5 V</td><td>Estimated only (table above), not measured. The first assembled Frontend board settles it.</td></tr>
+<tr><td>Real Wi-Fi speed</td><td>Expected roughly 10 to 20 Mbit/s: spikes from all 4,096 channels plus about 50 to 100 full raw channels. Not measured.</td></tr>
+<tr><td>Firmware</td><td>Head FPGA firmware (pick channels, pack, answer on pins 12/14) and radio firmware do not exist.</td></tr>
+<tr><td>Signal level on 12 / 14</td><td>The head FPGA drives this pair from a 1.5 V bank; to be measured on the first board.</td></tr>
+<tr><td>Battery</td><td>For a rat, about 1 hour per session, 1200 mAh, about 24 g. No exact cell picked yet. Weight limit not given.</td></tr>
+</table>
+</main>
+<script>
+const im=document.getElementById('sch'),st=document.getElementById('st');let w=2600;
+function z(f){w=Math.max(700,Math.min(9000,w*f));im.style.width=w+'px'}
+function fit(){w=st.clientWidth-2;im.style.width=w+'px'}
+</script></body></html>
