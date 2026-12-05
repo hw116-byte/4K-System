@@ -1,0 +1,16 @@
+{
+  "title": "ASIC Bottom Board V16",
+  "revision": "V16",
+  "sha256": "4369700985f6c3c95962802b733098a907e9c3b9c52f5aeb41e4d08d7ed7cd8a",
+  "defaults": [
+    "F.Cu",
+    "B.Cu"
+  ],
+  "expected": {
+    "copperLayers": 10
+  },
+  "native": "../../../boards/4_ASIC_Boards_V16/ASIC_Bottom_Board_V16/ASIC_Bottom_Board_V16.kicad_pcb",
+  "vendor": "../../../presentation/meetings/2026-11-11-v1/assets/layout-viewer/vendor/kicanvas/",
+  "initialPlanes": false,
+  "source_note": "Unmodified copy of the saved native board in boards/."
+}

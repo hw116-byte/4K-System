@@ -20,7 +20,7 @@
     overviewBox.hidden = print || wireless; printBox.hidden = !print; wBox.hidden = !wireless;
     document.querySelectorAll('.name-list button[data-wview]').forEach(b => b.classList.remove('active'));
     if (wireless) {
-      if (!wFrame.getAttribute('src')) wFrame.src = 'wireless/system3d.html?embed=1&v=20261203-w1';
+      if (!wFrame.getAttribute('src')) wFrame.src = 'wireless/system3d.html?embed=1&v=20261205-s1';
       return;
     }
     if (print) {

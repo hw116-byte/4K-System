@@ -23,7 +23,7 @@ main{padding:18px 22px 40px;max-width:1100px}h2{font-size:17px;margin:0 0 10px}t
 <div id="stage"><canvas id="canvas" aria-label="Interactive 3D view of the wireless system. Drag to rotate, scroll to zoom."></canvas><div id="loading">Loading boards…</div><div id="labels"></div><div id="tip" hidden></div>
 <div id="legend"><div><i style="background:#176849"></i>Real board model (KiCad)</div><div><i style="background:#aab3b6"></i>Cell (example size)</div><div><i style="background:#3b4548"></i>Lead (example, shortened)</div></div>
 <aside id="card"><button id="card-close" aria-label="Close">×</button><span id="card-kicker"></span><strong id="card-name"></strong><p id="card-role"></p></aside></div>
-<div class="caption">Boards are the real KiCad models: Wireless Backpack Board V1 (routed, edited 3 Dec 2026, 22:07 CST) and the head as on the wireless study page (router V3 and LDO board V3 placement models, edited 24 Nov 2026, 16:13 CST; Frontend V14; ASIC boards V15). The lead and the cell are plain shapes with example sizes. Drag to rotate · scroll to zoom · click a part.</div>
+<div class="caption">Boards are the real KiCad models: Wireless Backpack Board V1 (routed, edited 3 Dec 2026, 22:07 CST) and the head's current boards (router V3 layout V1; LDO board V3 layout V8, edited 5 Dec 2026, 09:19 CST; Frontend 14 layers V20; ASIC boards V16). The lead and the cell are plain shapes with example sizes. Drag to rotate · scroll to zoom · click a part.</div>
 <main>
 <h2>What is in the picture</h2>
 <table><thead><tr><th>Part</th><th>Drawn from</th><th>Status</th></tr></thead><tbody>
@@ -42,10 +42,10 @@ import {OrbitControls} from './vendor/OrbitControls.js';
 import {mergeGeometries} from './vendor/BufferGeometryUtils.js';
 const INFO={
  all:{name:'Wireless system',kicker:'Head + lead + backpack',role:'<b>Head:</b> the same boards as with the cable.<br><b>Lead:</b> plugs into the head’s Micro-HDMI socket where the cable goes today.<br><b>Backpack:</b> radio module, charger and supplies on one board, on top of one cell.'},
- router:{name:'Router V3',kicker:'Head · V3 placement · edited 24 Nov 2026, 16:13 CST',role:'Carries the four ASIC boards. 22.7 × 17.6 mm.'},
- ldo:{name:'LDO board V3',kicker:'Head · V3 placement · edited 24 Nov 2026, 16:13 CST',role:'Regulators for the chips. Sits under the router and the Frontend.'},
- frontend:{name:'Frontend FPGA Board',kicker:'Head · layout V14 · edited 20 Nov 2026, 16:26 CST',role:'The FPGA that talks to the eight chips. Its Micro-HDMI socket is where the backpack lead plugs in. Needs new firmware for wireless use.'},
- asic:{name:'ASIC boards · top and bottom',kicker:'Head · V15 · edited 19 Nov 2026',role:'Four boards, two chips each. Two plug above the router and two below.'},
+ router:{name:'Router V3',kicker:'Head · V3 layout V1 · edited 25 Nov 2026, 07:54 CST',role:'Carries the four ASIC boards. 22.7 × 17.6 mm.'},
+ ldo:{name:'LDO board V3',kicker:'Head · V3 layout V8 · edited 5 Dec 2026, 09:19 CST',role:'Regulators for the chips. Sits under the router and the Frontend.'},
+ frontend:{name:'Frontend FPGA Board',kicker:'Head · 14 layers V20 · edited 5 Dec 2026, 09:13 CST',role:'The FPGA that talks to the eight chips. Its Micro-HDMI socket is where the backpack lead plugs in. Needs new firmware for wireless use.'},
+ asic:{name:'ASIC boards · top and bottom',kicker:'Head · V16 · edited 5 Dec 2026',role:'Four boards, two chips each. Two plug above the router and two below.'},
  lead:{name:'Micro-HDMI lead',kicker:'Example · not chosen · shortened in the picture',role:'Carries 5 V to the head, clock and commands to the head, and data back: three wire pairs. Unplug it and plug in the normal cable to record over the cable instead.'},
  pack:{name:'Wireless Backpack Board V1',kicker:'V1 · board edited 3 Dec 2026, 22:07 CST · routed',role:'30 × 44 mm. Radio module (Wi-Fi), USB-C charger, 3.3 V supply, 5 V supply for the head, line driver chips, on/off switch. All parts on the top side. Not an order file yet.'},
  cell:{name:'Cell, 1200 mAh',kicker:'Example size · no cell picked',role:'34 × 50 × 6 mm, about 24 g. Sits under the board. About 1 hour per session is the target (estimate, not measured).'}};
@@ -68,8 +68,8 @@ function tag(obj,key,label,anchor,below=false){obj.userData={key,label,anchor,be
 function solid(geo,color,edges=true){const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color,roughness:.75,metalness:.05}));if(edges)m.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color:0x53656b})));return m}
 function box(color,x0,x1,y0,y1,z0,z1){const m=solid(new THREE.BoxGeometry(x1-x0,y1-y0,z1-z0),color);m.position.set((x0+x1)/2,(y0+y1)/2,(z0+z1)/2);return m}
 async function build(){
- const files=['router-v3-placement','ldo-board-v3-placement','frontend-14l-v14','asic-bottom-v15','asic-top-v15','backpack-v1'];
- const gl=await Promise.all(files.map(f=>loader.loadAsync('models/'+f+'.glb')));
+ const files=['router-v3-layout-v1','ldo-board-v3-l8','frontend-14l-v20','asic-bottom-v16','asic-top-v16','backpack-v1'];
+ const gl=await Promise.all(files.map(f=>loader.loadAsync('models/'+f+'.glb?v=20261205')));
  const [R,L,F,AB,AT,P]=gl.map(g=>compact(g.scene));
  // ---- head: the same stack as on the wireless study page ("today")
  const add=(key,obj,label,anchor,below)=>{const h=new THREE.Group();h.add(obj);root.add(h);return tag(h,key,label,anchor,below)};

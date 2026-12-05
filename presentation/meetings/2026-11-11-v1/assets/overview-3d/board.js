@@ -20,6 +20,12 @@ const boards = {
  fe_v17_f7: ['Frontend · 14 layers V17 · test pads Plan A · test frame V7','frontend-v17-test-frame-v7.glb?v=202611241116','Plan A: 67 probe pads on the board + 2x8 header on the break-off test frame · new 4 × 3 mm flash U7 · U12 and Y1 have no 3D model'],
  fe_v18_f8: ['Frontend · 14 layers V18 · test pads Plan B · frame V8','frontend-v18-frame-v8.glb?v=202611241115','Plan B: 9 plated half holes on the south edge + the probe pads · new 4 × 3 mm flash U7 · U12 and Y1 have no 3D model'],
  ldo_v26_f6: ['FPGA-LDO A · layout V26 · test pads Plan B · frame V6','fpga-ldo-a-v26-frame-v6.glb?v=202611231013','Plan B: 15 plated half holes on four edges + the probe pads'],
+ hdmi_v44: ['HDMI Extension Board · V44','hdmi-extension-v44.glb?v=202612051050','V42 copper with stocked 18 pF crystal caps (V43) and a 12 V on/off switch SW1 beside the barrel jack J4 (V44) · edited 5 Dec 2026, 10:50 CST'],
+ frontend_v20: ['Frontend FPGA Board · 14 layers V20 (test pads Plan A) in test frame V10','frontend-test-frame-v10.glb?v=202612050913','The board in its break-off test frame, the fab and assembly panel · 2x8 box header C3406 · 14 layers · pin map V8 · edited 5 Dec 2026, 09:13 CST'],
+ asic_top_v16: ['ASIC board · top · V16','asic-top-v16.glb?v=202612050948','0.8 mm board · Hirose DF40C-80 connectors · two ASIC dies, each with its SC512 probe · edited 5 Dec 2026, 09:48 CST'],
+ asic_bottom_v16: ['ASIC board · bottom · V16','asic-bottom-v16.glb?v=202612050948','0.8 mm board · Hirose DF40C-80 connectors · two ASIC dies, each with its SC512 probe · edited 5 Dec 2026, 09:48 CST'],
+ ldob_ldo_v3_l8: ['Option B LDO board V3 · layout V8 (test pads Plan A)','optb-ldo-board-v3-l8.glb?v=202612050919','Plugs in each session · 22.74 × 41.15 mm · J6 + J5 DF40C-80DP to the router, J1/J2 to the Frontend · south edge 0.80 mm longer so U7 clears the Frontend · edited 5 Dec 2026, 09:19 CST'],
+ carrier_v7_l11: ['4K Direct LDO Carrier · V7 layout V11','4k-direct-ldo-carrier-v7-l11.glb?v=202612051014','XEM8305 sockets MC1–MC3 + ASIC-rail regulators + J5/J6 DF40C-80DP to the Option B router · routed, 12 V on/off switch SW1 · edited 5 Dec 2026, 10:14 CST'],
  hdmi_v41: ['HDMI Extension Board · V41','hdmi-extension-v41.glb?v=202611242142','V40 copper unchanged · 2.00 mm male headers J900–J902, J910, J911 · 2.54 mm rail pins J920–J928 · 12 V fan header J930 on the bottom']
 };
 const views = {iso:[.8,1.1,1.25],top:[0,1,.001],bottom:[0,-1,.001]};
@@ -51,7 +57,7 @@ async function showBoard(){
  const gltf = await new GLTFLoader().loadAsync('assets/'+filename);
  const board = gltf.scene;
  if(key==='asic') addPcb5Bodies(board);
- if(key==='asic_top'||key==='asic_bottom') addProbeBodies(board);  // SC512 probe per ASIC (14 Nov 2026)  // V7 files are 0.8 mm (V4 files were 1.6 mm, lift 0.8)
+ if(/^asic_(top|bottom)/.test(key)) addProbeBodies(board);  // SC512 probe per ASIC (14 Nov 2026)  // V7 files are 0.8 mm (V4 files were 1.6 mm, lift 0.8)
  board.scale.setScalar(1000);
  scene.add(board);
  const bounds = new THREE.Box3().setFromObject(board);

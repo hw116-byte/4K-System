@@ -10,6 +10,7 @@ This repository holds only the latest version of each board. The earlier site
 - **Direct LDO carrier datasheet and programming guide** (XEM8305 pin map, XDC, power-up): [direct-ldo/datasheet/](https://hw116-byte.github.io/4K-System/direct-ldo/datasheet/) · [XDC](direct-ldo/datasheet/Direct_LDO_Carrier_V6_XEM8305.xdc)
 - **Boards for fab review (schematic + PCB in the browser):** [fab-review/](https://hw116-byte.github.io/4K-System/fab-review/)
 - **KiCad projects and fab files:** [boards/](boards/)
+- **5 Dec 2026 board update:** HDMI Extension Board V44 (12 V on/off switch), Frontend Plan A V20 / Plan B V21, ASIC boards V16, Option B LDO board V3 layout V8, 4K Direct LDO Carrier V7 layout V11 and 4K Simulator Carrier V2 (12 V switch, clock-line fixes), Frontend Breakout Board V3. Overview cards, board pages, 3D views and the fab review page now show these revisions; every board on the fab review page has a 3D tab.
 - **3 Dec 2026, wireless approach (new):** a Wireless Backpack Board V1 plugs into the head's Micro-HDMI socket in place of the cable and sends the data by Wi-Fi from one rechargeable cell; the head is unchanged and the cable still works. Placed and routed, not ordered, no firmware yet. [Overview](https://hw116-byte.github.io/4K-System/?approach=wireless) · [board page](https://hw116-byte.github.io/4K-System/wireless/) · [files](wireless/)
 - **24 Nov 2026 overview update:** HDMI Extension Board V41 (male test pins, 12 V fan header), Option B router V3 + LDO board V3 (placement, routing in progress) on 4 of the 8 head stages, G-chip Direct LDO Carrier V6 and the new 4K Direct LDO Carrier V7 (layout placement), printable models set V5, weekly deck [2026-11-25-v9](presentation/meetings/2026-11-25-v9/)
 - **25 Nov 2026 weekly deck V11:** adds test-pad slides: Frontend Plan A (V17, frame header) vs Plan B (V18, edge half holes), both with the new 4 × 3 mm flash; FPGA-LDO Plan A (V24) vs Plan B (V26). [Deck](presentation/meetings/2026-11-25-v11/).
@@ -20,25 +21,25 @@ This repository holds only the latest version of each board. The earlier site
 **Review page: [Boards for fab review](https://hw116-byte.github.io/4K-System/fab-review/)** opens every board's native KiCad schematic
 (all sheets) and PCB in the browser, with the parts list and every file.
 
-`boards/` is a copy of the workspace's Final Versions folder (29 Nov 2026): the latest version of every board with its order files.
+`boards/` holds the latest version of every board with its order files (5 Dec 2026 revisions).
 Its [START_HERE.md](boards/START_HERE.md) lists versions, order files and open points per board.
 
 | Folder | Board | Version |
 |---|---|---|
-| [1_HDMI_Extension_Board_V42](boards/1_HDMI_Extension_Board_V42) | HDMI Extension Board | V42 · order_V4 |
-| [2_Frontend_FPGA_Board_14_Layers_Plan_A_V19_Plan_B_V20](boards/2_Frontend_FPGA_Board_14_Layers_Plan_A_V19_Plan_B_V20) | Frontend FPGA Board, Test Pad Plan A and Plan B | 14 layers V19 + test frame V9 / V20 + frame V10 |
+| [1_HDMI_Extension_Board_V44](boards/1_HDMI_Extension_Board_V44) | HDMI Extension Board | V44 · order_V6 |
+| [2_Frontend_FPGA_Board_14_Layers_Plan_A_V20_Plan_B_V21](boards/2_Frontend_FPGA_Board_14_Layers_Plan_A_V20_Plan_B_V21) | Frontend FPGA Board, Test Pad Plan A and Plan B | 14 layers V20 + test frame V10 / V21 + frame V11 |
 | [3_FPGA_LDO_Option_A_Plan_A_V24_Plan_B_V26](boards/3_FPGA_LDO_Option_A_Plan_A_V24_Plan_B_V26) | FPGA-LDO PCB Option A, Plan A and Plan B | layout V24 + test frame V4 / V26 + frame V6 |
-| [4_ASIC_Boards_V15](boards/4_ASIC_Boards_V15) | ASIC top and bottom boards (PCBWay) | V15 |
+| [4_ASIC_Boards_V16](boards/4_ASIC_Boards_V16) | ASIC top and bottom boards (PCBWay) | V16 |
 | [5_Direct_LDO_Carrier_V6](boards/5_Direct_LDO_Carrier_V6) | G-chip Direct LDO Carrier (built) | V6 |
-| [6_Option_B_Router_V3_and_LDO_Board_V3](boards/6_Option_B_Router_V3_and_LDO_Board_V3) | Option B router and LDO board (Plan A and Plan B) | router V3 layout V1 · LDO board V3 layout V7 |
-| [7_4K_Direct_LDO_Carrier_V7_Layout_V10](boards/7_4K_Direct_LDO_Carrier_V7_Layout_V10) | 4K Direct LDO Carrier | V7 · layout V10 |
-| [8_Frontend_Breakout_Board_V2](boards/8_Frontend_Breakout_Board_V2) | Frontend Breakout Board | V2 · order_V3 |
-| [9_4K_Simulator_Carrier_V1](boards/9_4K_Simulator_Carrier_V1) | 4K Simulator Carrier | V1 · order_V1 |
+| [6_Option_B_Router_V3_and_LDO_Board_V3](boards/6_Option_B_Router_V3_and_LDO_Board_V3) | Option B router and LDO board (Plan A and Plan B) | router V3 layout V1 · LDO board V3 layout V8 |
+| [7_4K_Direct_LDO_Carrier_V7_Layout_V11](boards/7_4K_Direct_LDO_Carrier_V7_Layout_V11) | 4K Direct LDO Carrier | V7 · layout V11 |
+| [8_Frontend_Breakout_Board_V3](boards/8_Frontend_Breakout_Board_V3) | Frontend Breakout Board | V3 · order_V4 |
+| [9_4K_Simulator_Carrier_V2](boards/9_4K_Simulator_Carrier_V2) | 4K Simulator Carrier | V2 · layout V2 · order_V1 |
 
 Each folder has the KiCad project, a schematic PDF, a KiCad ZIP and the
 fab/assembly files (Gerbers, BOM, placement). Open the `.kicad_pro` file with
 **KiCad 10**; libraries and 3D models are inside each project.
 
-The fab-review pages read the files in `boards/` directly. The overview page's 3D views and card
-downloads, the datasheet text and the design review were made against earlier revisions and were not
-refreshed in this update.
+The fab-review pages read the files in `boards/` directly. Since 5 Dec 2026 the overview page's cards,
+board pages and 3D views use the same revisions. Not refreshed: the datasheet text, the 19 Nov design
+review comments and the printable head-fit models (set V5, 24 Nov).
