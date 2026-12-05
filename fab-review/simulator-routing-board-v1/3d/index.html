@@ -1,0 +1,113 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simulator Routing Board V1 in 3D</title><link rel="icon" href="data:,">
+<style>
+/* look copied from the 4K-System site (overview-3d viewer, wireless system page) */
+*{box-sizing:border-box}html,body{min-height:100%}body{margin:0;color:#172a32;background:#fff;font:13px Arial,Helvetica,sans-serif}button{font:inherit;cursor:pointer;background:#fff;color:#172a32;border:1px solid #c8d3d6;border-radius:3px;padding:6px 10px}button.active,button[aria-pressed=true],button:hover{border-color:#126a71;color:#126a71}
+.bar{min-height:54px;background:#fff;border-bottom:1px solid #e0e6e7;display:flex;align-items:center;justify-content:space-between;gap:6px 12px;flex-wrap:wrap;padding:9px 22px;font-size:13px}.brand{font-weight:600;color:#126a71;text-decoration:none}.bar span{color:#53656b}
+.controls{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:7px;border-bottom:1px solid #e0e6e7}.approach,.tools{display:flex;gap:5px;flex-wrap:wrap}
+#stage{height:calc(100vh - 190px);min-height:380px;position:relative;background:#eef2f2;overflow:hidden}canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}canvas.pick{cursor:pointer}
+#loading{position:absolute;top:12px;left:12px;background:#fffe;padding:8px 10px;pointer-events:none}
+#labels{position:absolute;inset:0;pointer-events:none;font-size:12px}#labels span{position:absolute;transform:translate(-50%,-115%);padding:3px 6px;background:#ffffffe6;color:#126a71;border:1px solid #c8d3d6;border-radius:3px;white-space:nowrap;font-weight:600}#labels span.selected{background:#126a71;color:#fff;border-color:#126a71;font-size:13px;z-index:2}#labels span.part{color:#53656b;font-weight:400;font-size:11px;padding:2px 5px}
+#tip{position:absolute;pointer-events:none;background:#172a32;color:#fff;padding:4px 7px;border-radius:3px;font-size:12px;white-space:nowrap;transform:translate(12px,12px)}
+#card{position:absolute;left:12px;bottom:12px;max-width:min(420px,calc(100% - 24px));background:#fff;border:1px solid #c8d3d6;border-top:3px solid #126a71;padding:11px 32px 11px 13px;box-shadow:0 4px 16px #172a3218}#card span{display:block;color:#126a71;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.04em}#card strong{display:block;font-size:19px;margin:4px 0 5px}#card p{margin:3px 0 0;color:#53656b;line-height:1.4}#card p b{color:#172a32;font-weight:600}#card-close{position:absolute;top:5px;right:5px;border:0;padding:2px 7px;font-size:16px;color:#53656b}
+.caption{color:#53656b;font-size:12px;padding:7px 10px;border-top:1px solid #e0e6e7;border-bottom:1px solid #e0e6e7;line-height:1.5}
+main{padding:18px 22px 40px;max-width:1100px}h2{font-size:17px;margin:0 0 10px}table{border-collapse:collapse;width:100%;font-size:13px}th,td{text-align:left;vertical-align:top;padding:7px 10px;border-bottom:1px solid #e0e6e7;line-height:1.4}th{color:#53656b;font-weight:600}main p{color:#53656b;line-height:1.5;max-width:860px}main p b{color:#172a32}a{color:#126a71}
+@media(max-width:700px){.bar{padding:9px 12px}main{padding:16px 12px 36px}}
+</style>
+<script>if(new URLSearchParams(location.search).get('embed'))document.documentElement.classList.add('embed')</script>
+<style>.embed .bar,.embed main{display:none}.embed body{display:flex;flex-direction:column;height:100vh}.embed #stage{flex:1;height:auto;min-height:0}</style>
+<script type="importmap">{"imports":{"three":"../../../wireless/vendor/three.module.js"}}</script></head><body>
+<header class="bar"><a class="brand" href="../">4K neural recording · Simulator Routing Board V1 in 3D</a><span>V1 · edited 5 Dec 2026, 12:45 CST</span></header>
+<div class="controls"><div class="approach" role="group" aria-label="View"><button data-view="pair" aria-pressed="true">Between two 4K carriers</button><button data-view="artix" aria-pressed="false">Over the Artix-7 headstage</button><button data-view="top" aria-pressed="false">Routing board · top</button><button data-view="bottom" aria-pressed="false">Routing board · bottom</button></div><div class="tools"><button id="apart" aria-pressed="false">Pull apart</button><button id="names" aria-pressed="true">Show names</button><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="fit">Fit view</button></div></div>
+<div id="stage"><canvas id="canvas" aria-label="Interactive 3D view of the Simulator Routing Board between two drive boards. Drag to rotate, scroll to zoom."></canvas><div id="loading">Loading boards (19 MB)…</div><div id="labels"></div><div id="tip" hidden></div>
+<aside id="card"><button id="card-close" aria-label="Close">×</button><span id="card-kicker"></span><strong id="card-name"></strong><p id="card-role"></p></aside></div>
+<div class="caption">Every board is the real KiCad model: Simulator Routing Board V1 (edited 5 Dec 2026, 12:45 CST), 4K Direct LDO Carrier V7 layout V11 (edited 5 Dec 2026, 10:14 CST), Option B LDO board V3 layout V8 and Frontend FPGA Board 14 layers V20. The XEM8305 modules, ASIC boards and cables are not drawn. Drag to rotate · scroll to zoom · click a board.</div>
+<main>
+<h2>What is in the picture</h2>
+<table><thead><tr><th>Part</th><th>Drawn from</th><th>Status</th></tr></thead><tbody>
+<tr><td><b>Simulator Routing Board V1</b>, 22.7 × 10.5 mm</td><td>Real KiCad board model</td><td>Schematic and layout done, order files made. Not ordered. Made in place of the 4K Simulator Carrier: no second carrier to build, and it also fits the Artix-7 headstage.</td></tr>
+<tr><td><b>Top: 4K Direct LDO Carrier V7</b>, layout V11</td><td>Real KiCad board model, upright</td><td>Its FPGA plays the chips (simulated spike data). Needs simulator firmware, not written yet.</td></tr>
+<tr><td><b>Bottom, choice 1: a second 4K carrier</b></td><td>Same model, turned over</td><td>Receives the lines as it would from the chips through the Option B router.</td></tr>
+<tr><td><b>Bottom, choice 2: Artix-7 headstage</b></td><td>Real KiCad models: Option B LDO board V3 layout V8 and Frontend FPGA Board V20</td><td>The LDO board plugs into the routing board where it plugs into the router; the Frontend reads the lines as chip data.</td></tr>
+<tr><td><b>How they join</b></td><td>Placed from the board files: each drive board's plugs J5, J6 on the routing board's sockets, 1.5 mm apart</td><td>All pins checked pin on pin in the board files for both pairings. 121 lines join; supply pins stay open. Not tried on real boards.</td></tr>
+</tbody></table>
+<p style="margin-top:14px"><b>Not drawn:</b> the XEM8305 modules, the ASIC boards, the cables and the holder screws.</p>
+<p><a href="../">Back to the Simulator Routing Board V1 page</a></p>
+</main>
+<script type="module">
+import * as THREE from 'three';
+import {GLTFLoader} from '../../../wireless/vendor/GLTFLoader.js';
+import {OrbitControls} from '../../../wireless/vendor/OrbitControls.js';
+import {mergeGeometries} from '../../../wireless/vendor/BufferGeometryUtils.js';
+const MODELS=(window.MODELS_PATH||'models/');
+const INFO={
+ pair:{name:'Routing board between two 4K carriers',kicker:'Simulator Routing Board V1 · in place of the Simulator Carrier',role:'<b>Top:</b> a 4K Direct LDO Carrier V7, upright. Its FPGA plays the chips.<br><b>Bottom:</b> a second 4K carrier, turned over. It receives the lines as it would from the chips.<br>Both boards plug in where the Option B router would go. 121 lines join straight through; the supply pins stay open, so each board keeps its own supply.'},
+ artix:{name:'Routing board over the Artix-7 headstage',kicker:'Simulator Routing Board V1 · in place of the Simulator Carrier',role:'<b>Top:</b> a 4K Direct LDO Carrier V7, upright. Its FPGA plays the chips.<br><b>Bottom:</b> the Artix-7 headstage: the Option B LDO board with the Frontend FPGA Board beside it, as on the head. The routing board sits where the router goes.<br>Same 121 lines; the Frontend reads them as chip data.'},
+ rt:{name:'Simulator Routing Board V1',kicker:'V1 · edited 5 Dec 2026, 12:45 CST',role:'<b>22.7 × 10.5 mm</b>, 4 layers, 1.6 mm thick. Two 80-pin DF40C sockets on each face: J1, J2 on top; J3, J4 underneath, in the same places as the Option B router\'s J5, J6. Every pin goes straight through by a via in its pad; no other parts. Supply pins are left open. Not ordered; no simulator firmware yet.'},
+ cartop:{name:'4K Direct LDO Carrier V7 · top',kicker:'Layout V11 · edited 5 Dec 2026, 10:14 CST',role:'Upright, turned a quarter turn so its plugs J5 and J6 land on the routing board\'s J1 and J2. Its XEM8305 (not drawn) plays simulated spike data.'},
+ carbot:{name:'4K Direct LDO Carrier V7 · bottom',kicker:'Layout V11 · edited 5 Dec 2026, 10:14 CST',role:'Turned over: its plugs J5 and J6 face up into J3 and J4, the places they take on the Option B router. It receives the lines as it would from the chips. Its XEM8305 (not drawn) faces down.'},
+ ldo:{name:'Option B LDO Board V3',kicker:'Layout V8 · edited 5 Dec 2026, 09:19 CST',role:'Upright, in the place where it plugs into the Option B router on the head. The routing board takes the router\'s place.'},
+ fe:{name:'Frontend FPGA Board',kicker:'14 layers V20 · edited 5 Dec 2026, 09:13 CST',role:'Beside the LDO board as on the head. It reads the simulated lines as chip data and sends them over HDMI. Its edge is 0.67 mm in plan from the top carrier\'s edge.'}};
+const $=id=>document.getElementById(id),stage=$('stage'),canvas=$('canvas');
+const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(35,1,.1,4000);
+const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.5));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=.95;
+scene.add(new THREE.HemisphereLight(0xffffff,0x8c9b97,1.6));const sun=new THREE.DirectionalLight(0xffffff,1.6);sun.position.set(80,180,100);scene.add(sun);const fill=new THREE.DirectionalLight(0xffffff,.9);fill.position.set(-120,-160,-80);scene.add(fill);
+const controls=new OrbitControls(camera,canvas);controls.addEventListener('change',render);controls.minDistance=2;controls.maxDistance=2500;controls.zoomToCursor=true;controls.zoomSpeed=2.2;
+const loader=new GLTFLoader();
+const highlight=new THREE.Box3Helper(new THREE.Box3(),0xe9a72e);highlight.visible=false;scene.add(highlight);
+const root=new THREE.Group();scene.add(root);
+const pickables=[],marks=[],G={};let ready=false,selected=null,showAll=true,flight=null,view='pair';
+function render(){renderer.render(scene,camera);drawLabels()}
+function resize(){const w=stage.clientWidth,h=stage.clientHeight;if(!w||!h)return;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();render()}
+new ResizeObserver(resize).observe(stage);
+// merge a KiCad board model into a few meshes (one per material) so it draws fast
+function compact(src){src.updateMatrixWorld(true);const out=new THREE.Group(),batches=new Map();src.traverse(o=>{if(!o.isMesh)return;const mats=Array.isArray(o.material)?o.material:[o.material];if(mats.length!==1)return;let m=mats[0].clone();if(m.opacity>=.97){m.transparent=false;m.opacity=1;m.depthWrite=true/* the loader turns depth writing off for KiCad's 98 % opaque board body; without it the far side shows through */}/* the bare board body of the KiCad export (olive) is drawn in the site's board green, so the underside is green like the top */if(m.color&&Math.abs(m.color.r-.42)<.04&&Math.abs(m.color.g-.45)<.04&&Math.abs(m.color.b-.29)<.04){m.color.setHex(0x176849);m.roughness=.65}/* mask and silkscreen are see-through sheets: draw the mask first, then the silkscreen on it */if(m.transparent&&m.color){if(m.color.g>m.color.r*1.5&&m.opacity<.9){m.depthWrite=false;m.userData.ro=1}else if(m.color.r>.95&&m.color.g>.95&&m.color.b>.95)m.userData.ro=2}const g=o.geometry.clone();for(const k in g.attributes){const a=g.attributes[k];if(a.isInterleavedBufferAttribute)g.setAttribute(k,new THREE.BufferAttribute(Float32Array.from({length:a.count*a.itemSize},(_,i)=>a.getComponent?a.getComponent(Math.floor(i/a.itemSize),i%a.itemSize):[a.getX,a.getY,a.getZ,a.getW][i%a.itemSize].call(a,Math.floor(i/a.itemSize))),a.itemSize))}g.applyMatrix4(o.matrixWorld);const key=[m.type,m.color?.getHex(),m.metalness,m.roughness,m.opacity,m.transparent,m.map?.uuid||'',m.side,Object.keys(g.attributes).sort().join(','),!!g.index].join('|');if(!batches.has(key))batches.set(key,{m,geoms:[]});batches.get(key).geoms.push(g)});for(const {m,geoms} of batches.values()){const g=geoms.length===1?geoms[0]:mergeGeometries(geoms,false);const put=x=>{const me=new THREE.Mesh(x,m);me.renderOrder=m.userData.ro||0;out.add(me)};if(g)put(g);else geoms.forEach(put)}return out}
+function tag(obj,key,label,anchor,below=false){obj.userData={key,label,anchor,below};pickables.push(obj);G[key]=obj;return obj}
+// Routing board frame (mm): model x = board x, model z = board y, routing board body from y = 0 (bottom face) to 1.6.
+const T=1.6,GAP=1.5,LDO_T=1.584,APART=16;   // DF40C stack height 1.5 mm, as under the Option B router
+const base={};let apart=false;
+async function build(){
+ const [B,C,L,F]=(await Promise.all(['sim-routing-v1','carrier-4k-v7-l11','optb-ldo-board-v3-l8','optb-frontend-14l-v20'].map(f=>loader.loadAsync(MODELS+f+'.glb')))).map(g=>compact(g.scene));
+ const put=(m,key,label,anchor,below=false)=>{m.scale.setScalar(1000);const g=new THREE.Group();g.add(m);root.add(tag(g,key,label,anchor,below));return g};
+ put(B,'rt','Routing board',[.5,.5]);
+ // top: 4K carrier upright, a quarter turn so its J5/J6 land on J1/J2; plug face 1.5 mm above the routing board
+ put(C,'cartop','4K carrier · plays the chips',[.5,.35]).rotation.y=Math.PI/2;base.cartop=[43.783,T+GAP,207.94];
+ // bottom: second 4K carrier turned over (half turn about the x = z diagonal); plug face 1.5 mm below the routing board
+ put(C.clone(),'carbot','4K carrier · receives',[.5,.75],true).quaternion.set(Math.SQRT1_2,0,Math.SQRT1_2,0);base.carbot=[43.783,-GAP,37.46];
+ // Artix-7 headstage: the overview's Option B models (origin 100, 130 mm). LDO board upright under the router place, Frontend beside it
+ put(L,'ldo','Option B LDO board',[.5,.85],true);base.ldo=[100,-GAP-LDO_T,130];
+ put(F,'fe','Frontend FPGA Board',[.5,.75]).rotation.y=Math.PI;base.fe=[100,0,130];
+ for(const [t,x,z,y,f] of [['J1 · top board J5',99.78,120.2,3.1,'top'],['J2 · top board J6',99.78,125.2,3.1,'top'],['J4 · bottom board J6',99.78,120.2,-1.6,'bottom'],['J3 · bottom board J5',99.78,125.2,-1.6,'bottom']])marks.push({text:t,v:new THREE.Vector3(x,y,z),face:f});
+ ready=true;
+}
+const ray=new THREE.Raycaster(),ndc=new THREE.Vector2();
+function zoomBy(f){flight=null;const v=camera.position.clone().sub(controls.target);const d=Math.max(controls.minDistance,Math.min(controls.maxDistance,v.length()*f));camera.position.copy(controls.target).add(v.setLength(d));controls.update();render()}
+function zoomToPoint(x,y){const r=canvas.getBoundingClientRect();ndc.set((x-r.left)/r.width*2-1,-(y-r.top)/r.height*2+1);ray.setFromCamera(ndc,camera);const hit=ray.intersectObjects(pickables.filter(o=>o.visible),true)[0];if(!hit)return;const dir=camera.position.clone().sub(hit.point),d=Math.max(8,dir.length()*.35);const toPos=hit.point.clone().add(dir.setLength(d));flight={t0:performance.now(),fromPos:camera.position.clone(),fromT:controls.target.clone(),toPos,toT:hit.point.clone()};requestAnimationFrame(fly)}
+function boxesOf(objs){return objs.map(o=>new THREE.Box3().setFromObject(o)).filter(b=>!b.isEmpty())}
+function frame(boxes,dir,animate=true,up=new THREE.Vector3(0,1,0)){const bounds=boxes.reduce((a,b)=>a.union(b),new THREE.Box3());if(bounds.isEmpty())return;const center=bounds.getCenter(new THREE.Vector3()),d0=dir.clone().normalize(),q=new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().lookAt(d0,new THREE.Vector3(),up)).invert(),tanV=Math.tan(camera.fov*Math.PI/360),tanH=tanV*camera.aspect;let d=0;for(const b of boxes)for(const x of [b.min.x,b.max.x])for(const y of [b.min.y,b.max.y])for(const z of [b.min.z,b.max.z]){const p=new THREE.Vector3(x,y,z).sub(center).applyQuaternion(q);d=Math.max(d,p.z+Math.abs(p.x)/tanH,p.z+Math.abs(p.y)/tanV)}d*=1.12;const toPos=center.clone().addScaledVector(d0,d);camera.near=Math.max(.05,d/2000);camera.far=d*20+800;camera.updateProjectionMatrix();if(!animate){controls.target.copy(center);camera.position.copy(toPos);controls.update();render();return}flight={t0:performance.now(),fromPos:camera.position.clone(),fromT:controls.target.clone(),toPos,toT:center};requestAnimationFrame(fly)}
+function fly(now){if(!flight)return;const k=Math.min(1,(now-flight.t0)/650),e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;camera.position.lerpVectors(flight.fromPos,flight.toPos,e);controls.target.lerpVectors(flight.fromT,flight.toT,e);controls.update();render();if(k<1)requestAnimationFrame(fly);else flight=null}
+const VIEWS={pair:{keys:['rt','cartop','carbot'],dir:[.55,.5,.9],pairing:true},artix:{keys:['rt','cartop','ldo','fe'],dir:[.6,.45,.85],pairing:true},top:{keys:['rt'],dir:[0,1,.02],up:[0,0,-1]},bottom:{keys:['rt'],dir:[0,-1,-.02],up:[0,0,-1]}};
+function layout(){const V=VIEWS[view],s=apart&&V.pairing?APART:0;for(const k in base){const o=G[k],b=base[k];o.visible=V.keys.includes(k);o.position.set(b[0],b[1]+(k==='cartop'?s:-s),b[2])}root.updateMatrixWorld(true)}
+function show(v,animate=true){view=v;const V=VIEWS[v];document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===v)));$('apart').disabled=!V.pairing;layout();select(null);frame(boxesOf(V.keys.map(k=>G[k])),new THREE.Vector3(...V.dir),animate,new THREE.Vector3(...(V.up||[0,1,0])))}
+function place(e,v,below){const p=v.clone().project(camera);if(p.z<-1||p.z>1)return false;e.style.left=((p.x+1)*stage.clientWidth/2)+'px';e.style.top=((1-p.y)*stage.clientHeight/2)+'px';if(below)e.style.transform='translate(-50%,15%)';return true}
+function drawLabels(){const overlay=$('labels');overlay.replaceChildren();if(!ready)return;
+ for(const o of pickables){if(!o.visible)continue;const isSel=selected===o;if(!isSel&&!showAll)continue;if(view==='bottom'||view==='top')if(!isSel)continue;const b=new THREE.Box3().setFromObject(o),a=o.userData.anchor;const v=new THREE.Vector3(b.min.x+(b.max.x-b.min.x)*a[0],o.userData.below?b.min.y-1:b.max.y+.5,b.min.z+(b.max.z-b.min.z)*a[1]);const e=document.createElement('span');e.textContent=isSel?INFO[o.userData.key].name:o.userData.label;if(isSel)e.className='selected';if(place(e,v,o.userData.below))overlay.appendChild(e)}
+ if(showAll)for(const m of marks){if(m.face!==view)continue;const e=document.createElement('span');e.className='part';e.textContent=m.text;if(place(e,m.v,false))overlay.appendChild(e)}}
+function pickAt(x,y){const r=canvas.getBoundingClientRect();ndc.set((x-r.left)/r.width*2-1,-(y-r.top)/r.height*2+1);ray.setFromCamera(ndc,camera);let best=null,bd=Infinity;for(const o of pickables){if(!o.visible)continue;const b=new THREE.Box3().setFromObject(o).expandByScalar(.6);if(!ray.ray.intersectBox(b,new THREE.Vector3()))continue;const h=ray.intersectObject(o,true)[0];if(h&&h.distance<bd){bd=h.distance;best=o}}return best}
+function showCard(info){$('card-kicker').textContent=info.kicker;$('card-name').textContent=info.name;$('card-role').innerHTML=info.role;$('card').hidden=false}
+function select(o){selected=o;if(!o){highlight.visible=false;showCard(INFO[view==='top'||view==='bottom'?'rt':view]);render();return}highlight.box.setFromObject(o).expandByScalar(.4);highlight.visible=true;showCard(INFO[o.userData.key]);render()}
+let down=null;canvas.addEventListener('pointerdown',e=>{down={x:e.clientX,y:e.clientY};flight=null});
+canvas.addEventListener('pointerup',e=>{if(!down||Math.hypot(down.x-e.clientX,down.y-e.clientY)>5){down=null;return}down=null;select(pickAt(e.clientX,e.clientY))});
+let hoverPending=false;canvas.addEventListener('pointermove',e=>{if(e.buttons||hoverPending)return;hoverPending=true;requestAnimationFrame(()=>{hoverPending=false;const o=ready?pickAt(e.clientX,e.clientY):null,tip=$('tip');canvas.classList.toggle('pick',!!o);if(o){const r=stage.getBoundingClientRect();tip.textContent=INFO[o.userData.key].name;tip.style.left=(e.clientX-r.left)+'px';tip.style.top=(e.clientY-r.top)+'px';tip.hidden=false}else tip.hidden=true})});
+canvas.addEventListener('pointerleave',()=>{$('tip').hidden=true});
+$('card-close').onclick=()=>{if(selected)select(null);else $('card').hidden=true};
+$('names').onclick=()=>{showAll=!showAll;$('names').setAttribute('aria-pressed',String(showAll));render()};
+$('zin').onclick=()=>zoomBy(.6);$('zout').onclick=()=>zoomBy(1/.6);canvas.addEventListener('dblclick',e=>zoomToPoint(e.clientX,e.clientY));
+$('fit').onclick=()=>show(view);
+$('apart').onclick=()=>{apart=!apart;$('apart').setAttribute('aria-pressed',String(apart));show(view)};
+document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>show(b.dataset.view));
+window.rtViewer={show,state:()=>({ready,view,calls:renderer.info.render.calls,tris:renderer.info.render.triangles}),box:k=>{const b=new THREE.Box3().setFromObject(G[k]);return [b.min.toArray().map(v=>+v.toFixed(2)),b.max.toArray().map(v=>+v.toFixed(2))]}};
+resize();
+try{await build();$('loading').hidden=true;document.body.dataset.ready='1';show('pair',false)}catch(err){console.error(err);$('loading').textContent='Unable to load models: '+err.message}
+</script>
+</body></html>

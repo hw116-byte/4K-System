@@ -10,7 +10,7 @@ This repository holds only the latest version of each board. The earlier site
 - **Direct LDO carrier datasheet and programming guide** (XEM8305 pin map, XDC, power-up): [direct-ldo/datasheet/](https://hw116-byte.github.io/4K-System/direct-ldo/datasheet/) · [XDC](direct-ldo/datasheet/Direct_LDO_Carrier_V6_XEM8305.xdc)
 - **Boards for fab review (schematic + PCB in the browser):** [fab-review/](https://hw116-byte.github.io/4K-System/fab-review/)
 - **KiCad projects and fab files:** [boards/](boards/)
-- **5 Dec 2026 board update:** HDMI Extension Board V44 (12 V on/off switch), Frontend Plan A V20 / Plan B V21, ASIC boards V16, Option B LDO board V3 layout V8, 4K Direct LDO Carrier V7 layout V11 and 4K Simulator Carrier V2 (12 V switch, clock-line fixes), Frontend Breakout Board V3. Overview cards, board pages, 3D views and the fab review page now show these revisions; every board on the fab review page has a 3D tab.
+- **5 Dec 2026 board update:** HDMI Extension Board V44 (12 V on/off switch), Frontend Plan A V20 / Plan B V21, ASIC boards V16, Option B LDO board V3 layout V8, 4K Direct LDO Carrier V7 layout V11 and 4K Simulator Carrier V2 (12 V switch, clock-line fixes), Frontend Breakout Board V3, and the new Simulator Routing Board V1 (passive, in place of the Simulator Carrier). Overview cards, board pages, 3D views and the fab review page now show these revisions; every board on the fab review page has a 3D tab.
 - **3 Dec 2026, wireless approach (new):** a Wireless Backpack Board V1 plugs into the head's Micro-HDMI socket in place of the cable and sends the data by Wi-Fi from one rechargeable cell; the head is unchanged and the cable still works. Placed and routed, not ordered, no firmware yet. [Overview](https://hw116-byte.github.io/4K-System/?approach=wireless) · [board page](https://hw116-byte.github.io/4K-System/wireless/) · [files](wireless/)
 - **24 Nov 2026 overview update:** HDMI Extension Board V41 (male test pins, 12 V fan header), Option B router V3 + LDO board V3 (placement, routing in progress) on 4 of the 8 head stages, G-chip Direct LDO Carrier V6 and the new 4K Direct LDO Carrier V7 (layout placement), printable models set V5, weekly deck [2026-11-25-v9](presentation/meetings/2026-11-25-v9/)
 - **25 Nov 2026 weekly deck V11:** adds test-pad slides: Frontend Plan A (V17, frame header) vs Plan B (V18, edge half holes), both with the new 4 × 3 mm flash; FPGA-LDO Plan A (V24) vs Plan B (V26). [Deck](presentation/meetings/2026-11-25-v11/).
@@ -35,6 +35,7 @@ Its [START_HERE.md](boards/START_HERE.md) lists versions, order files and open p
 | [7_4K_Direct_LDO_Carrier_V7_Layout_V11](boards/7_4K_Direct_LDO_Carrier_V7_Layout_V11) | 4K Direct LDO Carrier | V7 · layout V11 |
 | [8_Frontend_Breakout_Board_V3](boards/8_Frontend_Breakout_Board_V3) | Frontend Breakout Board | V3 · order_V4 |
 | [9_4K_Simulator_Carrier_V2](boards/9_4K_Simulator_Carrier_V2) | 4K Simulator Carrier | V2 · layout V2 · order_V1 |
+| [10_Simulator_Routing_Board_V1](boards/10_Simulator_Routing_Board_V1) | Simulator Routing Board (in place of the Simulator Carrier) | V1 · layout V1 · order_V1 |
 
 Each folder has the KiCad project, a schematic PDF, a KiCad ZIP and the
 fab/assembly files (Gerbers, BOM, placement). Open the `.kicad_pro` file with
