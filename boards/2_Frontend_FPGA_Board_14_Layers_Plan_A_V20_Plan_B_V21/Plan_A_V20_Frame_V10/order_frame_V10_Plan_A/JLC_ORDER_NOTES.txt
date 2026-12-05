@@ -1,6 +1,7 @@
+UPDATE 2026-12-05 (frame silkscreen): the frame text was left from 26 Nov; it now reads FRONTEND FPGA BOARD - TEST FRAME V10 / BOARD 14 LAYERS V20 / SCHEMATIC V64 / 5 DEC 2026 (bottom: FRONTEND TEST FRAME V10 - BOTTOM). Title block updated to match. Only the two silkscreen Gerbers changed; copper, drills, mask, paste, outline, BOM and placement are the same as the R60 update above.
 UPDATE 2026-12-05 (R60 stocked swap): R60 44.2k 0201 changed from AC0201FR-0744K2L (C226551, presale -24) to Yageo RC0201DR-0744K2L (C851742, 44.2k +/-0.5% 0201, live JLC stock 1,832 / orderable 1,816 at 2026-12-05 08:06 CST). Zero copper, drill, footprint, or placement change.
 
-Frontend 14 layers V19 in test frame V9 (Test Pad Plan A)
+Frontend 14 layers V20 in test frame V10 (Test Pad Plan A)
 Order notes written 2026-11-26. Files: Frontend_14L_V20_Test_Frame_V10_Gerbers.zip (14 copper layers, mask, paste, silkscreen, outline, 9 drill files), Frontend_14L_V20_Test_Frame_V10_BOM_JLC.csv, Frontend_14L_V20_Test_Frame_V10_CPL_JLC.csv.
 JLC reads only the form options and the two remark fields below (a text file inside the Gerber ZIP is ignored). The full notes further down go to the JLC engineer by e-mail when the file review opens.
 

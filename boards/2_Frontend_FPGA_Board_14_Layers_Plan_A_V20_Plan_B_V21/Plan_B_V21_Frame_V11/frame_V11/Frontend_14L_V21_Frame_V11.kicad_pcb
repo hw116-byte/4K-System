@@ -8,9 +8,9 @@
 	)
 	(paper "A4")
 	(title_block
-		(title "Frontend FPGA Board - frame V10, plain, Test Pad Plan B (board 14 layers V20 in a 70 x 70 mm frame, 4 break-off tabs on the north, west and east edges (none on the south edge), no header, no copper across the tabs)")
-		(date "2026-11-26")
-		(rev "frame V10; board 14 layers V20, schematic V64")
+		(title "Frontend FPGA Board - frame V11, plain, Test Pad Plan B (board 14 layers V21 in a 70 x 70 mm frame, 4 break-off tabs on the north, west and east edges (none on the south edge), no header, no copper across the tabs)")
+		(date "2026-12-05")
+		(rev "frame V11; board 14 layers V21, schematic V65")
 		(comment 1 "Bank0/JTAG/flash1.8V; ASIC banks14/15/34=1.5V")
 		(comment 2 "Assembly and fabrication panel only: the frame carries no part and no net; its copper pour has no net (copper balance)")
 	)
@@ -62569,7 +62569,7 @@
 			)
 		)
 	)
-	(gr_text "BOARD 14 LAYERS V20 / SCHEMATIC V64"
+	(gr_text "BOARD 14 LAYERS V21 / SCHEMATIC V65"
 		(at 113.5 87.4 0)
 		(layer "F.SilkS")
 		(uuid "e4989e78-c88d-4022-bd73-1f6f8f61b061")
@@ -62580,7 +62580,7 @@
 			)
 		)
 	)
-	(gr_text "26 NOV 2026"
+	(gr_text "5 DEC 2026"
 		(at 113.5 89.2 0)
 		(layer "F.SilkS")
 		(uuid "a6b03a55-7d35-4c1a-b2ea-484b32c8fc6d")
@@ -62743,7 +62743,7 @@
 			(justify left)
 		)
 	)
-	(gr_text "FRONTEND - FRAME V10 - TEST PAD PLAN B"
+	(gr_text "FRONTEND - FRAME V11 - TEST PAD PLAN B"
 		(at 113.5 85.4 0)
 		(layer "F.SilkS")
 		(uuid "0a50f890-36ed-4c7f-81bb-6dd3178ee26a")
@@ -62754,7 +62754,7 @@
 			)
 		)
 	)
-	(gr_text "FRONTEND FRAME V10 - BOTTOM"
+	(gr_text "FRONTEND FRAME V11 - BOTTOM"
 		(at 113.5 85.4 0)
 		(layer "B.SilkS")
 		(uuid "2f55bf72-9160-4b40-9d1f-090e7bf86e03")

@@ -8,9 +8,9 @@
 	)
 	(paper "A4")
 	(title_block
-		(title "Frontend FPGA Board - test frame V9 (board 14 layers V19 in a 70 x 70 mm frame, 4 break-off tabs, header JT1)")
-		(date "2026-11-26")
-		(rev "test frame V9; board 14 layers V19, schematic V63")
+		(title "Frontend FPGA Board - test frame V10 (board 14 layers V20 in a 70 x 70 mm frame, 4 break-off tabs, header JT1)")
+		(date "2026-12-05")
+		(rev "test frame V10; board 14 layers V20, schematic V64")
 		(comment 1 "Bank0/JTAG/flash1.8V; ASIC banks14/15/34=1.5V")
 		(comment 2 "No schematic for the frame: JT1 pin nets are the board nets they connect to (HEADER_PINS.csv)")
 	)
@@ -61891,7 +61891,7 @@
 			(justify left)
 		)
 	)
-	(gr_text "26 NOV 2026"
+	(gr_text "5 DEC 2026"
 		(at 131 143.6 0)
 		(layer "F.SilkS")
 		(uuid "d9137cc6-40ee-5270-952e-11974619d925")
@@ -61925,7 +61925,7 @@
 			)
 		)
 	)
-	(gr_text "BOARD 14 LAYERS V19 / SCHEMATIC V63"
+	(gr_text "BOARD 14 LAYERS V20 / SCHEMATIC V64"
 		(at 113.5 87.4 0)
 		(layer "F.SilkS")
 		(uuid "379ec588-5b4d-4808-863c-32e0e6387f86")
@@ -62161,7 +62161,7 @@
 			(justify right)
 		)
 	)
-	(gr_text "FRONTEND FPGA BOARD - TEST FRAME V9"
+	(gr_text "FRONTEND FPGA BOARD - TEST FRAME V10"
 		(at 113.5 85.4 0)
 		(layer "F.SilkS")
 		(uuid "03dd33e9-feb3-4d8d-9f65-6ada625afd7a")
@@ -62172,7 +62172,7 @@
 			)
 		)
 	)
-	(gr_text "FRONTEND TEST FRAME V9 - BOTTOM"
+	(gr_text "FRONTEND TEST FRAME V10 - BOTTOM"
 		(at 113.5 85.4 0)
 		(layer "B.SilkS")
 		(uuid "7c4584c9-3cdd-4d5f-b24a-ed96e431e9a8")
