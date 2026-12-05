@@ -17,16 +17,16 @@ main{padding:18px 22px 40px;max-width:1100px}h2{font-size:17px;margin:0 0 10px}t
 <script>if(new URLSearchParams(location.search).get('embed'))document.documentElement.classList.add('embed')</script>
 <style>.embed .bar,.embed main{display:none}.embed body{display:flex;flex-direction:column;height:100vh}.embed #stage{flex:1;height:auto;min-height:0}</style>
 <script type="importmap">{"imports":{"three":"../../../wireless/vendor/three.module.js"}}</script></head><body>
-<header class="bar"><a class="brand" href="../">4K neural recording · 4K Simulator Carrier V1 in 3D</a><span>V1 · edited 4 Dec 2026, 20:32 CST</span></header>
+<header class="bar"><a class="brand" href="../">4K neural recording · 4K Simulator Carrier V1 in 3D</a><span>V1 · edited 4 Dec 2026, 23:40 CST</span></header>
 <div class="controls"><div class="approach" role="group" aria-label="View"><button data-view="pair" aria-pressed="true">Plugged onto the 4K carrier</button><button data-view="apart" aria-pressed="false">Pulled apart</button><button data-view="top" aria-pressed="false">Simulator Carrier · top</button><button data-view="bottom" aria-pressed="false">Simulator Carrier · bottom</button></div><div class="tools"><button id="names" aria-pressed="true">Show names</button><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="fit">Fit view</button></div></div>
 <div id="stage"><canvas id="canvas" aria-label="Interactive 3D view of the 4K Simulator Carrier. Drag to rotate, scroll to zoom."></canvas><div id="loading">Loading boards (33 MB)…</div><div id="labels"></div><div id="tip" hidden></div>
 <aside id="card"><button id="card-close" aria-label="Close">×</button><span id="card-kicker"></span><strong id="card-name"></strong><p id="card-role"></p></aside></div>
-<div class="caption">Both boards are the real KiCad models: 4K Simulator Carrier V1 (edited 4 Dec 2026, 20:32 CST) and 4K Direct LDO Carrier V7 layout V9 (edited 26 Nov 2026, 09:49 CST), drawn turned over. The two XEM8305 modules are not drawn. Drag to rotate · scroll to zoom · click a board.</div>
+<div class="caption">Both boards are the real KiCad models: 4K Simulator Carrier V1 (edited 4 Dec 2026, 23:40 CST) and 4K Direct LDO Carrier V7 layout V10 (edited 4 Dec 2026, 23:41 CST), drawn turned over. The two XEM8305 modules are not drawn. Drag to rotate · scroll to zoom · click a board.</div>
 <main>
 <h2>What is in the picture</h2>
 <table><thead><tr><th>Part</th><th>Drawn from</th><th>Status</th></tr></thead><tbody>
 <tr><td><b>4K Simulator Carrier V1</b>, 73.8 × 83.0 mm</td><td>Real KiCad board model</td><td>Schematic and layout done, order files made. Not ordered. The simulator FPGA has no firmware yet.</td></tr>
-<tr><td><b>4K Direct LDO Carrier V7</b>, layout V9</td><td>Real KiCad board model, turned over</td><td>Unchanged. Its two plugs normally take the Option B router with the chips.</td></tr>
+<tr><td><b>4K Direct LDO Carrier V7</b>, layout V10</td><td>Real KiCad board model, turned over</td><td>Unchanged. Its two plugs normally take the Option B router with the chips.</td></tr>
 <tr><td><b>How they join</b></td><td>Placed from the two board files: the Simulator Carrier's sockets J5 and J6 on the 4K carrier's plugs J5 and J6, boards 1.5 mm apart</td><td>All 160 pins were checked pin on pin in the board files. Not tried on real boards.</td></tr>
 </tbody></table>
 <p style="margin-top:14px"><b>Not drawn:</b> the two XEM8305 modules (one on the outer face of each board), the cables, and the holder screws.</p>
@@ -39,8 +39,8 @@ import {OrbitControls} from '../../../wireless/vendor/OrbitControls.js';
 import {mergeGeometries} from '../../../wireless/vendor/BufferGeometryUtils.js';
 const INFO={
  all:{name:'Simulator Carrier on the 4K carrier',kicker:'Two XEM8305 carriers · bottom to bottom',role:'<b>Simulator Carrier:</b> takes the place of the eight chips and plays simulated spike data.<br><b>4K carrier:</b> receives and decodes it, as it would from the chips.<br>Joined by two 80-pin board-to-board connectors, boards 1.5 mm apart.'},
- sim:{name:'4K Simulator Carrier V1',kicker:'V1 · edited 4 Dec 2026, 20:32 CST · routed',role:'73.8 × 83.0 mm, 8 layers. Carries the second XEM8305 on its top. Its FPGA drives 88 lines (data, read, sync and clock of eight chips) and receives 33 (clocks, SPI, controls), all at 1.5 V. Sockets J5 and J6 on the bottom plug onto the 4K carrier. Not ordered; no firmware yet.'},
- car:{name:'4K Direct LDO Carrier V7',kicker:'Layout V9 · edited 26 Nov 2026, 09:49 CST',role:'Drawn turned over, so its XEM8305 side faces down. Its plugs J5 and J6 normally take the Option B router with the chips; here they take the Simulator Carrier.'}};
+ sim:{name:'4K Simulator Carrier V1',kicker:'V1 · edited 4 Dec 2026, 23:40 CST · routed',role:'73.8 × 83.0 mm, 8 layers. Carries the second XEM8305 on its top. Its FPGA drives 88 lines (data, read, sync and clock of eight chips) and receives 33 (clocks, SPI, controls), all at 1.5 V. Sockets J5 and J6 on the bottom plug onto the 4K carrier. Not ordered; no firmware yet.'},
+ car:{name:'4K Direct LDO Carrier V7',kicker:'Layout V10 · edited 4 Dec 2026, 23:41 CST',role:'Drawn turned over, so its XEM8305 side faces down. Its plugs J5 and J6 normally take the Option B router with the chips; here they take the Simulator Carrier.'}};
 const $=id=>document.getElementById(id),stage=$('stage'),canvas=$('canvas');
 const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(35,1,.1,4000);
 const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.5));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=.95;
@@ -60,7 +60,7 @@ function tag(obj,key,label,anchor,below=false){obj.userData={key,label,anchor,be
 const MX=85.240,GAP=1.5,APART=26;            // the Simulator Carrier turned over about x = 85.240 lands on the 4K carrier; DF40C stack height 1.5 mm
 let carBoard;
 async function build(){
- const [S,C]=(await Promise.all(['sim-carrier-v1','carrier-4k-v7-l9'].map(f=>loader.loadAsync('models/'+f+'.glb')))).map(g=>compact(g.scene));
+ const [S,C]=(await Promise.all(['sim-carrier-v1','carrier-4k-v7-l10'].map(f=>loader.loadAsync('models/'+f+'.glb')))).map(g=>compact(g.scene));
  const sb=S;sb.scale.setScalar(1000);const sim=new THREE.Group();sim.add(sb);root.add(tag(sim,'sim','Simulator Carrier',[.45,.5]));
  // the 4K carrier, turned over left to right about x = MX and hung GAP below the Simulator Carrier's bottom face
  carBoard=C;C.scale.setScalar(1000);C.rotation.z=Math.PI;C.position.set(2*MX,-GAP,0);const car=new THREE.Group();car.add(C);root.add(tag(car,'car','4K Direct LDO Carrier',[.2,.75],true));

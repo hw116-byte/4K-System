@@ -1,7 +1,7 @@
-4K Direct LDO Carrier V7 - layout V9 / schematic V9 - order notes for JLCPCB, order set V1
-Board file edited 26 Nov 2026, 09:49 CST (sha256 6123212faec77ccf). Quantity 5.
+4K Direct LDO Carrier V7 - layout V10 / schematic V9 - order notes for JLCPCB, order set V1
+Board file edited 4 Dec 2026, 23:41 CST (sha256 9b2ea93fecf44348). Quantity 5.
 
-=== ORDER FORM CHOICES (cart.jlcpcb.com/quote, upload Carrier_V7_Layout_V9_Gerbers.zip) ===
+=== ORDER FORM CHOICES (cart.jlcpcb.com/quote, upload Carrier_V7_Layout_V10_Gerbers.zip) ===
 Base material FR-4 (TG170), 8 layers, HDI (blind/buried vias): yes, 1 step (1+6+1).
 Size 73.83 x 83.00 mm, single board: a 53.00 x 83.00 mm rectangle with a 20.83 x 39.75 mm tongue on the west edge (two inside corners, radius 1.0 mm). Quantity 5.
 Thickness 1.6 mm. Outer copper 1 oz, inner copper 1 oz. Surface finish ENIG. Solder mask green, silkscreen white.
@@ -12,20 +12,20 @@ Mark on PCB: the board carries no JLCJLCJLCJLC text. Choose "Remove Mark", or le
 PCB assembly: Standard, both sides, 5 boards. Confirm production file: yes. Confirm parts placement: yes.
 
 === PCB REMARK, short form for the 200-character remark box (193 characters) ===
-8L 1-step HDI 1+6+1, stack-up JLCH081611Y1-1078, 1.6 mm, 1 oz, ENIG. Laser 0.10 mm L1-2/L7-8, buried 0.15 mm L2-7, through 0.15 mm min. All vias epoxy filled and capped; 368 vias in pads, flat.
+8L 1-step HDI 1+6+1, stack-up JLCH081611Y1-1078, 1.6 mm, 1 oz, ENIG. Laser 0.10 mm L1-2/L7-8, buried 0.15 mm L2-7, through 0.15 mm min. All vias epoxy filled and capped; 388 vias in pads, flat.
 
 === PCB NOTES, full (for the production-file confirmation and any question from the engineer) ===
 8-layer 1-step HDI (1+6+1), stack-up JLCH081611Y1-1078, 1 oz all layers, ENIG. Please confirm the stack-up or name the nearest one.
 The board file is drawn as: L1 / 1078 0.071 / L2 / 7628 0.201 / L3 / core 0.30 / L4 / 7628 0.201 / L5 / core 0.30 / L6 / 7628 0.201 / L7 / 1078 0.071 / L8 (1.596 mm).
 JLCH081611Y1-1078 is the same build except the 7628 prepreg between L4 and L5, which is 0.186 mm (0.015 mm less). Please build to JLCH081611Y1-1078.
-Vias: laser 0.10 mm hole / 0.26 mm pad on L1-L2 (219) and L7-L8 (204), copper filled and planarised;
-mechanical buried on L2-L7: 303 x 0.15 / 0.35 mm, resin plugged and capped;
-through L1-L8 (365): 176 x 0.15 / 0.35 mm, 102 x 0.25 / 0.50 mm, 52 x 0.30 / 0.50 mm, 35 x 0.30 / 0.60 mm, epoxy filled and capped.
-No stacked vias: the nearest laser via to a buried via is 0.40 mm centre to centre, to a through via 0.56 mm; the nearest L1-L2 laser via to a L7-L8 laser via is 0.47 mm.
-Vias in pads: 198 laser vias (40 top, 158 bottom) and 170 through-via ends (83 top, 87 bottom) sit in SMD pads: the 0.4 mm pitch plug pads of J5/J6,
+Vias: laser 0.10 mm hole / 0.26 mm pad on L1-L2 (202) and L7-L8 (199), copper filled and planarised;
+mechanical buried on L2-L7: 208 x 0.15 / 0.35 mm, resin plugged and capped;
+through L1-L8 (293): 104 x 0.15 / 0.35 mm, 102 x 0.25 / 0.50 mm, 52 x 0.30 / 0.50 mm, 35 x 0.30 / 0.60 mm, epoxy filled and capped.
+No stacked vias: the nearest laser via to a buried via is 0.40 mm centre to centre, to a through via 0.57 mm; the nearest L1-L2 laser via to a L7-L8 laser via is 0.50 mm.
+Vias in pads: 287 laser vias (102 top, 185 bottom) and 101 through-via ends (14 top, 87 bottom) sit in SMD pads: the 0.4 mm pitch plug pads of J5/J6,
 the socket pads of MC1-MC3, DFN / QFN and chip pads, test pads. These pads must come out flat and solderable. All other vias are covered by solder mask on both sides.
-Drill files: -Drill_PTH_L1-L8.drl = through L1-L8 (365 vias and the 3 plated 1.60 mm holes of the DC jack J3); -Drill_Laser_L1-L2.drl = 219 x 0.10 mm;
--Drill_Laser_L7-L8.drl = 204 x 0.10 mm; -Drill_Buried_L2-L7.drl = 303 x 0.15 mm; -Drill_NPTH.drl = 14 non-plated holes: 2 x 0.65 mm (J4 pegs), 6 x 0.95 mm (MC1-MC3 pegs),
+Drill files: -Drill_PTH_L1-L8.drl = through L1-L8 (293 vias and the 3 plated 1.60 mm holes of the DC jack J3); -Drill_Laser_L1-L2.drl = 202 x 0.10 mm;
+-Drill_Laser_L7-L8.drl = 199 x 0.10 mm; -Drill_Buried_L2-L7.drl = 208 x 0.15 mm; -Drill_NPTH.drl = 14 non-plated holes: 2 x 0.65 mm (J4 pegs), 6 x 0.95 mm (MC1-MC3 pegs),
 2 x 2.20 mm (M2) and 4 x 3.20 mm (M3 mounting holes).
 Layer order: .gtl = L1, .g1 = L2, .g2 = L3 (GND plane), .g3 = L4, .g4 = L5, .g5 = L6 (GND plane), .g6 = L7, .gbl = L8.
 Minimum track / space 0.10 / 0.10 mm, hole to copper 0.20 mm, hole to hole 0.25 mm, copper to board edge 0.30 mm.
@@ -35,8 +35,8 @@ Silkscreen: text is 1.0 mm high with 0.15 mm stroke. Some part outlines are draw
 Please add no balancing copper inside the board outline.
 Please send the production file for confirmation before fabrication.
 
-=== ASSEMBLY REMARK, short form for the 500-character remark box (410 characters) ===
-Standard PCBA, both sides: 146 bottom (J3 through-hole), 27 top. Place polarised parts by pin 1 as in Carrier_V7_Layout_V9_Pin1_Table.csv, not by angle alone. C42 is not fitted. U11 must be LT3582EUD-12#PBF (-12 version only). U8 stays blank (no programming). J5/J6 are 0.4 mm pitch with filled vias in pads. D1 cathode = +12 V end (bar on silkscreen). Please confirm parts placement with us before production.
+=== ASSEMBLY REMARK, short form for the 500-character remark box (411 characters) ===
+Standard PCBA, both sides: 146 bottom (J3 through-hole), 27 top. Place polarised parts by pin 1 as in Carrier_V7_Layout_V10_Pin1_Table.csv, not by angle alone. C42 is not fitted. U11 must be LT3582EUD-12#PBF (-12 version only). U8 stays blank (no programming). J5/J6 are 0.4 mm pitch with filled vias in pads. D1 cathode = +12 V end (bar on silkscreen). Please confirm parts placement with us before production.
 
 === ASSEMBLY NOTES, full ===
 Double-sided Standard PCBA, 173 placements, 62 BOM lines: 146 bottom, 27 top. The placement file is in the coordinates of the Gerbers.
@@ -60,7 +60,7 @@ Placement file angles are in your convention: a bottom-side part is mirrored lef
   - New parts D1, D11-D13, J5-J6, U11-U21 were solved on your library footprints; the worst pad-centre difference of all checked parts is 0.21 mm.
   - U1, Y1, MC1, MC2, MC3: V6 rows; we found no library footprint for these part numbers to check them against. Please place them by pin 1.
   - Two-pad parts without polarity may be given half a turn away from your library angle; that makes no difference.
-Please place every polarised part by pin 1 (table below and in Carrier_V7_Layout_V9_Pin1_Table.csv), not by the angle alone.
+Please place every polarised part by pin 1 (table below and in Carrier_V7_Layout_V10_Pin1_Table.csv), not by the angle alone.
 The DF40C plugs J5 and J6 land on the same pads when turned half a turn; pin 1 below uses the Hirose numbering.
 Please confirm parts placement (polarity and rotation) with us before production.
 Pin 1 positions (X, Y as in the placement file):
