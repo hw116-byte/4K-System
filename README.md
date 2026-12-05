@@ -33,6 +33,7 @@ Its [START_HERE.md](boards/START_HERE.md) lists versions, order files and open p
 | [6_Option_B_Router_V3_and_LDO_Board_V3](boards/6_Option_B_Router_V3_and_LDO_Board_V3) | Option B router and LDO board (Plan A and Plan B) | router V3 layout V1 · LDO board V3 layout V7 |
 | [7_4K_Direct_LDO_Carrier_V7_Layout_V9](boards/7_4K_Direct_LDO_Carrier_V7_Layout_V9) | 4K Direct LDO Carrier | V7 · layout V9 |
 | [8_Frontend_Breakout_Board_V2](boards/8_Frontend_Breakout_Board_V2) | Frontend Breakout Board | V2 · order_V3 |
+| [9_4K_Simulator_Carrier_V1](boards/9_4K_Simulator_Carrier_V1) | 4K Simulator Carrier | V1 · order_V1 |
 
 Each folder has the KiCad project, a schematic PDF, a KiCad ZIP and the
 fab/assembly files (Gerbers, BOM, placement). Open the `.kicad_pro` file with

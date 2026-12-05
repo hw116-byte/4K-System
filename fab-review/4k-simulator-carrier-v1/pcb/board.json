@@ -1,0 +1,16 @@
+{
+  "title": "4K Simulator Carrier V1",
+  "revision": "V1",
+  "sha256": "fd8f815fb4033f42d37b95fd8306b43271c7e35ed934530185a84a5f34c439db",
+  "defaults": [
+    "F.Cu",
+    "B.Cu"
+  ],
+  "expected": {
+    "copperLayers": 8
+  },
+  "native": "../../../boards/9_4K_Simulator_Carrier_V1/project/Sim_Carrier_V1.kicad_pcb",
+  "vendor": "../../../presentation/meetings/2026-11-11-v1/assets/layout-viewer/vendor/kicanvas/",
+  "initialPlanes": false,
+  "source_note": "Unmodified copy of the saved native board in boards/."
+}
