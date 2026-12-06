@@ -29,7 +29,7 @@ Standard PCBA, top side only, 19 parts. J1, J2 (C2692097 DF40C-70DP) are 0.4 mm 
 
 === FULL MANUFACTURING DATA ===
 Minimum track / space 0.15 / 0.15 mm; copper to board edge 0.30 mm.
-Plated holes (-PTH.drl): 353 vias 0.30 mm, 1 via 0.40 mm, 150 holes 1.00 mm (pin headers J3, J4, J6, J7, J8) and 4 plated slots 0.60 mm wide (2 x 0.60 x 1.20 mm, 2 x 0.60 x 1.70 mm; shell tabs of J5).
+Plated holes (-PTH.drl): 353 vias 0.30 mm, 2 vias 0.40 mm, 150 holes 1.00 mm (pin headers J3, J4, J6, J7, J8) and 4 plated slots 0.60 mm wide (2 x 0.60 x 1.20 mm, 2 x 0.60 x 1.70 mm; shell tabs of J5).
 Non-plated holes (-NPTH.drl): 2 x 0.65 mm (locating pegs of J5) and 4 x 3.20 mm (mounting holes).
 Legend: text heights 0.80 to 1.20 mm with 0.12 to 0.20 mm strokes. 157 texts are under 1.0 mm high, all carried over from V1 (the 140 header pin
   labels are 0.85 mm); everything added in V3 is 1.0 mm / 0.15 mm or larger. 97 legend lines are 0.12 mm wide (83 lines of library footprint outlines and the strokes

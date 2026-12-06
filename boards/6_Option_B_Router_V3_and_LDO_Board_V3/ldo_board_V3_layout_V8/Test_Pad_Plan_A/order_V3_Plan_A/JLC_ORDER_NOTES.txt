@@ -1,4 +1,4 @@
-UPDATE 2026-12-05 (Layout V8): South edge extended +0.80 mm (40.30 -> 41.10 mm; TP21-TP25 shifted onto Y = -158.735) and U7 shifted +0.80 mm south (U7 courtyard clearance to mated Frontend V20/V21 north edge increased from 0.125 mm -> 0.925 mm; plastic body clearance 1.20 mm). All J1/J2/J5/J6 mating positions unchanged.
+UPDATE 2026-12-05 (Layout V8): South edge extended +0.80 mm (40.30 -> 41.10 mm; note: TP21-TP25 plated half holes exist only on Plan B, not Plan A) and U7 shifted +0.80 mm south (U7 courtyard clearance to mated Frontend V20/V21 north edge increased from 0.125 mm -> 0.925 mm; plastic body clearance 1.20 mm). All J1/J2/J5/J6 mating positions unchanged.
 
 Option B LDO board V3 · layout V8 · Test Pad Plan A · schematic V1 · order files V3
 Upload Option_B_LDO_V3_Layout_V8_Plan_A_Gerbers.zip (17 files), Option_B_LDO_V3_Layout_V8_Plan_A_BOM_JLC.csv, Option_B_LDO_V3_Layout_V8_Plan_A_CPL_JLC.csv. Coordinates in every file are those of the Gerbers (X right, Y up, negative).

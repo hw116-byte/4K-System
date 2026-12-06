@@ -7,9 +7,9 @@ import {mergeGeometries} from './vendor/BufferGeometryUtils.js';
 
 const $=id=>document.getElementById(id),stage=$('stage'),canvas=$('canvas');
 const INFO={
- hdmi:{name:'HDMI Extension Board',kicker:'V44 · edited 5 Dec 2026, 10:50 CST',role:'Hosts the XEM8310. Eight Micro-HDMI ports, one per Frontend FPGA Board, and PCIe x4 to the PC. V44 adds a 12 V on/off switch (SW1) beside the barrel jack.',was:'Was: XEM8310 breakout, BRK8310 Custom'},
+ hdmi:{name:'HDMI Extension Board',kicker:'V45 · edited 5 Dec 2026, 19:45 CST',role:'Hosts the XEM8310. Eight Micro-HDMI ports, one per Frontend FPGA Board, and PCIe x4 to the PC. V45 adds 5 V OVP disconnect (U709 LTC4365 + Q3 AO4402, 5.61 V trip) ahead of U701–U708, HOST_TDO 1 kΩ R510, Q2 Cgs C762, wider ESD ground pads and closer FT232H bypass caps.',was:'Was: XEM8310 breakout, BRK8310 Custom'},
  xem8310:{name:'XEM8310',kicker:'Opal Kelly module',role:'FPGA module that mounts on the HDMI Extension Board (MC1–MC3).',was:''},
- frontend:{name:'Frontend FPGA Board',kicker:'14 layers · Plan A V20 in test frame V10 · Plan B V21 in frame V11 · edited 5 Dec 2026, 09:13 CST',role:'Reads its ASIC boards and sends the data over one HDMI cable.',was:'Was: Artix-7 FPGA board, 35T FPGA PCB, custom FPGA'},
+ frontend:{name:'Frontend FPGA Board',kicker:'14 layers · Plan A V22 in test frame V12 (primary release) · Plan B V21 (do not order now) · edited 5 Dec 2026',role:'Reads its ASIC boards and sends the data over one HDMI cable.',was:'Was: Artix-7 FPGA board, 35T FPGA PCB, custom FPGA'},
  fpgaldo:{name:'FPGA-LDO PCB · Option A',kicker:'Layout V24 · edited 19 Nov 2026, 11:46 CST · one per stack · test frame V4',role:'One board under the Frontend FPGA Board; powers the four ASIC boards.',was:''},
  fpgaldob:{name:'FPGA-LDO PCB · Option B',kicker:'Router V3 layout V1 · LDO board V3 layout V8 (edited 5 Dec 2026, 09:19 CST) · four of the eight stacks',role:'The router and the four ASIC boards stay on the animal. The LDO board (with the Frontend), or the 4K Direct LDO Carrier V7, plugs into the router for each session through two 80-pin DF40C-80 connectors. Router 22.7 × 17.6 mm, LDO board 22.7 × 41.2 mm. Both boards are routed.',was:'Was Option B V2: one 120-pin J5 and a 27.95 mm wide end.'},
  asic:{name:'ASIC boards · top and bottom',kicker:'V16 · top and bottom edited 5 Dec 2026, 09:48 CST · two bottom and two top boards per stack',role:'Two ASICs per board, each with its SC512 four-shank, 512-channel probe leaving the board edge. On each FPGA-LDO port a bottom board plugs in and a top board stacks on it.',was:''},
@@ -20,7 +20,7 @@ const INFO={
  sheep:{name:'Sheep (illustration)',kicker:'Low-poly model, approximate size',role:'Shows where the eight head stages sit. "Sheep" by Poly by Google, CC BY 3.0, via Poly Pizza. Not a surgical plan.',was:''},
  brain:{name:'Brain (nominal shape)',kicker:'Illustration only',role:'About 80 × 60 × 45 mm, drawn just under the scalp so the probe shanks reach it. Skull, scalp thickness and implant sites are not modelled.',was:''}
 };
-const SCOPE={custom:'8 head stages (4 Option A + 4 Option B) → 8 HDMI cables → HDMI Extension Board V44 + XEM8310 · Option B router V3 layout V1 and LDO board V3 layout V8',
+const SCOPE={custom:'8 head stages (4 Option A + 4 Option B) → 8 HDMI cables → HDMI Extension Board V45 + XEM8310 · Option B router V3 layout V1 and LDO board V3 layout V8',
  direct:'XEM8305 + G-chip Direct LDO Carrier + existing LDO board',
  head:'8 head stages on a sheep head (4 Option A + 4 Option B) · probe shanks point down into the brain · 8 HDMI cables leave toward the HDMI Extension Board · sheep: Poly by Google, CC BY 3.0'};
 // Head view: what stays on the head permanently and what unplugs after a recording. Option B follows the
@@ -64,10 +64,10 @@ function nativeBoard(gltf,x,y,z,rotation=0){
 
 async function buildCustom(){
  const list=pickables.custom,root=roots.custom;
- const [hdmiG,xemG,feG,ldoG,asicG,routerBG,ldoBG,asicTG]=await Promise.all([loader.loadAsync('assets/hdmi-extension-v44.glb?v=202612051050'),loader.loadAsync('assets/xem8310.glb'),loader.loadAsync('assets/frontend-14l-v20.glb?v=202612050913'),loader.loadAsync('assets/fpga-ldo-a-v24.glb?v=20261119'),loader.loadAsync('assets/asic-bottom-v16.glb?v=202612050948'),loader.loadAsync('assets/optb-router-v3-layout-v1.glb?v=202611250754'),loader.loadAsync('assets/optb-ldo-board-v3-l8.glb?v=202612050919'),loader.loadAsync('assets/asic-top-v16.glb?v=202612050948')]);
+ const [hdmiG,xemG,feG,ldoG,asicG,routerBG,ldoBG,asicTG]=await Promise.all([loader.loadAsync('assets/hdmi-extension-v45.glb?v=202612051945'),loader.loadAsync('assets/xem8310.glb'),loader.loadAsync('assets/frontend-14l-v22.glb?v=202612052001'),loader.loadAsync('assets/fpga-ldo-a-v24.glb?v=20261119'),loader.loadAsync('assets/asic-bottom-v16.glb?v=202612050948'),loader.loadAsync('assets/optb-router-v3-layout-v1.glb?v=202611250754'),loader.loadAsync('assets/optb-ldo-board-v3-l8.glb?v=202612050919'),loader.loadAsync('assets/asic-top-v16.glb?v=202612050948')]);
  // Option B V3 (24 Nov 2026): router V3 + LDO board V3 placement. These GLBs share the router/LDO KiCad frame (origin 100,130 mm),
  // exported by OPTB_ROUTER_V3/stack3d/scripts/export_glb.sh; each board only needs a 0/180 degree turn and its bottom height.
- const [feOB,asicOB,asicTOB]=await Promise.all(['optb-frontend-14l-v20','optb-asic-bottom-v16','optb-asic-top-v16'].map(f=>loader.loadAsync('assets/'+f+'.glb?v=202612051150')));
+ const [feOB,asicOB,asicTOB]=await Promise.all(['optb-frontend-14l-v22','optb-asic-bottom-v16','optb-asic-top-v16'].map(f=>loader.loadAsync('assets/'+f+'.glb?v=202612052001')));
  // SC512 probes on the Option B ASIC boards too: these GLBs use --user-origin 135.323x54.523 mm, so shift the probe frame by the same origin.
  for(const g of [asicOB,asicTOB]){const pg=new THREE.Group();pg.position.set(-.135323,0,-.054523);addProbeBodies(pg);g.scene.add(pg)}
  // HDMI Extension Board + XEM8310. MC1–MC3 coordinates are unchanged from BRK8310 Custom V1, so the earlier XEM registration applies.

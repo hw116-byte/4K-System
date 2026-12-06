@@ -1,0 +1,5 @@
+=== PCB REMARK (<=200 chars) ===
+6L JLC06161H-2116, 1.6mm (PCIe 1.44-1.70mm), ENIG + 30deg bevel on PCIe edge, impedance per xlsx in zip, 0.15mm min via drill, keep JLC order # off silk.
+
+=== ASSEMBLY REMARK (<=500 chars) ===
+HDMI Extension Board V45 (common-origin Gerbers/CPL/Pin1). 301 parts on 84 lines, both sides, 5x 2.00mm headers (J900-J902,J910-J911) fitted. Verify pin 1 on U700, U709 (LTC4365), Q2 (AO4407A), Q3 (AO4402), D709 (SMF5.0A cathode on FE_5V), SW1 (actuator north), J930 pin 1 at X134.60 Y-51.20. Check paste proof on U801-U816 ESD arrays (pins 3 & 8 widened 0.35mm GND lands).

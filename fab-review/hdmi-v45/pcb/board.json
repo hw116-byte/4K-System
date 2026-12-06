@@ -1,0 +1,16 @@
+{
+  "title": "HDMI Extension Board V45",
+  "revision": "V45",
+  "sha256": "0b02e395ca687d6098c4ca6c4537e01e63afb23457b64482d9b4187b3774b4ba",
+  "defaults": [
+    "F.Cu",
+    "B.Cu"
+  ],
+  "expected": {
+    "copperLayers": 6
+  },
+  "native": "../../../boards/1_HDMI_Extension_Board_V45/project/HDMI_Extension_Board_V45.kicad_pcb",
+  "vendor": "../../../presentation/meetings/2026-11-11-v1/assets/layout-viewer/vendor/kicanvas/",
+  "initialPlanes": false,
+  "source_note": "Unmodified copy of the saved native board in boards/."
+}

@@ -1,3 +1,5 @@
+UPDATE 2026-12-05 (order-file cleanup & EasyEDA CPL rotation verification): SW1 (C431540) and Q1 (C2841482) CPL/Pin-1 rows updated using live EasyEDA footprints (SW1=180 deg at (117.500, -28.271); Q1=90 deg at (120.500, -35.000)); stale V10 counts/filenames reconciled below (178 fitted parts on 64 BOM lines: 151 bottom, 27 top; 937 vias + 19 pad holes = 956 hits).
+
 === Carrier_V7_Layout_V11 UPDATE SUMMARY (2026-12-05) ===
 1. 12 V High-Side Power Switch added in north bay (B.Cu / L8_BOT_PWR) beside J3:
    - SW1: SHOU HAN MSK12C02 (C431540, stock 243,789 @ 2026-12-05) — slide EAST toward J3 = ON, WEST = OFF (labeled on BOTH F/B silkscreen).
@@ -18,10 +20,10 @@
    - BOM/CPL parity verified 100%: 178 fitted parts (0 DNP in BOM).
 
 --- ORIGINAL BASELINE NOTES (Carrier_V7_Layout_V10) ---
-4K Direct LDO Carrier V7 - layout V10 / schematic V9 - order notes for JLCPCB, order set V1
+4K Direct LDO Carrier V7 - layout V11 / schematic V10 - order notes for JLCPCB, order set V1
 Board file edited 4 Dec 2026, 23:41 CST (sha256 9b2ea93fecf44348). Quantity 5.
 
-=== ORDER FORM CHOICES (cart.jlcpcb.com/quote, upload Carrier_V7_Layout_V10_Gerbers.zip) ===
+=== ORDER FORM CHOICES (cart.jlcpcb.com/quote, upload Carrier_V7_Layout_V11_Gerbers.zip) ===
 Base material FR-4 (TG170), 8 layers, HDI (blind/buried vias): yes, 1 step (1+6+1).
 Size 73.83 x 83.00 mm, single board: a 53.00 x 83.00 mm rectangle with a 20.83 x 39.75 mm tongue on the west edge (two inside corners, radius 1.0 mm). Quantity 5.
 Thickness 1.6 mm. Outer copper 1 oz, inner copper 1 oz. Surface finish ENIG. Solder mask green, silkscreen white.
@@ -44,7 +46,7 @@ through L1-L8 (293): 104 x 0.15 / 0.35 mm, 102 x 0.25 / 0.50 mm, 52 x 0.30 / 0.5
 No stacked vias: the nearest laser via to a buried via is 0.40 mm centre to centre, to a through via 0.57 mm; the nearest L1-L2 laser via to a L7-L8 laser via is 0.50 mm.
 Vias in pads: 287 laser vias (102 top, 185 bottom) and 101 through-via ends (14 top, 87 bottom) sit in SMD pads: the 0.4 mm pitch plug pads of J5/J6,
 the socket pads of MC1-MC3, DFN / QFN and chip pads, test pads. These pads must come out flat and solderable. All other vias are covered by solder mask on both sides.
-Drill files: -Drill_PTH_L1-L8.drl = through L1-L8 (293 vias and the 3 plated 1.60 mm holes of the DC jack J3); -Drill_Laser_L1-L2.drl = 202 x 0.10 mm;
+Drill files: -Drill_PTH_L1-L8.drl = through L1-L8 (328 vias: 129x0.15, 104x0.25, 95x0.30 mm, plus the 3 plated 1.60 mm holes of DC jack J3 = 331 hits); -Drill_Laser_L1-L2.drl = 202 x 0.10 mm;
 -Drill_Laser_L7-L8.drl = 199 x 0.10 mm; -Drill_Buried_L2-L7.drl = 208 x 0.15 mm; -Drill_NPTH.drl = 14 non-plated holes: 2 x 0.65 mm (J4 pegs), 6 x 0.95 mm (MC1-MC3 pegs),
 2 x 2.20 mm (M2) and 4 x 3.20 mm (M3 mounting holes).
 Layer order: .gtl = L1, .g1 = L2, .g2 = L3 (GND plane), .g3 = L4, .g4 = L5, .g5 = L6 (GND plane), .g6 = L7, .gbl = L8.
@@ -56,10 +58,10 @@ Please add no balancing copper inside the board outline.
 Please send the production file for confirmation before fabrication.
 
 === ASSEMBLY REMARK, short form for the 500-character remark box (411 characters) ===
-Standard PCBA, both sides: 146 bottom (J3 through-hole), 27 top. Place polarised parts by pin 1 as in Carrier_V7_Layout_V10_Pin1_Table.csv, not by angle alone. C42 is not fitted. U11 must be LT3582EUD-12#PBF (-12 version only). U8 stays blank (no programming). J5/J6 are 0.4 mm pitch with filled vias in pads. D1 cathode = +12 V end (bar on silkscreen). Please confirm parts placement with us before production.
+Standard PCBA, both sides: 151 bottom (J3 through-hole), 27 top (178 fitted parts on 64 BOM lines). Place polarised parts by pin 1 as in Carrier_V7_Layout_V11_Pin1_Table.csv, not by angle alone. C42 is not fitted. U11 must be LT3582EUD-12#PBF (-12 version only). U8 stays blank (no programming). J5/J6 are 0.4 mm pitch with filled vias in pads. D1 cathode = +12 V end (bar on silkscreen). Please confirm parts placement with us before production.
 
 === ASSEMBLY NOTES, full ===
-Double-sided Standard PCBA, 173 placements, 62 BOM lines: 146 bottom, 27 top. The placement file is in the coordinates of the Gerbers.
+Double-sided Standard PCBA, 178 placements, 64 BOM lines: 151 bottom, 27 top. The placement file is in the coordinates of the Gerbers.
 Top: C60-C67, MC1-MC3, R16-R18, R20-R28, R30-R33.
 Through-hole: J3 (DC jack PJ-102AH, C3096093), body on the bottom side, three plated 1.60 mm holes, soldered from the top side.
 Not fitted: C42 (in neither file; its pads may be left without solder).
@@ -80,7 +82,7 @@ Placement file angles are in your convention: a bottom-side part is mirrored lef
   - New parts D1, D11-D13, J5-J6, U11-U21 were solved on your library footprints; the worst pad-centre difference of all checked parts is 0.21 mm.
   - U1, Y1, MC1, MC2, MC3: V6 rows; we found no library footprint for these part numbers to check them against. Please place them by pin 1.
   - Two-pad parts without polarity may be given half a turn away from your library angle; that makes no difference.
-Please place every polarised part by pin 1 (table below and in Carrier_V7_Layout_V10_Pin1_Table.csv), not by the angle alone.
+Please place every polarised part by pin 1 (table below and in Carrier_V7_Layout_V11_Pin1_Table.csv), not by the angle alone.
 The DF40C plugs J5 and J6 land on the same pads when turned half a turn; pin 1 below uses the Hirose numbering.
 Please confirm parts placement (polarity and rotation) with us before production.
 Pin 1 positions (X, Y as in the placement file):

@@ -26,7 +26,7 @@ REFLOW, CLEANING, AND WIRE-BONDING SURFACE PROTECTION (AB-20):
 PRE-FABRICATION WRITTEN CONFIRMATIONS NEEDED FROM PCBWAY (AB-05 / AB-20 / AB-31):
   1. Stack & via-in-pad fill: confirm 10 layers in 0.8 mm with 0.15/0.305 mm through vias + 0.10/0.255 mm F.Cu-to-In1 laser vias,
      and state explicitly which fill+cap process (resin plug + copper cap vs copper fill) applies to BOTH 0.15 mm and 0.10 mm holes.
-  2. Different-net via spacing: confirm acceptance of 0.233 mm min edge-to-edge (117 Top / 111 Bottom pairs; center-to-center >= 0.359 mm).
+  2. Different-net via spacing: confirm acceptance of 0.233 mm min drill edge to drill edge (117 Top / 111 Bottom pairs; center-to-center >= 0.359 mm).
   3. Trace/space + ENEPIG: confirm 3 mil (0.0762 mm) lines/gaps with wire-bondable ENEPIG (and confirm Pd/Au thickness with bonding house).
   4. Flatness / bow across DF40 site (J3/J4, 17.5 mm span): confirm achievable bow/twist limit (target <= 0.05-0.10 mm across connector).
 
@@ -46,7 +46,7 @@ BOARD (as drawn in the KiCad files)
   In3 0.0175 / core 0.05 / In4 0.0175 / prepreg 0.05 / In5 0.0175 / core 0.05 / In6 0.0175 / prepreg 0.10 / In7 0.0175 /
   core 0.05 / In8 0.0175 / prepreg 0.06 / B.Cu 0.035, plus 0.01 solder mask each side. Please propose your own stack if this
   one cannot be built in 0.8 mm; no impedance-controlled lines are specified on these boards.
-  Through vias: 402 per board, 0.15 mm hole, 0.305 mm pad (one is 0.3026 mm).
+  Through vias: 400 per board, 0.15 mm hole, 0.305 mm pad (one is 0.3026 mm).
   Laser vias, F.Cu to In1 only: 126 on the top board, 125 on the bottom board, 0.10 mm hole, 0.255 mm pad.
   Every via is to be filled and capped (plated over); many sit in or beside pads. Vias are covered by solder mask.
   Smallest track and gap 0.0762 mm (3 mil). Hole to copper at least 0.1524 mm. Copper to board edge at least 0.20 mm.
@@ -54,7 +54,7 @@ BOARD (as drawn in the KiCad files)
 
 QUESTIONS FOR PCBWAY BEFORE THE ORDER (not yet answered)
   1. Can you build 10 layers in 0.8 mm with this via structure (through + one laser span, all filled and capped)?
-  2. Your help page asks for 0.30 mm between vias of different nets. Measured edge to edge, 117 pairs (top board) and
+  2. Your help page asks for 0.30 mm between vias of different nets. Measured drill edge to drill edge, 117 pairs (top board) and
      111 pairs (bottom board) are closer than 0.30 mm, the closest 0.233 mm; centre to centre every pair is at least 0.359 mm.
      Which measurement applies, and is this layout accepted?
   3. Are 3 mil tracks and gaps and ENEPIG accepted on this build?
