@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Schematic</title><link rel="icon" href="data:,">
+<!-- 9 Dec deck: native KiCad schematic of one board in KiCanvas; same loader and light KiCad theme as fab-review/assets/board.js -->
+<style>
+*{box-sizing:border-box}html,body{height:100%}body{margin:0;color:#172a32;background:#fff;font:13px Arial,Helvetica,sans-serif;display:flex;flex-direction:column}
+.sheets{display:flex;gap:4px;flex-wrap:wrap;padding:6px;border-bottom:1px solid #e0e6e7;min-height:41px;align-items:center}
+.sheets span{color:#53656b;margin-right:4px}
+button{font:inherit;cursor:pointer;background:#fff;color:#172a32;border:1px solid #c8d3d6;border-radius:3px;padding:5px 9px}button[aria-pressed=true]{border-color:#172a32;background:#172a32;color:#fff}
+#host{flex:1;min-height:0;position:relative}#host kicanvas-embed{display:block;width:100%;height:100%}
+.wait{padding:14px;color:#53656b}
+</style>
+<script src="boards.js?v=1416"></script></head><body>
+<div class="sheets" id="sheets"><span>KiCad schematic</span></div>
+<div id="host"><p class="wait">Loading schematic…</p></div>
+<script type="module">
+const Q=new URLSearchParams(location.search),B=(window.BOARDS||{})[Q.get('b')];
+const vendor=new URL('../../2026-11-11-v1/assets/layout-viewer/vendor/kicanvas/',location.href).href;
+let ready=null;
+function load(){if(!ready){const f=document.createElement('link');f.rel='stylesheet';f.href=vendor+'fonts.css';document.head.append(f);ready=import(vendor+'kicanvas.js').then(()=>{customElements.get('kc-ui-icon').sprites_url=vendor+'sprites.svg'})}return ready}
+function inside(root,sel){const m=root?.querySelector(sel);if(m)return m;for(const el of root?.querySelectorAll('*')||[]){if(el.shadowRoot){const f=inside(el.shadowRoot,sel);if(f)return f}}return null}
+async function show(i){
+  document.querySelectorAll('[data-sheet]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.sheet===String(i))));
+  await load();
+  const e=document.createElement('kicanvas-embed');
+  e.setAttribute('src',B.sheets[i].src);e.setAttribute('controls','full');e.setAttribute('controlslist','nooverlay nodownload');e.setAttribute('theme','kicad');
+  e.addEventListener('kicanvas:load',()=>{const v=inside(e.shadowRoot,'kc-schematic-viewer');if(!v?.viewer)return;v.theme='kicad';v.update_theme();v.viewer.paint();v.viewer.draw();document.body.dataset.ready='1'});
+  document.getElementById('host').replaceChildren(e);
+}
+if(!B){document.getElementById('host').innerHTML='<p class="wait">Unknown board.</p>'}else{
+  if(B.sheets.length>1)B.sheets.forEach((s,i)=>{const b=document.createElement('button');b.dataset.sheet=i;b.textContent=i?s.name.replaceAll('_',' '):'Top sheet';b.onclick=()=>show(i);document.getElementById('sheets').append(b)});
+  const start=Math.min(Number(Q.get('s')||0),B.sheets.length-1);
+  show(start).catch(err=>{document.getElementById('host').innerHTML='<p class="wait">The schematic viewer could not load.</p>';console.error(err)});
+}
+</script>
+</body></html>

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weekly Update 9 Dec</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css?v=1416">
+<link rel="stylesheet" href="deck.css?v=d9-2">
+<script defer src="app.js?v=d9-2"></script>
+</head>
+<body>
+<header class="bar">
+  <div class="brand">Weekly update · 9 December 2026<small id="version">V1 · edited 8 Dec 2026, 14:20 CST</small></div>
+  <nav aria-label="Presentation controls"><button id="notes" aria-pressed="false">Notes</button><button id="full">Fullscreen</button><button id="prev" aria-label="Previous slide">←</button><span id="counter">1 / 15</span><button id="next" aria-label="Next slide">→</button></nav>
+</header>
+<main>
+
+<!-- 1 · Cover -->
+<section class="slide cover active" data-notes="This week: the first animal recording through our own XEM8305 setup, and stimulation from the same FPGA board. Lab Tools now has Mac and Windows downloads on GitHub. I cleaned the G2 room now that Weinan is leaving, and I am taking over his storage and the redesign of some chips. After talking with Dr. Xie, we have a routing board so an XEM can make data and two XEMs can be joined. I bought about 9,700 dollars of parts, and I went through all of Dr. Xie's review comments and improved every board. Gerald is working on a new G-chip PCB. And congratulations to Weinan and Gerald on their graduation.">
+  <h1>Weekly update</h1>
+  <p class="date">9 December 2026</p>
+  <ul class="bullets">
+    <li><b>Animal recording through our XEM setup</b> · same neurons as SpikeGadgets</li>
+    <li><b>Stimulation from the FPGA board</b> · works, current as set</li>
+    <li><b>Lab Tools</b> · Mac and Windows downloads on GitHub</li>
+    <li><b>Lab</b> · G2 room cleaned · taking over Weinan's storage and chip redesign</li>
+    <li><b>Simulator Routing Board</b> · with Dr. Xie: the XEM makes data, two XEMs joined</li>
+    <li><b>Parts bought</b> · about $9,700, 9 orders</li>
+    <li><b>Board review</b> · every comment from Dr. Xie done · schematics and 3D</li>
+    <li><b>Congratulations Weinan and Gerald</b></li>
+  </ul>
+</section>
+
+<!-- 2 · Animal recording -->
+<section class="slide" data-notes="On 2 December we recorded from an animal through our own XEM8305 setup: the G-chip probe in the animal, our FPGA board streaming all 512 channels over USB 3 into Lab Tools, for about nine and a half minutes. Then, with the same probe, we recorded with SpikeGadgets about half an hour later. The two systems see the same neurons on the same channels: 58 channels spike clearly on both, and the average spike shapes match at 0.99. I also sorted both recordings with Weinan's pipeline: 33 units are found on both systems, all on the same contact. The second button shows them, blue dashed is our FPGA board, green is SpikeGadgets. Two notes for the record: one short gap of 15 samples in the FPGA recording, and the spike size differs between the two systems by half of the chip, about 0.7 on one half and 2 times on the other, with the same spike-to-noise ratio. So it is a scale difference, not a worse recording; the cause is not known yet.">
+  <h1>Animal recording through our XEM setup</h1>
+  <div class="split rec">
+    <div class="specs">
+      <ul>
+        <li><b>2 Dec</b> · probe in an animal · our FPGA board (XEM8305), then SpikeGadgets</li>
+        <li><b>All 512 channels</b> over USB 3 into Lab Tools · 9.4 min</li>
+        <li><b>Same neurons on the same channels</b> · 58 channels spike clearly on both · shapes match 0.99</li>
+        <li><b>Sorted with Weinan's pipeline</b> · 33 units found on both systems</li>
+      </ul>
+    </div>
+    <figure class="pic vidbox">
+      <div class="vidtabs" role="group" aria-label="Figure"><button aria-pressed="true" data-src="assets/spike_shapes_both.png" data-cap="Average spike on 12 channels · blue FPGA board (16:34), green SpikeGadgets (17:06) · 2 Dec">Spikes on both systems</button><button aria-pressed="false" data-src="assets/units_matched.png" data-cap="Units found at the same place with the same shape on both systems · green SpikeGadgets, blue dashed FPGA board · Weinan's sorting pipeline">Units on both systems</button></div>
+      <img data-zoom id="recfig" src="assets/spike_shapes_both.png" alt="Average spike shapes on the same channels from the FPGA board and SpikeGadgets"><figcaption class="cap" id="reccap">Average spike on 12 channels · blue FPGA board (16:34), green SpikeGadgets (17:06) · 2 Dec</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 3 · Stimulation -->
+<section class="slide" data-notes="I also tested the stimulation side. The video is from 4 December: I press Start in Lab Tools, and the pulses appear on the scope. The pattern is drawn in Lab Tools, sent to the chip over USB 3 through the FPGA board, and fired from the Mac. On the bench we stimulated into a 30 kilohm resistor and read it on the scope. Code 1 gives about 45 millivolts, which is 1.5 microamps, and code 15 gives about 675 millivolts, 22.5 microamps, with both phases visible. That is exactly the chip's 1.5 microamps per step, and it repeats after charging the board's battery. The first reading on 4 December was 100 times too high; Gerald pointed out it was charge balancing, and with charge balancing left off the numbers match.">
+  <h1>Stimulation from the FPGA board</h1>
+  <div class="split stim">
+    <div class="specs">
+      <ul>
+        <li><b>Pattern drawn in Lab Tools</b> · sent to the chip over USB 3 · fired from the Mac</li>
+        <li><b>Into a 30 kΩ bench resistor</b> · read on the scope</li>
+        <li><b>Code 1 ≈ 45 mV</b> = 1.5 µA · <b>code 15 ≈ 675 mV</b> = 22.5 µA, both phases</li>
+        <li><b>Matches 1.5 µA per step</b> · repeated after charging the battery</li>
+      </ul>
+    </div>
+    <figure class="pic media">
+      <div class="mtabs" role="group" aria-label="Video or pictures">
+        <button aria-pressed="true" data-i="0">Video</button><button aria-pressed="false" data-i="1">Bench</button><button aria-pressed="false" data-i="2">Lab Tools</button>
+      </div>
+      <div class="mbox">
+        <video data-auto src="assets/stim_video_4dec.mp4" poster="assets/stim_video_poster.jpg" muted loop playsinline controls preload="auto" data-cap="Video · Start in Lab Tools, then the pulses on the scope · 4 Dec, 17:01"></video>
+        <img hidden data-zoom src="assets/bench_setup_1607.jpg" alt="Bench: FPGA board, bench resistors and oscilloscope" data-cap="Bench · FPGA board, resistors, scope · 4 Dec">
+        <img hidden data-zoom src="assets/labtools_stimulate_fpga_4dec.jpg" alt="Lab Tools Stimulate page sending a pattern to the FPGA board" data-cap="Lab Tools · Stimulate → FPGA board">
+      </div>
+      <figcaption class="cap">Video · Start in Lab Tools, then the pulses on the scope · 4 Dec, 17:01</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 4 · Lab Tools -->
+<section class="slide" data-notes="Lab Tools, our Mac app, can now be downloaded by anyone in the lab from GitHub, for Mac and Windows, release V0.12.7.26. New this week: a spike threshold you can set as times the noise or as a fixed microvolt value, for every channel; the shank view that draws the probe as it is laid out; and a SpikeGadgets 128-channel headstage mode with the 4shank32 map for the sound test. The Windows download is still the older build.">
+  <h1>Lab Tools</h1>
+  <div class="split lt">
+    <div class="specs">
+      <ul>
+        <li><b>Download for Mac and Windows</b> · on GitHub</li>
+        <li><b>Spike threshold</b> · times the noise, or a set µV</li>
+        <li><b>Shank view</b> · spikes drawn on the probe</li>
+        <li><b>SpikeGadgets 128 headstage</b> · 4shank32 map, for the sound test</li>
+      </ul>
+      <a class="open-link" href="https://hw116-byte.github.io/LabTool/" target="_blank" rel="noopener">hw116-byte.github.io/LabTool ↗</a>
+    </div>
+    <figure class="pic"><img data-zoom src="assets/1_threshold_5.png" alt="Lab Tools Live view, shank view with spike threshold"><figcaption class="cap">Lab Tools · Live, shank view, spike threshold 5 × noise</figcaption></figure>
+  </div>
+</section>
+
+<!-- 5 · Lab and chips -->
+<section class="slide" data-notes="In the lab: with Weinan leaving, I cleaned the G2 room, and I am taking over his storage and the redesign of some of his chips. On the G-chip side, Gerald will be working on a new design of the G-chip PCB; it is still in production and should come soon.">
+  <h1>Lab and chips</h1>
+  <div class="labcols">
+    <div class="wide2"><h2>G2 room</h2><p>Cleaned · Weinan is leaving</p>
+      <div class="ph2">
+        <figure class="pic"><img data-zoom src="assets/lab_g2_room.jpg" alt="G2 room bench and shelves after cleaning"><figcaption class="cap">Bench and shelves</figcaption></figure>
+        <figure class="pic"><img data-zoom src="assets/lab_g2_boxes.jpg" alt="Labelled storage boxes stacked in the G2 room"><figcaption class="cap">Boxes sorted and labelled</figcaption></figure>
+      </div></div>
+    <div><h2>Taking over from Weinan</h2><p>His storage · the redesign of some chips</p>
+      <figure class="pic"><img data-zoom src="assets/storage_cabinet.jpg" alt="Cabinet with labelled legacy, wire-bonding and K&amp;S boxes"><figcaption class="cap">Legacy, wire-bonding and K&amp;S boxes</figcaption></figure>
+      <h2 class="gchip">G-chip PCB</h2><p>Gerald's new design · in production, soon</p></div>
+  </div>
+</section>
+
+<!-- 6 · Simulator Routing Board -->
+<section class="slide bslide" data-notes="After talking with Dr. Xie about the router: we want an XEM to also make data, so we can test without chips, and we want to join two XEMs together. The answer is this small passive routing board. A 4K carrier with its XEM8305 sits on top and plays made-up chip data; below it goes a second 4K carrier turned over, or the Artix-7 headstage. The bottom sockets sit exactly where the router's plugs are, so the receiving side sees what it would see from the chips. It is 4 layers, four DF40 sockets and 121 lines, nothing else on it. The 3D view has buttons for both pairings. The firmware that plays the data still has to be written.">
+  <h1>Simulator Routing Board</h1>
+  <p class="vstatus"><b>With Dr. Xie</b> · the XEM makes data · two XEMs joined · passive, 4 layers, 4 × DF40 sockets, 121 lines · V1 · edited 5 Dec 2026, 12:45 CST</p>
+  <div class="bv">
+    <div class="vf"><iframe data-src="assets/sch.html?b=simulator-routing-board-v1" title="Simulator Routing Board schematic"></iframe></div>
+    <div class="vf"><iframe data-src="../../../fab-review/simulator-routing-board-v1/3d/index.html?embed=1" title="Simulator Routing Board in 3D between two 4K carriers"></iframe></div>
+  </div>
+</section>
+
+<!-- 7 · Parts -->
+<section class="slide" data-notes="I bought the parts for all the 4K boards: nine JLC parts orders, about 9,700 dollars, all paid now. This took a lot of effort over the weekend to make sure we have everything we need: 193 part numbers checked against what we already hold. JLC refunded two lines it could not supply, and the parts JLC sources from distributors arrive around 29 December. The three board orders are at JLC in file review, and the ASIC boards are in PCBWay's review.">
+  <h1>Parts bought</h1>
+  <div class="center">
+    <div class="nextcols two">
+      <div><h2>Parts for all 4K boards</h2>
+        <ul class="bullets">
+          <li><b>About $9,700</b> · 9 JLC orders · all paid</li>
+          <li><b>Every part checked</b> · 193 part numbers against what we hold</li>
+          <li><b>Sourced parts</b> arrive about 29 Dec</li>
+        </ul></div>
+      <div><h2>Boards</h2>
+        <ul class="bullets">
+          <li><b>HDMI, Frontend + Breakout, FPGA-LDO</b> · at JLC, file review</li>
+          <li><b>ASIC Top and Bottom</b> · at PCBWay, in review</li>
+        </ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 · Board review -->
+<section class="slide" data-notes="I went through all the comments Dr. Xie gave me in his fabrication release review and improved every board. HDMI Extension Board: a 12 volt on/off switch, a 5 volt over-voltage cut-off in front of the eight FPGA-board regulators, a series resistor on JTAG, wider ground pads and the USB capacitors moved closer. Frontend: the missing power-good pull-up R66, a part number fix, board name and pin-1 marks, and test-pad Plan A. The 4K carrier: the same 12 volt switch, the clock and data lines on layers 1 and 2 no longer stacked on top of each other, and 25 more ground vias. Option B LDO board: U7 moved so it clears the Frontend. The ASIC boards are cleaned up for PCBWay, and the order files were checked against the boards. Gerald also said the power distribution on the LDO boards was weak, so both LDO boards and the carrier got more power copper and power vias, 8 layers with an analog-ground plane, and an upright pin for the animal ground on the router and the FPGA-LDO board. The next slides show every board, schematic on the left and 3D on the right.">
+  <h1>Board review · Dr. Xie's comments</h1>
+  <table class="status review9">
+    <thead><tr><th>Board</th><th>What changed</th></tr></thead>
+    <tbody>
+      <tr><td>HDMI Extension Board</td><td>12 V on/off switch · 5 V over-voltage cut-off before the 8 regulators · series resistor on JTAG · wider ground pads · USB capacitors closer · thicker 12 V / 5 V copper</td></tr>
+      <tr><td>Frontend FPGA Board</td><td>Power-good pull-up R66 · R60 part fixed · board name and pin-1 marks · test-pad Plan A</td></tr>
+      <tr><td>4K Direct LDO Carrier</td><td>12 V on/off switch with soft start · layer 1 / 2 lines no longer stacked (overlap −56 %) · 25 ground vias · thicker power copper</td></tr>
+      <tr><td>Option B Router and LDO Board</td><td>U7 clear of the Frontend (0.1 → 0.9 mm) · one analog ground · upright animal-ground pin</td></tr>
+      <tr><td>FPGA-LDO Board (Option A)</td><td>3.3 V copper area, 3.3 V vias 7 → 51 · animal-ground pin</td></tr>
+      <tr><td>ASIC Top and Bottom</td><td>Loose vias removed · PCBWay notes · 1.0 mm, ENEPIG</td></tr>
+      <tr><td>Order files, all boards</td><td>Counts and notes match the boards · switch rotations checked · routing-board link map checked on copper</td></tr>
+      <tr class="g"><td>Gerald · power</td><td>Both LDO boards: 8 layers, analog-ground plane + power layer · more power vias</td></tr>
+    </tbody>
+  </table>
+  <a class="open-link" href="https://hw116-byte.github.io/4K-System/fab-review/" target="_blank" rel="noopener">Every board with schematic, layout, 3D, parts and order files · hw116-byte.github.io/4K-System/fab-review ↗</a>
+</section>
+
+<!-- 9 · HDMI Extension Board -->
+<section class="slide bslide" data-notes="The HDMI Extension Board, V46. On the left the KiCad schematic, on the right the board in 3D; it turns by itself, and you can drag it. New: the 12 volt on/off switch beside the barrel jack, the 5 volt over-voltage cut-off in front of the eight FPGA-board regulators, the series resistor on JTAG, wider ground pads under the 16 small chips, the USB capacitors moved closer, and thicker 12 and 5 volt copper at the switch transistors.">
+  <h1>HDMI Extension Board</h1>
+  <p class="vstatus"><b>V46</b> · edited 7 Dec 2026, 14:21 CST · 12 V switch · 5 V over-voltage cut-off · thicker power copper</p>
+  <div class="bv">
+    <div class="vf"><iframe data-src="assets/sch.html?b=hdmi-v46" title="HDMI Extension Board schematic"></iframe></div>
+    <div class="vf"><iframe data-src="assets/view3d.html?b=hdmi-v46" title="HDMI Extension Board in 3D"></iframe></div>
+  </div>
+</section>
+
+<!-- 10 · Frontend + Breakout -->
+<section class="slide bslide" data-notes="The Frontend FPGA Board, 14 layers, V22, test-pad Plan A: the power-good pull-up R66 that was missing, the R60 part fixed, and the board name and pin-1 marks on the silkscreen. The second button is the Frontend Breakout Board V3, with a wider 5 volt route.">
+  <h1>Frontend FPGA Board</h1>
+  <div class="switch" role="tablist" aria-label="Board"><button role="tab" aria-selected="true" data-view="fe-main">Frontend FPGA Board</button><button role="tab" aria-selected="false" data-view="fe-brk">Frontend Breakout Board</button></div>
+  <div class="panel active" id="fe-main">
+    <p class="vstatus"><b>14 layers V22 · Plan A</b> · edited 5 Dec 2026, 20:01 CST · power-good pull-up R66 · R60 fixed · board name and pin-1 marks</p>
+    <div class="bv">
+      <div class="vf"><iframe data-src="assets/sch.html?b=frontend-plan-a-v22" title="Frontend FPGA Board schematic"></iframe></div>
+      <div class="vf"><iframe data-src="assets/view3d.html?b=frontend-plan-a-v22" title="Frontend FPGA Board in 3D"></iframe></div>
+    </div>
+  </div>
+  <div class="panel" id="fe-brk">
+    <p class="vstatus"><b>V3</b> · edited 5 Dec 2026, 09:16 CST · wider 5 V route</p>
+    <div class="bv">
+      <div class="vf"><iframe data-src="assets/sch.html?b=frontend-breakout-v3" title="Frontend Breakout Board schematic"></iframe></div>
+      <div class="vf"><iframe data-src="assets/view3d.html?b=frontend-breakout-v3" title="Frontend Breakout Board in 3D"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 · FPGA-LDO A -->
+<section class="slide bslide" data-notes="The FPGA-LDO Board for Option A, layout V33, test-pad Plan A. Gerald said its power distribution was weak, so it has a 3.3 volt copper area and 51 instead of 7 power vias, and the upright pin for the animal ground, J7, at the corner.">
+  <h1>FPGA-LDO Board · Option A</h1>
+  <p class="vstatus"><b>Layout V33 · Plan A</b> · edited 7 Dec 2026, 22:04 CST · 3.3 V copper area · 3.3 V vias 7 → 51 · animal-ground pin J7</p>
+  <div class="bv">
+    <div class="vf"><iframe data-src="assets/sch.html?b=fpga-ldo-a-plan-a-v33" title="FPGA-LDO Board schematic"></iframe></div>
+    <div class="vf"><iframe data-src="assets/view3d.html?b=fpga-ldo-a-plan-a-v33" title="FPGA-LDO Board in 3D"></iframe></div>
+  </div>
+</section>
+
+<!-- 12 · Option B -->
+<section class="slide bslide" data-notes="Option B. The router, layout V4: one analog ground, and J7, an upright gold pin for the animal ground, so it is easy to connect. The second button is the LDO board, layout V11: 8 layers with an analog-ground plane and a power layer, more power vias, and U7 moved so it clears the Frontend by 0.9 millimetres.">
+  <h1>Option B · Router and LDO Board</h1>
+  <div class="switch" role="tablist" aria-label="Board"><button role="tab" aria-selected="true" data-view="ob-router">Router</button><button role="tab" aria-selected="false" data-view="ob-ldo">LDO Board</button></div>
+  <div class="panel active" id="ob-router">
+    <p class="vstatus"><b>Router V3 · layout V4</b> · edited 7 Dec 2026, 21:33 CST · one analog ground · upright animal-ground pin J7</p>
+    <div class="bv">
+      <div class="vf"><iframe data-src="assets/sch.html?b=option-b-router-v3-l4" title="Option B Router schematic"></iframe></div>
+      <div class="vf"><iframe data-src="assets/view3d.html?b=option-b-router-v3-l4" title="Option B Router in 3D"></iframe></div>
+    </div>
+  </div>
+  <div class="panel" id="ob-ldo">
+    <p class="vstatus"><b>LDO Board V3 · layout V11 · Plan A</b> · edited 7 Dec 2026, 19:24 CST · 8 layers · analog-ground plane + power layer · U7 clear of the Frontend</p>
+    <div class="bv">
+      <div class="vf"><iframe data-src="assets/sch.html?b=option-b-ldo-plan-a-v11&amp;s=1" title="Option B LDO Board schematic"></iframe></div>
+      <div class="vf"><iframe data-src="assets/view3d.html?b=option-b-ldo-plan-a-v11" title="Option B LDO Board in 3D"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<!-- 13 · 4K carrier -->
+<section class="slide bslide" data-notes="The 4K Direct LDO Carrier, layout V12. From Dr. Xie's review: the 12 volt on/off switch with a soft start, so we no longer unplug the power every time; the clock and data lines on layers 1 and 2 are no longer stacked on top of each other, 56 percent less overlap and 69 percent less on the clocks; and 25 more ground return vias. V12 adds thicker power copper. The schematic has four sheets; the buttons above it switch between them.">
+  <h1>4K Direct LDO Carrier</h1>
+  <p class="vstatus"><b>V7 · layout V12</b> · edited 7 Dec 2026, 15:16 CST · 12 V switch · layer 1 / 2 lines unstacked · 25 ground vias · thicker power copper</p>
+  <div class="bv">
+    <div class="vf"><iframe data-src="assets/sch.html?b=4k-direct-ldo-v7-l12&amp;s=1" title="4K Direct LDO Carrier schematic"></iframe></div>
+    <div class="vf"><iframe data-src="assets/view3d.html?b=4k-direct-ldo-v7-l12" title="4K Direct LDO Carrier in 3D"></iframe></div>
+  </div>
+</section>
+
+<!-- 14 · ASIC boards -->
+<section class="slide bslide" data-notes="The ASIC Top and Bottom Boards, V16, ordered at PCBWay at 1.0 millimetre with ENEPIG, the finish the bonding needs; JLC does not offer ENEPIG. The two loose vias are removed, and the order notes for panel, via filling and reflow are complete. The files are uploaded and PCBWay is reviewing them; payment comes after their review.">
+  <h1>ASIC Top and Bottom Boards</h1>
+  <div class="switch" role="tablist" aria-label="Board"><button role="tab" aria-selected="true" data-view="asic-t">Top</button><button role="tab" aria-selected="false" data-view="asic-b">Bottom</button></div>
+  <div class="panel active" id="asic-t">
+    <p class="vstatus"><b>V16</b> · edited 5 Dec 2026, 09:48 CST · at PCBWay · 1.0 mm, ENEPIG · loose vias removed</p>
+    <div class="bv">
+      <div class="vf"><iframe data-src="assets/sch.html?b=asic-top-v16" title="ASIC Top Board schematic"></iframe></div>
+      <div class="vf"><iframe data-src="assets/view3d.html?b=asic-top-v16" title="ASIC Top Board in 3D"></iframe></div>
+    </div>
+  </div>
+  <div class="panel" id="asic-b">
+    <p class="vstatus"><b>V16</b> · edited 5 Dec 2026, 09:48 CST · at PCBWay · 1.0 mm, ENEPIG · loose vias removed</p>
+    <div class="bv">
+      <div class="vf"><iframe data-src="assets/sch.html?b=asic-bottom-v16" title="ASIC Bottom Board schematic"></iframe></div>
+      <div class="vf"><iframe data-src="assets/view3d.html?b=asic-bottom-v16" title="ASIC Bottom Board in 3D"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<!-- 15 · Congratulations -->
+<section class="slide thanks" data-notes="And last: congratulations to Weinan and Gerald on their graduation.">
+  <h1>Congratulations, Weinan and Gerald</h1>
+  <p class="date">on your graduation · December commencement, 7 December 2026</p>
+  <div class="gradrow">
+    <figure class="pic"><img data-zoom src="assets/grad_group.jpg" alt="Graduation group photo"></figure>
+    <figure class="pic"><img data-zoom src="assets/grad_portrait_1.jpg" alt="Graduation portrait"></figure>
+    <figure class="pic"><img data-zoom src="assets/grad_portrait_2.jpg" alt="Graduation portrait"></figure>
+  </div>
+</section>
+
+</main>
+<aside id="speaker" hidden><strong>Speaker notes</strong><p></p></aside>
+</body></html>
