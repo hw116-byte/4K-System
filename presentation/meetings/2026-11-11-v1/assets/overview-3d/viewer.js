@@ -13,16 +13,16 @@ const INFO={
  fpgaldo:{name:'FPGA-LDO PCB · Option A',kicker:'Layout V33 · 8 layers · edited 7 Dec 2026, 22:04 CST · one per stack · test frame V9',role:'One board under the Frontend FPGA Board; powers the four ASIC boards.',was:''},
  fpgaldob:{name:'FPGA-LDO PCB · Option B',kicker:'Router V3 layout V4 (edited 7 Dec 2026, 21:33 CST) · LDO board V3 layout V11 (edited 7 Dec 2026, 19:24 CST) · four of the eight stacks',role:'The router and the four ASIC boards stay on the animal. The LDO board (with the Frontend), or the 4K Direct LDO Carrier V7, plugs into the router for each session through two 80-pin DF40C-80 connectors. Router 22.7 × 17.6 mm, LDO board 22.7 × 41.2 mm. Both boards are routed.',was:'Was Option B V2: one 120-pin J5 and a 27.95 mm wide end.'},
  asic:{name:'ASIC boards · top and bottom',kicker:'V16 · top and bottom edited 5 Dec 2026, 09:48 CST · two bottom and two top boards per stack',role:'Two ASICs per board, each with its SC512 four-shank, 512-channel probe leaving the board edge. On each FPGA-LDO port a bottom board plugs in and a top board stacks on it.',was:''},
- cable:{name:'HDMI cable',kicker:'One per stack',role:'Connects a Frontend FPGA Board to one HDMI Extension Board port.',was:''},
+ cable:{name:'Micro-HDMI cable',kicker:'One per stack · Type D plug at both ends',role:'Connects a Frontend FPGA Board (J3) to one HDMI Extension Board port (J610–J617). Both sockets are Molex 46765-1001 Micro-HDMI receptacles. The plug’s metal shell is 5.83 × 2.20 mm and goes 6 mm into the socket. Press “Unplug Micro-HDMI” to pull both plugs out.',was:''},
  directldo:{name:'G-chip Direct LDO Carrier',kicker:'V6 · arrived 23 Nov 2026 · 12 V, 3.3 V, USB and XEM8305 work',role:'Carries the XEM8305 and connects the existing LDO board directly, with no custom FPGA board, for one G-chip. The 4K Direct LDO Carrier V7 (layout V12) drives all eight chips through the Option B router.',was:'Was: Direct LDO Carrier, XEM8305 carrier, LDO carrier'},
  xem8305:{name:'XEM8305',kicker:'Opal Kelly module',role:'FPGA module that mounts on the Direct LDO Carrier (MC1–MC3).',was:''},
  ldoexisting:{name:'Existing LDO board',kicker:'Plugs into carrier J1/J2',role:'The existing LDO board that the ASIC boards connect to.',was:''},
  sheep:{name:'Sheep (illustration)',kicker:'Low-poly model, approximate size',role:'Shows where the eight head stages sit. "Sheep" by Poly by Google, CC BY 3.0, via Poly Pizza. Not a surgical plan.',was:''},
  brain:{name:'Brain (nominal shape)',kicker:'Illustration only',role:'About 80 × 60 × 45 mm, drawn just under the scalp so the probe shanks reach it. Skull, scalp thickness and implant sites are not modelled.',was:''}
 };
-const SCOPE={custom:'8 head stages (4 Option A + 4 Option B) → 8 HDMI cables → HDMI Extension Board V46 + XEM8310 · Option B router V3 layout V4 and LDO board V3 layout V11',
+const SCOPE={custom:'8 head stages (4 Option A + 4 Option B) → 8 Micro-HDMI cables → HDMI Extension Board V46 + XEM8310 · Option B router V3 layout V4 and LDO board V3 layout V11',
  direct:'XEM8305 + G-chip Direct LDO Carrier + existing LDO board',
- head:'8 head stages on a sheep head (4 Option A + 4 Option B) · probe shanks point down into the brain · 8 HDMI cables leave toward the HDMI Extension Board · sheep: Poly by Google, CC BY 3.0'};
+ head:'8 head stages on a sheep head (4 Option A + 4 Option B) · probe shanks point down into the brain · 8 Micro-HDMI cables leave toward the HDMI Extension Board · sheep: Poly by Google, CC BY 3.0'};
 // Head view: what stays on the head permanently and what unplugs after a recording. Option B follows the
 // Option B plan (router "stays on the head", plug-in LDO board on J5); the Option A split is assumed.
 const PERM={stay:'Stays on the head permanently',off:'Unplugs after a recording'};
@@ -42,7 +42,7 @@ const roots={custom:new THREE.Group(),direct:new THREE.Group(),head:new THREE.Gr
 const pickables={custom:[],direct:[],head:[]};let approach='custom',ready={custom:false,direct:false,head:false},loading={},selected=null,showAll=false,flight=null;
 const kit={};// prepared board models from buildCustom, reused by the head view
 const highlight=new THREE.Box3Helper(new THREE.Box3(),0xe9a72e);highlight.visible=false;scene.add(highlight);
-const pcbMat=new THREE.MeshStandardMaterial({color:0x176849,roughness:.65}),edgeMat=new THREE.MeshStandardMaterial({color:0xb9ad80,roughness:.8}),dieMat=new THREE.MeshStandardMaterial({color:0x252a2c,roughness:.45}),connMat=new THREE.MeshStandardMaterial({color:0x24292b,roughness:.8}),goldMat=new THREE.MeshStandardMaterial({color:0xc4a35d,metalness:.65,roughness:.4}),cableMat=new THREE.MeshStandardMaterial({color:0x303d3d,roughness:.7}),tealMat=new THREE.MeshStandardMaterial({color:0x126a71,roughness:.55});
+const pcbMat=new THREE.MeshStandardMaterial({color:0x176849,roughness:.65}),edgeMat=new THREE.MeshStandardMaterial({color:0xb9ad80,roughness:.8}),dieMat=new THREE.MeshStandardMaterial({color:0x252a2c,roughness:.45}),connMat=new THREE.MeshStandardMaterial({color:0x24292b,roughness:.8}),goldMat=new THREE.MeshStandardMaterial({color:0xc4a35d,metalness:.65,roughness:.4}),cableMat=new THREE.MeshStandardMaterial({color:0x1f2426,roughness:.62}),shellMat=new THREE.MeshStandardMaterial({color:0xc3c8cb,metalness:.85,roughness:.32}),moldMat=new THREE.MeshStandardMaterial({color:0x1b1e20,roughness:.55}),gripMat=new THREE.MeshStandardMaterial({color:0x2b3032,roughness:.8}),holeMat=new THREE.MeshStandardMaterial({color:0x0b0c0d,roughness:.9}),tealMat=new THREE.MeshStandardMaterial({color:0x126a71,roughness:.55});
 
 function render(){renderer.render(scene,camera);drawLabels()}
 function resize(){const w=stage.clientWidth,h=stage.clientHeight;if(!w||!h)return;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();render()}
@@ -51,8 +51,38 @@ new ResizeObserver(resize).observe(stage);
 function compact(root){root.updateMatrixWorld(true);const out=new THREE.Group(),batches=new Map();root.traverse(o=>{if(!o.isMesh)return;const mats=Array.isArray(o.material)?o.material:[o.material];if(mats.length!==1)return;let m=mats[0];if(m.transparent&&m.opacity>=.99){m=m.clone();m.transparent=false}const g=o.geometry.clone().applyMatrix4(o.matrixWorld),key=[m.type,m.color?.getHex(),m.metalness,m.roughness,m.opacity,m.transparent,m.map?.uuid||'',m.side,Object.keys(g.attributes).sort().join(','),!!g.index].join('|');if(!batches.has(key))batches.set(key,{m,geoms:[]});batches.get(key).geoms.push(g)});for(const {m,geoms} of batches.values()){const g=geoms.length===1?geoms[0]:mergeGeometries(geoms,false);if(g)out.add(new THREE.Mesh(g,m));else geoms.forEach(one=>out.add(new THREE.Mesh(one,m)))}return out}
 function box(parent,size,pos,material){const mesh=new THREE.Mesh(new THREE.BoxGeometry(...size),material);mesh.position.set(...pos);parent.add(mesh);return mesh}
 function tag(obj,key,label,list,primary=false){obj.userData.key=key;obj.userData.label=label;obj.userData.primary=primary;list.push(obj);return obj}
-// Cable with a plug at each end. a = HDMI Extension Board port mouth (plug leaves toward -x); b = Frontend J3 mouth (plug leaves toward +z).
-const PLUG=16;function makeCable(a,b){const g=new THREE.Group(),start=a.clone().add(new THREE.Vector3(-PLUG,0,0)),end=b.clone().add(new THREE.Vector3(0,0,PLUG)),v=end.clone().sub(start),raise=Math.max(14,v.length()*.1),curve=new THREE.CatmullRomCurve3([start,start.clone().add(new THREE.Vector3(-14,0,0)),start.clone().lerp(end,.5).add(new THREE.Vector3(-10,raise,10)),end.clone().add(new THREE.Vector3(0,0,14)),end],false,'centripetal');g.add(new THREE.Mesh(new THREE.TubeGeometry(curve,48,1.1,8,false),cableMat));box(g,[PLUG,5.5,10.5],[a.x-PLUG/2,a.y,a.z],connMat);box(g,[10.5,5.5,PLUG],[b.x,b.y,b.z+PLUG/2],connMat);return g}
+// Micro-HDMI (Type D) plug, used at both cable ends. Local frame: +Z points away from the socket (toward the cable),
+// X runs across the 5.83 mm width, Y is up, and the chamfered side faces the board.
+// Shell 5.83 × 2.20 mm, 6.0 mm out of the moulding: Infinite Electronics drawing HDFCMDM rev A (29 Aug 2024), "HDMI TYPE D MALE".
+// Socket: Molex 46765-1001 (KiCad library STEP HDMI_Micro-D_Molex_46765-1xxx): mouth 2.40 mm in front of the footprint origin,
+// opening ±2.95 mm wide and 0.30–2.60 mm above the board with 45° lower corners, so the plug axis is 1.45 mm above the board.
+// The plug goes in 4.05 mm, stopping 0.1 mm short of the model's back wall (4.15 mm inside the mouth), so 1.95 mm of shell shows.
+// Moulding 10.5 × 5.5 × 15 mm, 8 mm strain relief and a 4.2 mm cable: typical values, no cable part chosen yet.
+const MH={W:5.83,T:2.2,L:6,gap:6-4.05,ow:10.5,ot:5.5,ol:15,rl:8,cr:2.1,pull:22,h:1.45};MH.out=MH.gap+MH.ol+MH.rl;// mouth → cable exit
+function rrect(w,h,r){const s=new THREE.Shape(),x=w/2,y=h/2;s.moveTo(-x+r,-y);s.lineTo(x-r,-y);s.quadraticCurveTo(x,-y,x,-y+r);s.lineTo(x,y-r);s.quadraticCurveTo(x,y,x-r,y);s.lineTo(-x+r,y);s.quadraticCurveTo(-x,y,-x,y-r);s.lineTo(-x,-y+r);s.quadraticCurveTo(-x,-y,-x+r,-y);return s}
+function plugShape(inset=0){const x=MH.W/2-inset,y=MH.T/2-inset,c=.85-inset*.4,r=.25,s=new THREE.Shape();s.moveTo(-x+c,-y);s.lineTo(x-c,-y);s.lineTo(x,-y+c);s.lineTo(x,y-r);s.quadraticCurveTo(x,y,x-r,y);s.lineTo(-x+r,y);s.quadraticCurveTo(-x,y,-x,y-r);s.lineTo(-x,-y+c);s.closePath();return s}
+let plugProto=null;
+function makePlug(){
+ if(!plugProto){const g=new THREE.Group();
+  const shell=new THREE.ExtrudeGeometry(plugShape(),{depth:MH.L,bevelEnabled:false});shell.translate(0,0,-MH.L);g.add(new THREE.Mesh(shell,shellMat));
+  const face=new THREE.ShapeGeometry(plugShape(.18));face.rotateY(Math.PI);face.translate(0,0,-MH.L-.01);g.add(new THREE.Mesh(face,holeMat));
+  for(const x of [-1.45,1.45]){const d=new THREE.Mesh(new THREE.BoxGeometry(.75,.04,.75),holeMat);d.position.set(x,MH.T/2+.01,-MH.L+1.9);g.add(d)}
+  const b=.55,mold=new THREE.ExtrudeGeometry(rrect(MH.ow-2*b,MH.ot-2*b,1.1),{depth:MH.ol-2*b,bevelEnabled:true,bevelThickness:b,bevelSize:b,bevelSegments:3,curveSegments:6});mold.translate(0,0,b);g.add(new THREE.Mesh(mold,moldMat));
+  for(const z of [4.2,6.7,9.2])for(const y of [1,-1]){const o=new THREE.Mesh(new THREE.CylinderGeometry(1,1,.06,20),gripMat);o.scale.set(2.6,1,.6);o.position.set(0,y*(MH.ot/2+.02),z);g.add(o)}
+  const relief=new THREE.CylinderGeometry(MH.cr*1.18,MH.cr*1.5,MH.rl,24,1,false);relief.rotateX(Math.PI/2);relief.translate(0,0,MH.ol+MH.rl/2);g.add(new THREE.Mesh(relief,moldMat));
+  for(const k of [1,2,3]){const t=new THREE.Mesh(new THREE.TorusGeometry(MH.cr*(1.5-.32*k/4)+.02,.22,8,24),moldMat);t.position.z=MH.ol+k*MH.rl/4;g.add(t)}
+  plugProto=g}
+ return plugProto.clone()}
+// One cable: plug a sits in socket mouth ma (axis da, pointing out of the socket), plug b in mb (axis db).
+// k = 0 plugged in, 1 pulled out by MH.pull along each socket axis.
+const hdmiCables=[];let hdmiOut=false,hdmiK=0;
+function cablePath(c,k){const ea=c.ma.clone().addScaledVector(c.da,MH.out+MH.pull*k),eb=c.mb.clone().addScaledVector(c.db,MH.out+MH.pull*k),raise=Math.max(14,ea.distanceTo(eb)*.1);
+ return new THREE.CatmullRomCurve3([ea,ea.clone().addScaledVector(c.da,14),ea.clone().lerp(eb,.5).add(new THREE.Vector3(-10,raise,10)),eb.clone().addScaledVector(c.db,14),eb],false,'centripetal')}
+function placeCable(c,k){c.pa.position.copy(c.ma).addScaledVector(c.da,MH.gap+MH.pull*k);c.pb.position.copy(c.mb).addScaledVector(c.db,MH.gap+MH.pull*k);const old=c.tube.geometry;c.tube.geometry=new THREE.TubeGeometry(cablePath(c,k),64,MH.cr,12,false);old.dispose()}
+function makeCable(ma,da,mb,db){const g=new THREE.Group(),aim=(p,d)=>{p.quaternion.setFromUnitVectors(new THREE.Vector3(0,0,1),d);return p};
+ const c={g,ma,da,mb,db,pa:aim(makePlug(),da),pb:aim(makePlug(),db),tube:new THREE.Mesh(new THREE.BufferGeometry(),cableMat)};g.add(c.pa,c.pb,c.tube);placeCable(c,0);hdmiCables.push(c);return g}
+function applyHdmiPull(k){hdmiK=k;for(const c of hdmiCables)placeCable(c,k);boxCache=null;if(selected)highlight.box.setFromObject(selected).expandByScalar(.4);render()}
+function setHdmiOut(on){hdmiOut=on;const from=hdmiK,to=on?1:0,t0=performance.now();const step=now=>{const u=Math.min(1,(now-t0)/600),e=u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2;applyHdmiPull(from+(to-from)*e);if(u<1)requestAnimationFrame(step)};requestAnimationFrame(step);const b=$('hdmi-unplug');b.setAttribute('aria-pressed',String(on));b.textContent=on?'Plug Micro-HDMI in':'Unplug Micro-HDMI'}
 // Centre a KiCad GLB (metres, PCB X->X, PCB Y->Z, board from y=0 to thickness) on its board outline.
 function nativeBoard(gltf,x,y,z,rotation=0){
  const board=compact(gltf.scene);
@@ -81,7 +111,7 @@ async function buildCustom(){
  // ASIC boards V15 (0.8 mm as saved; same outline and connector positions as V14). HDMI V40 has its own model.: the bottom board sits next to the FPGA-LDO connector, the top board on it.
  addProbeBodies(asicG.scene);addProbeBodies(asicTG.scene);// SC512 probe outline from the design handoff, one per ASIC (14 Nov 2026)
  const asic=nativeBoard(asicG,135.323,0,55.803,Math.PI),asicT=nativeBoard(asicTG,135.323,0,55.803,Math.PI);
- const j3=new THREE.Vector3(113.505-112.5,3.1+3.0,110.855-96.5);// J3 (112.5, 98.28) plug mouth at the board edge y = 96.5
+ const j3=new THREE.Vector3(113.505-112.5,3.1+1.574+MH.h,110.855-95.88);// J3 (112.5, 98.28, 180°): socket mouth at board y 95.88, axis 1.45 mm above the 1.574 mm board
  const asicHeights=[-4.60,-2.30,3.10,5.40];
  // Option B stack, arranged as the Option B fit test (2026-11-10 23_): LDO board top at 0, router and Frontend bottoms at 1.5,
  // ASIC boards on the router (0.8 mm boards, 1.5 mm DF40 gaps). Router and LDO board models are already centred on the stack;
@@ -89,7 +119,7 @@ async function buildCustom(){
  const optb=(g,rot,y)=>{const o=compact(g.scene);o.scale.setScalar(1000);o.rotation.y=rot;o.position.set(0,y,0);return o};
  const routerB=optb(routerBG,0,1.5),ldoB=optb(ldoBG,0,-1.6),feB=optb(feOB,Math.PI,1.5),asicB=optb(asicOB,Math.PI,0),asicTB=optb(asicTOB,Math.PI,0);
  const j5=new THREE.Group();// V3: the two DF40C-80 pairs are in the router and LDO board models
- const j3B=new THREE.Vector3(113.5-112.5,1.5+3.0,120.38-96.5);// Frontend J3 mouth (112.5, 96.5) in the Option B frame
+ const j3B=new THREE.Vector3(113.5-112.5,1.5+1.574+MH.h,120.38-95.88);// Frontend J3 mouth (112.5, 95.88) in the Option B frame
  const asicHeightsB=[-3.10,-.80,4.60,6.90];
  Object.assign(kit,{ldo,fe,asic,asicT,asicTB,feB,asicB,routerB,ldoB,j5,j3,j3B,asicHeights,asicHeightsB,edgeA:55.803-84.47,edgeB:54.523-84.47});// ASIC board edge (board y 84.47), where the shanks leave
  const ports=[53.6,66.7,79.8,92.9,106,119.1,132.2,145.3];// J617…J610 centres (13.1 mm pitch), x = 67.08
@@ -109,8 +139,8 @@ async function buildCustom(){
    const asics=new THREE.Group();asicHeightsB.forEach((y,k)=>{const a=(k===1||k===2?asicB:asicTB).clone();a.position.y=y;asics.add(a);parts.push([a,y,[-11,-5,6,12][k]])});m.add(tag(asics,'asic','ASIC boards ×4',list,false));
   }
   stacks.push(parts);
-  const start=new THREE.Vector3(160+64.68-hc.x,1.6+1.5,ports[i<4?3-i:i]-hc.z),end=m.position.clone().add(optB?j3B:j3);
-  const cable=makeCable(start,end);m.userData.link=i+1;root.add(tag(cable,'cable','HDMI cable '+(i+1),list,i===3));
+  const start=new THREE.Vector3(160+64.68-hc.x,1.5944+MH.h,ports[i<4?3-i:i]-hc.z),end=m.position.clone().add(optB?j3B:j3);// port mouth: x 67.08 − 2.40
+  const cable=makeCable(start,new THREE.Vector3(-1,0,0),end,new THREE.Vector3(0,0,1));m.userData.link=i+1;root.add(tag(cable,'cable','HDMI cable '+(i+1),list,i===3));
  }
  ready.custom=true;
 }
@@ -123,7 +153,7 @@ let headOpt='A',unplugged=false,unplugK=0;const headSets={},headMovers={A:[],B:[
 function headStack(opt,i,list){
  const g=new THREE.Group(),parts=[];
  const add=(objs,key,label,perm,primary)=>{const p=new THREE.Group();objs.forEach(o=>p.add(o));g.add(p);tag(p,key,label,list,primary&&(i===0||(i===4&&key==='fpgaldob')));p.userData.perm=perm;parts.push(p);return p};
- const j3=(opt==='A'?kit.j3:kit.j3B).clone(),plug=new THREE.Mesh(new THREE.BoxGeometry(10.5,5.5,PLUG),connMat);plug.position.set(j3.x,j3.y,j3.z+PLUG/2);
+ const j3=(opt==='A'?kit.j3:kit.j3B).clone(),plug=makePlug();plug.position.set(j3.x,j3.y,j3.z+MH.gap);
  const asics=()=>(opt==='A'?kit.asicHeights:kit.asicHeightsB).map((y,k)=>{const a=(opt==='A'?(k===1||k===2?kit.asic:kit.asicT):(k===1||k===2?kit.asicB:kit.asicTB)).clone();a.position.y=y;return a});
  let asicPart;
  if(opt==='A'){add([kit.ldo.clone()],'fpgaldo','FPGA-LDO Option A','stay',true);add([kit.fe.clone(),plug],'frontend','Frontend FPGA Board','off',true);asicPart=add(asics(),'asic','ASIC boards ×4','stay',true)}
@@ -133,7 +163,7 @@ function headStack(opt,i,list){
  const contact=Math.min(opt==='A'?kit.edgeA:kit.edgeB,rest.min.z);// lowest edge above the shanks touches the scalp
  g.position.set(-(all.min.x+all.max.x)/2,-(all.min.y+all.max.y)/2,-contact);
  const holder=new THREE.Group();holder.rotation.x=-Math.PI/2;holder.add(g);// stack -z (probe direction) → down, +z (cable) → up
- return {holder,g,parts,j3top:new THREE.Vector3(j3.x,j3.y,j3.z+PLUG),W:all.max.x-all.min.x,T:all.max.y-all.min.y,H:all.max.z-contact};
+ return {holder,g,parts,j3top:new THREE.Vector3(j3.x,j3.y,j3.z+MH.out),W:all.max.x-all.min.x,T:all.max.y-all.min.y,H:all.max.z-contact};
 }
 async function buildHead(){
  if(!ready.custom){loading.custom=loading.custom||buildCustom();await loading.custom}
@@ -168,7 +198,7 @@ async function buildHead(){
   sites.forEach(([s,x],i)=>{
    const a=s.g.localToWorld(s.j3top.clone()),off=(i-3.5)*3.2;
    const pts=[a,a.clone().add(new THREE.Vector3(0,18,0)),new THREE.Vector3(x*.5+off*.4,topY+40,cz-95),new THREE.Vector3(off*.6,topY+30,cz-200),new THREE.Vector3(off*.6,topY+15,cz-320)];
-   const c=new THREE.Group();c.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts,false,'centripetal'),64,1.1,8,false),cableMat));
+   const c=new THREE.Group();c.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts,false,'centripetal'),64,MH.cr,12,false),cableMat));
    c.userData.perm='off';set.add(tag(c,'cable','HDMI cable '+(i+1),list,i===3));headCables[opt].push(c);
   });
  }
@@ -177,7 +207,7 @@ async function buildHead(){
 function applyUnplug(k){unplugK=k;for(const opt of ['A','B']){for(const p of headMovers[opt])p.position.z=p.userData.baseZ+LIFT*k;for(const c of headCables[opt])c.visible=k<.02}boxCache=null;if(selected)highlight.box.setFromObject(selected).expandByScalar(.4);render()}
 function setUnplugged(on){unplugged=on;const from=unplugK,to=on?1:0,t0=performance.now();const step=now=>{const u=Math.min(1,(now-t0)/500),e=u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2;applyUnplug(from+(to-from)*e);if(u<1)requestAnimationFrame(step)};requestAnimationFrame(step);const b=$('unplug');b.setAttribute('aria-pressed',String(on));b.textContent=on?'Plug parts back in':'Unplug removable parts';updateLegend()}
 function setHeadOpt(opt){headOpt=opt;for(const o of ['A','B'])if(headSets[o])headSets[o].visible=o===opt;document.querySelectorAll('[data-headopt]').forEach(b=>b.classList.toggle('active',b.dataset.headopt===opt));if(selected)select(null,{notify:false});boxCache=null;updateLegend();render()}
-function updateLegend(){const l=$('legend');if(!l)return;l.innerHTML='<strong>4 Option A + 4 Option B on the head</strong><p><b>'+PERM.stay+':</b> probes, 4 ASIC boards and the FPGA-LDO board (Option A) or the router V3 (Option B)</p><p><b>'+PERM.off+':</b> Frontend FPGA Board, HDMI cable, and the LDO board V3 (Option B)</p><p class="note">Option B: router V3 layout V1 and LDO board V3 layout V8. Press “Unplug removable parts” to lift them off.</p>'}
+function updateLegend(){const l=$('legend');if(!l)return;l.innerHTML='<strong>4 Option A + 4 Option B on the head</strong><p><b>'+PERM.stay+':</b> probes, 4 ASIC boards and the FPGA-LDO board (Option A) or the router V3 (Option B)</p><p><b>'+PERM.off+':</b> Frontend FPGA Board, Micro-HDMI cable, and the LDO board V3 (Option B)</p><p class="note">Option B: router V3 layout V1 and LDO board V3 layout V8. Press “Unplug removable parts” to lift them off.</p>'}
 
 // Direct approach: assembly-model.json is Z-up, centred on the carrier at native (127.5, 67.5).
 function ring(points){const p=new THREE.Path();points.forEach((v,i)=>i?p.lineTo(...v):p.moveTo(...v));p.closePath();return p}
@@ -215,11 +245,11 @@ $('names').onclick=()=>{showAll=!showAll;$('names').setAttribute('aria-pressed',
 $('explode').onclick=()=>setExploded(!exploded);$('zin').onclick=()=>zoomBy(.6);$('zout').onclick=()=>zoomBy(1/.6);canvas.addEventListener('dblclick',e=>zoomToPoint(e.clientX,e.clientY));
 $('fit').onclick=()=>{select(null,{notify:true});fitAll()};
 
-async function setApproach(next){approach=next;document.querySelectorAll('[data-approach]').forEach(b=>b.classList.toggle('active',b.dataset.approach===next));for(const k in roots)roots[k].visible=k===next;document.body.classList.toggle('head-mode',next==='head');if(next==='head')updateLegend();selected=null;highlight.visible=false;$('card').hidden=true;$('scope').textContent=SCOPE[next];boxCache=null;render();
+async function setApproach(next){approach=next;document.querySelectorAll('[data-approach]').forEach(b=>b.classList.toggle('active',b.dataset.approach===next));for(const k in roots)roots[k].visible=k===next;document.body.classList.toggle('head-mode',next==='head');document.body.classList.toggle('direct-mode',next==='direct');if(next==='head')updateLegend();selected=null;highlight.visible=false;$('card').hidden=true;$('scope').textContent=SCOPE[next];boxCache=null;render();
  if(!ready[next]){$('loading').hidden=false;$('loading').textContent='Loading boards…';try{loading[next]=loading[next]||(next==='custom'?buildCustom():next==='head'?buildHead():buildDirect());await loading[next]}catch(err){console.error(err);$('loading').textContent='Unable to load models: '+err.message;return}if(approach!==next)return}
  $('loading').hidden=true;document.body.dataset.ready=next;fitAll(false);parent.postMessage({type:'overview-approach',value:next},location.origin)}
 document.querySelectorAll('[data-approach]').forEach(b=>b.onclick=()=>setApproach(b.dataset.approach));
 window.addEventListener('message',e=>{if(e.origin!==location.origin)return;const d=e.data||{};if(d.type==='overview-set-approach'&&d.value!==approach&&SCOPE[d.value])setApproach(d.value);if(d.type==='overview-focus'){const o=pickables[approach].find(p=>p.userData.key===d.key&&p.userData.primary)||pickables[approach].find(p=>p.userData.key===d.key);if(o)select(o,{focus:true,notify:false})}if(d.type==='overview-fit'){select(null,{notify:false});fitAll()}});
-window.overviewViewer={getState:()=>({approach,ready:{...ready},selected:selected?.userData.key||null,pickables:pickables[approach].length,calls:renderer.info.render.calls}),headInfo:()=>{const f=b=>[b.min.toArray().map(Math.round),b.max.toArray().map(Math.round)];const br=pickables.head.find(o=>o.userData.key==='brain');return ready.head?{brain:f(new THREE.Box3().setFromObject(br)),stacks:f(new THREE.Box3().setFromObject(headSets[headOpt])),asic:f(new THREE.Box3().setFromObject(pickables.head.find(o=>o.userData.key==='asic'&&o.visible!==false&&o.parent.parent.parent===headSets[headOpt]))),head:f(kit.headBox)}:null}};
-document.querySelectorAll('[data-headopt]').forEach(b=>b.onclick=()=>setHeadOpt(b.dataset.headopt));$('unplug').onclick=()=>setUnplugged(!unplugged);
+window.overviewViewer={hdmi:()=>({out:hdmiOut,k:hdmiK,cables:hdmiCables.length,plugs:hdmiCables.map(c=>[c.pa.position.toArray().map(v=>+v.toFixed(2)),c.pb.position.toArray().map(v=>+v.toFixed(2))])}),getState:()=>({approach,ready:{...ready},selected:selected?.userData.key||null,pickables:pickables[approach].length,calls:renderer.info.render.calls}),headInfo:()=>{const f=b=>[b.min.toArray().map(Math.round),b.max.toArray().map(Math.round)];const br=pickables.head.find(o=>o.userData.key==='brain');return ready.head?{brain:f(new THREE.Box3().setFromObject(br)),stacks:f(new THREE.Box3().setFromObject(headSets[headOpt])),asic:f(new THREE.Box3().setFromObject(pickables.head.find(o=>o.userData.key==='asic'&&o.visible!==false&&o.parent.parent.parent===headSets[headOpt]))),head:f(kit.headBox)}:null}};
+document.querySelectorAll('[data-headopt]').forEach(b=>b.onclick=()=>setHeadOpt(b.dataset.headopt));$('unplug').onclick=()=>setUnplugged(!unplugged);$('hdmi-unplug').onclick=()=>{if(ready.custom)setHdmiOut(!hdmiOut)};
 const startApproach=new URLSearchParams(location.search).get('approach');resize();setApproach(SCOPE[startApproach]?startApproach:'custom');if(parent!==window)parent.postMessage({type:'overview-hello'},location.origin);
