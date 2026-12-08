@@ -1,5 +1,5 @@
-// Printable actual-size models (4 Nov 2026). GLBs are Z-up millimetres in the KiCad 3D frame
-// (X right, Y toward the board's north edge); the root is turned so Z points up on screen.
+// 3D models of every board, set V6 (8 Dec 2026). GLBs are KiCad exports (Y up, metres, KiCad page origin);
+// each part is scaled to mm, turned about Y (180° where the board is flipped end for end in a stack) and placed.
 import * as THREE from 'three';
 import {GLTFLoader} from '../overview-3d/vendor/GLTFLoader.js';
 import {OrbitControls} from '../overview-3d/vendor/OrbitControls.js';
@@ -11,7 +11,7 @@ const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});rende
 scene.add(new THREE.HemisphereLight(0xffffff,0x8c9b97,1.9));const sun=new THREE.DirectionalLight(0xffffff,1.7);sun.position.set(60,160,90);scene.add(sun);const fill=new THREE.DirectionalLight(0xffffff,.7);fill.position.set(-120,50,-80);scene.add(fill);
 const controls=new OrbitControls(camera,canvas);controls.addEventListener('change',render);
 const loader=new GLTFLoader(),cache=new Map();
-const root=new THREE.Group();root.rotation.x=-Math.PI/2;scene.add(root);
+const root=new THREE.Group();scene.add(root);
 let data=null,current=null,showDims=true,pickables=[],dimLabels=[],grid=null,boxHelper=null,hovered=null;
 
 function render(){renderer.render(scene,camera);placeLabels()}
@@ -34,10 +34,9 @@ async function show(key){
  const m=data.models.find(x=>x.key===key)||data.models[0];current=m;
  document.querySelectorAll('#items button').forEach(b=>b.classList.toggle('active',b.dataset.key===m.key));
  $('m-name').textContent=m.name;$('m-size').textContent=`${m.size.map(v=>v.toFixed(1)).join(' × ')} mm`;$('m-version').textContent=m.version;$('note').textContent=m.note;
- $('dl-stl').href=m.stl;$('dl-step').href=m.step;$('loading').hidden=false;
+ $('dl-zip').href=m.zip;$('dl-zip').textContent=`STEP + STL (${m.zip_mb} MB) ↓`;$('loading').hidden=false;
  const group=new THREE.Group();pickables=[];
- if(m.parts){const objs=await Promise.all(m.parts.map(p=>loadGLB(p.glb)));objs.forEach((o,i)=>{tidy(o);const g=new THREE.Group();g.add(o);g.userData=m.parts[i];group.add(g);pickables.push(g)})}
- else{const o=await loadGLB(m.glb);tidy(o);group.add(o)}
+ const objs=await Promise.all(m.parts.map(p=>loadGLB(p.glb)));objs.forEach((o,i)=>{const p=m.parts[i];tidy(o);o.scale.setScalar(1000);const g=new THREE.Group();g.add(o);g.rotation.y=p.ry;g.position.set(...p.pos);g.userData=p;group.add(g);if(m.parts.length>1)pickables.push(g)});
  if(current!==m)return;
  root.clear();root.add(group);labels.textContent='';dimLabels=[];
  if(grid)scene.remove(grid);if(boxHelper)scene.remove(boxHelper);
@@ -64,8 +63,8 @@ $('fit').onclick=()=>fit();
 $('dims').onclick=()=>{showDims=!showDims;$('dims').setAttribute('aria-pressed',String(showDims));if(boxHelper)boxHelper.visible=showDims;render()};
 window.addEventListener('message',e=>{if(e.origin!==location.origin)return;const d=e.data||{};if(d.type==='print-set-model'&&data)show(d.key);if(d.type==='presentation-slide-active'&&d.active)resize()});
 
-data=await (await fetch('models.json?v=20261124-v5')).json();
-$('zip').href=data.zip;
+data=await (await fetch('models.json?v=20261208-v6')).json();
+$('zip').href=data.zip;$('zip').textContent=`Download all (STEP + STL, ZIP, ${Math.round(data.zip_mb)} MB) ↓`;
 let lastGroup='';const items=$('items');
 for(const m of data.models){if(m.group!==lastGroup){const g=document.createElement('p');g.className='group';g.textContent=m.group;items.appendChild(g);lastGroup=m.group}
  const b=document.createElement('button');b.dataset.key=m.key;if(m.group.startsWith('Bench'))b.className='bench';b.innerHTML=`<strong></strong><small></small>`;b.querySelector('strong').textContent=m.name;b.querySelector('small').textContent=`${m.size.map(v=>v.toFixed(1)).join(' × ')} mm · ${m.where}`;b.onclick=()=>show(m.key);items.appendChild(b)}
