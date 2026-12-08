@@ -1,0 +1,13 @@
+FPGA-LDO A layout V34 in frame V10: drill files in the Gerber ZIP (read back) against the framed board file
+file                                       span          hits  vias / holes on board  differ  tool sizes (mm)
+FPGA_LDO_A_V34_Frame_V10-front-in1.drl     L1-L2          129                    129       0  0.10
+FPGA_LDO_A_V34_Frame_V10-in1-in6.drl       L2-L7          150                    150       0  0.15, 0.20
+FPGA_LDO_A_V34_Frame_V10-in6-back.drl      L7-L8          127                    127       0  0.10
+FPGA_LDO_A_V34_Frame_V10-PTH.drl           L1-L8          165                    165       0  0.15, 0.60
+FPGA_LDO_A_V34_Frame_V10-NPTH.drl          non-plated      24                     24       0  0.60, 2.00
+all plated                                                571                    571       0
+PTH file: 150 through vias 0.15 mm + 15 plated half holes 0.60 mm (tool marked TA.AperFunction,Plated,PTH,CastelletedDrill). The frame has no plated hole.
+NPTH file: 20 break-off holes 0.60 mm + 4 tooling holes 2.00 mm, all on the frame and the tabs.
+Vias per span and size on the framed board: L1-L2 129 x 0.10, L1-L8 150 x 0.15, L2-L7 47 x 0.15, L2-L7 103 x 0.20, L7-L8 127 x 0.10 (all 556 on the board, none on the frame).
+kicad-cli drill report (aux/drill_report.txt): PTH.drl 165, front-in1.drl 129, in1-in6.drl 150, in6-back.drl 127, NPTH.drl 24
+Positions and sizes of every hit were compared with the board hole by hole (readback2.py): 0 differences.

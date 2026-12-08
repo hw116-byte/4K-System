@@ -1,0 +1,321 @@
+== outline  src (64.651, 47.929, 232.351, 162.079)  new (64.651, 47.929, 232.351, 162.079)  SAME
+== layers    SAME ['L1-Top', 'L2-GND', 'L3-Signal', 'L4-Power', 'L5-GND', 'L6-Bottom']
+== pad nets: changed 0, pads gone/moved 0, pads new/moved 0
+== ref.pad -> net differences (position ignored): 0
+== footprints: 359 src, 359 new, different 0
+== via types (top, bottom, drill, pad): count src -> new
+   ('L1-Top', 'L6-Bottom', 0.15, 0.25)           210 ->  210
+   ('L1-Top', 'L6-Bottom', 0.2, 0.3)             142 ->  142
+   ('L1-Top', 'L6-Bottom', 0.2, 0.4)             517 ->  517
+   ('L1-Top', 'L6-Bottom', 0.2, 0.45)             69 ->   69
+   ('L1-Top', 'L6-Bottom', 0.3, 0.5)              12 ->   12
+   ('L1-Top', 'L6-Bottom', 0.3, 0.6)              79 ->  101
+== narrowest track per layer: src -> new
+   L1-Top             0.14 -> 0.14
+   L3-Signal          0.15 -> 0.15
+   L6-Bottom          0.15 -> 0.15
+== power nets, before then after
+  +1.2V_DDR
+     src: vias   3 | pour mm2  | trk L1:1.8mm[0.2] L3:46.9mm[0.2] L6:81.7mm[0.2]
+     new: vias   3 | pour mm2  | trk L1:1.8mm[0.2] L3:46.9mm[0.2] L6:81.7mm[0.2]
+  +1.8V
+     src: vias   4 | pour mm2  | trk L1:13.5mm[0.3] L3:1.3mm[0.3] L6:125.5mm[0.2,0.3]
+     new: vias   4 | pour mm2  | trk L1:13.5mm[0.3] L3:1.3mm[0.3] L6:125.5mm[0.2,0.3]
+  +3.3V
+     src: vias  83 | pour mm2 L4:857(1pc) L5:913(1pc) | trk L1:52.1mm[0.2,0.3,0.4] L3:58.8mm[0.2,0.3,0.4] L6:162.1mm[0.2,0.25,0.26,0.3,0.4]
+     new: vias  83 | pour mm2 L4:857(1pc) L5:913(1pc) | trk L1:52.1mm[0.2,0.3,0.4] L3:58.8mm[0.2,0.3,0.4] L6:162.1mm[0.2,0.25,0.26,0.3,0.4]
+  +3.3VAUX_PCIE
+     src: vias   0 | pour mm2  | trk L1:17.6mm[0.4]
+     new: vias   0 | pour mm2  | trk L1:17.6mm[0.4]
+  +3.3VAUX_PCIE_C
+     src: vias   0 | pour mm2  | trk L1:14.5mm[0.4]
+     new: vias   0 | pour mm2  | trk L1:14.5mm[0.4]
+  +3.3V_PCIE_C
+     src: vias   2 | pour mm2  | trk L1:2.5mm[0.5] L6:18.5mm[0.5]
+     new: vias   2 | pour mm2  | trk L1:2.5mm[0.5] L6:18.5mm[0.5]
+  +12V_PCIE_C
+     src: vias   1 | pour mm2  | trk L1:3.5mm[0.3] L3:11.2mm[0.2] L6:1.8mm[0.25]
+     new: vias   1 | pour mm2  | trk L1:3.5mm[0.3] L3:11.2mm[0.2] L6:1.8mm[0.25]
+  FE_5V_OVP_FLT_N
+     src: vias   0 | pour mm2  | trk L6:6.7mm[0.2]
+     new: vias   0 | pour mm2  | trk L6:6.7mm[0.2]
+  FE_5V_OVP_GATE
+     src: vias   0 | pour mm2  | trk L6:16.4mm[0.25]
+     new: vias   0 | pour mm2  | trk L6:16.4mm[0.25]
+  FE_5V_OVP_OV
+     src: vias   0 | pour mm2  | trk L6:3.8mm[0.2]
+     new: vias   0 | pour mm2  | trk L6:3.8mm[0.2]
+  FE_5V_OVP_SHDN_N
+     src: vias   0 | pour mm2  | trk L6:2.4mm[0.2]
+     new: vias   0 | pour mm2  | trk L6:2.4mm[0.2]
+  FE_5V_OVP_UV
+     src: vias   0 | pour mm2  | trk L6:3.5mm[0.2]
+     new: vias   0 | pour mm2  | trk L6:3.5mm[0.2]
+  FTDI3V3_PHY
+     src: vias   3 | pour mm2  | trk L1:0.4mm[0.2] L3:16.2mm[0.2,0.3] L6:7.9mm[0.2,0.3]
+     new: vias   3 | pour mm2  | trk L1:0.4mm[0.2] L3:16.2mm[0.2,0.3] L6:7.9mm[0.2,0.3]
+  FTDI3V3_PLL
+     src: vias   3 | pour mm2  | trk L1:0.5mm[0.2] L3:19.3mm[0.15,0.2] L6:6.2mm[0.15,0.2,0.3]
+     new: vias   3 | pour mm2  | trk L1:0.5mm[0.2] L3:19.3mm[0.15,0.2] L6:6.2mm[0.15,0.2,0.3]
+  FTDI5V_FILTERED
+     src: vias   2 | pour mm2  | trk L1:22.0mm[0.2,0.25] L6:2.0mm[0.2]
+     new: vias   2 | pour mm2  | trk L1:22.0mm[0.2,0.25] L6:2.0mm[0.2]
+  PCIE_PERST_B_3V3
+     src: vias   1 | pour mm2  | trk L1:2.1mm[0.15] L6:20.3mm[0.15]
+     new: vias   1 | pour mm2  | trk L1:2.1mm[0.15] L6:20.3mm[0.15]
+  PCIE_SMCLK_3V3
+     src: vias   0 | pour mm2  | trk L1:18.1mm[0.15]
+     new: vias   0 | pour mm2  | trk L1:18.1mm[0.15]
+  PCIE_SMDAT_3V3
+     src: vias   0 | pour mm2  | trk L1:18.0mm[0.15]
+     new: vias   0 | pour mm2  | trk L1:18.0mm[0.15]
+  PCIE_WAKE_B_3V3
+     src: vias   2 | pour mm2  | trk L1:5.5mm[0.15] L6:11.6mm[0.15]
+     new: vias   2 | pour mm2  | trk L1:5.5mm[0.15] L6:11.6mm[0.15]
+  DGND
+     src: vias 393 | pour mm2 L1:66(3pc) L2:16266(18pc) L4:13502(53pc) L5:13816(28pc) L6:523(6pc) | trk L1:123.9mm[0.15,0.2,0.23,0.25,0.3,0.4] L6:128.3mm[0.2,0.25,0.26,0.3,0.5,0.8]
+     new: vias 393 | pour mm2 L1:66(3pc) L2:16250(18pc) L4:13467(53pc) L5:13807(28pc) L6:519(6pc) | trk L1:123.9mm[0.15,0.2,0.23,0.25,0.3,0.4] L6:128.3mm[0.2,0.25,0.26,0.3,0.5,0.8]
+  FE_5V
+     src: vias  63 | pour mm2 L4:161(1pc) L5:1432(1pc) | trk L6:63.0mm[0.2,0.25,0.3,0.4,0.8,1.4,2.2]
+     new: vias  71 | pour mm2 L4:161(1pc) L5:1426(1pc) L6:76(1pc) | trk L6:63.0mm[0.2,0.25,0.3,0.4,0.8,1.4,2.2]
+  FE_5V_RAW
+     src: vias  29 | pour mm2 L1:43(2pc) L4:273(1pc) | trk L1:16.4mm[0.25,0.3,0.4] L6:23.2mm[0.2,0.25,0.8,1.4,1.8]
+     new: vias  29 | pour mm2 L1:43(2pc) L4:273(1pc) L6:26(1pc) | trk L1:16.4mm[0.25,0.3,0.4] L6:23.2mm[0.2,0.25,0.8,1.4,1.8]
+  FTDI3V3
+     src: vias  12 | pour mm2  | trk L1:10.7mm[0.15,0.2,0.4] L3:19.6mm[0.2,0.4] L6:76.0mm[0.2,0.3,0.4]
+     new: vias  12 | pour mm2  | trk L1:10.7mm[0.15,0.2,0.4] L3:19.6mm[0.2,0.4] L6:76.0mm[0.2,0.3,0.4]
+  GNDADC
+     src: vias   0 | pour mm2  | trk L1:0.8mm[0.25]
+     new: vias   0 | pour mm2  | trk L1:0.8mm[0.25]
+  JTAG_TCK_1V8
+     src: vias   4 | pour mm2  | trk L1:25.8mm[0.15] L3:4.6mm[0.15] L6:202.4mm[0.15]
+     new: vias   4 | pour mm2  | trk L1:25.8mm[0.15] L3:4.6mm[0.15] L6:202.4mm[0.15]
+  JTAG_TDI_1V8
+     src: vias   4 | pour mm2  | trk L3:36.0mm[0.15] L6:189.9mm[0.15]
+     new: vias   4 | pour mm2  | trk L3:36.0mm[0.15] L6:189.9mm[0.15]
+  JTAG_TDO_1V8
+     src: vias   5 | pour mm2  | trk L3:52.6mm[0.15] L6:172.3mm[0.15]
+     new: vias   5 | pour mm2  | trk L3:52.6mm[0.15] L6:172.3mm[0.15]
+  JTAG_TMS_1V8
+     src: vias   6 | pour mm2  | trk L3:60.5mm[0.15] L6:166.2mm[0.15]
+     new: vias   6 | pour mm2  | trk L3:60.5mm[0.15] L6:166.2mm[0.15]
+  Net-(U4-Vcca)
+     src: vias   0 | pour mm2  | trk L1:10.8mm[0.15]
+     new: vias   0 | pour mm2  | trk L1:10.8mm[0.15]
+  Net-(U501-VCCA)
+     src: vias   1 | pour mm2  | trk L6:1.9mm[0.15]
+     new: vias   1 | pour mm2  | trk L6:1.9mm[0.15]
+  PORT1_5V
+     src: vias   4 | pour mm2 L4:94(1pc) | trk L1:2.9mm[0.23,0.5] L6:23.5mm[0.5]
+     new: vias   4 | pour mm2 L4:94(1pc) | trk L1:2.9mm[0.23,0.5] L6:23.5mm[0.5,0.6,0.7,0.8]
+  PORT2_5V
+     src: vias   4 | pour mm2 L4:49(1pc) | trk L1:3.4mm[0.23,0.5] L6:10.3mm[0.5]
+     new: vias   4 | pour mm2 L4:49(1pc) | trk L1:3.4mm[0.23,0.5] L6:10.3mm[0.5,0.8]
+  PORT3_5V
+     src: vias   4 | pour mm2 L4:45(1pc) | trk L1:3.4mm[0.23,0.5] L6:10.9mm[0.5]
+     new: vias   4 | pour mm2 L4:45(1pc) | trk L1:3.4mm[0.23,0.5] L6:10.9mm[0.5,0.6,0.8]
+  PORT4_5V
+     src: vias   4 | pour mm2 L4:45(1pc) | trk L1:3.4mm[0.23,0.5] L6:10.9mm[0.5]
+     new: vias   4 | pour mm2 L4:45(1pc) | trk L1:3.4mm[0.23,0.5] L6:10.9mm[0.5,0.8]
+  PORT5_5V
+     src: vias   4 | pour mm2 L4:45(1pc) | trk L1:3.4mm[0.23,0.5] L6:10.9mm[0.5]
+     new: vias   4 | pour mm2 L4:45(1pc) | trk L1:3.4mm[0.23,0.5] L6:10.9mm[0.5,0.8]
+  PORT6_5V
+     src: vias   4 | pour mm2 L4:49(1pc) | trk L1:3.4mm[0.23,0.5] L6:11.4mm[0.5]
+     new: vias   4 | pour mm2 L4:49(1pc) | trk L1:3.4mm[0.23,0.5] L6:11.4mm[0.5,0.8]
+  PORT7_5V
+     src: vias   4 | pour mm2 L4:46(1pc) | trk L1:3.4mm[0.23,0.5] L6:11.5mm[0.5]
+     new: vias   4 | pour mm2 L4:46(1pc) | trk L1:3.4mm[0.23,0.5] L6:11.5mm[0.5,0.7,0.8]
+  PORT8_5V
+     src: vias   4 | pour mm2 L4:48(1pc) | trk L1:3.4mm[0.23,0.5] L6:9.2mm[0.5]
+     new: vias   4 | pour mm2 L4:48(1pc) | trk L1:3.4mm[0.23,0.5] L6:9.2mm[0.6,0.8]
+  USB5V
+     src: vias   6 | pour mm2  | trk L1:1.4mm[0.5] L3:18.1mm[0.5] L6:16.0mm[0.5]
+     new: vias   6 | pour mm2  | trk L1:1.4mm[0.5] L3:18.1mm[0.5] L6:16.0mm[0.5]
+  VREF_SELECTED
+     src: vias   6 | pour mm2  | trk L1:0.1mm[0.15] L3:70.9mm[0.15,0.2] L6:184.8mm[0.15,0.2]
+     new: vias   6 | pour mm2  | trk L1:0.1mm[0.15] L3:70.9mm[0.15,0.2] L6:184.8mm[0.15,0.2]
+== other nets whose tracks/vias changed
+  +VDCIN                       src: vias  36 | pour mm2 L1:44(2pc) L4:940(1pc) | trk L1:27.6mm[0.25,0.3,0.5,0.7,1.0,1.25] L3:66.5mm[0.2] L6:15.7mm[0.2]
+                               new: vias  50 | pour mm2 L1:84(3pc) L4:971(1pc) | trk L1:27.6mm[0.25,0.3,0.5,0.7,1.0,1.25] L3:66.5mm[0.2] L6:15.7mm[0.2]
+   total changed signal nets: 1
+== inner plane layers in NEW: what is on them
+  L2-GND: DGND[pour 16250mm2 18pc]
+  L3-Signal: 94 nets (signal layer)
+  L4-Power: +3.3V[pour 857mm2 1pc]; +VDCIN[pour 971mm2 1pc]; DGND[pour 13467mm2 53pc]; FE_5V[pour 161mm2 1pc]; FE_5V_RAW[pour 273mm2 1pc]; PORT1_5V[pour 94mm2 1pc]; PORT2_5V[pour 49mm2 1pc]; PORT3_5V[pour 45mm2 1pc]; PORT4_5V[pour 45mm2 1pc]; PORT5_5V[pour 45mm2 1pc]; PORT6_5V[pour 49mm2 1pc]; PORT7_5V[pour 46mm2 1pc]; PORT8_5V[pour 48mm2 1pc]
+  L5-GND: +3.3V[pour 913mm2 1pc]; DGND[pour 13807mm2 28pc]; FE_5V[pour 1426mm2 1pc]
+== vias of the same net within 1.5 mm / 3 mm of each connector (J*) power pad: src -> new
+   J4   2    DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J500 A1   DGND               1.5mm:  1 ->  1    3mm:  4 ->  4
+   J500 A4   USB5V              1.5mm:  1 ->  1    3mm:  1 ->  1
+   J500 A9   USB5V              1.5mm:  1 ->  1    3mm:  1 ->  1
+   J500 A12  DGND               1.5mm:  1 ->  1    3mm:  2 ->  2
+   J500 B1   DGND               1.5mm:  1 ->  1    3mm:  2 ->  2
+   J500 B4   USB5V              1.5mm:  1 ->  1    3mm:  1 ->  1
+   J500 B9   USB5V              1.5mm:  1 ->  1    3mm:  1 ->  1
+   J500 B12  DGND               1.5mm:  1 ->  1    3mm:  4 ->  4
+   J6   A2   +12V_PCIE_C        1.5mm:  0 ->  0    3mm:  1 ->  1
+   J6   A3   +12V_PCIE_C        1.5mm:  0 ->  0    3mm:  1 ->  1
+   J6   A4   DGND               1.5mm:  0 ->  0    3mm:  1 ->  1
+   J6   A9   +3.3V_PCIE_C       1.5mm:  0 ->  0    3mm:  1 ->  1
+   J6   A10  +3.3V_PCIE_C       1.5mm:  0 ->  0    3mm:  0 ->  0
+   J6   A11  PCIE_PERST_B_3V3   1.5mm:  0 ->  0    3mm:  0 ->  0
+   J6   A12  DGND               1.5mm:  0 ->  0    3mm:  1 ->  1
+   J6   A15  DGND               1.5mm:  0 ->  0    3mm:  1 ->  1
+   J6   A18  DGND               1.5mm:  0 ->  0    3mm:  2 ->  2
+   J6   A20  DGND               1.5mm:  0 ->  0    3mm:  1 ->  1
+   J6   A23  DGND               1.5mm:  0 ->  0    3mm:  2 ->  2
+   J6   A24  DGND               1.5mm:  0 ->  0    3mm:  2 ->  2
+   J6   A27  DGND               1.5mm:  0 ->  0    3mm:  2 ->  2
+   J6   A28  DGND               1.5mm:  0 ->  0    3mm:  2 ->  2
+   J6   A31  DGND               1.5mm:  0 ->  0    3mm:  2 ->  2
+   J6   A34  DGND               1.5mm:  0 ->  0    3mm:  2 ->  2
+   J6   A37  DGND               1.5mm:  0 ->  0    3mm:  3 ->  3
+   J6   A38  DGND               1.5mm:  0 ->  0    3mm:  3 ->  3
+   J6   A41  DGND               1.5mm:  0 ->  0    3mm:  3 ->  3
+   J6   A42  DGND               1.5mm:  0 ->  0    3mm:  3 ->  3
+   J6   A45  DGND               1.5mm:  0 ->  0    3mm:  3 ->  3
+   J6   A46  DGND               1.5mm:  0 ->  0    3mm:  3 ->  3
+   J6   A49  DGND               1.5mm:  0 ->  0    3mm:  2 ->  2
+   J6   B1   +12V_PCIE_C        1.5mm:  0 ->  0    3mm:  1 ->  1
+   J6   B2   +12V_PCIE_C        1.5mm:  0 ->  0    3mm:  1 ->  1
+   J6   B3   +12V_PCIE_C        1.5mm:  0 ->  0    3mm:  1 ->  1
+   J6   B4   DGND               1.5mm:  0 ->  0    3mm:  1 ->  1
+   J6   B5   PCIE_SMCLK_3V3     1.5mm:  0 ->  0    3mm:  0 ->  0
+   J6   B6   PCIE_SMDAT_3V3     1.5mm:  0 ->  0    3mm:  0 ->  0
+   J6   B7   DGND               1.5mm:  0 ->  0    3mm:  1 ->  1
+   J6   B8   +3.3V_PCIE_C       1.5mm:  0 ->  0    3mm:  1 ->  1
+   J6   B10  +3.3VAUX_PCIE_C    1.5mm:  0 ->  0    3mm:  0 ->  0
+   J6   B11  PCIE_WAKE_B_3V3    1.5mm:  0 ->  0    3mm:  0 ->  0
+   J6   B13  DGND               1.5mm:  0 ->  0    3mm:  1 ->  1
+   J6   B16  DGND               1.5mm:  0 ->  0    3mm:  1 ->  1
+   J6   B18  DGND               1.5mm:  0 ->  0    3mm:  2 ->  2
+   J6   B21  DGND               1.5mm:  0 ->  0    3mm:  1 ->  1
+   J6   B22  DGND               1.5mm:  0 ->  0    3mm:  1 ->  1
+   J6   B25  DGND               1.5mm:  0 ->  0    3mm:  1 ->  1
+   J6   B26  DGND               1.5mm:  0 ->  0    3mm:  1 ->  1
+   J6   B29  DGND               1.5mm:  0 ->  0    3mm:  1 ->  1
+   J6   B32  DGND               1.5mm:  0 ->  0    3mm:  2 ->  2
+   J6   B35  DGND               1.5mm:  0 ->  0    3mm:  3 ->  3
+   J6   B36  DGND               1.5mm:  0 ->  0    3mm:  3 ->  3
+   J6   B39  DGND               1.5mm:  0 ->  0    3mm:  3 ->  3
+   J6   B40  DGND               1.5mm:  0 ->  0    3mm:  3 ->  3
+   J6   B43  DGND               1.5mm:  0 ->  0    3mm:  3 ->  3
+   J6   B44  DGND               1.5mm:  0 ->  0    3mm:  3 ->  3
+   J6   B47  DGND               1.5mm:  0 ->  0    3mm:  3 ->  3
+   J6   B49  DGND               1.5mm:  0 ->  0    3mm:  2 ->  2
+   J610 SH   DGND               1.5mm:  0 ->  0    3mm:  1 ->  1
+   J610 SH   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J610 SH   DGND               1.5mm:  0 ->  0    3mm:  1 ->  1
+   J610 SH   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J610 4    DGND               1.5mm:  2 ->  2    3mm:  4 ->  4
+   J610 7    DGND               1.5mm:  2 ->  2    3mm:  5 ->  5
+   J610 10   DGND               1.5mm:  3 ->  3    3mm:  5 ->  5
+   J610 13   DGND               1.5mm:  3 ->  3    3mm:  5 ->  5
+   J610 16   DGND               1.5mm:  2 ->  2    3mm:  5 ->  5
+   J610 19   PORT1_5V           1.5mm:  0 ->  0    3mm:  2 ->  2
+   J611 SH   DGND               1.5mm:  0 ->  0    3mm:  1 ->  1
+   J611 SH   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J611 SH   DGND               1.5mm:  0 ->  0    3mm:  1 ->  1
+   J611 SH   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J611 4    DGND               1.5mm:  2 ->  2    3mm:  4 ->  4
+   J611 7    DGND               1.5mm:  2 ->  2    3mm:  5 ->  5
+   J611 10   DGND               1.5mm:  3 ->  3    3mm:  5 ->  5
+   J611 13   DGND               1.5mm:  3 ->  3    3mm:  5 ->  5
+   J611 16   DGND               1.5mm:  2 ->  2    3mm:  5 ->  5
+   J611 19   PORT2_5V           1.5mm:  0 ->  0    3mm:  2 ->  2
+   J612 SH   DGND               1.5mm:  0 ->  0    3mm:  1 ->  1
+   J612 SH   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J612 SH   DGND               1.5mm:  0 ->  0    3mm:  1 ->  1
+   J612 SH   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J612 4    DGND               1.5mm:  2 ->  2    3mm:  4 ->  4
+   J612 7    DGND               1.5mm:  2 ->  2    3mm:  5 ->  5
+   J612 10   DGND               1.5mm:  3 ->  3    3mm:  5 ->  5
+   J612 13   DGND               1.5mm:  3 ->  3    3mm:  5 ->  5
+   J612 16   DGND               1.5mm:  2 ->  2    3mm:  5 ->  5
+   J612 19   PORT3_5V           1.5mm:  0 ->  0    3mm:  2 ->  2
+   J613 SH   DGND               1.5mm:  0 ->  0    3mm:  1 ->  1
+   J613 SH   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J613 SH   DGND               1.5mm:  0 ->  0    3mm:  1 ->  1
+   J613 SH   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J613 4    DGND               1.5mm:  2 ->  2    3mm:  4 ->  4
+   J613 7    DGND               1.5mm:  2 ->  2    3mm:  5 ->  5
+   J613 10   DGND               1.5mm:  3 ->  3    3mm:  5 ->  5
+   J613 13   DGND               1.5mm:  3 ->  3    3mm:  5 ->  5
+   J613 16   DGND               1.5mm:  2 ->  2    3mm:  5 ->  5
+   J613 19   PORT4_5V           1.5mm:  0 ->  0    3mm:  2 ->  2
+   J614 SH   DGND               1.5mm:  0 ->  0    3mm:  1 ->  1
+   J614 SH   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J614 SH   DGND               1.5mm:  0 ->  0    3mm:  1 ->  1
+   J614 SH   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J614 4    DGND               1.5mm:  2 ->  2    3mm:  4 ->  4
+   J614 7    DGND               1.5mm:  2 ->  2    3mm:  5 ->  5
+   J614 10   DGND               1.5mm:  3 ->  3    3mm:  5 ->  5
+   J614 13   DGND               1.5mm:  3 ->  3    3mm:  5 ->  5
+   J614 16   DGND               1.5mm:  2 ->  2    3mm:  5 ->  5
+   J614 19   PORT5_5V           1.5mm:  0 ->  0    3mm:  2 ->  2
+   J615 SH   DGND               1.5mm:  0 ->  0    3mm:  1 ->  1
+   J615 SH   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J615 SH   DGND               1.5mm:  0 ->  0    3mm:  1 ->  1
+   J615 SH   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J615 4    DGND               1.5mm:  2 ->  2    3mm:  4 ->  4
+   J615 7    DGND               1.5mm:  2 ->  2    3mm:  5 ->  5
+   J615 10   DGND               1.5mm:  3 ->  3    3mm:  5 ->  5
+   J615 13   DGND               1.5mm:  3 ->  3    3mm:  5 ->  5
+   J615 16   DGND               1.5mm:  2 ->  2    3mm:  5 ->  5
+   J615 19   PORT6_5V           1.5mm:  0 ->  0    3mm:  2 ->  2
+   J616 SH   DGND               1.5mm:  0 ->  0    3mm:  1 ->  1
+   J616 SH   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J616 SH   DGND               1.5mm:  0 ->  0    3mm:  1 ->  1
+   J616 SH   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J616 4    DGND               1.5mm:  2 ->  2    3mm:  4 ->  4
+   J616 7    DGND               1.5mm:  2 ->  2    3mm:  5 ->  5
+   J616 10   DGND               1.5mm:  3 ->  3    3mm:  5 ->  5
+   J616 13   DGND               1.5mm:  3 ->  3    3mm:  5 ->  5
+   J616 16   DGND               1.5mm:  2 ->  2    3mm:  5 ->  5
+   J616 19   PORT7_5V           1.5mm:  0 ->  0    3mm:  2 ->  2
+   J617 SH   DGND               1.5mm:  0 ->  0    3mm:  3 ->  3
+   J617 SH   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J617 SH   DGND               1.5mm:  0 ->  0    3mm:  1 ->  1
+   J617 SH   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J617 4    DGND               1.5mm:  2 ->  2    3mm:  4 ->  4
+   J617 7    DGND               1.5mm:  2 ->  2    3mm:  5 ->  5
+   J617 10   DGND               1.5mm:  3 ->  3    3mm:  5 ->  5
+   J617 13   DGND               1.5mm:  3 ->  3    3mm:  5 ->  5
+   J617 16   DGND               1.5mm:  2 ->  2    3mm:  5 ->  5
+   J617 19   PORT8_5V           1.5mm:  0 ->  0    3mm:  2 ->  2
+   J900 27   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J900 28   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J901 28   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J902 5    DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J902 6    DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J902 7    DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J902 8    DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J902 9    DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J902 10   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J902 11   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J902 12   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J902 13   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J902 14   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J910 29   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J911 1    DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J911 2    DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J911 3    DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J911 4    DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J911 5    DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J911 6    DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J911 7    DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J911 8    DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J911 9    DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J911 10   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J911 11   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J911 12   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J911 13   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J911 14   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J911 15   DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J920 1    +1.2V_DDR          1.5mm:  0 ->  0    3mm:  0 ->  0
+   J922 1    +1.8V              1.5mm:  0 ->  0    3mm:  0 ->  0
+   J923 1    DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J925 1    DGND               1.5mm:  0 ->  0    3mm:  0 ->  0
+   J926 1    +3.3V              1.5mm:  0 ->  0    3mm:  0 ->  0
+   J930 1    DGND               1.5mm:  0 ->  0    3mm:  0 ->  0

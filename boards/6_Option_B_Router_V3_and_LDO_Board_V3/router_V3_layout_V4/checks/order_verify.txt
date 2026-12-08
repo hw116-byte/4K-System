@@ -1,0 +1,77 @@
+== router layout V4  (out/order_V2/)
+PASS  board file used = the frozen source board, SHA-256 73138ba0dc00af88
+PASS  schematic used = the frozen source schematic, SHA-256 31149767ba4c4066
+PASS  work copy router/src = the source project folder, all 17 files byte for byte (after every export and check)
+PASS  no DRC exclusions: project file lists [], reports carry 0 excluded items
+PASS  DRC as saved, with schematic parity (KiCad 10.0.6, --severity-all): 0 errors, 0 unconnected, 0 parity; warnings {'holes_co_located': 42}
+PASS  DRC with --refill-zones: 0 errors, 0 unconnected, 0 parity; warnings {'holes_co_located': 42}; the same 42 places as the saved run
+NOTE  DRC checks set to "ignore" in the project (not run, as in the 26 Nov model): missing_courtyard, track_not_centered_on_via, tuning_profile_track_geometries, footprint_filters_mismatch, footprint_type_mismatch, lib_footprint_issues, lib_footprint_mismatch
+PASS  ERC (--severity-all): 0 violations
+NOTE  ERC checks set to "ignore" in the project: single_global_label, four_way_junction, simulation_model_issue, footprint_filter
+PASS  Option_B_Router_V3_Layout_V4_Gerbers.zip: ZIP test passed, 18 files
+PASS  file count 18
+PASS  no drawing, job or text file inside the upload ZIP
+PASS  Gerber and drill read-back of the unpacked ZIP against the board: 0 problems []
+PASS  6 copper layers: via pads [197, 262, 214, 214, 346, 281], tracks [68, 60, 0, 0, 57, 91], pad flashes [88, 0, 0, 0, 0, 240] (board = file on every layer)
+PASS  outline: one closed loop, 22.69 x 17.62 mm
+PASS  drill front-in1.drl: 48 hits = 48 board vias L1-L2, same positions and size {'1': 0.1}
+PASS  drill in1-in4.drl: 65 hits = 65 board vias L2-L5, same positions and size {'1': 0.15}
+PASS  drill in4-back.drl: 132 hits = 132 board vias L5-L6, same positions and size {'1': 0.1}
+PASS  drill PTH: 149 round holes + 0 slots = 149 through vias + 0 plated pad holes, same positions; sizes {'0.15': 149}
+PASS  drill NPTH: 0 holes = 0 on the board
+PASS  mask top: 88 openings = 88 pads, none elsewhere (vias outside pads are covered)
+PASS  paste top: 87 openings = 87 pads with paste
+NOTE  legend top: line widths {'0.12': 9, '0.15': 260}; thinner than 0.15 mm: 9 (named in the notes)
+PASS  mask bottom: 240 openings = 240 pads, none elsewhere (vias outside pads are covered)
+PASS  paste bottom: 240 openings = 240 pads with paste
+NOTE  legend bottom: line widths {'0.12': 27, '0.15': 169}; thinner than 0.15 mm: 27 (named in the notes)
+PASS  BOM: 4 lines, 6 parts = the 6 fitted footprints of the board, each once
+PASS  BOM: every JLC part number = the LCSC field of the footprint
+PASS  BOM: quantities = designator counts
+NOTE  not fitted (no part): TP7
+PASS  CPL: 6 rows = the fitted footprints
+PASS  CPL: layer of every row = the board side ({'Bottom': 3, 'Top': 3})
+PASS  CPL: rotation of all 6 rows = the angle at which the JLC library footprint lands on the board pads (libangle.py, own run)
+PASS  CPL: X, Y of every row = where the library origin has to sit (KiCad anchor, or anchor + offset where the library origin differs) []
+PASS  worst library pad to board pad distance at the CPL angle: 0.220 mm (J6)
+PASS  [J7 pin] J7 has one pad on the board (board dump and measure_board.py)
+PASS  pin-1 table: 5 rows, each at the board pad 1 of that part (J7: its one solder pad)
+PASS  pin-1 table covers every polarised or keyed part
+PASS  remarks: PCB 198 of 200 characters, assembly 496 of 500
+PASS  notes: no review-only, missing-parts or payment wording
+PASS  remarks are plain ASCII
+PASS  parts_status.csv: one row per BOM line, read 2026-12-07 21:42 CST
+PASS  router ZIP members = the exported files, byte for byte
+PASS  schematic PDF = the layout V4 record's file (OPTB_ROUTER_V3_LAYOUT_V4/out), SHA-256 03efd38ae177adb7
+-- end of the 26 Nov model's checks; added with layout V3 and kept for layout V4 below ([J7 pin] = rewritten for the upright pin)
+PASS  schematic PDF: 1 page(s), page text and drawing content = a fresh export from the schematic copy today
+PASS  drawings: layers.pdf has 6 pages (one per copper layer), the other 5 PDFs one page each
+PASS  order folder holds exactly the 12 files asked for, none named for layout V1 or V3
+PASS  assembly and layer drawings = the kicad-cli exports, byte for byte
+PASS  drill files together: 394 plated hits = 394 vias on the board (board has no drilled pad and no non-plated hole)
+PASS  kicad-cli drill report gives the same counts per file: {'PTH.drl': 149, 'front-in1.drl': 48, 'in1-in4.drl': 65, 'in4-back.drl': 132, 'NPTH.drl': 0}
+PASS  CPL bottom rows ['J5', 'J4', 'J6']: rotation = 180 - KiCad bottom angle (JLC bottom convention, library offset 0): [180.0, 180.0, 180.0]
+PASS  CPL top rows: rotation = KiCad angle (library offset 0 on J3, J7, R6): [('J3', 0.0), ('J7', 180.0), ('R6', 0.0)]
+PASS  [J7 pin] J7 CPL row: 110.0000mm, -125.3500mm, Top, 180.0
+PASS  [J7 pin] J7 at 180 deg: JLC library pad 1 lands on the board pad (X 110.000 Y -125.350 = the CPL point), pad centre error 0.000 mm
+PASS  [J7 pin] J7 at 180 deg: JLC's pad box lies on the board pad (0.0000 mm) and JLC's body (component-shape layer, 2.0 x 2.0 mm base) on the base drawn on the board (0.0001 mm); its centre X 110.000 Y -124.400 is the board's pin axis X 110.000 Y -124.400, NORTH of the pad centre
+PASS  [J7 pin] J7: the other three angles miss (the pad centre fits at every angle; worst of pad box / body box error: 0 deg 1.900, 90 deg 1.305, 270 deg 1.305 mm, each over 1.0 mm)
+PASS  [J7 pin] J7 land pattern, JLC library against the board: one pad 0.89 x 3.5 mm against 0.89 x 3.5 mm, size difference [0.0, 0.0] mm, JLC pad at its footprint origin
+PASS  [J7 pin] J7: JLC's lead-shape layer lies inside the board pad, the tail drawn on the board lies inside the pad, and JLC's 3D outline (base + tail) [109.0, 123.388, 111.0, 126.588] covers the board's base + tail [109.0, 123.4, 111.0, 126.6] within 0.05 mm: the tail points SOUTH
+PASS  [J7 pin] J7: JLC's 3D model (aux/easyeda_3d) has a 0.5 x 0.5 mm pin on the centre of a 2.0 mm wide base and a tail reaching 2.20 mm from the pin axis, as drawn on the board (pin [0.5, 0.5] mm, tail end 2.20 mm from the axis)
+PASS  [J7 pin] J7: JLC library footprint for C2882892 was read from the easyeda API (aux/easyeda/C2882892.json, read 2026-12-07 21:38 CST)
+PASS  [J7 pin] Gerbers (top): one paste opening, one mask opening and one copper pad on the J7 pad, each 0.89 x 3.5 mm (R)
+PASS  TP7: copper pad and mask opening in the Gerbers, no paste opening, not in the BOM or CPL (bare copper)
+PASS  [J7 pin] notes: the 14 J7 / TP7 / panel statements are there with the measured numbers (base 0.345 mm inside the east edge, pad 0.835 mm from the south edge, no-tab stretch Y -123.000 to -127.935) []
+PASS  [J7 pin] notes, BOM and pin-1 table: nothing left of the layout V3 wire terminal (WAGO, wire opening, rear tab, two pads, C2765059)
+PASS  [J7 pin] J7 distances recomputed from the board dump and the outline: base east side X 111.000, courtyard east side X 111.250, east edge X 111.345; pad south side Y 127.100, south edge Y 127.935
+PASS  [J7 pin] the no-tab stretch on the east edge (Y -123.000 to -127.935) covers everything J7 draws (courtyard Y -123.150 to -127.350) and starts south of R6 (pads end at Y -118.120)
+PASS  board edge used for those distances = the Gerber outline (centre of the Edge.Cuts line), 22.69 x 17.62 mm
+PASS  [J7 pin] remark boxes: PCB remark names the no-tab edges; assembly remark names C2882892, the solder tail on the pad, the pin standing vertical, paste on the pad and TP7 bare copper
+PASS  parts_status.csv: need = 5 x per board; status follows the rule (tight = orderable under 2 x need): [('C294544', 'need 5', 'orderable 8972', 'in stock'), ('C312960', 'need 15', 'orderable 4509', 'in stock'), ('C2882892', 'need 5', 'orderable 8279', 'in stock'), ('C25744', 'need 5', 'orderable 19173409', 'in stock')]
+PASS  parts_status.csv numbers = the saved jlc_stock.py answers (router/aux/jlc_stock_raw.json)
+PASS  KiCad ZIP (Option_B_Router_V3_Layout_V4_KiCad.zip, SHA-256 c107dd945014d8c9): its 17 files = the unpacked copy in zipcheck/ = the frozen project folder, byte for byte
+PASS  DRC on the unpacked KiCad ZIP, as saved and with --refill-zones: 0 errors, 0 unconnected, 0 parity, warnings {'holes_co_located': 42}: the same result and the same 42 places as the direct run
+PASS  ERC on the unpacked KiCad ZIP: 0 violations
+
+RESULT: all 68 checks passed, 0 failed

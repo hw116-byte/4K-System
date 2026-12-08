@@ -1,0 +1,91 @@
+JLC ORDER NOTES · Option B Router V3 · layout V4 (board file edited 7 Dec 2026, 21:33 CST; schematic V4 edited 7 Dec 2026, 21:33 CST) · order files V2 made 7 Dec 2026, 21:48 CST
+Manufacturing requirements only. JLC reads the order form and the two remark boxes; it does not read text files inside the Gerber ZIP,
+so this file stays outside the ZIP. Not uploaded, not ordered.
+
+=== FILES TO UPLOAD ===
+PCB:        Option_B_Router_V3_Layout_V4_Gerbers.zip   (18 files: 13 Gerbers, 5 drill files)
+Assembly:   Option_B_Router_V3_Layout_V4_BOM_JLC.csv   (4 lines, 6 parts)
+            Option_B_Router_V3_Layout_V4_CPL_JLC.csv   (6 placements: 3 bottom, 3 top)
+For the engineer, on request: Option_B_Router_V3_Layout_V4_Pin1_Table.csv, Option_B_Router_V3_Layout_V4_pin1_top.pdf / _pin1_bottom.pdf, Option_B_Router_V3_Layout_V4_assembly_top.pdf / _assembly_bottom.pdf, Option_B_Router_V3_Layout_V4_layers.pdf.
+
+=== ORDER FORM CHOICES (cart.jlcpcb.com/quote) ===
+Base material FR-4, 6 layers, HDI (blind/buried vias): yes, 1 step (1+4+1).
+Size 22.69 x 17.62 mm, one design. Thickness 1.6 mm (stack-up nominal 1.584 mm; JLC controls 1.6 mm +/-10 %).
+Outer copper 1 oz, inner copper 1 oz. Surface finish ENIG. Solder mask green, white legend.
+Stack-up: JLCH061611Y1-1078. Impedance control: no.
+Via covering: epoxy filled and capped (laser vias copper filled). Min via hole 0.15 mm (laser 0.10 mm).
+Delivery format: the board alone is below JLC's 70 x 70 mm minimum for Standard PCBA, so it needs a panel with edge rails.
+  We ask JLC to panel it ("Panel by JLCPCB", edge rails on, fiducials and tooling holes on the rails).
+  The panel must use a ROUTED outline with stamp-hole (mouse-bite) tabs and 2 mm spacing, NOT V-cut:
+  copper is 0.30 mm from the board edge on L1, L3, L4, L6 (L2 0.315 mm, L5 0.315 mm; JLC V-cut needs 0.40 mm, stamp-hole panels need 0.20 mm),
+  and the outline is a mating dimension (22.69 x 17.62 mm), which the V-cut edge tolerance of +/-0.4 mm does not hold.
+  Tabs: NONE on the south edge (Y = -127.935 in the Gerbers), and NONE on the east edge (X = 111.345) between Y = -123.000 and the south-east corner Y = -127.935:
+  the upright pin J7 stands along that part of the east edge (its base Y -123.400 to -125.400, 0.345 mm inside the edge; its pad Y -123.600 to -127.100).
+  R6 (0402) sits north of that stretch: its east pad ends 0.315 mm from the east edge at Y -117.480 to -118.120; please keep tabs clear of it as well.
+  Nearest solder pad to each edge: west 2.678 mm (J3 pad MP, top), north 1.313 mm (J4 pad 1, bottom), east 0.315 mm (R6 pad 2, top), south 0.835 mm (J7 pad, top).
+  No part overhangs the outline; J7's base is 0.345 mm inside the east edge.
+Confirm production file: yes. PCB assembly: Standard, both sides. Confirm parts placement: yes.
+
+=== PCB REMARK (paste into the PCB remark box; 198 of 200 characters) ===
+6L 1-step HDI, JLCH061611Y1-1078, 1.6 mm, ENIG. Laser vias copper filled, others resin filled, capped (vias in 0.4 mm pitch pads). 42 laser vias on buried vias. No tabs: south edge, east edge at J7.
+
+=== ASSEMBLY REMARK (paste into the PCBA remark box; 496 of 500 characters) ===
+Standard PCBA, both sides, 6 parts: top J3 (C294544 DF40C-80DP), R6 (C25744 10k 0402), J7 (C2882892 upright pin); bottom J4, J5, J6 (C312960 DF40C-80DS). J7: solder tail on the pad (X 110.00 Y -125.35), pin stands vertical at north end (Y -124.40), paste on the pad. TP7 is bare copper, no part. DF40 pads have filled vias, must be flat. Pin 1 (X Y as CPL): J3 91.983 -112.158; J4 91.983 -111.978; J5 91.983 -123.660; J6 91.983 -118.660. Add edge rails, fiducials. Please confirm parts placement.
+
+=== FULL MANUFACTURING DATA (for e-mail or chat with the JLC engineer; too long for the remark boxes) ===
+Layers: .gtl = L1 (F.Cu, signals, AGND / GND pours), .g1 = L2 (In1.Cu, signals, AGND / ASIC_VDD_CGEN / GND pours), .g2 = L3 (In2.Cu, GND plane), .g3 = L4 (In3.Cu, GND plane), .g4 = L5 (In4.Cu, signals, AGND / ASIC_VDD_CGEN / GND pours), .gbl = L6 (B.Cu, signals, AGND / GND pours).
+Stack-up as drawn in the board file (JLCH061611Y1-1078): L1 35 um / 1078 prepreg 71 um / L2 30 um / 7628 prepreg 201 um / L3 30 um / S1000-2M core 830 um / L4 30 um / 7628 prepreg 201 um / L5 30 um / 1078 prepreg 71 um / L6 35 um.
+Vias, 394 in all:
+  laser L1-L2:     48 x 0.10 mm hole / 0.26 mm land, copper filled and planarised      -> Option_B_Router_V3-front-in1.drl
+  laser L5-L6:    132 x 0.10 mm hole / 0.26 mm land, copper filled and planarised      -> Option_B_Router_V3-in4-back.drl
+  buried L2-L5:    65 x 0.15 mm hole / 0.35 mm land, resin plugged and capped           -> Option_B_Router_V3-in1-in4.drl
+  through L1-L6:  149 x 0.15 mm hole / 0.35 mm land, epoxy filled and capped            -> Option_B_Router_V3-PTH.drl
+  Option_B_Router_V3-NPTH.drl is empty (no non-plated holes; the board has 0 drilled pads).
+Stacked vias: 42 of the L5-L6 laser vias sit exactly on a L2-L5 buried via of the same net (same centre): 40 under the north pad row of J5 (odd pads 1-79) and 2 under J6 pads 4 and 6 (GND).
+  No laser via is stacked on another laser via and none on a through via. The buried vias under them must be plugged, capped and plated flat.
+Vias in pads: 164 laser vias (39 in J3 pads, 4 in the J7 pad and 1 in TP7 on top; 39 in J4, 40 in J5, 41 in J6 pads on the bottom)
+  and 44 through-via ends (40 in J5 pads, 2 in J3 pads and the same 2 vias in J4 pads).
+  Connector pads are 0.20 x 0.70 mm (J4, J5, J6) and 0.23 x 0.66 mm (J3) at 0.40 mm pitch; the 0.26 mm and 0.35 mm via lands are wider than these pads. These pads must come out flat and solderable.
+  The J7 pad is 0.89 x 3.50 mm (the 4 laser via lands lie inside it; the pin's solder tail is soldered on it, so it must come out flat too); TP7 is a 1.0 mm bare pad.
+Minimum track width 0.10 mm. Least copper-to-copper spacing between different nets, measured on each layer: L1 0.100, L2 0.100, L3 0.100, L4 0.100, L5 0.100, L6 0.100 mm.
+Least drilled-hole wall to copper of another net: 0.200 mm. Least copper to board edge: 0.300 mm. Least via hole edge to board edge: 0.46 mm (through via; laser vias 0.99 mm).
+Least hole edge to hole edge: 0.19 mm same net (two L5-L6 laser vias; not counting the 42 stacks), 0.30 mm different nets (same span), 0.309 mm different nets (spans that share a layer).
+Silkscreen: the 9 texts are 1.0 mm high / 0.15 mm stroke. 9 lines on the top and 27 on the bottom legend are 0.12 mm wide (connector outlines of J3, J4, J5, J6 from the KiCad library footprints); please widen them to your minimum.
+No part of the legend is needed on pads. Please add no copper inside the board outline. Order number: please put it on the panel rail, not on the board (no room).
+
+=== ASSEMBLY DATA ===
+Double-sided Standard PCBA, 6 placements, 4 BOM lines. TP7 is a bare 1.0 mm copper test pad: no part, no solder paste, not in the BOM or CPL.
+The placement file is in the coordinates of the Gerbers (Mid Y = minus KiCad Y). Mid X / Mid Y is where the origin of YOUR library footprint has to sit; Rotation is the angle
+at which your library footprint lands on the board pads. Bottom-side angles follow your own convention: the part is turned counter-clockwise in its own view and then mirrored left-right
+(angle = 180 minus KiCad's bottom angle), as in the placement file of our Direct LDO Carrier V6 that you assembled.
+The angles were checked against your library footprints (easyeda.com/api/products/<C>/components, read 2026-12-07 21:38 CST):
+  C294544 (CONN-SMD_DF40C-80DP-0.4V-51) lands on all 84 pads of J3 at 0 deg, worst pad error 0.000 mm;
+  C312960 (CONN-SMD_DF40C-80DS-0.4V-51) lands on all 80 pads of J4, J5, J6 at 180 deg (bottom side, your convention); its pad centres are 0.22 mm nearer the part centre line than the board's (longer board pads), no offset;
+  C25744 (R0402) at 0 deg, not polarised (R6 lies east-west);
+  C2882892 (HDR-SMD_1P-V-M_XKB_R1): your one pad (0.89 x 3.50 mm, at your footprint origin) is the board's one pad, at 180 deg with your origin at X 110.000 Y -125.350.
+    The pad centre fits at any angle, so the angle was fixed by the pad box and by your component-shape layer (the 2.0 x 2.0 mm base): at 180 deg both lie on the board's pad and base
+    within 0.001 mm; at 0, 90 and 270 deg one of them is off by 1.30 mm or more.
+J7 (XKB X4611WVS-01I-C40D44R2, C2882892) is an upright single pin on the TOP face, beside the east edge: a 2.0 x 2.0 mm plastic base that carries
+  one 0.50 mm square pin standing vertical (in your 3D model the pin rises 4.0 mm above the base), and a flat solder tail that leaves the base on one side.
+  The solder tail lies on the one pad (0.89 x 3.50 mm, centre X 110.000 Y -125.350, net AGND). The base and the pin are at the NORTH end of the pad:
+  pin axis X 110.000 Y -124.400, 0.95 mm north of the pad centre. The solder tail points SOUTH.
+  Please check the direction: at 0 deg the base would sit on the south end of the pad, 1.89 mm from its place.
+  The pin must stand vertical (square to the board) after reflow.
+  The base ends 0.345 mm inside the east board edge (base X 109.00 to 111.00, edge X 111.345); the pad ends 0.835 mm from the south edge
+  (pad Y -123.600 to -127.100, edge Y -127.935); the solder tail ends 1.335 mm from the south edge. Solder paste on the J7 pad (0.89 x 3.50 mm).
+The DF40C connectors land on the same pads when turned half a turn and have no key; pin 1 below uses the Hirose numbering. Your library numbers the pads round the part,
+so on J3 your pad 80 lands on board pad 1; on J4, J5, J6 your pad 1 lands on board pad 1.
+Pin 1 positions (X, Y as in the CPL):
+  J4   Bottom 180 deg     91.983   -111.978   pin 1   (C312960)
+  J5   Bottom 180 deg     91.983   -123.660   pin 1   (C312960)
+  J6   Bottom 180 deg     91.983   -118.660   pin 1   (C312960)
+  J3   Top      0 deg     91.983   -112.158   pin 1   (C294544)
+  J7   Top    180 deg    110.000   -125.350   solder pad (C2882892)
+The four DF40 connectors are 0.4 mm pitch with filled vias in their pads: please use a stencil thickness suited to 0.4 mm pitch (0.10 mm) and tell us the thickness.
+Every BOM line must be fitted; please do not substitute a part without asking.
+
+=== PARTS (live JLC stock read 2026-12-07 21:42 CST, for 5 boards) ===
+  C294544   DF40C-80DP-0.4V(51)    need   5   orderable 8972      stock 9082      Extended  in stock
+  C312960   DF40C-80DS-0.4V(51)    need  15   orderable 4509      stock 4668      Extended  in stock
+  C2882892  X4611WVS-01I-C40D44R2  need   5   orderable 8279      stock 8295      Extended  in stock
+  C25744    0402WGF1002TCE         need   5   orderable 19173409  stock 24970034  Basic     in stock

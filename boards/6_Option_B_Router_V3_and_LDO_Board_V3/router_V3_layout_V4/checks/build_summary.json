@@ -1,0 +1,124 @@
+{
+ "folder": "/Users/howardwang/kicad_work/ROUTER_V3_L4_ORDER/out/order_V2/",
+ "made": "7 Dec 2026, 21:48 CST",
+ "gerber_zip": "Option_B_Router_V3_Layout_V4_Gerbers.zip",
+ "gerber_files": [
+  "Option_B_Router_V3-B_Cu.gbl",
+  "Option_B_Router_V3-B_Mask.gbs",
+  "Option_B_Router_V3-B_Paste.gbp",
+  "Option_B_Router_V3-B_Silkscreen.gbo",
+  "Option_B_Router_V3-Edge_Cuts.gm1",
+  "Option_B_Router_V3-F_Cu.gtl",
+  "Option_B_Router_V3-F_Mask.gts",
+  "Option_B_Router_V3-F_Paste.gtp",
+  "Option_B_Router_V3-F_Silkscreen.gto",
+  "Option_B_Router_V3-In1_Cu.g1",
+  "Option_B_Router_V3-In2_Cu.g2",
+  "Option_B_Router_V3-In3_Cu.g3",
+  "Option_B_Router_V3-In4_Cu.g4",
+  "Option_B_Router_V3-NPTH.drl",
+  "Option_B_Router_V3-PTH.drl",
+  "Option_B_Router_V3-front-in1.drl",
+  "Option_B_Router_V3-in1-in4.drl",
+  "Option_B_Router_V3-in4-back.drl"
+ ],
+ "bom_lines": 4,
+ "placements": 6,
+ "cpl": [
+  [
+   "J4",
+   "Bottom",
+   99.783,
+   -113.518,
+   180,
+   0.22
+  ],
+  [
+   "J5",
+   "Bottom",
+   99.783,
+   -125.2,
+   180,
+   0.22
+  ],
+  [
+   "J6",
+   "Bottom",
+   99.783,
+   -120.2,
+   180,
+   0.22
+  ],
+  [
+   "J3",
+   "Top",
+   99.783,
+   -113.513,
+   0,
+   0.0
+  ],
+  [
+   "J7",
+   "Top",
+   110.0,
+   -125.35,
+   180,
+   0.0
+  ],
+  [
+   "R6",
+   "Top",
+   110.25,
+   -117.8,
+   0,
+   0.077
+  ]
+ ],
+ "pcb_remark_len": 198,
+ "asm_remark_len": 496,
+ "stock": [
+  [
+   "C294544",
+   "in stock",
+   5,
+   8972,
+   9082,
+   "Extended",
+   "DF40C-80DP-0.4V(51)"
+  ],
+  [
+   "C312960",
+   "in stock",
+   15,
+   4509,
+   4668,
+   "Extended",
+   "DF40C-80DS-0.4V(51)"
+  ],
+  [
+   "C2882892",
+   "in stock",
+   5,
+   8279,
+   8295,
+   "Extended",
+   "X4611WVS-01I-C40D44R2"
+  ],
+  [
+   "C25744",
+   "in stock",
+   5,
+   19173409,
+   24970034,
+   "Basic",
+   "0402WGF1002TCE"
+  ]
+ ],
+ "stock_read": "2026-12-07 21:42 CST",
+ "board_sha256": "73138ba0dc00af882b42a618329dfe3d062d7efc81c546d1968e3ad3eb3f1afd",
+ "schematic_sha256": "31149767ba4c40666e658ce19198bb4f3348c8401ece42a811cc600ed4b7b328",
+ "library_read": "2026-12-07 21:38 CST",
+ "not_fitted": [
+  "TP7"
+ ]
+}

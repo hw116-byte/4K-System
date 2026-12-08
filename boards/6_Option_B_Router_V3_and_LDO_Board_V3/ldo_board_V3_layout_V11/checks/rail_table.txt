@@ -1,0 +1,72 @@
+
+VIN_3V3
+  V10A  vias  33 {'L1-L8': 11, 'L2-L7': 10, 'L7-L8': 12}                    | track  118.7 mm, 0.23..0.8 mm wide, under 0.4 mm:  22.4 mm | area {'L1': 85.2, 'L5': 227.8, 'L8': 93.0}
+  V11A  vias  35 {'L1-L8': 11, 'L2-L7': 11, 'L7-L8': 13}                    | track  120.1 mm, 0.23..0.8 mm wide, under 0.4 mm:  18.7 mm | area {'L1': 85.2, 'L5': 241.5, 'L8': 93.0}
+  V10B  vias  33 {'L1-L8': 11, 'L2-L7': 10, 'L7-L8': 12}                    | track  118.8 mm, 0.23..0.8 mm wide, under 0.4 mm:  22.5 mm | area {'L1': 81.0, 'L5': 226.6, 'L8': 92.8}
+  V11B  vias  35 {'L1-L8': 11, 'L2-L7': 11, 'L7-L8': 13}                    | track  120.2 mm, 0.23..0.8 mm wide, under 0.4 mm:  18.8 mm | area {'L1': 81.0, 'L5': 240.2, 'L8': 92.8}
+
+ASIC_VDD_FE
+  V10A  vias  14 {'L1-L2': 4, 'L1-L8': 4, 'L2-L7': 4, 'L7-L8': 2}           | track   51.2 mm, 0.12..0.6 mm wide, under 0.4 mm:  46.8 mm | area {'L5': 25.1, 'L8': 3.7}
+  V11A  vias  14 {'L1-L2': 4, 'L1-L8': 4, 'L2-L7': 4, 'L7-L8': 2}           | track   51.2 mm, 0.12..0.6 mm wide, under 0.4 mm:  46.8 mm | area {'L5': 25.1, 'L8': 3.7}
+  V10B  vias  14 {'L1-L8': 4, 'L1-L2': 4, 'L2-L7': 4, 'L7-L8': 2}           | track   51.2 mm, 0.12..0.6 mm wide, under 0.4 mm:  46.8 mm | area {'L5': 24.9, 'L8': 3.7}
+  V11B  vias  14 {'L1-L8': 4, 'L1-L2': 4, 'L2-L7': 4, 'L7-L8': 2}           | track   51.2 mm, 0.12..0.6 mm wide, under 0.4 mm:  46.8 mm | area {'L5': 24.9, 'L8': 3.7}
+
+ASIC_REF_VCM
+  V10A  vias  14 {'L1-L2': 4, 'L1-L8': 4, 'L2-L7': 4, 'L7-L8': 2}           | track   56.5 mm, 0.12..0.6 mm wide, under 0.4 mm:  43.1 mm | area {'L5': 16.6, 'L8': 5.0}
+  V11A  vias  14 {'L1-L2': 4, 'L1-L8': 4, 'L2-L7': 4, 'L7-L8': 2}           | track   56.5 mm, 0.12..0.6 mm wide, under 0.4 mm:  43.1 mm | area {'L5': 16.6, 'L8': 5.0}
+  V10B  vias  14 {'L1-L8': 4, 'L1-L2': 4, 'L2-L7': 4, 'L7-L8': 2}           | track   56.5 mm, 0.12..0.6 mm wide, under 0.4 mm:  43.1 mm | area {'L5': 16.7, 'L8': 5.0}
+  V11B  vias  14 {'L1-L8': 4, 'L1-L2': 4, 'L2-L7': 4, 'L7-L8': 2}           | track   56.5 mm, 0.12..0.6 mm wide, under 0.4 mm:  43.1 mm | area {'L5': 16.7, 'L8': 5.0}
+
+ASIC_REF_VDD
+  V10A  vias  15 {'L1-L8': 4, 'L1-L2': 4, 'L2-L7': 4, 'L7-L8': 3}           | track   51.4 mm, 0.12..0.6 mm wide, under 0.4 mm:  46.3 mm | area {'L5': 13.3, 'L8': 3.6}
+  V11A  vias  15 {'L1-L8': 4, 'L1-L2': 4, 'L2-L7': 4, 'L7-L8': 3}           | track   51.4 mm, 0.12..0.6 mm wide, under 0.4 mm:  46.3 mm | area {'L5': 13.3, 'L8': 3.6}
+  V10B  vias  15 {'L1-L2': 4, 'L1-L8': 4, 'L2-L7': 4, 'L7-L8': 3}           | track   51.4 mm, 0.12..0.6 mm wide, under 0.4 mm:  46.3 mm | area {'L5': 13.5, 'L8': 3.6}
+  V11B  vias  15 {'L1-L2': 4, 'L1-L8': 4, 'L2-L7': 4, 'L7-L8': 3}           | track   51.4 mm, 0.12..0.6 mm wide, under 0.4 mm:  46.3 mm | area {'L5': 13.5, 'L8': 3.6}
+
+ASIC_DVDD
+  V10A  vias  14 {'L1-L2': 4, 'L1-L8': 1, 'L2-L7': 5, 'L7-L8': 4}           | track   32.2 mm, 0.12..0.6 mm wide, under 0.4 mm:  27.7 mm | area {'L5': 17.7}
+  V11A  vias  14 {'L1-L2': 4, 'L1-L8': 1, 'L2-L7': 5, 'L7-L8': 4}           | track   32.2 mm, 0.12..0.6 mm wide, under 0.4 mm:  27.3 mm | area {'L5': 49.5}
+  V10B  vias  14 {'L1-L2': 4, 'L1-L8': 1, 'L2-L7': 5, 'L7-L8': 4}           | track   32.2 mm, 0.12..0.6 mm wide, under 0.4 mm:  27.7 mm | area {'L5': 17.7}
+  V11B  vias  14 {'L1-L2': 4, 'L1-L8': 1, 'L2-L7': 5, 'L7-L8': 4}           | track   32.2 mm, 0.12..0.6 mm wide, under 0.4 mm:  27.3 mm | area {'L5': 49.5}
+
+ASIC_VDD_DRIVER
+  V10A  vias  17 {'L1-L2': 4, 'L1-L8': 1, 'L2-L7': 6, 'L7-L8': 6}           | track   42.3 mm, 0.12..0.6 mm wide, under 0.4 mm:  37.2 mm | area {'L5': 13.0}
+  V11A  vias  17 {'L1-L2': 4, 'L1-L8': 1, 'L2-L7': 6, 'L7-L8': 6}           | track   42.3 mm, 0.12..0.6 mm wide, under 0.4 mm:  37.2 mm | area {'L5': 11.2}
+  V10B  vias  17 {'L1-L2': 4, 'L1-L8': 1, 'L2-L7': 6, 'L7-L8': 6}           | track   42.3 mm, 0.12..0.6 mm wide, under 0.4 mm:  37.2 mm | area {'L5': 12.9}
+  V11B  vias  17 {'L1-L2': 4, 'L1-L8': 1, 'L2-L7': 6, 'L7-L8': 6}           | track   42.3 mm, 0.12..0.6 mm wide, under 0.4 mm:  37.2 mm | area {'L5': 11.2}
+
+ASIC_VSS10
+  V10A  vias   9 {'L1-L8': 1, 'L1-L2': 3, 'L2-L7': 3, 'L7-L8': 2}           | track   50.4 mm, 0.12..0.6 mm wide, under 0.4 mm:  42.0 mm | area {'L5': 4.9}
+  V11A  vias  13 {'L1-L8': 1, 'L1-L2': 4, 'L2-L7': 5, 'L7-L8': 3}           | track   51.1 mm, 0.12..0.6 mm wide, under 0.4 mm:  42.7 mm | area {'L5': 11.2}
+  V10B  vias   9 {'L1-L8': 1, 'L1-L2': 3, 'L2-L7': 3, 'L7-L8': 2}           | track   50.4 mm, 0.12..0.6 mm wide, under 0.4 mm:  42.0 mm | area {'L5': 4.8}
+  V11B  vias  13 {'L1-L8': 1, 'L1-L2': 4, 'L2-L7': 5, 'L7-L8': 3}           | track   51.1 mm, 0.12..0.6 mm wide, under 0.4 mm:  42.7 mm | area {'L5': 11.1}
+
+ASIC_VDD_ADC
+  V10A  vias  12 {'L1-L2': 3, 'L1-L8': 1, 'L2-L7': 4, 'L7-L8': 4}           | track   38.0 mm, 0.12..0.6 mm wide, under 0.4 mm:  29.9 mm | area {'L5': 4.6}
+  V11A  vias  15 {'L1-L8': 2, 'L1-L2': 4, 'L2-L7': 5, 'L7-L8': 4}           | track   37.0 mm, 0.12..0.6 mm wide, under 0.4 mm:  28.9 mm | area {'L5': 140.4}
+  V10B  vias  12 {'L1-L2': 3, 'L1-L8': 1, 'L2-L7': 4, 'L7-L8': 4}           | track   38.0 mm, 0.12..0.6 mm wide, under 0.4 mm:  29.9 mm | area {'L5': 4.6}
+  V11B  vias  15 {'L1-L8': 2, 'L1-L2': 4, 'L2-L7': 5, 'L7-L8': 4}           | track   37.0 mm, 0.12..0.6 mm wide, under 0.4 mm:  28.9 mm | area {'L5': 140.0}
+
+ASIC_VDD10
+  V10A  vias  13 {'L1-L2': 4, 'L1-L8': 1, 'L2-L7': 5, 'L7-L8': 3}           | track   34.4 mm, 0.2..0.6 mm wide, under 0.4 mm:  25.9 mm | area {'L5': 2.7}
+  V11A  vias  13 {'L1-L2': 4, 'L1-L8': 1, 'L2-L7': 5, 'L7-L8': 3}           | track   34.4 mm, 0.2..0.6 mm wide, under 0.4 mm:  25.9 mm | area {'L5': 5.9}
+  V10B  vias  13 {'L1-L2': 4, 'L1-L8': 1, 'L2-L7': 5, 'L7-L8': 3}           | track   34.4 mm, 0.2..0.6 mm wide, under 0.4 mm:  25.9 mm | area {'L5': 2.7}
+  V11B  vias  13 {'L1-L2': 4, 'L1-L8': 1, 'L2-L7': 5, 'L7-L8': 3}           | track   34.4 mm, 0.2..0.6 mm wide, under 0.4 mm:  25.9 mm | area {'L5': 6.0}
+
+ASIC_VDD_CGEN
+  V10A  vias  23 {'L1-L8': 17, 'L1-L2': 3, 'L2-L7': 3}                      | track   54.3 mm, 0.23..0.6 mm wide, under 0.4 mm:   4.5 mm | area {'L5': 90.4}
+  V11A  vias  23 {'L1-L8': 17, 'L1-L2': 3, 'L2-L7': 3}                      | track   54.3 mm, 0.23..0.6 mm wide, under 0.4 mm:   4.5 mm | area {'L5': 90.4}
+  V10B  vias  25 {'L1-L8': 19, 'L1-L2': 3, 'L2-L7': 3}                      | track   55.1 mm, 0.2..0.6 mm wide, under 0.4 mm:   6.3 mm | area {'L5': 89.5}
+  V11B  vias  25 {'L1-L8': 19, 'L1-L2': 3, 'L2-L7': 3}                      | track   55.1 mm, 0.2..0.6 mm wide, under 0.4 mm:   6.3 mm | area {'L5': 89.4}
+
+AGND
+  V10A  vias  96 {'L1-L2': 10, 'L1-L8': 14, 'L2-L7': 56, 'L7-L8': 16}       | track   88.6 mm, 0.18..0.6 mm wide, under 0.4 mm:  31.3 mm | area {'L2': 535.6, 'L4': 802.1}
+  V11A  vias 100 {'L1-L2': 11, 'L1-L8': 14, 'L2-L7': 58, 'L7-L8': 17}       | track   88.9 mm, 0.18..0.6 mm wide, under 0.4 mm:  33.0 mm | area {'L2': 537.8, 'L4': 800.6}
+  V10B  vias  97 {'L1-L2': 10, 'L1-L8': 14, 'L2-L7': 57, 'L7-L8': 16}       | track   89.8 mm, 0.15..0.6 mm wide, under 0.4 mm:  32.5 mm | area {'L2': 532.5, 'L4': 798.8}
+  V11B  vias 101 {'L1-L2': 11, 'L1-L8': 14, 'L2-L7': 59, 'L7-L8': 17}       | track   90.1 mm, 0.15..0.6 mm wide, under 0.4 mm:  34.2 mm | area {'L2': 535.4, 'L4': 797.4}
+
+GND
+  V10A  vias  85 {'L1-L2': 26, 'L1-L8': 18, 'L2-L7': 30, 'L7-L8': 11}       | track  112.5 mm, 0.1..1.0 mm wide, under 0.4 mm:  93.9 mm | area {'L3': 774.3, 'L6': 774.3}
+  V11A  vias  85 {'L1-L2': 26, 'L1-L8': 18, 'L2-L7': 30, 'L7-L8': 11}       | track  110.7 mm, 0.1..1.0 mm wide, under 0.4 mm:  92.1 mm | area {'L3': 772.3, 'L6': 772.3}
+  V10B  vias  87 {'L1-L2': 26, 'L1-L8': 18, 'L2-L7': 32, 'L7-L8': 11}       | track  119.6 mm, 0.1..1.0 mm wide, under 0.4 mm:  93.9 mm | area {'L3': 770.3, 'L6': 771.2}
+  V11B  vias  87 {'L1-L2': 26, 'L1-L8': 18, 'L2-L7': 32, 'L7-L8': 11}       | track  117.8 mm, 0.1..1.0 mm wide, under 0.4 mm:  92.1 mm | area {'L3': 768.4, 'L6': 769.3}

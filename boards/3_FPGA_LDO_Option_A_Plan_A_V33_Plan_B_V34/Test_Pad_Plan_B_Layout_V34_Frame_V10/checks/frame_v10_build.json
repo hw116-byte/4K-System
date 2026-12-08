@@ -1,0 +1,476 @@
+{
+ "board": [
+  88.68,
+  110.34,
+  111.32,
+  147.1
+ ],
+ "panel": [
+  65.0,
+  93.72,
+  135.0,
+  163.72
+ ],
+ "tabs": [
+  {
+   "ref": "MB1",
+   "name": "N1",
+   "kind": "mech",
+   "edge": "N",
+   "s": [
+    4.85,
+    9.85
+   ],
+   "width": 5.0,
+   "holes": [
+    [
+     94.13,
+     110.12
+    ],
+    [
+     95.08,
+     110.12
+    ],
+    [
+     96.03,
+     110.12
+    ],
+    [
+     96.98,
+     110.12
+    ],
+    [
+     97.93,
+     110.12
+    ]
+   ],
+   "traces": []
+  },
+  {
+   "ref": "MB2",
+   "name": "S1",
+   "kind": "mech",
+   "edge": "S",
+   "s": [
+    12.62,
+    17.62
+   ],
+   "width": 5.0,
+   "holes": [
+    [
+     101.9,
+     147.32
+    ],
+    [
+     102.85,
+     147.32
+    ],
+    [
+     103.8,
+     147.32
+    ],
+    [
+     104.75,
+     147.32
+    ],
+    [
+     105.7,
+     147.32
+    ]
+   ],
+   "traces": []
+  },
+  {
+   "ref": "MB3",
+   "name": "W1",
+   "kind": "mech",
+   "edge": "W",
+   "s": [
+    24.2,
+    29.2
+   ],
+   "width": 5.0,
+   "holes": [
+    [
+     88.46,
+     135.14
+    ],
+    [
+     88.46,
+     136.09
+    ],
+    [
+     88.46,
+     137.04
+    ],
+    [
+     88.46,
+     137.99
+    ],
+    [
+     88.46,
+     138.94
+    ]
+   ],
+   "traces": []
+  },
+  {
+   "ref": "MB4",
+   "name": "E1",
+   "kind": "mech",
+   "edge": "E",
+   "s": [
+    27.135,
+    32.135
+   ],
+   "width": 5.0,
+   "holes": [
+    [
+     111.54,
+     138.075
+    ],
+    [
+     111.54,
+     139.025
+    ],
+    [
+     111.54,
+     139.975
+    ],
+    [
+     111.54,
+     140.925
+    ],
+    [
+     111.54,
+     141.875
+    ]
+   ],
+   "traces": []
+  }
+ ],
+ "fiducials": [
+  [
+   "F",
+   77.0,
+   97.57
+  ],
+  [
+   "F",
+   123.0,
+   97.57
+  ],
+  [
+   "F",
+   77.0,
+   159.87
+  ],
+  [
+   "B",
+   77.0,
+   97.57
+  ],
+  [
+   "B",
+   123.0,
+   97.57
+  ],
+  [
+   "B",
+   77.0,
+   159.87
+  ]
+ ],
+ "tooling": [
+  [
+   70.0,
+   98.72
+  ],
+  [
+   130.0,
+   98.72
+  ],
+  [
+   70.0,
+   158.72
+  ],
+  [
+   130.0,
+   158.72
+  ]
+ ],
+ "slots": [
+  [
+   [
+    88.68,
+    147.1
+   ],
+   [
+    101.3,
+    147.1
+   ],
+   [
+    101.3,
+    149.1
+   ],
+   [
+    86.68,
+    149.1
+   ],
+   [
+    86.68,
+    139.54
+   ],
+   [
+    88.68,
+    139.54
+   ]
+  ],
+  [
+   [
+    113.32,
+    149.1
+   ],
+   [
+    106.3,
+    149.1
+   ],
+   [
+    106.3,
+    147.1
+   ],
+   [
+    111.32,
+    147.1
+   ],
+   [
+    111.32,
+    142.475
+   ],
+   [
+    113.32,
+    142.475
+   ]
+  ],
+  [
+   [
+    113.32,
+    137.475
+   ],
+   [
+    111.32,
+    137.475
+   ],
+   [
+    111.32,
+    110.34
+   ],
+   [
+    98.53,
+    110.34
+   ],
+   [
+    98.53,
+    108.34
+   ],
+   [
+    113.32,
+    108.34
+   ]
+  ],
+  [
+   [
+    93.53,
+    110.34
+   ],
+   [
+    88.68,
+    110.34
+   ],
+   [
+    88.68,
+    134.54
+   ],
+   [
+    86.68,
+    134.54
+   ],
+   [
+    86.68,
+    108.34
+   ],
+   [
+    93.53,
+    108.34
+   ]
+  ]
+ ],
+ "header": {},
+ "frame_tracks": [],
+ "frame_vias": [],
+ "zone_fill": "none: the frame adds no pour; the saved fills of layout V34 are kept",
+ "legend": [
+  "FPGA-LDO A - FRAME V10 - TEST PAD PLAN B",
+  "BOARD LAYOUT V34, 8 LAYERS / SCHEMATIC V45 - 7 DEC 2026",
+  "4 BREAK-OFF TABS: SCORE ALONG THE HOLES, SNAP, FILE FLUSH.",
+  "15 PLATED HALF HOLES ON THE BOARD EDGE: ROUTE, DO NOT V-CUT.",
+  "JLCJLCJLCJLC",
+  "FPGA-LDO A - FRAME V10 - BOTTOM"
+ ],
+ "j7_tp3_tp9_to_tabs": {
+  "j7_boxes": {
+   "J7 F.Fab (base, pin, solder tail)": [
+    108.15,
+    143.65,
+    110.25,
+    146.95
+   ],
+   "J7 pad 1": [
+    108.755,
+    143.2,
+    109.645,
+    146.7
+   ],
+   "J7 courtyard": [
+    108.055,
+    143.055,
+    110.345,
+    147.045
+   ]
+  },
+  "tp_circles": {
+   "TP3 pad": [
+    106.6,
+    146.0,
+    0.5
+   ],
+   "TP3 courtyard": [
+    106.599,
+    146.0,
+    0.796
+   ],
+   "TP9 pad": [
+    110.5,
+    142.95,
+    0.5
+   ],
+   "TP9 courtyard": [
+    110.499,
+    142.95,
+    0.796
+   ]
+  },
+  "j7_least": [
+   [
+    0.675,
+    "J7 courtyard",
+    "tab E1 rule area"
+   ],
+   [
+    0.77,
+    "J7 F.Fab (base, pin, solder tail)",
+    "tab E1 rule area"
+   ],
+   [
+    0.895,
+    "J7 courtyard",
+    "tab E1 hole (111.540, 141.875)"
+   ],
+   [
+    0.975,
+    "J7 courtyard",
+    "tab E1"
+   ],
+   [
+    1.155,
+    "J7 courtyard",
+    "tab S1 rule area"
+   ],
+   [
+    1.175,
+    "J7 F.Fab (base, pin, solder tail)",
+    "tab E1"
+   ],
+   [
+    1.25,
+    "J7 F.Fab (base, pin, solder tail)",
+    "tab S1 rule area"
+   ],
+   [
+    1.375,
+    "J7 pad 1",
+    "tab E1 rule area"
+   ]
+  ],
+  "tp3_tp9_to_holes_least": [
+   [
+    0.4,
+    "TP9 courtyard",
+    "tab E1 hole (111.540, 141.875)"
+   ],
+   [
+    0.501,
+    "TP3 courtyard",
+    "tab S1 hole (105.700, 147.320)"
+   ],
+   [
+    0.696,
+    "TP9 pad",
+    "tab E1 hole (111.540, 141.875)"
+   ],
+   [
+    0.798,
+    "TP3 pad",
+    "tab S1 hole (105.700, 147.320)"
+   ],
+   [
+    1.175,
+    "TP3 courtyard",
+    "tab S1 hole (104.750, 147.320)"
+   ],
+   [
+    1.181,
+    "TP9 courtyard",
+    "tab E1 hole (111.540, 140.925)"
+   ]
+  ],
+  "tp3_tp9_to_tabs_and_rule_areas_least": [
+   [
+    -0.275,
+    "TP9 courtyard",
+    "tab E1 rule area"
+   ],
+   [
+    0.004,
+    "TP3 courtyard",
+    "tab S1 rule area"
+   ],
+   [
+    0.02,
+    "TP9 pad",
+    "tab E1 rule area"
+   ],
+   [
+    0.152,
+    "TP9 courtyard",
+    "tab E1"
+   ],
+   [
+    0.3,
+    "TP3 pad",
+    "tab S1 rule area"
+   ],
+   [
+    0.344,
+    "TP3 courtyard",
+    "tab S1"
+   ]
+  ],
+  "limit": "J7 (every item, box to box) >= 0.5 mm from every tab, break-off hole and tab rule area; TP3 / TP9 pad and courtyard circles do not touch any tab or hole (> 0)"
+ },
+ "title_before": {
+  "title": "FPGA-LDO A layout V34, Test Pad Plan B (V32 with the animal-ground pad TP6 replaced by the upright pin J7, XKB X4611WVS-01I-C40D44R2; test pads TP3 and TP9 moved beside it; 8 layers; nets = V26 with J7 in place of TP6; schematic V45 with J7)",
+  "rev": "V34",
+  "date": "2026-12-07"
+ }
+}

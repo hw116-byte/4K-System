@@ -1,0 +1,19 @@
+vias in pads: first board 253, second board 253
+in a pad on the second board only: 8
+   AGND                   L7-L8  at (99.270,129.380) in pad C53.2 (AGND) on layer 8 ; via land reaches 0.100 mm past the pad box
+   IMP_TST_SHARED         L7-L8  at (101.700,130.560) in pad R17.1 (IMP_TST_SHARED) on layer 8 ; via land inside the pad box
+   ASIC1_DATA6            L1-L2  at (109.860,141.810) in pad J2.55 (ASIC1_DATA6) on layer 1 ; via land reaches 0.050 mm past the pad box
+   ASIC1_DATA5            L1-L2  at (109.860,142.210) in pad J2.57 (ASIC1_DATA5) on layer 1 ; via land reaches 0.050 mm past the pad box
+   ASIC1_CLK32MHz_Out     L1-L2  at (109.860,142.610) in pad J2.59 (ASIC1_CLK32MHz_Out) on layer 1 ; via land reaches 0.050 mm past the pad box
+   ASIC1_SYNC             L1-L2  at (109.860,143.010) in pad J2.61 (ASIC1_SYNC) on layer 1 ; via land reaches 0.050 mm past the pad box
+   STIM_EN_SHARED         L1-L2  at (109.890,143.410) in pad J2.63 (STIM_EN_SHARED) on layer 1 ; via land reaches 0.020 mm past the pad box
+   STIM_START_SHARED      L1-L2  at (109.910,144.240) in pad J2.67 (STIM_START_SHARED) on layer 1 ; via land reaches 0.045 mm past the pad box
+in a pad on the first board only (moved or removed): 8
+   IMP_TST_SHARED         L7-L8  at (101.585,130.395) in pad R17.1
+   ASIC1_DATA6            L1-L2  at (110.110,141.810) in pad J2.55
+   ASIC1_DATA5            L1-L2  at (110.110,142.210) in pad J2.57
+   ASIC1_CLK32MHz_Out     L1-L2  at (110.110,142.610) in pad J2.59
+   ASIC1_SYNC             L1-L2  at (110.110,143.010) in pad J2.61
+   STIM_EN_SHARED         L1-L2  at (110.110,143.410) in pad J2.63
+   STIM_CLK_SHARED        L1-L2  at (110.110,143.810) in pad J2.65
+   STIM_START_SHARED      L1-L2  at (110.110,144.240) in pad J2.67

@@ -1,0 +1,256 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-07T22:14:39",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint not found in libraries",
+            "key": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint doesn't match copy in library",
+            "key": "lib_footprint_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "schematic_parity": [],
+    "source": "FPGA_LDO_A_Layout_V33.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/EN_ASIC_RAILS] on L1_TOP_SIG_PWR, length 0.9750 mm",
+                    "pos": {
+                        "x": 94.1,
+                        "y": 146.0
+                    },
+                    "uuid": "ae9970e0-f4bb-4198-92f2-b41c0136eb6f"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/ASIC_VDD_CGEN] on L8_BOT_PWR, length 1.1650 mm",
+                    "pos": {
+                        "x": 90.24,
+                        "y": 145.81
+                    },
+                    "uuid": "22f1408e-953f-48a9-9f6c-ae88bb3cab60"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [GND] on L1_TOP_SIG_PWR, length 0.2900 mm",
+                    "pos": {
+                        "x": 110.93,
+                        "y": 119.5
+                    },
+                    "uuid": "a54b06a7-ee46-47ec-9f24-680181313762"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [GND] on L8_BOT_PWR, length 2.4250 mm",
+                    "pos": {
+                        "x": 95.42,
+                        "y": 144.525
+                    },
+                    "uuid": "bea53c6a-c617-43c3-9fa6-574a4e3aa314"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [AGND] on L1_TOP_SIG_PWR, length 1.9000 mm",
+                    "pos": {
+                        "x": 108.8,
+                        "y": 145.1
+                    },
+                    "uuid": "5f11b0e9-b3ef-46f5-9135-3595eee5c490"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/STIM_CHB_SHARED] on L1_TOP_SIG_PWR, length 0.7200 mm",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 115.14
+                    },
+                    "uuid": "b8428711-e4fb-4ba8-ae03-42684682ff13"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/STIM_EN_SHARED] on L8_BOT_PWR, length 0.7600 mm",
+                    "pos": {
+                        "x": 110.46,
+                        "y": 116.45
+                    },
+                    "uuid": "87a95f4b-ef12-4944-a643-d040abc347bf"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/STIM_CLK_SHARED] on L8_BOT_PWR, length 0.7600 mm",
+                    "pos": {
+                        "x": 110.46,
+                        "y": 117.4
+                    },
+                    "uuid": "05dc085b-09b1-4115-8807-b6a5d19e48f8"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/STIM_START_SHARED] on L8_BOT_PWR, length 0.7600 mm",
+                    "pos": {
+                        "x": 110.46,
+                        "y": 119.3
+                    },
+                    "uuid": "c432d53b-8b86-423a-97b5-6214f11ec99e"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/ASIC_VDD_ADC] on L8_BOT_PWR, length 1.2450 mm",
+                    "pos": {
+                        "x": 109.95,
+                        "y": 120.61
+                    },
+                    "uuid": "8149aa15-1983-44a6-b65e-fa411402d363"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/ASIC_AC_IN] on L1_TOP_SIG_PWR, length 1.0200 mm",
+                    "pos": {
+                        "x": 110.2,
+                        "y": 111.5
+                    },
+                    "uuid": "4bd166d8-7544-4354-81db-1f0a6eb2f0c4"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/STIM_NEG_12V] on L1_TOP_SIG_PWR, length 1.0750 mm",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 145.9
+                    },
+                    "uuid": "cd74e61c-c236-4b3d-a53d-35eb28f882b7"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/STIM_POS_12V] on L1_TOP_SIG_PWR, length 0.9750 mm",
+                    "pos": {
+                        "x": 92.5,
+                        "y": 146.0
+                    },
+                    "uuid": "449f57f1-fce2-49b9-a04f-abc420c91c6d"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/STIM_PRE_NEG] on L1_TOP_SIG_PWR, length 2.6750 mm",
+                    "pos": {
+                        "x": 109.6,
+                        "y": 144.3
+                    },
+                    "uuid": "827aec4d-feec-49cd-8977-a17d7cae5898"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        }
+    ]
+}

@@ -26,13 +26,13 @@ Its [START_HERE.md](boards/START_HERE.md) lists versions, order files and open p
 
 | Folder | Board | Version |
 |---|---|---|
-| [1_HDMI_Extension_Board_V45](boards/1_HDMI_Extension_Board_V45) | HDMI Extension Board | V45 · order_V7 |
+| [1_HDMI_Extension_Board_V46](boards/1_HDMI_Extension_Board_V46) | HDMI Extension Board | V46 · order_V8 |
 | [2_Frontend_FPGA_Board_14_Layers_Plan_A_V22_Plan_B_V21](boards/2_Frontend_FPGA_Board_14_Layers_Plan_A_V22_Plan_B_V21) | Frontend FPGA Board (Plan A primary; Plan B reference) | 14 layers V22 + test frame V12 / V21 + frame V11 |
-| [3_FPGA_LDO_Option_A_Plan_A_V24_Plan_B_V26](boards/3_FPGA_LDO_Option_A_Plan_A_V24_Plan_B_V26) | FPGA-LDO PCB Option A, Plan A and Plan B | layout V24 + test frame V4 / V26 + frame V6 |
+| [3_FPGA_LDO_Option_A_Plan_A_V33_Plan_B_V34](boards/3_FPGA_LDO_Option_A_Plan_A_V33_Plan_B_V34) | FPGA-LDO PCB Option A, Plan A and Plan B | layout V33 + test frame V9 / V34 + frame V10 (8 layers) |
 | [4_ASIC_Boards_V16](boards/4_ASIC_Boards_V16) | ASIC top and bottom boards (PCBWay) | V16 |
 | [5_Direct_LDO_Carrier_V6](boards/5_Direct_LDO_Carrier_V6) | G-chip Direct LDO Carrier (built) | V6 |
-| [6_Option_B_Router_V3_and_LDO_Board_V3](boards/6_Option_B_Router_V3_and_LDO_Board_V3) | Option B router and LDO board (Plan A and Plan B) | router V3 layout V1 · LDO board V3 layout V8 |
-| [7_4K_Direct_LDO_Carrier_V7_Layout_V11](boards/7_4K_Direct_LDO_Carrier_V7_Layout_V11) | 4K Direct LDO Carrier | V7 · layout V11 |
+| [6_Option_B_Router_V3_and_LDO_Board_V3](boards/6_Option_B_Router_V3_and_LDO_Board_V3) | Option B router and LDO board (Plan A and Plan B) | router V3 layout V4 · LDO board V3 layout V11 |
+| [7_4K_Direct_LDO_Carrier_V7_Layout_V11](boards/7_4K_Direct_LDO_Carrier_V7_Layout_V11) | 4K Direct LDO Carrier | V7 · layout V12 (layout V11 kept beside it) |
 | [8_Frontend_Breakout_Board_V3](boards/8_Frontend_Breakout_Board_V3) | Frontend Breakout Board | V3 · order_V4 |
 | [9_4K_Simulator_Carrier_V2](boards/9_4K_Simulator_Carrier_V2) | 4K Simulator Carrier | V2 · layout V2 · order_V1 |
 | [10_Simulator_Routing_Board_V1](boards/10_Simulator_Routing_Board_V1) | Simulator Routing Board (in place of the Simulator Carrier) | V1 · layout V1 · order_V1 |

@@ -1,0 +1,1377 @@
+{
+ "board": "FPGA_LDO_A_V34_Frame_V10.kicad_pcb",
+ "count": 15,
+ "half_holes": [
+  {
+   "ref": "TP32",
+   "pad": "1",
+   "net": "/STIM_CHB_SHARED",
+   "x": 100.033,
+   "y": 110.34,
+   "hole": 0.6,
+   "pad_size": [
+    1.1,
+    1.1
+   ],
+   "attribute": "PTH (plated)",
+   "property": "castellated",
+   "footprint": "TestPoint_HalfHole_D0.6mm_Pad1.1mm",
+   "remove_unconnected_layers": true,
+   "keep_top_bottom": true,
+   "layers": {
+    "L1": {
+     "flashed": true,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L2": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L3": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L4": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L5": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L6": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L7": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L8": {
+     "flashed": true,
+     "tracks": [
+      {
+       "width": 0.1,
+       "length": 0.636,
+       "end_in_pad": [
+        100.033,
+        110.8
+       ],
+       "end_at_hole_centre": false,
+       "other_end": [
+        100.483,
+        111.25
+       ]
+      }
+     ],
+     "zone_fill": [],
+     "vias": []
+    }
+   },
+   "ring_layers": [
+    "L1",
+    "L8"
+   ],
+   "layers_with_own_net_copper": [
+    "L8"
+   ]
+  },
+  {
+   "ref": "TP33",
+   "pad": "1",
+   "net": "/STIM_EN_SHARED",
+   "x": 101.333,
+   "y": 110.34,
+   "hole": 0.6,
+   "pad_size": [
+    1.1,
+    1.1
+   ],
+   "attribute": "PTH (plated)",
+   "property": "castellated",
+   "footprint": "TestPoint_HalfHole_D0.6mm_Pad1.1mm",
+   "remove_unconnected_layers": true,
+   "keep_top_bottom": true,
+   "layers": {
+    "L1": {
+     "flashed": true,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L2": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L3": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L4": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L5": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L6": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L7": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L8": {
+     "flashed": true,
+     "tracks": [
+      {
+       "width": 0.1,
+       "length": 0.919,
+       "end_in_pad": [
+        101.333,
+        110.8
+       ],
+       "end_at_hole_centre": false,
+       "other_end": [
+        101.983,
+        111.45
+       ]
+      }
+     ],
+     "zone_fill": [],
+     "vias": []
+    }
+   },
+   "ring_layers": [
+    "L1",
+    "L8"
+   ],
+   "layers_with_own_net_copper": [
+    "L8"
+   ]
+  },
+  {
+   "ref": "TP34",
+   "pad": "1",
+   "net": "/STIM_CLK_SHARED",
+   "x": 102.633,
+   "y": 110.34,
+   "hole": 0.6,
+   "pad_size": [
+    1.1,
+    1.1
+   ],
+   "attribute": "PTH (plated)",
+   "property": "castellated",
+   "footprint": "TestPoint_HalfHole_D0.6mm_Pad1.1mm",
+   "remove_unconnected_layers": true,
+   "keep_top_bottom": true,
+   "layers": {
+    "L1": {
+     "flashed": true,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L2": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L3": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L4": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L5": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L6": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L7": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L8": {
+     "flashed": true,
+     "tracks": [
+      {
+       "width": 0.1,
+       "length": 0.354,
+       "end_in_pad": [
+        102.633,
+        110.8
+       ],
+       "end_at_hole_centre": false,
+       "other_end": [
+        102.383,
+        111.05
+       ]
+      }
+     ],
+     "zone_fill": [],
+     "vias": []
+    }
+   },
+   "ring_layers": [
+    "L1",
+    "L8"
+   ],
+   "layers_with_own_net_copper": [
+    "L8"
+   ]
+  },
+  {
+   "ref": "TP35",
+   "pad": "1",
+   "net": "/STIM_START_SHARED",
+   "x": 103.933,
+   "y": 110.34,
+   "hole": 0.6,
+   "pad_size": [
+    1.1,
+    1.1
+   ],
+   "attribute": "PTH (plated)",
+   "property": "castellated",
+   "footprint": "TestPoint_HalfHole_D0.6mm_Pad1.1mm",
+   "remove_unconnected_layers": true,
+   "keep_top_bottom": true,
+   "layers": {
+    "L1": {
+     "flashed": true,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L2": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L3": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L4": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L5": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L6": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L7": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L8": {
+     "flashed": true,
+     "tracks": [
+      {
+       "width": 0.1,
+       "length": 0.636,
+       "end_in_pad": [
+        103.933,
+        110.8
+       ],
+       "end_at_hole_centre": false,
+       "other_end": [
+        103.483,
+        111.25
+       ]
+      }
+     ],
+     "zone_fill": [],
+     "vias": []
+    }
+   },
+   "ring_layers": [
+    "L1",
+    "L8"
+   ],
+   "layers_with_own_net_copper": [
+    "L8"
+   ]
+  },
+  {
+   "ref": "TP36",
+   "pad": "1",
+   "net": "GND",
+   "x": 105.2,
+   "y": 110.34,
+   "hole": 0.6,
+   "pad_size": [
+    1.1,
+    1.1
+   ],
+   "attribute": "PTH (plated)",
+   "property": "castellated",
+   "footprint": "TestPoint_HalfHole_D0.6mm_Pad1.1mm",
+   "remove_unconnected_layers": true,
+   "keep_top_bottom": true,
+   "layers": {
+    "L1": {
+     "flashed": true,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L2": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L3": {
+     "flashed": true,
+     "tracks": [
+      {
+       "width": 0.4,
+       "length": 1.01,
+       "end_in_pad": [
+        105.2,
+        110.34
+       ],
+       "end_at_hole_centre": true,
+       "other_end": [
+        105.2,
+        111.35
+       ]
+      }
+     ],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L4": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L5": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L6": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L7": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L8": {
+     "flashed": true,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    }
+   },
+   "ring_layers": [
+    "L1",
+    "L3",
+    "L8"
+   ],
+   "layers_with_own_net_copper": [
+    "L3"
+   ]
+  },
+  {
+   "ref": "TP37",
+   "pad": "1",
+   "net": "/ASIC_AC_IN",
+   "x": 107.2,
+   "y": 110.34,
+   "hole": 0.6,
+   "pad_size": [
+    1.1,
+    1.1
+   ],
+   "attribute": "PTH (plated)",
+   "property": "castellated",
+   "footprint": "TestPoint_HalfHole_D0.6mm_Pad1.1mm",
+   "remove_unconnected_layers": true,
+   "keep_top_bottom": true,
+   "layers": {
+    "L1": {
+     "flashed": true,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L2": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L3": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L4": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L5": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L6": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L7": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L8": {
+     "flashed": true,
+     "tracks": [
+      {
+       "width": 0.15,
+       "length": 0.15,
+       "end_in_pad": [
+        107.2,
+        110.8
+       ],
+       "end_at_hole_centre": false,
+       "other_end": [
+        107.2,
+        110.95
+       ]
+      }
+     ],
+     "zone_fill": [],
+     "vias": []
+    }
+   },
+   "ring_layers": [
+    "L1",
+    "L8"
+   ],
+   "layers_with_own_net_copper": [
+    "L8"
+   ]
+  },
+  {
+   "ref": "TP38",
+   "pad": "1",
+   "net": "/STIM_POS_12V",
+   "x": 91.75,
+   "y": 147.1,
+   "hole": 0.6,
+   "pad_size": [
+    1.1,
+    1.1
+   ],
+   "attribute": "PTH (plated)",
+   "property": "castellated",
+   "footprint": "TestPoint_HalfHole_D0.6mm_Pad1.1mm",
+   "remove_unconnected_layers": true,
+   "keep_top_bottom": true,
+   "layers": {
+    "L1": {
+     "flashed": true,
+     "tracks": [
+      {
+       "width": 0.25,
+       "length": 0.566,
+       "end_in_pad": [
+        91.75,
+        146.65
+       ],
+       "end_at_hole_centre": false,
+       "other_end": [
+        92.15,
+        146.25
+       ]
+      }
+     ],
+     "zone_fill": [
+      {
+       "zone": "L1_PWR_STIM_POS_12V",
+       "overlap_with_pad_circle_mm2": 0.1619,
+       "pad_circle_mm2": 0.9503
+      }
+     ],
+     "vias": []
+    },
+    "L2": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L3": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L4": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L5": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L6": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L7": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L8": {
+     "flashed": true,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    }
+   },
+   "ring_layers": [
+    "L1",
+    "L8"
+   ],
+   "layers_with_own_net_copper": [
+    "L1"
+   ]
+  },
+  {
+   "ref": "TP39",
+   "pad": "1",
+   "net": "GND",
+   "x": 93.15,
+   "y": 147.1,
+   "hole": 0.6,
+   "pad_size": [
+    1.1,
+    1.1
+   ],
+   "attribute": "PTH (plated)",
+   "property": "castellated",
+   "footprint": "TestPoint_HalfHole_D0.6mm_Pad1.1mm",
+   "remove_unconnected_layers": true,
+   "keep_top_bottom": true,
+   "layers": {
+    "L1": {
+     "flashed": true,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L2": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L3": {
+     "flashed": true,
+     "tracks": [],
+     "zone_fill": [
+      {
+       "zone": "L3_GND_PLANE",
+       "overlap_with_pad_circle_mm2": 0.1619,
+       "pad_circle_mm2": 0.9503
+      }
+     ],
+     "vias": []
+    },
+    "L4": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L5": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L6": {
+     "flashed": true,
+     "tracks": [
+      {
+       "width": 0.4,
+       "length": 1.0,
+       "end_in_pad": [
+        93.15,
+        147.1
+       ],
+       "end_at_hole_centre": true,
+       "other_end": [
+        93.15,
+        146.1
+       ]
+      }
+     ],
+     "zone_fill": [
+      {
+       "zone": "L6_GND_PLANE",
+       "overlap_with_pad_circle_mm2": 0.1619,
+       "pad_circle_mm2": 0.9503
+      }
+     ],
+     "vias": []
+    },
+    "L7": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L8": {
+     "flashed": true,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    }
+   },
+   "ring_layers": [
+    "L1",
+    "L3",
+    "L6",
+    "L8"
+   ],
+   "layers_with_own_net_copper": [
+    "L3",
+    "L6"
+   ]
+  },
+  {
+   "ref": "TP40",
+   "pad": "1",
+   "net": "/EN_ASIC_RAILS",
+   "x": 94.5,
+   "y": 147.1,
+   "hole": 0.6,
+   "pad_size": [
+    1.1,
+    1.1
+   ],
+   "attribute": "PTH (plated)",
+   "property": "castellated",
+   "footprint": "TestPoint_HalfHole_D0.6mm_Pad1.1mm",
+   "remove_unconnected_layers": true,
+   "keep_top_bottom": true,
+   "layers": {
+    "L1": {
+     "flashed": true,
+     "tracks": [
+      {
+       "width": 0.2,
+       "length": 0.354,
+       "end_in_pad": [
+        94.5,
+        146.65
+       ],
+       "end_at_hole_centre": false,
+       "other_end": [
+        94.25,
+        146.4
+       ]
+      }
+     ],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L2": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L3": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L4": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L5": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L6": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L7": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L8": {
+     "flashed": true,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    }
+   },
+   "ring_layers": [
+    "L1",
+    "L8"
+   ],
+   "layers_with_own_net_copper": [
+    "L1"
+   ]
+  },
+  {
+   "ref": "TP41",
+   "pad": "1",
+   "net": "GND",
+   "x": 99.45,
+   "y": 147.1,
+   "hole": 0.6,
+   "pad_size": [
+    1.1,
+    1.1
+   ],
+   "attribute": "PTH (plated)",
+   "property": "castellated",
+   "footprint": "TestPoint_HalfHole_D0.6mm_Pad1.1mm",
+   "remove_unconnected_layers": true,
+   "keep_top_bottom": true,
+   "layers": {
+    "L1": {
+     "flashed": true,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L2": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L3": {
+     "flashed": true,
+     "tracks": [],
+     "zone_fill": [
+      {
+       "zone": "L3_GND_PLANE",
+       "overlap_with_pad_circle_mm2": 0.1619,
+       "pad_circle_mm2": 0.9503
+      }
+     ],
+     "vias": []
+    },
+    "L4": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L5": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L6": {
+     "flashed": true,
+     "tracks": [
+      {
+       "width": 0.4,
+       "length": 1.0,
+       "end_in_pad": [
+        99.45,
+        147.1
+       ],
+       "end_at_hole_centre": true,
+       "other_end": [
+        99.45,
+        146.1
+       ]
+      }
+     ],
+     "zone_fill": [
+      {
+       "zone": "L6_GND_PLANE",
+       "overlap_with_pad_circle_mm2": 0.1619,
+       "pad_circle_mm2": 0.9503
+      }
+     ],
+     "vias": []
+    },
+    "L7": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L8": {
+     "flashed": true,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    }
+   },
+   "ring_layers": [
+    "L1",
+    "L3",
+    "L6",
+    "L8"
+   ],
+   "layers_with_own_net_copper": [
+    "L3",
+    "L6"
+   ]
+  },
+  {
+   "ref": "TP42",
+   "pad": "1",
+   "net": "/STIM_NEG_12V",
+   "x": 107.6,
+   "y": 147.1,
+   "hole": 0.6,
+   "pad_size": [
+    1.1,
+    1.1
+   ],
+   "attribute": "PTH (plated)",
+   "property": "castellated",
+   "footprint": "TestPoint_HalfHole_D0.6mm_Pad1.1mm",
+   "remove_unconnected_layers": true,
+   "keep_top_bottom": true,
+   "layers": {
+    "L1": {
+     "flashed": true,
+     "tracks": [
+      {
+       "width": 0.25,
+       "length": 0.65,
+       "end_in_pad": [
+        107.6,
+        146.65
+       ],
+       "end_at_hole_centre": false,
+       "other_end": [
+        107.6,
+        146.0
+       ]
+      }
+     ],
+     "zone_fill": [
+      {
+       "zone": "L1_PWR_STIM_NEG_12V",
+       "overlap_with_pad_circle_mm2": 0.1619,
+       "pad_circle_mm2": 0.9503
+      }
+     ],
+     "vias": []
+    },
+    "L2": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L3": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L4": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L5": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L6": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L7": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L8": {
+     "flashed": true,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    }
+   },
+   "ring_layers": [
+    "L1",
+    "L8"
+   ],
+   "layers_with_own_net_copper": [
+    "L1"
+   ]
+  },
+  {
+   "ref": "TP43",
+   "pad": "1",
+   "net": "AGND",
+   "x": 111.32,
+   "y": 129.0,
+   "hole": 0.6,
+   "pad_size": [
+    1.1,
+    1.1
+   ],
+   "attribute": "PTH (plated)",
+   "property": "castellated",
+   "footprint": "TestPoint_HalfHole_D0.6mm_Pad1.1mm",
+   "remove_unconnected_layers": true,
+   "keep_top_bottom": true,
+   "layers": {
+    "L1": {
+     "flashed": true,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L2": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L3": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L4": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L5": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L6": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L7": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L8": {
+     "flashed": true,
+     "tracks": [
+      {
+       "width": 0.2,
+       "length": 0.12,
+       "end_in_pad": [
+        110.9,
+        129.0
+       ],
+       "end_at_hole_centre": false,
+       "other_end": [
+        110.78,
+        129.0
+       ]
+      }
+     ],
+     "zone_fill": [],
+     "vias": []
+    }
+   },
+   "ring_layers": [
+    "L1",
+    "L8"
+   ],
+   "layers_with_own_net_copper": [
+    "L8"
+   ]
+  },
+  {
+   "ref": "TP44",
+   "pad": "1",
+   "net": "/STIM_PRE_NEG",
+   "x": 111.32,
+   "y": 135.9,
+   "hole": 0.6,
+   "pad_size": [
+    1.1,
+    1.1
+   ],
+   "attribute": "PTH (plated)",
+   "property": "castellated",
+   "footprint": "TestPoint_HalfHole_D0.6mm_Pad1.1mm",
+   "remove_unconnected_layers": true,
+   "keep_top_bottom": true,
+   "layers": {
+    "L1": {
+     "flashed": true,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L2": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L3": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L4": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L5": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L6": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L7": {
+     "flashed": true,
+     "tracks": [
+      {
+       "width": 0.25,
+       "length": 0.62,
+       "end_in_pad": [
+        111.32,
+        135.9
+       ],
+       "end_at_hole_centre": true,
+       "other_end": [
+        110.7,
+        135.9
+       ]
+      }
+     ],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L8": {
+     "flashed": true,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    }
+   },
+   "ring_layers": [
+    "L1",
+    "L7",
+    "L8"
+   ],
+   "layers_with_own_net_copper": [
+    "L7"
+   ]
+  },
+  {
+   "ref": "TP45",
+   "pad": "1",
+   "net": "/VIN_3V3",
+   "x": 111.32,
+   "y": 144.05,
+   "hole": 0.6,
+   "pad_size": [
+    1.1,
+    1.1
+   ],
+   "attribute": "PTH (plated)",
+   "property": "castellated",
+   "footprint": "TestPoint_HalfHole_D0.6mm_Pad1.1mm",
+   "remove_unconnected_layers": true,
+   "keep_top_bottom": true,
+   "layers": {
+    "L1": {
+     "flashed": true,
+     "tracks": [],
+     "zone_fill": [
+      {
+       "zone": "L1_PWR_VIN_3V3",
+       "overlap_with_pad_circle_mm2": 0.1229,
+       "pad_circle_mm2": 0.9503
+      }
+     ],
+     "vias": []
+    },
+    "L2": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L3": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L4": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L5": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L6": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L7": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L8": {
+     "flashed": true,
+     "tracks": [],
+     "zone_fill": [
+      {
+       "zone": "L8_PWR_VIN_3V3",
+       "overlap_with_pad_circle_mm2": 0.1619,
+       "pad_circle_mm2": 0.9503
+      }
+     ],
+     "vias": []
+    }
+   },
+   "ring_layers": [
+    "L1",
+    "L8"
+   ],
+   "layers_with_own_net_copper": [
+    "L1",
+    "L8"
+   ]
+  },
+  {
+   "ref": "TP46",
+   "pad": "1",
+   "net": "/ASIC_VDD_CGEN",
+   "x": 88.68,
+   "y": 143.9,
+   "hole": 0.6,
+   "pad_size": [
+    1.1,
+    1.1
+   ],
+   "attribute": "PTH (plated)",
+   "property": "castellated",
+   "footprint": "TestPoint_HalfHole_D0.6mm_Pad1.1mm",
+   "remove_unconnected_layers": true,
+   "keep_top_bottom": true,
+   "layers": {
+    "L1": {
+     "flashed": true,
+     "tracks": [
+      {
+       "width": 0.2,
+       "length": 0.15,
+       "end_in_pad": [
+        89.1,
+        143.9
+       ],
+       "end_at_hole_centre": false,
+       "other_end": [
+        89.25,
+        143.9
+       ]
+      }
+     ],
+     "zone_fill": [
+      {
+       "zone": "L1_PWR_ASIC_VDD_CGEN",
+       "overlap_with_pad_circle_mm2": 0.1619,
+       "pad_circle_mm2": 0.9503
+      }
+     ],
+     "vias": []
+    },
+    "L2": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L3": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L4": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L5": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L6": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L7": {
+     "flashed": false,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    },
+    "L8": {
+     "flashed": true,
+     "tracks": [],
+     "zone_fill": [],
+     "vias": []
+    }
+   },
+   "ring_layers": [
+    "L1",
+    "L8"
+   ],
+   "layers_with_own_net_copper": [
+    "L1"
+   ]
+  }
+ ],
+ "flashed_without_own_net_copper": [],
+ "own_net_copper_without_ring": []
+}

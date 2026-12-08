@@ -1,0 +1,85 @@
+=== FE_5V   board HDMI_Extension_Board_V46.kicad_pcb
+stack-up from board file; copper mm [0.035, 0.0152, 0.0152, 0.0152, 0.0152, 0.035]; pitch 0.05 mm; mesh nodes 699321; 1-D resistors: tracks 76, vias/holes 355
+mesh copper mm2 by layer: L1-Top 13.4, L2-GND 13.4, L3-Signal 13.4, L4-Power 166.2, L5-GND 1437.0, L6-Bottom 104.9
+source: Q3.1,Q3.2,Q3.3
+  load U701.1                       pads   1  R(source to pad, worst pad)    11.40 mohm   at    764 mA:    8.71 mV
+  load U702.1                       pads   1  R(source to pad, worst pad)    10.08 mohm   at    764 mA:    7.70 mV
+  load U703.1                       pads   1  R(source to pad, worst pad)     8.85 mohm   at    764 mA:    6.76 mV
+  load U704.1                       pads   1  R(source to pad, worst pad)     7.73 mohm   at    764 mA:    5.90 mV
+  load U705.1                       pads   1  R(source to pad, worst pad)     6.38 mohm   at    764 mA:    4.87 mV
+  load U706.1                       pads   1  R(source to pad, worst pad)     7.13 mohm   at    764 mA:    5.45 mV
+  load U707.1                       pads   1  R(source to pad, worst pad)    11.58 mohm   at    764 mA:    8.84 mV
+  load U708.1                       pads   1  R(source to pad, worst pad)     4.99 mohm   at    764 mA:    3.82 mV
+all stated loads together: total copper loss 169.37 mW; worst drop 35.68 mV
+     U701.1                       drop   35.68 mV (all loads on)
+     U702.1                       drop   34.68 mV (all loads on)
+     U703.1                       drop   32.83 mV (all loads on)
+     U704.1                       drop   30.09 mV (all loads on)
+     U705.1                       drop   26.21 mV (all loads on)
+     U706.1                       drop   23.24 mV (all loads on)
+     U707.1                       drop   22.91 mV (all loads on)
+     U708.1                       drop   16.05 mV (all loads on)
+   where the loss is: pour/pad copper L5-GND 56%; pour/pad copper L6-Bottom 24%; pour/pad copper L4-Power 16%; track L6-Bottom 0.25 mm wide 2%; via drill 0.30 1%; via drill 0.20 1%; track L6-Bottom 0.30 mm wide 0%; via drill 0.15 0%
+        2.79 mV over track L6-Bottom w 0.25 len 1.86 mm near (89.86,68.46)  I 764 mA
+        1.14 mV over track L6-Bottom w 0.25 len 0.76 mm near (89.05,69.75)  I 764 mA
+        0.64 mV over track L6-Bottom w 0.30 len 0.51 mm near (90.66,81.25)  I 764 mA
+        0.30 mV over via L4-Power>L5-GND drill 0.20 at (101.05,70.10)  I 728 mA
+        0.27 mV over via L4-Power>L5-GND drill 0.20 at (104.45,70.15)  I 634 mA
+        0.25 mV over via L4-Power>L5-GND drill 0.30 at (111.90,75.00)  I 871 mA
+        0.24 mV over via L5-GND>L6-Bottom drill 0.20 at (89.05,70.24)  I 764 mA
+        0.24 mV over via L5-GND>L6-Bottom drill 0.20 at (90.66,81.75)  I 764 mA
+        0.23 mV over via L4-Power>L5-GND drill 0.20 at (103.35,70.15)  I 539 mA
+        0.21 mV over track L6-Bottom w 0.30 len 0.51 mm near (90.66,107.45)  I 249 mA
+        0.21 mV over via L4-Power>L5-GND drill 0.30 at (104.70,71.95)  I 726 mA
+        0.21 mV over via L5-GND>L6-Bottom drill 0.15 at (90.16,106.95)  I 515 mA
+        0.19 mV over track L6-Bottom w 0.30 len 0.50 mm near (90.66,94.33)  I 232 mA
+        0.19 mV over via L5-GND>L6-Bottom drill 0.30 at (111.90,75.00)  I 871 mA
+        0.18 mV over via L4-Power>L5-GND drill 0.30 at (111.00,75.00)  I 623 mA
+        0.17 mV over via L4-Power>L5-GND drill 0.20 at (111.30,69.00)  I 396 mA
+        0.17 mV over via L5-GND>L6-Bottom drill 0.20 at (90.16,93.85)  I 532 mA
+        0.16 mV over track L6-Bottom w 0.30 len 0.32 mm near (90.66,54.95)  I 304 mA
+        0.16 mV over via L5-GND>L6-Bottom drill 0.30 at (104.70,71.95)  I 726 mA
+        0.15 mV over via L5-GND>L6-Bottom drill 0.20 at (90.21,120.05)  I 486 mA
+        0.15 mV over track L6-Bottom w 0.30 len 0.32 mm near (90.66,133.55)  I 289 mA
+        0.15 mV over via L5-GND>L6-Bottom drill 0.20 at (90.21,133.15)  I 475 mA
+        0.15 mV over via L5-GND>L6-Bottom drill 0.20 at (102.91,146.25)  I 474 mA
+        0.15 mV over via L4-Power>L5-GND drill 0.30 at (104.70,75.00)  I 513 mA
+        0.15 mV over via L4-Power>L5-GND drill 0.30 at (100.95,69.55)  I 511 mA
+        0.14 mV over via L4-Power>L5-GND drill 0.30 at (107.40,71.95)  I 504 mA
+        0.14 mV over via L5-GND>L6-Bottom drill 0.20 at (90.21,54.55)  I 460 mA
+        0.14 mV over track L6-Bottom w 0.30 len 0.32 mm near (90.66,120.45)  I 278 mA
+        0.14 mV over via L4-Power>L5-GND drill 0.30 at (105.60,71.95)  I 492 mA
+        0.14 mV over via L4-Power>L5-GND drill 0.30 at (110.10,75.00)  I 479 mA
+        0.14 mV over via L4-Power>L5-GND drill 0.30 at (106.50,71.95)  I 471 mA
+        0.13 mV over via L5-GND>L6-Bottom drill 0.30 at (111.00,75.00)  I 623 mA
+        0.13 mV over via L4-Power>L5-GND drill 0.20 at (103.20,69.05)  I 314 mA
+        0.12 mV over via L4-Power>L5-GND drill 0.20 at (100.95,65.75)  I 285 mA
+        0.12 mV over via L4-Power>L5-GND drill 0.20 at (101.40,69.05)  I 284 mA
+        0.11 mV over via L5-GND>L6-Bottom drill 0.30 at (104.70,75.00)  I 513 mA
+        0.11 mV over via L5-GND>L6-Bottom drill 0.30 at (107.40,71.95)  I 504 mA
+        0.11 mV over via L5-GND>L6-Bottom drill 0.30 at (105.60,71.95)  I 492 mA
+        0.10 mV over via L4-Power>L5-GND drill 0.20 at (101.20,66.85)  I 250 mA
+        0.10 mV over via L4-Power>L5-GND drill 0.30 at (109.20,75.00)  I 363 mA
+        0.10 mV over via L5-GND>L6-Bottom drill 0.30 at (110.10,75.00)  I 479 mA
+        0.10 mV over via L5-GND>L6-Bottom drill 0.30 at (106.50,71.95)  I 471 mA
+        0.10 mV over via L4-Power>L5-GND drill 0.20 at (103.15,67.95)  I 239 mA
+        0.10 mV over via L4-Power>L5-GND drill 0.20 at (111.30,67.80)  I 231 mA
+        0.10 mV over via L4-Power>L5-GND drill 0.30 at (105.60,75.00)  I 331 mA
+        0.09 mV over via L5-GND>L6-Bottom drill 0.20 at (90.66,55.35)  I 304 mA
+        0.09 mV over via L4-Power>L5-GND drill 0.20 at (101.45,67.95)  I 223 mA
+        0.09 mV over via L5-GND>L6-Bottom drill 0.20 at (103.50,146.10)  I 290 mA
+        0.09 mV over via L5-GND>L6-Bottom drill 0.20 at (90.66,133.95)  I 289 mA
+        0.09 mV over via L4-Power>L5-GND drill 0.30 at (108.30,75.00)  I 304 mA
+        0.09 mV over via L5-GND>L6-Bottom drill 0.20 at (90.66,120.85)  I 278 mA
+        0.08 mV over via L4-Power>L5-GND drill 0.20 at (113.40,69.00)  I 194 mA
+        0.08 mV over via L5-GND>L6-Bottom drill 0.20 at (90.66,107.95)  I 249 mA
+        0.08 mV over via L5-GND>L6-Bottom drill 0.30 at (109.20,75.00)  I 363 mA
+        0.08 mV over via L4-Power>L5-GND drill 0.30 at (101.30,68.50)  I 270 mA
+        0.07 mV over via L5-GND>L6-Bottom drill 0.20 at (90.66,94.80)  I 232 mA
+        0.07 mV over via L4-Power>L5-GND drill 0.30 at (107.40,75.00)  I 251 mA
+        0.07 mV over via L5-GND>L6-Bottom drill 0.30 at (105.60,75.00)  I 331 mA
+        0.07 mV over via L4-Power>L5-GND drill 0.20 at (112.40,68.30)  I 160 mA
+        0.06 mV over via L5-GND>L6-Bottom drill 0.30 at (108.30,75.00)  I 304 mA
+        0.05 mV over via L4-Power>L5-GND drill 0.20 at (111.30,66.60)  I 129 mA
+        0.05 mV over via L5-GND>L6-Bottom drill 0.30 at (107.40,75.00)  I 251 mA
+        0.05 mV over via L4-Power>L5-GND drill 0.30 at (106.50,75.00)  I 181 mA

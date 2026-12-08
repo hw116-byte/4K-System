@@ -1,0 +1,473 @@
+{
+ "pieces": 29,
+ "total_added_mm2": 0.056718,
+ "total_removed_mm2": 2.8e-05,
+ "widest_piece_mean_width_mm": 0.00242,
+ "all_pieces_within_0p31_mm_of_the_board_outline": false,
+ "list": [
+  {
+   "zone": "L1_PWR_VIN_3V3",
+   "layer": "L1_TOP_SIG_PWR",
+   "what": "added by a refill",
+   "area_mm2": 0.002247,
+   "bbox_mm": [
+    101.3422,
+    146.6027,
+    104.6914,
+    146.8
+   ],
+   "bbox_w_mm": 3.3492,
+   "bbox_h_mm": 0.1973,
+   "mean_width_mm": 0.00067,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.3
+  },
+  {
+   "zone": "L1_PWR_VIN_3V3",
+   "layer": "L1_TOP_SIG_PWR",
+   "what": "added by a refill",
+   "area_mm2": 0.001577,
+   "bbox_mm": [
+    110.8582,
+    139.3,
+    111.02,
+    142.3639
+   ],
+   "bbox_w_mm": 0.1618,
+   "bbox_h_mm": 3.0639,
+   "mean_width_mm": 0.00051,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.3
+  },
+  {
+   "zone": "L1_PWR_ASIC_VDD_CGEN",
+   "layer": "L1_TOP_SIG_PWR",
+   "what": "added by a refill",
+   "area_mm2": 0.002454,
+   "bbox_mm": [
+    88.98,
+    134.5822,
+    88.9805,
+    139.4978
+   ],
+   "bbox_w_mm": 0.0005,
+   "bbox_h_mm": 4.9156,
+   "mean_width_mm": 0.0005,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.3
+  },
+  {
+   "zone": "L1_PWR_STIM_NEG_12V",
+   "layer": "L1_TOP_SIG_PWR",
+   "what": "added by a refill",
+   "area_mm2": 0.0006,
+   "bbox_mm": [
+    105.05,
+    146.6923,
+    106.2578,
+    146.8
+   ],
+   "bbox_w_mm": 1.2078,
+   "bbox_h_mm": 0.1077,
+   "mean_width_mm": 0.0005,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.3
+  },
+  {
+   "zone": "L8_PWR_VIN_3V3",
+   "layer": "L8_BOT_PWR",
+   "what": "added by a refill",
+   "area_mm2": 7.1e-05,
+   "bbox_mm": [
+    110.6779,
+    142.5303,
+    110.6849,
+    142.5599
+   ],
+   "bbox_w_mm": 0.007,
+   "bbox_h_mm": 0.0296,
+   "mean_width_mm": 0.00242,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.6351
+  },
+  {
+   "zone": "L8_PWR_VIN_3V3",
+   "layer": "L8_BOT_PWR",
+   "what": "added by a refill",
+   "area_mm2": 0.001501,
+   "bbox_mm": [
+    110.9905,
+    139.3855,
+    111.02,
+    142.421
+   ],
+   "bbox_w_mm": 0.0295,
+   "bbox_h_mm": 3.0355,
+   "mean_width_mm": 0.00049,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.3
+  },
+  {
+   "zone": "L8_PWR_VIN_3V3",
+   "layer": "L8_BOT_PWR",
+   "what": "removed by a refill",
+   "area_mm2": 1.4e-05,
+   "bbox_mm": [
+    111.0191,
+    142.421,
+    111.0195,
+    142.4704
+   ],
+   "bbox_w_mm": 0.0004,
+   "bbox_h_mm": 0.0495,
+   "mean_width_mm": 0.00028,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.3005
+  },
+  {
+   "zone": "L8_PWR_STIM_POS_12V",
+   "layer": "L8_BOT_PWR",
+   "what": "added by a refill",
+   "area_mm2": 0.000538,
+   "bbox_mm": [
+    88.98,
+    137.0556,
+    89.0952,
+    138.15
+   ],
+   "bbox_w_mm": 0.1152,
+   "bbox_h_mm": 1.0944,
+   "mean_width_mm": 0.00049,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.3
+  },
+  {
+   "zone": "L8_PWR_STIM_POS_12V",
+   "layer": "L8_BOT_PWR",
+   "what": "removed by a refill",
+   "area_mm2": 1.4e-05,
+   "bbox_mm": [
+    89.0489,
+    136.9955,
+    89.2687,
+    137.0556
+   ],
+   "bbox_w_mm": 0.2199,
+   "bbox_h_mm": 0.0601,
+   "mean_width_mm": 7e-05,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.3689
+  },
+  {
+   "zone": "L8_PWR_STIM_PRE_POS",
+   "layer": "L8_BOT_PWR",
+   "what": "added by a refill",
+   "area_mm2": 0.001136,
+   "bbox_mm": [
+    88.98,
+    134.5822,
+    89.1479,
+    136.8483
+   ],
+   "bbox_w_mm": 0.1679,
+   "bbox_h_mm": 2.2661,
+   "mean_width_mm": 0.0005,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.3
+  },
+  {
+   "zone": "L2_AGND_PLANE",
+   "layer": "L2_AGND_PLANE",
+   "what": "added by a refill",
+   "area_mm2": 0.002447,
+   "bbox_mm": [
+    101.3439,
+    146.7995,
+    106.2561,
+    146.8
+   ],
+   "bbox_w_mm": 4.9123,
+   "bbox_h_mm": 0.0005,
+   "mean_width_mm": 0.0005,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.3
+  },
+  {
+   "zone": "L2_AGND_PLANE",
+   "layer": "L2_AGND_PLANE",
+   "what": "added by a refill",
+   "area_mm2": 0.002452,
+   "bbox_mm": [
+    111.0195,
+    137.5189,
+    111.02,
+    142.4311
+   ],
+   "bbox_w_mm": 0.0005,
+   "bbox_h_mm": 4.9123,
+   "mean_width_mm": 0.0005,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.3
+  },
+  {
+   "zone": "L2_AGND_PLANE",
+   "layer": "L2_AGND_PLANE",
+   "what": "added by a refill",
+   "area_mm2": 0.002452,
+   "bbox_mm": [
+    88.98,
+    134.5839,
+    88.9805,
+    139.4961
+   ],
+   "bbox_w_mm": 0.0005,
+   "bbox_h_mm": 4.9123,
+   "mean_width_mm": 0.0005,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.3
+  },
+  {
+   "zone": "L2_AGND_PLANE",
+   "layer": "L2_AGND_PLANE",
+   "what": "added by a refill",
+   "area_mm2": 0.002452,
+   "bbox_mm": [
+    93.5739,
+    110.64,
+    98.4861,
+    110.6405
+   ],
+   "bbox_w_mm": 4.9123,
+   "bbox_h_mm": 0.0005,
+   "mean_width_mm": 0.0005,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.3
+  },
+  {
+   "zone": "L3_GND_PLANE",
+   "layer": "L3_GND_PLANE",
+   "what": "added by a refill",
+   "area_mm2": 0.002449,
+   "bbox_mm": [
+    101.3422,
+    146.7995,
+    106.2578,
+    146.8
+   ],
+   "bbox_w_mm": 4.9155,
+   "bbox_h_mm": 0.0005,
+   "mean_width_mm": 0.0005,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.3
+  },
+  {
+   "zone": "L3_GND_PLANE",
+   "layer": "L3_GND_PLANE",
+   "what": "added by a refill",
+   "area_mm2": 0.002454,
+   "bbox_mm": [
+    111.0195,
+    137.5172,
+    111.02,
+    142.4328
+   ],
+   "bbox_w_mm": 0.0005,
+   "bbox_h_mm": 4.9156,
+   "mean_width_mm": 0.0005,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.3
+  },
+  {
+   "zone": "L3_GND_PLANE",
+   "layer": "L3_GND_PLANE",
+   "what": "added by a refill",
+   "area_mm2": 0.002454,
+   "bbox_mm": [
+    88.98,
+    134.5822,
+    88.9805,
+    139.4978
+   ],
+   "bbox_w_mm": 0.0005,
+   "bbox_h_mm": 4.9156,
+   "mean_width_mm": 0.0005,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.3
+  },
+  {
+   "zone": "L3_GND_PLANE",
+   "layer": "L3_GND_PLANE",
+   "what": "added by a refill",
+   "area_mm2": 0.002454,
+   "bbox_mm": [
+    93.5722,
+    110.64,
+    98.4878,
+    110.6405
+   ],
+   "bbox_w_mm": 4.9156,
+   "bbox_h_mm": 0.0005,
+   "mean_width_mm": 0.0005,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.3
+  },
+  {
+   "zone": "L4_AGND_PLANE",
+   "layer": "L4_AGND_PLANE",
+   "what": "added by a refill",
+   "area_mm2": 0.002449,
+   "bbox_mm": [
+    101.3422,
+    146.7995,
+    106.2578,
+    146.8
+   ],
+   "bbox_w_mm": 4.9155,
+   "bbox_h_mm": 0.0005,
+   "mean_width_mm": 0.0005,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.3
+  },
+  {
+   "zone": "L4_AGND_PLANE",
+   "layer": "L4_AGND_PLANE",
+   "what": "added by a refill",
+   "area_mm2": 0.002454,
+   "bbox_mm": [
+    111.0195,
+    137.5172,
+    111.02,
+    142.4328
+   ],
+   "bbox_w_mm": 0.0005,
+   "bbox_h_mm": 4.9156,
+   "mean_width_mm": 0.0005,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.3
+  },
+  {
+   "zone": "L4_AGND_PLANE",
+   "layer": "L4_AGND_PLANE",
+   "what": "added by a refill",
+   "area_mm2": 0.002454,
+   "bbox_mm": [
+    88.98,
+    134.5822,
+    88.9805,
+    139.4978
+   ],
+   "bbox_w_mm": 0.0005,
+   "bbox_h_mm": 4.9156,
+   "mean_width_mm": 0.0005,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.3
+  },
+  {
+   "zone": "L4_AGND_PLANE",
+   "layer": "L4_AGND_PLANE",
+   "what": "added by a refill",
+   "area_mm2": 0.002454,
+   "bbox_mm": [
+    93.5722,
+    110.64,
+    98.4878,
+    110.6405
+   ],
+   "bbox_w_mm": 4.9156,
+   "bbox_h_mm": 0.0005,
+   "mean_width_mm": 0.0005,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.3
+  },
+  {
+   "zone": "L5_PWR_VIN_3V3",
+   "layer": "L5_PWR_PLANE",
+   "what": "added by a refill",
+   "area_mm2": 0.002448,
+   "bbox_mm": [
+    101.3422,
+    146.7995,
+    106.2578,
+    146.8
+   ],
+   "bbox_w_mm": 4.9155,
+   "bbox_h_mm": 0.0005,
+   "mean_width_mm": 0.0005,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.3
+  },
+  {
+   "zone": "L5_PWR_VIN_3V3",
+   "layer": "L5_PWR_PLANE",
+   "what": "added by a refill",
+   "area_mm2": 0.002453,
+   "bbox_mm": [
+    111.0195,
+    137.5172,
+    111.02,
+    142.4328
+   ],
+   "bbox_w_mm": 0.0005,
+   "bbox_h_mm": 4.9156,
+   "mean_width_mm": 0.0005,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.3
+  },
+  {
+   "zone": "L5_PWR_VIN_3V3",
+   "layer": "L5_PWR_PLANE",
+   "what": "added by a refill",
+   "area_mm2": 0.002453,
+   "bbox_mm": [
+    88.98,
+    134.5822,
+    88.9805,
+    139.4978
+   ],
+   "bbox_w_mm": 0.0005,
+   "bbox_h_mm": 4.9156,
+   "mean_width_mm": 0.0005,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.3
+  },
+  {
+   "zone": "L6_GND_PLANE",
+   "layer": "L6_GND_PLANE",
+   "what": "added by a refill",
+   "area_mm2": 0.002449,
+   "bbox_mm": [
+    101.3422,
+    146.7995,
+    106.2578,
+    146.8
+   ],
+   "bbox_w_mm": 4.9155,
+   "bbox_h_mm": 0.0005,
+   "mean_width_mm": 0.0005,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.3
+  },
+  {
+   "zone": "L6_GND_PLANE",
+   "layer": "L6_GND_PLANE",
+   "what": "added by a refill",
+   "area_mm2": 0.002454,
+   "bbox_mm": [
+    111.0195,
+    137.5172,
+    111.02,
+    142.4328
+   ],
+   "bbox_w_mm": 0.0005,
+   "bbox_h_mm": 4.9156,
+   "mean_width_mm": 0.0005,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.3
+  },
+  {
+   "zone": "L6_GND_PLANE",
+   "layer": "L6_GND_PLANE",
+   "what": "added by a refill",
+   "area_mm2": 0.002454,
+   "bbox_mm": [
+    88.98,
+    134.5822,
+    88.9805,
+    139.4978
+   ],
+   "bbox_w_mm": 0.0005,
+   "bbox_h_mm": 4.9156,
+   "mean_width_mm": 0.0005,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.3
+  },
+  {
+   "zone": "L6_GND_PLANE",
+   "layer": "L6_GND_PLANE",
+   "what": "added by a refill",
+   "area_mm2": 0.002454,
+   "bbox_mm": [
+    93.5722,
+    110.64,
+    98.4878,
+    110.6405
+   ],
+   "bbox_w_mm": 4.9156,
+   "bbox_h_mm": 0.0005,
+   "mean_width_mm": 0.0005,
+   "nearest_side_of_bbox_to_board_outline_mm": 0.3
+  }
+ ]
+}

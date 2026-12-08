@@ -1,0 +1,28 @@
+=== +VDCIN   board HDMI_Extension_Board_V46.kicad_pcb
+stack-up from board file; copper mm [0.035, 0.0152, 0.0152, 0.0152, 0.0152, 0.035]; pitch 0.05 mm; mesh nodes 473860; 1-D resistors: tracks 42, vias/holes 260
+mesh copper mm2 by layer: L1-Top 106.1, L2-GND 21.9, L3-Signal 21.9, L4-Power 990.9, L5-GND 21.9, L6-Bottom 21.9
+source: Q2.5,Q2.6,Q2.7,Q2.8
+  load MC2.1,MC2.2,MC2.3,MC2.4      pads   4  R(source to pad, worst pad)    18.30 mohm   at   2200 mA:   40.27 mV
+  load U700.1,U700.14,U700.16       pads   3  R(source to pad, worst pad)     5.37 mohm   at   2800 mA:   15.03 mV
+all stated loads together: total copper loss 178.59 mW; worst drop 52.65 mV
+     MC2.1,MC2.2,MC2.3,MC2.4      drop   52.65 mV (all loads on)
+     U700.1,U700.14,U700.16       drop   25.44 mV (all loads on)
+   where the loss is: pour/pad copper L4-Power 88%; pour/pad copper L1-Top 10%; via drill 0.30 1%; via drill 0.20 0%; via drill 0.15 0%; track L1-Top 0.25 mm wide 0%; track L1-Top 0.70 mm wide 0%; track L1-Top 1.00 mm wide 0%
+        0.62 mV over track L1-Top w 0.25 len 0.94 mm near (127.08,58.78)  I 332 mA
+        0.45 mV over via L3-Signal>L4-Power drill 0.15 at (126.00,59.25)  I 602 mA
+        0.36 mV over track L1-Top w 0.25 len 0.56 mm near (126.84,58.06)  I 332 mA
+        0.33 mV over via L2-GND>L3-Signal drill 0.15 at (126.00,59.25)  I 602 mA
+        0.25 mV over track L1-Top w 0.25 len 0.39 mm near (126.67,59.25)  I 332 mA
+        0.24 mV over via L1-Top>L2-GND drill 0.15 at (126.00,59.25)  I 602 mA
+        0.23 mV over via L3-Signal>L4-Power drill 0.30 at (97.15,54.90)  I 567 mA
+        0.19 mV over via L3-Signal>L4-Power drill 0.30 at (99.80,54.85)  I 487 mA
+        0.19 mV over via L3-Signal>L4-Power drill 0.20 at (189.13,67.59)  I 320 mA
+        0.17 mV over via L3-Signal>L4-Power drill 0.30 at (106.00,58.65)  I 437 mA
+=== +VDCIN_RAW   board HDMI_Extension_Board_V46.kicad_pcb
+stack-up from board file; copper mm [0.035, 0.0152, 0.0152, 0.0152, 0.0152, 0.035]; pitch 0.05 mm; mesh nodes 36501; 1-D resistors: tracks 15, vias/holes 15
+mesh copper mm2 by layer: L1-Top 47.8, L2-GND 8.6, L3-Signal 8.6, L4-Power 8.6, L5-GND 8.6, L6-Bottom 9.0
+source: J4.1
+  load Q2.1,Q2.2,Q2.3               pads   3  R(source to pad, worst pad)     1.68 mohm   at   5000 mA:    8.38 mV
+all stated loads together: total copper loss 41.49 mW; worst drop 8.38 mV
+     Q2.1,Q2.2,Q2.3               drop    8.38 mV (all loads on)
+   where the loss is: pour/pad copper L1-Top 100%; track L1-Top 0.90 mm wide 0%; track L1-Top 1.80 mm wide 0%; track L1-Top 0.30 mm wide 0%; track L6-Bottom 0.25 mm wide 0%; via drill 0.20 0%; pour/pad copper L6-Bottom 0%; track L1-Top 0.25 mm wide 0%

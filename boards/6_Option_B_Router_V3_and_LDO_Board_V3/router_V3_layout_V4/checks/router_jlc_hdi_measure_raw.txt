@@ -1,0 +1,10 @@
+layers 6 | vias 394
+  L1-L2    drill 0.10 pad 0.26 ring 0.080 : 48
+  L1-L6    drill 0.15 pad 0.35 ring 0.100 : 149
+  L2-L5    drill 0.15 pad 0.35 ring 0.100 : 65
+  L5-L6    drill 0.10 pad 0.26 ring 0.080 : 132
+least hole edge to hole edge, same net, same span: (0.19, ((91.983, 121.74, '/ASIC_VDD_CGEN', 'L5-L6'), (91.983, 121.45, '/ASIC_VDD_CGEN', 'L5-L6')))
+least hole edge to hole edge, different nets, same span: (0.3, ((107.183, 111.8, '/ASIC1_DATA2', 'L5-L6'), (107.583, 111.8, '/ASIC1_DATA1', 'L5-L6')))
+least hole edge to hole edge, different nets, different spans that share a layer: (0.309, ((91.983, 111.9, '/ASIC_VDD_CGEN', 'L1-L2'), (92.383, 112.068, 'GND', 'L1-L6')))
+least via hole edge to board outline: 0.460 mm (outline 22.69 x 17.62)
+track widths: [(0.1, 168), (0.2, 77), (0.24, 8), (0.296, 16), (0.3, 7)]

@@ -1,0 +1,1389 @@
+{
+ "outline": [
+  88.68,
+  110.34,
+  111.32,
+  147.1
+ ],
+ "half_holes": [
+  {
+   "ref": "TP32",
+   "net": "/STIM_CHB_SHARED",
+   "edge": "N",
+   "x": 100.033,
+   "y": 110.34,
+   "on_outline": true,
+   "hole": 0.6,
+   "pad": 1.1,
+   "pad_into_board": 0.55,
+   "corner_mm": 11.287,
+   "nearest_half_hole": "TP33",
+   "hole_edge_gap_mm": 0.7,
+   "pad_edge_gap_mm": 0.2,
+   "ring_layers": [
+    "L1",
+    "L8"
+   ],
+   "least_wall_gap_other_net": [
+    0.25,
+    "L2 pour AGND"
+   ],
+   "least_ring_gap_other_net": [
+    0.202,
+    "L1 pad TP33.1 /STIM_EN_SHARED"
+   ],
+   "nearest_via_hole": [
+    1.293,
+    "via AGND (99.000, 111.650) L2-L7"
+   ],
+   "per_layer": {
+    "L1": {
+     "ring": true,
+     "wall_gap": 0.452,
+     "ring_gap": 0.202,
+     "nearest": "pad TP33.1 /STIM_EN_SHARED"
+    },
+    "L2": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour AGND"
+    },
+    "L3": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour GND"
+    },
+    "L4": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour AGND"
+    },
+    "L5": {
+     "ring": false,
+     "wall_gap": 1.193,
+     "ring_gap": null,
+     "nearest": "via AGND (99.000, 111.650)"
+    },
+    "L6": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour GND"
+    },
+    "L7": {
+     "ring": false,
+     "wall_gap": 1.193,
+     "ring_gap": null,
+     "nearest": "via AGND (99.000, 111.650)"
+    },
+    "L8": {
+     "ring": true,
+     "wall_gap": 0.452,
+     "ring_gap": 0.202,
+     "nearest": "pad TP33.1 /STIM_EN_SHARED"
+    }
+   }
+  },
+  {
+   "ref": "TP33",
+   "net": "/STIM_EN_SHARED",
+   "edge": "N",
+   "x": 101.333,
+   "y": 110.34,
+   "on_outline": true,
+   "hole": 0.6,
+   "pad": 1.1,
+   "pad_into_board": 0.55,
+   "corner_mm": 9.987,
+   "nearest_half_hole": "TP32",
+   "hole_edge_gap_mm": 0.7,
+   "pad_edge_gap_mm": 0.2,
+   "ring_layers": [
+    "L1",
+    "L8"
+   ],
+   "least_wall_gap_other_net": [
+    0.25,
+    "L2 pour AGND"
+   ],
+   "least_ring_gap_other_net": [
+    0.202,
+    "L1 pad TP34.1 /STIM_CLK_SHARED"
+   ],
+   "nearest_via_hole": [
+    0.895,
+    "via AGND (101.950, 111.450) L2-L7"
+   ],
+   "per_layer": {
+    "L1": {
+     "ring": true,
+     "wall_gap": 0.452,
+     "ring_gap": 0.202,
+     "nearest": "pad TP34.1 /STIM_CLK_SHARED"
+    },
+    "L2": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour AGND"
+    },
+    "L3": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour GND"
+    },
+    "L4": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour AGND"
+    },
+    "L5": {
+     "ring": false,
+     "wall_gap": 0.795,
+     "ring_gap": null,
+     "nearest": "via AGND (101.950, 111.450)"
+    },
+    "L6": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour GND"
+    },
+    "L7": {
+     "ring": false,
+     "wall_gap": 0.795,
+     "ring_gap": null,
+     "nearest": "via AGND (101.950, 111.450)"
+    },
+    "L8": {
+     "ring": true,
+     "wall_gap": 0.452,
+     "ring_gap": 0.202,
+     "nearest": "pad TP34.1 /STIM_CLK_SHARED"
+    }
+   }
+  },
+  {
+   "ref": "TP34",
+   "net": "/STIM_CLK_SHARED",
+   "edge": "N",
+   "x": 102.633,
+   "y": 110.34,
+   "on_outline": true,
+   "hole": 0.6,
+   "pad": 1.1,
+   "pad_into_board": 0.55,
+   "corner_mm": 8.687,
+   "nearest_half_hole": "TP33",
+   "hole_edge_gap_mm": 0.7,
+   "pad_edge_gap_mm": 0.2,
+   "ring_layers": [
+    "L1",
+    "L8"
+   ],
+   "least_wall_gap_other_net": [
+    0.25,
+    "L2 pour AGND"
+   ],
+   "least_ring_gap_other_net": [
+    0.202,
+    "L1 pad TP35.1 /STIM_START_SHARED"
+   ],
+   "nearest_via_hole": [
+    0.928,
+    "via AGND (101.950, 111.450) L2-L7"
+   ],
+   "per_layer": {
+    "L1": {
+     "ring": true,
+     "wall_gap": 0.452,
+     "ring_gap": 0.202,
+     "nearest": "pad TP35.1 /STIM_START_SHARED"
+    },
+    "L2": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour AGND"
+    },
+    "L3": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour GND"
+    },
+    "L4": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour AGND"
+    },
+    "L5": {
+     "ring": false,
+     "wall_gap": 0.828,
+     "ring_gap": null,
+     "nearest": "via AGND (101.950, 111.450)"
+    },
+    "L6": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour GND"
+    },
+    "L7": {
+     "ring": false,
+     "wall_gap": 0.828,
+     "ring_gap": null,
+     "nearest": "via AGND (101.950, 111.450)"
+    },
+    "L8": {
+     "ring": true,
+     "wall_gap": 0.452,
+     "ring_gap": 0.202,
+     "nearest": "pad TP35.1 /STIM_START_SHARED"
+    }
+   }
+  },
+  {
+   "ref": "TP35",
+   "net": "/STIM_START_SHARED",
+   "edge": "N",
+   "x": 103.933,
+   "y": 110.34,
+   "on_outline": true,
+   "hole": 0.6,
+   "pad": 1.1,
+   "pad_into_board": 0.55,
+   "corner_mm": 7.387,
+   "nearest_half_hole": "TP36",
+   "hole_edge_gap_mm": 0.667,
+   "pad_edge_gap_mm": 0.167,
+   "ring_layers": [
+    "L1",
+    "L8"
+   ],
+   "least_wall_gap_other_net": [
+    0.25,
+    "L2 pour AGND"
+   ],
+   "least_ring_gap_other_net": [
+    0.169,
+    "L1 pad TP36.1 GND"
+   ],
+   "nearest_via_hole": [
+    0.893,
+    "via AGND (104.700, 111.350) L2-L7"
+   ],
+   "per_layer": {
+    "L1": {
+     "ring": true,
+     "wall_gap": 0.419,
+     "ring_gap": 0.169,
+     "nearest": "pad TP36.1 GND"
+    },
+    "L2": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour AGND"
+    },
+    "L3": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour GND"
+    },
+    "L4": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour AGND"
+    },
+    "L5": {
+     "ring": false,
+     "wall_gap": 0.793,
+     "ring_gap": null,
+     "nearest": "via AGND (104.700, 111.350)"
+    },
+    "L6": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour GND"
+    },
+    "L7": {
+     "ring": false,
+     "wall_gap": 0.793,
+     "ring_gap": null,
+     "nearest": "via AGND (104.700, 111.350)"
+    },
+    "L8": {
+     "ring": true,
+     "wall_gap": 0.419,
+     "ring_gap": 0.169,
+     "nearest": "pad TP36.1 GND"
+    }
+   }
+  },
+  {
+   "ref": "TP36",
+   "net": "GND",
+   "edge": "N",
+   "x": 105.2,
+   "y": 110.34,
+   "on_outline": true,
+   "hole": 0.6,
+   "pad": 1.1,
+   "pad_into_board": 0.55,
+   "corner_mm": 6.12,
+   "nearest_half_hole": "TP35",
+   "hole_edge_gap_mm": 0.667,
+   "pad_edge_gap_mm": 0.167,
+   "ring_layers": [
+    "L1",
+    "L3",
+    "L8"
+   ],
+   "least_wall_gap_other_net": [
+    0.25,
+    "L2 pour AGND"
+   ],
+   "least_ring_gap_other_net": [
+    0.169,
+    "L1 pad TP35.1 /STIM_START_SHARED"
+   ],
+   "nearest_via_hole": [
+    0.752,
+    "via AGND (104.700, 111.350) L2-L7"
+   ],
+   "per_layer": {
+    "L1": {
+     "ring": true,
+     "wall_gap": 0.419,
+     "ring_gap": 0.169,
+     "nearest": "pad TP35.1 /STIM_START_SHARED"
+    },
+    "L2": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour AGND"
+    },
+    "L3": {
+     "ring": true,
+     "wall_gap": 0.652,
+     "ring_gap": 0.402,
+     "nearest": "via AGND (104.700, 111.350)"
+    },
+    "L4": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour AGND"
+    },
+    "L5": {
+     "ring": false,
+     "wall_gap": 0.652,
+     "ring_gap": null,
+     "nearest": "via AGND (104.700, 111.350)"
+    },
+    "L6": {
+     "ring": false,
+     "wall_gap": 0.652,
+     "ring_gap": null,
+     "nearest": "via AGND (104.700, 111.350)"
+    },
+    "L7": {
+     "ring": false,
+     "wall_gap": 0.652,
+     "ring_gap": null,
+     "nearest": "via AGND (104.700, 111.350)"
+    },
+    "L8": {
+     "ring": true,
+     "wall_gap": 0.419,
+     "ring_gap": 0.169,
+     "nearest": "pad TP35.1 /STIM_START_SHARED"
+    }
+   }
+  },
+  {
+   "ref": "TP37",
+   "net": "/ASIC_AC_IN",
+   "edge": "N",
+   "x": 107.2,
+   "y": 110.34,
+   "on_outline": true,
+   "hole": 0.6,
+   "pad": 1.1,
+   "pad_into_board": 0.55,
+   "corner_mm": 4.12,
+   "nearest_half_hole": "TP36",
+   "hole_edge_gap_mm": 1.4,
+   "pad_edge_gap_mm": 0.9,
+   "ring_layers": [
+    "L1",
+    "L8"
+   ],
+   "least_wall_gap_other_net": [
+    0.25,
+    "L2 pour AGND"
+   ],
+   "least_ring_gap_other_net": [
+    0.738,
+    "L8 pad J4.77 /ASIC1_DATA2"
+   ],
+   "nearest_via_hole": [
+    1.16,
+    "via AGND (108.000, 111.650) L2-L7"
+   ],
+   "per_layer": {
+    "L1": {
+     "ring": true,
+     "wall_gap": 1.152,
+     "ring_gap": 0.902,
+     "nearest": "pad TP36.1 GND"
+    },
+    "L2": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour AGND"
+    },
+    "L3": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour GND"
+    },
+    "L4": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour AGND"
+    },
+    "L5": {
+     "ring": false,
+     "wall_gap": 1.06,
+     "ring_gap": null,
+     "nearest": "via AGND (108.000, 111.650)"
+    },
+    "L6": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour GND"
+    },
+    "L7": {
+     "ring": false,
+     "wall_gap": 1.06,
+     "ring_gap": null,
+     "nearest": "via AGND (108.000, 111.650)"
+    },
+    "L8": {
+     "ring": true,
+     "wall_gap": 0.988,
+     "ring_gap": 0.738,
+     "nearest": "pad J4.77 /ASIC1_DATA2"
+    }
+   }
+  },
+  {
+   "ref": "TP38",
+   "net": "/STIM_POS_12V",
+   "edge": "S",
+   "x": 91.75,
+   "y": 147.1,
+   "on_outline": true,
+   "hole": 0.6,
+   "pad": 1.1,
+   "pad_into_board": 0.55,
+   "corner_mm": 3.07,
+   "nearest_half_hole": "TP39",
+   "hole_edge_gap_mm": 0.8,
+   "pad_edge_gap_mm": 0.3,
+   "ring_layers": [
+    "L1",
+    "L8"
+   ],
+   "least_wall_gap_other_net": [
+    0.25,
+    "L2 pour AGND"
+   ],
+   "least_ring_gap_other_net": [
+    0.302,
+    "L1 pad TP39.1 GND"
+   ],
+   "nearest_via_hole": [
+    1.684,
+    "via /ASIC_VDD_CGEN (89.950, 146.100) L1-L8"
+   ],
+   "per_layer": {
+    "L1": {
+     "ring": true,
+     "wall_gap": 0.552,
+     "ring_gap": 0.302,
+     "nearest": "pad TP39.1 GND"
+    },
+    "L2": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour AGND"
+    },
+    "L3": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour GND"
+    },
+    "L4": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour AGND"
+    },
+    "L5": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour /VIN_3V3"
+    },
+    "L6": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour GND"
+    },
+    "L7": {
+     "ring": false,
+     "wall_gap": 1.584,
+     "ring_gap": null,
+     "nearest": "via /ASIC_VDD_CGEN (89.950, 146.100)"
+    },
+    "L8": {
+     "ring": true,
+     "wall_gap": 0.552,
+     "ring_gap": 0.302,
+     "nearest": "pad TP39.1 GND"
+    }
+   }
+  },
+  {
+   "ref": "TP39",
+   "net": "GND",
+   "edge": "S",
+   "x": 93.15,
+   "y": 147.1,
+   "on_outline": true,
+   "hole": 0.6,
+   "pad": 1.1,
+   "pad_into_board": 0.55,
+   "corner_mm": 4.47,
+   "nearest_half_hole": "TP40",
+   "hole_edge_gap_mm": 0.75,
+   "pad_edge_gap_mm": 0.25,
+   "ring_layers": [
+    "L1",
+    "L3",
+    "L6",
+    "L8"
+   ],
+   "least_wall_gap_other_net": [
+    0.25,
+    "L2 pour AGND"
+   ],
+   "least_ring_gap_other_net": [
+    0.2,
+    "L1 pour /STIM_POS_12V"
+   ],
+   "nearest_via_hole": [
+    2.027,
+    "via AGND (93.250, 144.700) L2-L7"
+   ],
+   "per_layer": {
+    "L1": {
+     "ring": true,
+     "wall_gap": 0.45,
+     "ring_gap": 0.2,
+     "nearest": "pour /STIM_POS_12V"
+    },
+    "L2": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour AGND"
+    },
+    "L3": {
+     "ring": true,
+     "wall_gap": 1.927,
+     "ring_gap": 1.677,
+     "nearest": "via AGND (93.250, 144.700)"
+    },
+    "L4": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour AGND"
+    },
+    "L5": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour /VIN_3V3"
+    },
+    "L6": {
+     "ring": true,
+     "wall_gap": 1.927,
+     "ring_gap": 1.677,
+     "nearest": "via AGND (93.250, 144.700)"
+    },
+    "L7": {
+     "ring": false,
+     "wall_gap": 1.927,
+     "ring_gap": null,
+     "nearest": "via AGND (93.250, 144.700)"
+    },
+    "L8": {
+     "ring": true,
+     "wall_gap": 0.502,
+     "ring_gap": 0.252,
+     "nearest": "pad TP40.1 /EN_ASIC_RAILS"
+    }
+   }
+  },
+  {
+   "ref": "TP40",
+   "net": "/EN_ASIC_RAILS",
+   "edge": "S",
+   "x": 94.5,
+   "y": 147.1,
+   "on_outline": true,
+   "hole": 0.6,
+   "pad": 1.1,
+   "pad_into_board": 0.55,
+   "corner_mm": 5.82,
+   "nearest_half_hole": "TP39",
+   "hole_edge_gap_mm": 0.75,
+   "pad_edge_gap_mm": 0.25,
+   "ring_layers": [
+    "L1",
+    "L8"
+   ],
+   "least_wall_gap_other_net": [
+    0.25,
+    "L2 pour AGND"
+   ],
+   "least_ring_gap_other_net": [
+    0.2,
+    "L1 pour /VIN_3V3"
+   ],
+   "nearest_via_hole": [
+    2.175,
+    "via GND (95.000, 144.600) L1-L8"
+   ],
+   "per_layer": {
+    "L1": {
+     "ring": true,
+     "wall_gap": 0.45,
+     "ring_gap": 0.2,
+     "nearest": "pour /VIN_3V3"
+    },
+    "L2": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour AGND"
+    },
+    "L3": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour GND"
+    },
+    "L4": {
+     "ring": false,
+     "wall_gap": 1.247,
+     "ring_gap": null,
+     "nearest": "pour AGND"
+    },
+    "L5": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour /VIN_3V3"
+    },
+    "L6": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour GND"
+    },
+    "L7": {
+     "ring": false,
+     "wall_gap": 2.075,
+     "ring_gap": null,
+     "nearest": "via GND (95.000, 144.600)"
+    },
+    "L8": {
+     "ring": true,
+     "wall_gap": 0.502,
+     "ring_gap": 0.252,
+     "nearest": "pad TP39.1 GND"
+    }
+   }
+  },
+  {
+   "ref": "TP41",
+   "net": "GND",
+   "edge": "S",
+   "x": 99.45,
+   "y": 147.1,
+   "on_outline": true,
+   "hole": 0.6,
+   "pad": 1.1,
+   "pad_into_board": 0.55,
+   "corner_mm": 10.77,
+   "nearest_half_hole": "TP40",
+   "hole_edge_gap_mm": 4.35,
+   "pad_edge_gap_mm": 3.85,
+   "ring_layers": [
+    "L1",
+    "L3",
+    "L6",
+    "L8"
+   ],
+   "least_wall_gap_other_net": [
+    0.25,
+    "L2 pour AGND"
+   ],
+   "least_ring_gap_other_net": [
+    0.2,
+    "L1 pour /VIN_3V3"
+   ],
+   "nearest_via_hole": [
+    0.776,
+    "via GND (98.500, 146.450) L1-L8"
+   ],
+   "per_layer": {
+    "L1": {
+     "ring": true,
+     "wall_gap": 0.45,
+     "ring_gap": 0.2,
+     "nearest": "pour /VIN_3V3"
+    },
+    "L2": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour AGND"
+    },
+    "L3": {
+     "ring": true,
+     "wall_gap": 1.647,
+     "ring_gap": 1.397,
+     "nearest": "via AGND (98.900, 145.050)"
+    },
+    "L4": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour AGND"
+    },
+    "L5": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour /VIN_3V3"
+    },
+    "L6": {
+     "ring": true,
+     "wall_gap": 1.647,
+     "ring_gap": 1.397,
+     "nearest": "via AGND (98.900, 145.050)"
+    },
+    "L7": {
+     "ring": false,
+     "wall_gap": 1.647,
+     "ring_gap": null,
+     "nearest": "via AGND (98.900, 145.050)"
+    },
+    "L8": {
+     "ring": true,
+     "wall_gap": 0.462,
+     "ring_gap": 0.212,
+     "nearest": "pad C17.1 /RAMPN"
+    }
+   }
+  },
+  {
+   "ref": "TP42",
+   "net": "/STIM_NEG_12V",
+   "edge": "S",
+   "x": 107.6,
+   "y": 147.1,
+   "on_outline": true,
+   "hole": 0.6,
+   "pad": 1.1,
+   "pad_into_board": 0.55,
+   "corner_mm": 3.72,
+   "nearest_half_hole": "TP45",
+   "hole_edge_gap_mm": 4.21,
+   "pad_edge_gap_mm": 3.71,
+   "ring_layers": [
+    "L1",
+    "L8"
+   ],
+   "least_wall_gap_other_net": [
+    0.25,
+    "L2 pour AGND"
+   ],
+   "least_ring_gap_other_net": [
+    0.2,
+    "L8 pour /VIN_3V3"
+   ],
+   "nearest_via_hole": [
+    1.49,
+    "via /VIN_3V3 (108.950, 145.850) L7-L8"
+   ],
+   "per_layer": {
+    "L1": {
+     "ring": true,
+     "wall_gap": 0.922,
+     "ring_gap": 0.672,
+     "nearest": "pad J7.1 AGND"
+    },
+    "L2": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour AGND"
+    },
+    "L3": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour GND"
+    },
+    "L4": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour AGND"
+    },
+    "L5": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour /VIN_3V3"
+    },
+    "L6": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour GND"
+    },
+    "L7": {
+     "ring": false,
+     "wall_gap": 0.8,
+     "ring_gap": null,
+     "nearest": "track /VIN_3V3"
+    },
+    "L8": {
+     "ring": true,
+     "wall_gap": 0.45,
+     "ring_gap": 0.2,
+     "nearest": "pour /VIN_3V3"
+    }
+   }
+  },
+  {
+   "ref": "TP43",
+   "net": "AGND",
+   "edge": "E",
+   "x": 111.32,
+   "y": 129.0,
+   "on_outline": true,
+   "hole": 0.6,
+   "pad": 1.1,
+   "pad_into_board": 0.55,
+   "corner_mm": 18.1,
+   "nearest_half_hole": "TP44",
+   "hole_edge_gap_mm": 6.3,
+   "pad_edge_gap_mm": 5.8,
+   "ring_layers": [
+    "L1",
+    "L8"
+   ],
+   "least_wall_gap_other_net": [
+    0.25,
+    "L3 pour GND"
+   ],
+   "least_ring_gap_other_net": [
+    0.33,
+    "L1 pad J2.45 /ASIC3_DATA2"
+   ],
+   "nearest_via_hole": [
+    0.86,
+    "via /ASIC3_DATA2 (110.110, 129.000) L1-L2"
+   ],
+   "per_layer": {
+    "L1": {
+     "ring": true,
+     "wall_gap": 0.58,
+     "ring_gap": 0.33,
+     "nearest": "pad J2.45 /ASIC3_DATA2"
+    },
+    "L2": {
+     "ring": false,
+     "wall_gap": 0.78,
+     "ring_gap": null,
+     "nearest": "via /ASIC3_DATA2 (110.110, 129.000)"
+    },
+    "L3": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour GND"
+    },
+    "L4": {
+     "ring": false,
+     "wall_gap": 1.12,
+     "ring_gap": null,
+     "nearest": "via GND (109.940, 128.200)"
+    },
+    "L5": {
+     "ring": false,
+     "wall_gap": 1.12,
+     "ring_gap": null,
+     "nearest": "via GND (109.940, 128.200)"
+    },
+    "L6": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour GND"
+    },
+    "L7": {
+     "ring": false,
+     "wall_gap": 0.42,
+     "ring_gap": null,
+     "nearest": "track /STIM_START_SHARED"
+    },
+    "L8": {
+     "ring": true,
+     "wall_gap": 0.71,
+     "ring_gap": 0.46,
+     "nearest": "track /EN_ASIC_RAILS"
+    }
+   }
+  },
+  {
+   "ref": "TP44",
+   "net": "/STIM_PRE_NEG",
+   "edge": "E",
+   "x": 111.32,
+   "y": 135.9,
+   "on_outline": true,
+   "hole": 0.6,
+   "pad": 1.1,
+   "pad_into_board": 0.55,
+   "corner_mm": 11.2,
+   "nearest_half_hole": "TP43",
+   "hole_edge_gap_mm": 6.3,
+   "pad_edge_gap_mm": 5.8,
+   "ring_layers": [
+    "L1",
+    "L7",
+    "L8"
+   ],
+   "least_wall_gap_other_net": [
+    0.25,
+    "L2 pour AGND"
+   ],
+   "least_ring_gap_other_net": [
+    0.445,
+    "L7 track /EN_ASIC_RAILS"
+   ],
+   "nearest_via_hole": [
+    0.929,
+    "via /EN_ASIC_RAILS (110.250, 135.200) L7-L8"
+   ],
+   "per_layer": {
+    "L1": {
+     "ring": true,
+     "wall_gap": 0.953,
+     "ring_gap": 0.703,
+     "nearest": "pour /VIN_3V3"
+    },
+    "L2": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour AGND"
+    },
+    "L3": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour GND"
+    },
+    "L4": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour AGND"
+    },
+    "L5": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour /VIN_3V3"
+    },
+    "L6": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour GND"
+    },
+    "L7": {
+     "ring": true,
+     "wall_gap": 0.695,
+     "ring_gap": 0.445,
+     "nearest": "track /EN_ASIC_RAILS"
+    },
+    "L8": {
+     "ring": true,
+     "wall_gap": 0.849,
+     "ring_gap": 0.599,
+     "nearest": "via /EN_ASIC_RAILS (110.250, 135.200)"
+    }
+   }
+  },
+  {
+   "ref": "TP45",
+   "net": "/VIN_3V3",
+   "edge": "E",
+   "x": 111.32,
+   "y": 144.05,
+   "on_outline": true,
+   "hole": 0.6,
+   "pad": 1.1,
+   "pad_into_board": 0.55,
+   "corner_mm": 3.05,
+   "nearest_half_hole": "TP42",
+   "hole_edge_gap_mm": 4.21,
+   "pad_edge_gap_mm": 3.71,
+   "ring_layers": [
+    "L1",
+    "L8"
+   ],
+   "least_wall_gap_other_net": [
+    0.25,
+    "L2 pour AGND"
+   ],
+   "least_ring_gap_other_net": [
+    0.2,
+    "L1 pour /STIM_PRE_NEG"
+   ],
+   "nearest_via_hole": [
+    1.647,
+    "via AGND (109.400, 143.500) L1-L2"
+   ],
+   "per_layer": {
+    "L1": {
+     "ring": true,
+     "wall_gap": 0.45,
+     "ring_gap": 0.2,
+     "nearest": "pour /STIM_PRE_NEG"
+    },
+    "L2": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour AGND"
+    },
+    "L3": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour GND"
+    },
+    "L4": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour AGND"
+    },
+    "L5": {
+     "ring": false,
+     "wall_gap": 1.754,
+     "ring_gap": null,
+     "nearest": "via GND (110.400, 146.080)"
+    },
+    "L6": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour GND"
+    },
+    "L7": {
+     "ring": false,
+     "wall_gap": 1.754,
+     "ring_gap": null,
+     "nearest": "via GND (110.400, 146.080)"
+    },
+    "L8": {
+     "ring": true,
+     "wall_gap": 0.495,
+     "ring_gap": 0.245,
+     "nearest": "pour /STIM_NEG_12V"
+    }
+   }
+  },
+  {
+   "ref": "TP46",
+   "net": "/ASIC_VDD_CGEN",
+   "edge": "W",
+   "x": 88.68,
+   "y": 143.9,
+   "on_outline": true,
+   "hole": 0.6,
+   "pad": 1.1,
+   "pad_into_board": 0.55,
+   "corner_mm": 3.2,
+   "nearest_half_hole": "TP38",
+   "hole_edge_gap_mm": 3.835,
+   "pad_edge_gap_mm": 3.335,
+   "ring_layers": [
+    "L1",
+    "L8"
+   ],
+   "least_wall_gap_other_net": [
+    0.25,
+    "L2 pour AGND"
+   ],
+   "least_ring_gap_other_net": [
+    0.241,
+    "L8 track AGND"
+   ],
+   "nearest_via_hole": [
+    0.833,
+    "via AGND (89.700, 144.500) L7-L8"
+   ],
+   "per_layer": {
+    "L1": {
+     "ring": true,
+     "wall_gap": 1.72,
+     "ring_gap": 1.47,
+     "nearest": "pour /STIM_POS_12V"
+    },
+    "L2": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour AGND"
+    },
+    "L3": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour GND"
+    },
+    "L4": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour AGND"
+    },
+    "L5": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour /VIN_3V3"
+    },
+    "L6": {
+     "ring": false,
+     "wall_gap": 0.25,
+     "ring_gap": null,
+     "nearest": "pour GND"
+    },
+    "L7": {
+     "ring": false,
+     "wall_gap": 0.753,
+     "ring_gap": null,
+     "nearest": "via AGND (89.700, 144.500)"
+    },
+    "L8": {
+     "ring": true,
+     "wall_gap": 0.491,
+     "ring_gap": 0.241,
+     "nearest": "track AGND"
+    }
+   }
+  }
+ ],
+ "copper_to_outline_excluding_half_holes": {
+  "L1": {
+   "track": [
+    0.315,
+    "GND"
+   ],
+   "via": [
+    0.305,
+    "AGND"
+   ],
+   "pad": [
+    0.32,
+    "TP9.1"
+   ],
+   "pour": [
+    0.3,
+    "/VIN_3V3"
+   ]
+  },
+  "L2": {
+   "track": [
+    0.35,
+    "/BOARD3_SPI_LATCH"
+   ],
+   "via": [
+    0.305,
+    "AGND"
+   ],
+   "pad": [
+    9,
+    ""
+   ],
+   "pour": [
+    0.3,
+    "AGND"
+   ]
+  },
+  "L3": {
+   "track": [
+    9,
+    ""
+   ],
+   "via": [
+    0.305,
+    "AGND"
+   ],
+   "pad": [
+    9,
+    ""
+   ],
+   "pour": [
+    0.3,
+    "GND"
+   ]
+  },
+  "L4": {
+   "track": [
+    9,
+    ""
+   ],
+   "via": [
+    0.305,
+    "AGND"
+   ],
+   "pad": [
+    9,
+    ""
+   ],
+   "pour": [
+    0.3,
+    "AGND"
+   ]
+  },
+  "L5": {
+   "track": [
+    4.36,
+    "/ASIC_VSS10"
+   ],
+   "via": [
+    0.305,
+    "AGND"
+   ],
+   "pad": [
+    9,
+    ""
+   ],
+   "pour": [
+    0.3,
+    "/VIN_3V3"
+   ]
+  },
+  "L6": {
+   "track": [
+    9,
+    ""
+   ],
+   "via": [
+    0.305,
+    "AGND"
+   ],
+   "pad": [
+    9,
+    ""
+   ],
+   "pour": [
+    0.3,
+    "GND"
+   ]
+  },
+  "L7": {
+   "track": [
+    0.3,
+    "/ASIC2_DATA1"
+   ],
+   "via": [
+    0.3,
+    "/ASIC2_DATA1"
+   ],
+   "pad": [
+    9,
+    ""
+   ],
+   "pour": [
+    9,
+    ""
+   ]
+  },
+  "L8": {
+   "track": [
+    0.32,
+    "/VIN_3V3"
+   ],
+   "via": [
+    0.3,
+    "/ASIC2_DATA1"
+   ],
+   "pad": [
+    0.31,
+    "C301.2"
+   ],
+   "pour": [
+    0.3,
+    "/ASIC_DVDD"
+   ]
+  }
+ },
+ "tracks_that_start_on_a_half_hole_centre": 4,
+ "summary": {
+  "count": 15,
+  "all_on_outline": true,
+  "min_corner_mm": 3.05,
+  "min_hole_edge_gap_mm": 0.667,
+  "min_pad_edge_gap_mm": 0.167,
+  "min_wall_gap_other_net_mm": 0.25,
+  "min_ring_gap_other_net_mm": 0.169,
+  "min_via_hole_gap_mm": 0.752,
+  "min_copper_to_outline_mm": 0.3
+ }
+}

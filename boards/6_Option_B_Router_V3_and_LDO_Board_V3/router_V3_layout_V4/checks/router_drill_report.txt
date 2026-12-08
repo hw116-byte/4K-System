@@ -1,0 +1,50 @@
+Drill report for Option_B_Router_V3.kicad_pcb
+Created on 2026-12-07T21:37:55
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  In1.Cu                    in1
+    L3 :  In2.Cu                    in2
+    L4 :  In3.Cu                    in3
+    L5 :  In4.Cu                    in4
+    L6 :  B.Cu                      back
+
+
+Drill file 'Option_B_Router_V3-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.150mm  0.0059"  (149 holes))
+
+    Total plated holes count 149
+
+
+Drill file 'Option_B_Router_V3-front-in1.drl' contains
+    holes connecting layer pair: 'F.Cu and In1.Cu' (blind vias):
+    =============================================================
+    T1  0.100mm  0.0039"  (48 holes))
+
+    Total plated holes count 48
+
+
+Drill file 'Option_B_Router_V3-in1-in4.drl' contains
+    holes connecting layer pair: 'In1.Cu and In4.Cu' (buried vias):
+    =============================================================
+    T1  0.150mm  0.0059"  (65 holes))
+
+    Total plated holes count 65
+
+
+Drill file 'Option_B_Router_V3-in4-back.drl' contains
+    holes connecting layer pair: 'In4.Cu and B.Cu' (blind vias):
+    =============================================================
+    T1  0.100mm  0.0039"  (132 holes))
+
+    Total plated holes count 132
+
+
+Drill file 'Option_B_Router_V3-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+
+    Total unplated holes count 0

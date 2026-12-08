@@ -1,0 +1,192 @@
+{
+ "J7": {
+  "footprint": "XKB_X4611WVS-01I-C40D44_PinHeader_1x01_P2.00mm_Vertical_SMD",
+  "library": "FPGA_LDO_V35A",
+  "value": "ANIMAL_GND X4611WVS-01I-C40D44R2",
+  "lcsc": "C2882892",
+  "x": 108.8,
+  "y": 144.95,
+  "rot": 0.0,
+  "side": "top",
+  "body_rect": [
+   107.8,
+   144.9,
+   109.8,
+   146.9
+  ],
+  "pin_rect": [
+   108.55,
+   145.65,
+   109.05,
+   146.15
+  ],
+  "pin_axis": [
+   108.8,
+   145.9
+  ],
+  "pin_size": [
+   0.5,
+   0.5
+  ],
+  "tail_rect": [
+   108.55,
+   143.7,
+   109.05,
+   144.9
+  ],
+  "courtyard": [
+   107.675,
+   143.075,
+   109.925,
+   147.025
+  ],
+  "pin_end": "south",
+  "pin_axis_from_pad_centre": [
+   0.0,
+   0.95
+  ],
+  "body_centre": [
+   108.8,
+   145.9
+  ],
+  "pin_axis_from_body_centre": [
+   0.0,
+   0.0
+  ],
+  "tail_inside_pad": true,
+  "pin_inside_pad_in_plan": true,
+  "body_inside_board": true,
+  "board_rect": [
+   88.68,
+   110.34,
+   111.32,
+   147.1
+  ],
+  "body_to_south_edge": 0.2,
+  "body_to_east_edge": 1.52,
+  "body_to_west_edge": 19.12,
+  "pad_to_south_edge": 0.4,
+  "courtyard_to_south_edge": 0.075,
+  "pads": [
+   {
+    "x": 108.8,
+    "y": 144.95,
+    "size": [
+     0.89,
+     3.5
+    ],
+    "bbox": [
+     108.355,
+     143.2,
+     109.245,
+     146.7
+    ],
+    "net": "AGND",
+    "paste": true,
+    "mask": true,
+    "num": "1",
+    "layers": [
+     "L1_TOP_SIG_PWR",
+     "F.Mask",
+     "F.Paste"
+    ]
+   }
+  ],
+  "nearest_other_top_pads_to_body": [
+   {
+    "gap": 0.2101,
+    "ref": "MB6",
+    "pad": "",
+    "net": ""
+   },
+   {
+    "gap": 0.4009,
+    "ref": "MB6",
+    "pad": "",
+    "net": ""
+   },
+   {
+    "gap": 0.7,
+    "ref": "TP3",
+    "pad": "1",
+    "net": "/STIM_NEG_12V"
+   },
+   {
+    "gap": 0.7,
+    "ref": "TP9",
+    "pad": "1",
+    "net": "/STIM_PRE_NEG"
+   }
+  ],
+  "nearest_other_top_pads_to_J7_pad": [
+   {
+    "gap": 0.405,
+    "ref": "TP9",
+    "pad": "1",
+    "net": "/STIM_PRE_NEG"
+   },
+   {
+    "gap": 0.7948,
+    "ref": "MB6",
+    "pad": "",
+    "net": ""
+   },
+   {
+    "gap": 0.9906,
+    "ref": "MB6",
+    "pad": "",
+    "net": ""
+   },
+   {
+    "gap": 1.255,
+    "ref": "TP3",
+    "pad": "1",
+    "net": "/STIM_NEG_12V"
+   }
+  ],
+  "via_ends_in_J7_pad": [
+   {
+    "x": 108.5,
+    "y": 144.75,
+    "span": "L1-L2",
+    "net": "AGND"
+   },
+   {
+    "x": 109.1,
+    "y": 144.75,
+    "span": "L1-L2",
+    "net": "AGND"
+   },
+   {
+    "x": 108.5,
+    "y": 143.5,
+    "span": "L1-L2",
+    "net": "AGND"
+   },
+   {
+    "x": 109.1,
+    "y": 143.5,
+    "span": "L1-L2",
+    "net": "AGND"
+   }
+  ],
+  "top_via_ends_under_body": [],
+  "top_tracks_within_2_5mm_of_body_centre": [
+   {
+    "net": "/STIM_NEG_12V",
+    "w": 0.25
+   },
+   {
+    "net": "/STIM_PRE_NEG",
+    "w": 0.25
+   },
+   {
+    "net": "AGND",
+    "w": 0.2
+   }
+  ],
+  "models": [
+   "${KIPRJMOD}/models/XKB/XKB_X4611WVS-01I-C40D44.wrl"
+  ]
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "rows": 59,
+ "model_rows": 59,
+ "columns": [
+  "ref",
+  "kind",
+  "net",
+  "function",
+  "side",
+  "x_mm",
+  "y_mm",
+  "pad_mm",
+  "nearest_gnd_pad",
+  "reachable_assembled",
+  "note"
+ ],
+ "cells_different_from_v32": [
+  {
+   "ref": "TP3",
+   "column": "x_mm",
+   "v32": "108.0",
+   "v34": "106.6"
+  },
+  {
+   "ref": "TP3",
+   "column": "y_mm",
+   "v32": "145.9",
+   "v34": "146.0"
+  },
+  {
+   "ref": "TP3",
+   "column": "nearest_gnd_pad",
+   "v32": "TP5 GND, 15.6 mm",
+   "v34": "TP5 GND, 14.2 mm"
+  },
+  {
+   "ref": "TP6",
+   "column": "ref",
+   "v32": "TP6",
+   "v34": "J7"
+  },
+  {
+   "ref": "TP6",
+   "column": "kind",
+   "v32": "existing test pad",
+   "v34": "upright pin (V34, replaces the TP6 pad)"
+  },
+  {
+   "ref": "TP6",
+   "column": "x_mm",
+   "v32": "108.03",
+   "v34": "109.2"
+  },
+  {
+   "ref": "TP6",
+   "column": "y_mm",
+   "v32": "143.8",
+   "v34": "144.95"
+  },
+  {
+   "ref": "TP6",
+   "column": "pad_mm",
+   "v32": "1.5 x 2.5",
+   "v34": "0.89 x 3.5 (pin 0.5 x 0.5, 6.0 mm high)"
+  },
+  {
+   "ref": "TP6",
+   "column": "note",
+   "v32": "",
+   "v34": "XKB X4611WVS-01I-C40D44R2 (JLC C2882892), 0.5 mm square pin standing 6.0 mm above the board (2.0 mm base + 4.0 mm pin); the pin stands at the south end of the pad (pin axis x 109.2, y 145.9); clip or solder the animal ground lead to the pin"
+  },
+  {
+   "ref": "TP7",
+   "column": "nearest_gnd_pad",
+   "v32": "TP6 AGND, 32.4 mm",
+   "v34": "J7 AGND, 33.5 mm"
+  },
+  {
+   "ref": "TP9",
+   "column": "x_mm",
+   "v32": "109.6",
+   "v34": "110.5"
+  },
+  {
+   "ref": "TP9",
+   "column": "y_mm",
+   "v32": "144.3",
+   "v34": "142.95"
+  },
+  {
+   "ref": "TP9",
+   "column": "nearest_gnd_pad",
+   "v32": "TP6 AGND, 1.6 mm",
+   "v34": "J7 AGND, 2.4 mm"
+  },
+  {
+   "ref": "TP11",
+   "column": "nearest_gnd_pad",
+   "v32": "TP6 AGND, 10.4 mm",
+   "v34": "J7 AGND, 12.0 mm"
+  },
+  {
+   "ref": "TP15",
+   "column": "nearest_gnd_pad",
+   "v32": "TP6 AGND, 8.7 mm",
+   "v34": "J7 AGND, 10.3 mm"
+  },
+  {
+   "ref": "TP17",
+   "column": "nearest_gnd_pad",
+   "v32": "TP6 AGND, 15.3 mm",
+   "v34": "J7 AGND, 16.9 mm"
+  }
+ ],
+ "nets_different_from_v32": [],
+ "renamed": {
+  "TP6": "J7",
+  "row": {
+   "ref": "J7",
+   "kind": "upright pin (V34, replaces the TP6 pad)",
+   "pad_mm": "0.89 x 3.5 (pin 0.5 x 0.5, 6.0 mm high)",
+   "note": "XKB X4611WVS-01I-C40D44R2 (JLC C2882892), 0.5 mm square pin standing 6.0 mm above the board (2.0 mm base + 4.0 mm pin); the pin stands at the south end of the pad (pin axis x 109.2, y 145.9); clip or solder the animal ground lead to the pin"
+  }
+ },
+ "measured_again": [
+  "net",
+  "side",
+  "x_mm",
+  "y_mm",
+  "pad_mm (test pads, half holes)",
+  "distance in nearest_gnd_pad",
+  "half-hole rows: which ground test pad is nearest",
+  "half-hole rows: note text after the edge name"
+ ],
+ "carried_over_text_not_measured": [
+  "kind",
+  "function",
+  "reachable_assembled",
+  "note (the 44 rows that are not half holes)",
+  "which ground pad the 44 other rows name"
+ ],
+ "rows_where_another_same_side_test_pad_of_that_ground_net_is_nearer_now": [],
+ "rows_whose_named_ground_pad_is_on_the_other_side": [],
+ "test_pads_on_board": [
+  "TP1",
+  "TP2",
+  "TP3",
+  "TP4",
+  "TP5",
+  "TP7",
+  "TP8",
+  "TP9",
+  "TP10",
+  "TP11",
+  "TP12",
+  "TP14",
+  "TP15",
+  "TP16",
+  "TP17",
+  "TP20",
+  "TP21",
+  "TP22",
+  "TP23",
+  "TP24",
+  "TP25",
+  "TP26",
+  "TP27",
+  "TP28",
+  "TP29",
+  "TP30",
+  "TP31",
+  "TP32",
+  "TP33",
+  "TP34",
+  "TP35",
+  "TP36",
+  "TP37",
+  "TP38",
+  "TP39",
+  "TP40",
+  "TP41",
+  "TP42",
+  "TP43",
+  "TP44",
+  "TP45",
+  "TP46",
+  "J7"
+ ],
+ "test_pads_in_table": [
+  "TP20",
+  "TP21",
+  "TP22",
+  "TP23",
+  "TP24",
+  "TP25",
+  "TP26",
+  "TP27",
+  "TP28",
+  "TP29",
+  "TP30",
+  "TP31",
+  "TP1",
+  "TP2",
+  "TP3",
+  "TP4",
+  "TP5",
+  "J7",
+  "TP7",
+  "TP8",
+  "TP9",
+  "TP10",
+  "TP11",
+  "TP12",
+  "TP14",
+  "TP15",
+  "TP16",
+  "TP17",
+  "TP32",
+  "TP33",
+  "TP34",
+  "TP35",
+  "TP36",
+  "TP37",
+  "TP38",
+  "TP39",
+  "TP40",
+  "TP41",
+  "TP42",
+  "TP43",
+  "TP44",
+  "TP45",
+  "TP46"
+ ],
+ "test_pads_missing_from_table": [],
+ "table_rows_not_on_board": [],
+ "not_made": "HALF_HOLE_MAP.png (the V26 picture of the half holes) was not drawn again (as for frame V8)"
+}

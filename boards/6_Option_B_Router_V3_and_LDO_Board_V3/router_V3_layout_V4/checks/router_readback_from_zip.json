@@ -1,0 +1,502 @@
+{
+ "files": {
+  "L1": {
+   "file": "Option_B_Router_V3-F_Cu.gtl",
+   "file_function": "Copper,L1,Top",
+   "format": "FSLAX46Y46",
+   "units": "MM",
+   "polarity": "Positive",
+   "via_pads_board": 197,
+   "via_pads_gerber": 197,
+   "via_pads_differ": 0,
+   "tracks_board": 68,
+   "tracks_gerber": 68,
+   "tracks_differ": 0,
+   "other_draws": 0,
+   "track_widths_gerber": [
+    0.1,
+    0.2,
+    0.24,
+    0.296,
+    0.3
+   ],
+   "min_track_width": 0.1,
+   "pads_board": 88,
+   "pads_gerber_flashed": 88,
+   "pads_missing_as_flash": 0,
+   "pads_extra": 0,
+   "plated_hole_lands_on_this_layer": 0,
+   "other_flashes": 0,
+   "zone_area_board": {
+    "GND": 119.287,
+    "/AGND": 22.814
+   },
+   "zone_area_gerber": {
+    "GND": 119.287,
+    "/AGND": 22.814
+   },
+   "aperture_shapes": {
+    "RoundRect": 2,
+    "R": 2,
+    "C": 8
+   },
+   "arcs": 0,
+   "extent": [
+    88.956,
+    110.615,
+    111.044,
+    127.635
+   ]
+  },
+  "L2": {
+   "file": "Option_B_Router_V3-In1_Cu.g1",
+   "file_function": "Copper,L2,Inr",
+   "format": "FSLAX46Y46",
+   "units": "MM",
+   "polarity": "Positive",
+   "via_pads_board": 262,
+   "via_pads_gerber": 262,
+   "via_pads_differ": 0,
+   "tracks_board": 60,
+   "tracks_gerber": 60,
+   "tracks_differ": 0,
+   "other_draws": 0,
+   "track_widths_gerber": [
+    0.1,
+    0.2
+   ],
+   "min_track_width": 0.1,
+   "pads_board": 0,
+   "pads_gerber_flashed": 0,
+   "pads_missing_as_flash": 0,
+   "pads_extra": 0,
+   "plated_hole_lands_on_this_layer": 0,
+   "other_flashes": 0,
+   "zone_area_board": {
+    "/ASIC_VDD_CGEN": 29.427,
+    "GND": 9.053,
+    "/AGND": 34.497
+   },
+   "zone_area_gerber": {
+    "/ASIC_VDD_CGEN": 29.427,
+    "GND": 9.053,
+    "/AGND": 34.497
+   },
+   "aperture_shapes": {
+    "C": 4
+   },
+   "arcs": 0,
+   "extent": [
+    89.2,
+    110.85,
+    111.03,
+    127.62
+   ]
+  },
+  "L3": {
+   "file": "Option_B_Router_V3-In2_Cu.g2",
+   "file_function": "Copper,L3,Inr",
+   "format": "FSLAX46Y46",
+   "units": "MM",
+   "polarity": "Positive",
+   "via_pads_board": 214,
+   "via_pads_gerber": 214,
+   "via_pads_differ": 0,
+   "tracks_board": 0,
+   "tracks_gerber": 0,
+   "tracks_differ": 0,
+   "other_draws": 0,
+   "track_widths_gerber": [],
+   "min_track_width": null,
+   "pads_board": 0,
+   "pads_gerber_flashed": 0,
+   "pads_missing_as_flash": 0,
+   "pads_extra": 0,
+   "plated_hole_lands_on_this_layer": 0,
+   "other_flashes": 0,
+   "zone_area_board": {
+    "GND": 348.101
+   },
+   "zone_area_gerber": {
+    "GND": 348.101
+   },
+   "aperture_shapes": {
+    "C": 1
+   },
+   "arcs": 0,
+   "extent": [
+    88.956,
+    110.615,
+    111.044,
+    127.635
+   ]
+  },
+  "L4": {
+   "file": "Option_B_Router_V3-In3_Cu.g3",
+   "file_function": "Copper,L4,Inr",
+   "format": "FSLAX46Y46",
+   "units": "MM",
+   "polarity": "Positive",
+   "via_pads_board": 214,
+   "via_pads_gerber": 214,
+   "via_pads_differ": 0,
+   "tracks_board": 0,
+   "tracks_gerber": 0,
+   "tracks_differ": 0,
+   "other_draws": 0,
+   "track_widths_gerber": [],
+   "min_track_width": null,
+   "pads_board": 0,
+   "pads_gerber_flashed": 0,
+   "pads_missing_as_flash": 0,
+   "pads_extra": 0,
+   "plated_hole_lands_on_this_layer": 0,
+   "other_flashes": 0,
+   "zone_area_board": {
+    "GND": 348.101
+   },
+   "zone_area_gerber": {
+    "GND": 348.101
+   },
+   "aperture_shapes": {
+    "C": 1
+   },
+   "arcs": 0,
+   "extent": [
+    88.956,
+    110.615,
+    111.044,
+    127.635
+   ]
+  },
+  "L5": {
+   "file": "Option_B_Router_V3-In4_Cu.g4",
+   "file_function": "Copper,L5,Inr",
+   "format": "FSLAX46Y46",
+   "units": "MM",
+   "polarity": "Positive",
+   "via_pads_board": 346,
+   "via_pads_gerber": 346,
+   "via_pads_differ": 0,
+   "tracks_board": 57,
+   "tracks_gerber": 57,
+   "tracks_differ": 0,
+   "other_draws": 0,
+   "track_widths_gerber": [
+    0.1,
+    0.2
+   ],
+   "min_track_width": 0.1,
+   "pads_board": 0,
+   "pads_gerber_flashed": 0,
+   "pads_missing_as_flash": 0,
+   "pads_extra": 0,
+   "plated_hole_lands_on_this_layer": 0,
+   "other_flashes": 0,
+   "zone_area_board": {
+    "/AGND": 35.046,
+    "GND": 9.276,
+    "/ASIC_VDD_CGEN": 30.306
+   },
+   "zone_area_gerber": {
+    "/AGND": 35.046,
+    "GND": 9.276,
+    "/ASIC_VDD_CGEN": 30.306
+   },
+   "aperture_shapes": {
+    "C": 4
+   },
+   "arcs": 0,
+   "extent": [
+    89.2,
+    110.85,
+    111.03,
+    127.62
+   ]
+  },
+  "L6": {
+   "file": "Option_B_Router_V3-B_Cu.gbl",
+   "file_function": "Copper,L6,Bot",
+   "format": "FSLAX46Y46",
+   "units": "MM",
+   "polarity": "Positive",
+   "via_pads_board": 281,
+   "via_pads_gerber": 281,
+   "via_pads_differ": 0,
+   "tracks_board": 91,
+   "tracks_gerber": 91,
+   "tracks_differ": 0,
+   "other_draws": 0,
+   "track_widths_gerber": [
+    0.1,
+    0.2,
+    0.296,
+    0.3
+   ],
+   "min_track_width": 0.1,
+   "pads_board": 240,
+   "pads_gerber_flashed": 240,
+   "pads_missing_as_flash": 0,
+   "pads_extra": 0,
+   "plated_hole_lands_on_this_layer": 0,
+   "other_flashes": 0,
+   "zone_area_board": {
+    "GND": 202.061,
+    "/AGND": 1.807
+   },
+   "zone_area_gerber": {
+    "GND": 202.061,
+    "/AGND": 1.807
+   },
+   "aperture_shapes": {
+    "RoundRect": 1,
+    "C": 6
+   },
+   "arcs": 0,
+   "extent": [
+    88.956,
+    110.615,
+    111.044,
+    127.635
+   ]
+  },
+  "edge": {
+   "file": "Option_B_Router_V3-Edge_Cuts.gm1",
+   "segments": 4,
+   "closed": true,
+   "bbox": [
+    88.655,
+    110.315,
+    111.345,
+    127.935
+   ],
+   "size": [
+    22.69,
+    17.62
+   ],
+   "line_width": [
+    0.05
+   ],
+   "file_function": "Profile,NP",
+   "arcs": 0,
+   "board_edge_items": 4
+  },
+  "drill": {
+   "L1-L2": {
+    "file": "Option_B_Router_V3-front-in1.drl",
+    "span": "L1-L2",
+    "tools": {
+     "1": 0.1
+    },
+    "hits": 48,
+    "board_vias": 48,
+    "differ": 0,
+    "attrs": [
+     "TF.FileFunction,Plated,1,2,Blind",
+     "TA.AperFunction,Plated,Buried,ViaDrill"
+    ],
+    "units": "METRIC",
+    "slots": 0
+   },
+   "L2-L5": {
+    "file": "Option_B_Router_V3-in1-in4.drl",
+    "span": "L2-L5",
+    "tools": {
+     "1": 0.15
+    },
+    "hits": 65,
+    "board_vias": 65,
+    "differ": 0,
+    "attrs": [
+     "TF.FileFunction,Plated,2,5,Buried",
+     "TA.AperFunction,Plated,Buried,ViaDrill"
+    ],
+    "units": "METRIC",
+    "slots": 0
+   },
+   "L5-L6": {
+    "file": "Option_B_Router_V3-in4-back.drl",
+    "span": "L5-L6",
+    "tools": {
+     "1": 0.1
+    },
+    "hits": 132,
+    "board_vias": 132,
+    "differ": 0,
+    "attrs": [
+     "TF.FileFunction,Plated,5,6,Blind",
+     "TA.AperFunction,Plated,Buried,ViaDrill"
+    ],
+    "units": "METRIC",
+    "slots": 0
+   },
+   "PTH": {
+    "file": "Option_B_Router_V3-PTH.drl",
+    "tools": {
+     "1": 0.15
+    },
+    "round_holes": 149,
+    "slots": 0,
+    "board_through_vias": 149,
+    "board_plated_pad_holes": 0,
+    "differ": 0,
+    "attrs": [
+     "TF.FileFunction,Plated,1,6,PTH",
+     "TA.AperFunction,Plated,PTH,ViaDrill"
+    ],
+    "by_size": {
+     "0.15": 149
+    }
+   },
+   "NPTH": {
+    "file": "Option_B_Router_V3-NPTH.drl",
+    "tools": {},
+    "hits": 0,
+    "board_non_plated_holes": 0,
+    "differ": 0,
+    "attrs": [
+     "TF.FileFunction,NonPlated,1,6,NPTH"
+    ]
+   }
+  },
+  "mask_top": {
+   "file": "Option_B_Router_V3-F_Mask.gts",
+   "file_function": "Soldermask,Top",
+   "polarity": "Negative",
+   "regions": 0,
+   "flashes": 88,
+   "draws": 0,
+   "pads_with_opening_on_board": 88,
+   "pads_whose_centre_is_not_open": 0,
+   "pads_without_mask_layer": 0,
+   "of_those_open_anyway": 0,
+   "vias_on_this_side": 197,
+   "vias_under_an_opening": 0,
+   "vias_open_and_not_in_a_pad": 0,
+   "open_area_mm2": 0,
+   "pad_bbox_area_mm2": 17.874,
+   "flashes_not_on_a_pad_centre": 0,
+   "pad_centres_without_flash": 0
+  },
+  "paste_top": {
+   "file": "Option_B_Router_V3-F_Paste.gtp",
+   "file_function": "Paste,Top",
+   "flashes": 87,
+   "regions": 0,
+   "draws": 0,
+   "pads_with_paste_on_board": 87,
+   "differ": 0,
+   "paste_on_dnp_parts": 0,
+   "aperture_shapes": {
+    "RoundRect": 2,
+    "R": 2
+   }
+  },
+  "mask_bottom": {
+   "file": "Option_B_Router_V3-B_Mask.gbs",
+   "file_function": "Soldermask,Bot",
+   "polarity": "Negative",
+   "regions": 0,
+   "flashes": 240,
+   "draws": 0,
+   "pads_with_opening_on_board": 240,
+   "pads_whose_centre_is_not_open": 0,
+   "pads_without_mask_layer": 0,
+   "of_those_open_anyway": 0,
+   "vias_on_this_side": 281,
+   "vias_under_an_opening": 38,
+   "vias_open_and_not_in_a_pad": 0,
+   "open_area_mm2": 0,
+   "pad_bbox_area_mm2": 33.6,
+   "flashes_not_on_a_pad_centre": 0,
+   "pad_centres_without_flash": 0
+  },
+  "paste_bottom": {
+   "file": "Option_B_Router_V3-B_Paste.gbp",
+   "file_function": "Paste,Bot",
+   "flashes": 240,
+   "regions": 0,
+   "draws": 0,
+   "pads_with_paste_on_board": 240,
+   "differ": 0,
+   "paste_on_dnp_parts": 0,
+   "aperture_shapes": {
+    "RoundRect": 1
+   }
+  },
+  "silk_top": {
+   "file": "Option_B_Router_V3-F_Silkscreen.gto",
+   "file_function": "Legend,Top",
+   "draws": 269,
+   "regions": 0,
+   "flashes": 0,
+   "min_line": 0.12,
+   "line_widths": [
+    0.12,
+    0.15
+   ],
+   "min_straight_line": 0.12,
+   "filled_dot_diameters": [],
+   "lines_thinner_than_0.15": 9,
+   "line_width_count": {
+    "0.12": 9,
+    "0.15": 260
+   }
+  },
+  "silk_bottom": {
+   "file": "Option_B_Router_V3-B_Silkscreen.gbo",
+   "file_function": "Legend,Bot",
+   "draws": 196,
+   "regions": 0,
+   "flashes": 0,
+   "min_line": 0.12,
+   "line_widths": [
+    0.12,
+    0.15
+   ],
+   "min_straight_line": 0.12,
+   "filled_dot_diameters": [],
+   "lines_thinner_than_0.15": 27,
+   "line_width_count": {
+    "0.12": 27,
+    "0.15": 169
+   }
+  }
+ },
+ "problems": [],
+ "file_list": [
+  "Option_B_Router_V3-B_Cu.gbl",
+  "Option_B_Router_V3-B_Mask.gbs",
+  "Option_B_Router_V3-B_Paste.gbp",
+  "Option_B_Router_V3-B_Silkscreen.gbo",
+  "Option_B_Router_V3-Edge_Cuts.gm1",
+  "Option_B_Router_V3-F_Cu.gtl",
+  "Option_B_Router_V3-F_Mask.gts",
+  "Option_B_Router_V3-F_Paste.gtp",
+  "Option_B_Router_V3-F_Silkscreen.gto",
+  "Option_B_Router_V3-In1_Cu.g1",
+  "Option_B_Router_V3-In2_Cu.g2",
+  "Option_B_Router_V3-In3_Cu.g3",
+  "Option_B_Router_V3-In4_Cu.g4",
+  "Option_B_Router_V3-NPTH.drl",
+  "Option_B_Router_V3-PTH.drl",
+  "Option_B_Router_V3-front-in1.drl",
+  "Option_B_Router_V3-in1-in4.drl",
+  "Option_B_Router_V3-in4-back.drl"
+ ],
+ "file_functions": {
+  "Option_B_Router_V3-B_Cu.gbl": "Copper,L6,Bot",
+  "Option_B_Router_V3-B_Mask.gbs": "Soldermask,Bot",
+  "Option_B_Router_V3-B_Paste.gbp": "Paste,Bot",
+  "Option_B_Router_V3-B_Silkscreen.gbo": "Legend,Bot",
+  "Option_B_Router_V3-Edge_Cuts.gm1": "Profile,NP",
+  "Option_B_Router_V3-F_Cu.gtl": "Copper,L1,Top",
+  "Option_B_Router_V3-F_Mask.gts": "Soldermask,Top",
+  "Option_B_Router_V3-F_Paste.gtp": "Paste,Top",
+  "Option_B_Router_V3-F_Silkscreen.gto": "Legend,Top",
+  "Option_B_Router_V3-In1_Cu.g1": "Copper,L2,Inr",
+  "Option_B_Router_V3-In2_Cu.g2": "Copper,L3,Inr",
+  "Option_B_Router_V3-In3_Cu.g3": "Copper,L4,Inr",
+  "Option_B_Router_V3-In4_Cu.g4": "Copper,L5,Inr"
+ }
+}

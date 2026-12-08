@@ -1,0 +1,11 @@
+router_erc.json                            ERC, schematic copy: 0 violations (0 errors, 0 warnings) on 1 sheet(s) (KiCad 10.0.6, --severity-all, 2026-12-07T21:39:56)
+router_drc.json                            DRC, board copy as saved: 0 errors, 0 unconnected, 0 schematic-parity issues, warnings 42 holes_co_located, 0 excluded (KiCad 10.0.6, --schematic-parity --severity-all, 2026-12-07T21:39:58)
+router_drc_refill.json                     DRC, board copy, zones refilled: 0 errors, 0 unconnected, 0 schematic-parity issues, warnings 42 holes_co_located, 0 excluded (KiCad 10.0.6, --schematic-parity --severity-all --refill-zones, 2026-12-07T21:39:59)
+router_erc_from_kicad_zip.json             ERC, unpacked KiCad ZIP: 0 violations (0 errors, 0 warnings) on 1 sheet(s) (KiCad 10.0.6, --severity-all, 2026-12-07T21:48:48)
+router_drc_from_kicad_zip.json             DRC, unpacked KiCad ZIP as saved: 0 errors, 0 unconnected, 0 schematic-parity issues, warnings 42 holes_co_located, 0 excluded (KiCad 10.0.6, --schematic-parity --severity-all, 2026-12-07T21:48:46)
+router_drc_from_kicad_zip_refill.json      DRC, unpacked KiCad ZIP, zones refilled: 0 errors, 0 unconnected, 0 schematic-parity issues, warnings 42 holes_co_located, 0 excluded (KiCad 10.0.6, --schematic-parity --severity-all --refill-zones, 2026-12-07T21:48:47)
+
+Expected and found: 0 errors, 0 unconnected, 0 parity, 42 holes_co_located (the 42 laser vias that sit on a buried via).
+DRC checks the project sets to "ignore" (not run): missing_courtyard, track_not_centered_on_via, tuning_profile_track_geometries, footprint_filters_mismatch, footprint_type_mismatch, lib_footprint_issues, lib_footprint_mismatch.
+ERC checks the project sets to "ignore" (not run): single_global_label, four_way_junction, simulation_model_issue, footprint_filter.
+No DRC exclusions in the project file; none added.

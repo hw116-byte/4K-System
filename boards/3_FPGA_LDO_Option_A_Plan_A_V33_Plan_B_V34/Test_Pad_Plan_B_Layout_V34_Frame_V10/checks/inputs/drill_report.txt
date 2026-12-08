@@ -1,0 +1,56 @@
+Drill report for FPGA_LDO_A_V34_Frame_V10.kicad_pcb
+Created on 2026-12-07T22:15:28
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  L1_TOP_SIG_PWR            front
+    L2 :  L2_AGND_PLANE             in1
+    L3 :  L3_GND_PLANE              in2
+    L4 :  L4_AGND_PLANE             in3
+    L5 :  L5_PWR_PLANE              in4
+    L6 :  L6_GND_PLANE              in5
+    L7 :  L7_SIG_RAILS              in6
+    L8 :  L8_BOT_PWR                back
+
+
+Drill file 'FPGA_LDO_A_V34_Frame_V10-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.150mm  0.0059"  (150 holes))
+    T2  0.600mm  0.0236"  (15 holes), castellated)
+
+    Total plated holes count 165
+
+
+Drill file 'FPGA_LDO_A_V34_Frame_V10-front-in1.drl' contains
+    holes connecting layer pair: 'L1_TOP_SIG_PWR and L2_AGND_PLANE' (blind vias):
+    =============================================================
+    T1  0.100mm  0.0039"  (129 holes))
+
+    Total plated holes count 129
+
+
+Drill file 'FPGA_LDO_A_V34_Frame_V10-in1-in6.drl' contains
+    holes connecting layer pair: 'L2_AGND_PLANE and L7_SIG_RAILS' (buried vias):
+    =============================================================
+    T1  0.150mm  0.0059"  (47 holes))
+    T2  0.200mm  0.0079"  (103 holes))
+
+    Total plated holes count 150
+
+
+Drill file 'FPGA_LDO_A_V34_Frame_V10-in6-back.drl' contains
+    holes connecting layer pair: 'L7_SIG_RAILS and L8_BOT_PWR' (blind vias):
+    =============================================================
+    T1  0.100mm  0.0039"  (127 holes))
+
+    Total plated holes count 127
+
+
+Drill file 'FPGA_LDO_A_V34_Frame_V10-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+    T1  0.600mm  0.0236"  (20 holes))
+    T2  2.000mm  0.0787"  (4 holes))
+
+    Total unplated holes count 24

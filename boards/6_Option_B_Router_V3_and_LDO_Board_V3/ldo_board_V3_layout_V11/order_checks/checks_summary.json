@@ -1,0 +1,77 @@
+{
+ "made": "2026-12-07 20:09 CST",
+ "board": "Option B LDO board V3, layout V11",
+ "plans": {
+  "A": {
+   "order_folder": "Test_Pad_Plan_A/order_V4_Plan_A/",
+   "files": {
+    "JLC_ORDER_NOTES.txt": 8393,
+    "Option_B_LDO_V3_Layout_V11_Plan_A_BOM_JLC.csv": 2709,
+    "Option_B_LDO_V3_Layout_V11_Plan_A_CPL_JLC.csv": 3698,
+    "Option_B_LDO_V3_Layout_V11_Plan_A_Gerbers.zip": 342180,
+    "Option_B_LDO_V3_Layout_V11_Plan_A_Pin1_Table.csv": 1727,
+    "Option_B_LDO_V3_Layout_V11_Plan_A_assembly_bottom.pdf": 195255,
+    "Option_B_LDO_V3_Layout_V11_Plan_A_assembly_top.pdf": 169172,
+    "Option_B_LDO_V3_Layout_V11_Plan_A_layers.pdf": 1359995,
+    "Option_B_LDO_V3_schematic_Plan_A.pdf": 603156,
+    "parts_status.csv": 2988
+   },
+   "checks_passed": 104,
+   "checks_failed": 0,
+   "notes": 3,
+   "result": "PASS",
+   "failed_checks": [],
+   "board": {
+    "title": {
+     "title": "Option B LDO Board V3 \u00b7 Layout V11 \u00b7 Schematic V1",
+     "rev": "V11",
+     "date": "2026-12-07"
+    },
+    "sha256": "587a3c8fb2abd34a85f033feaa58b37282d032e26e4a3ef1f14e29e1cb62f088",
+    "footprints": 114,
+    "vias": 747
+   },
+   "source_board": {
+    "path": "/Users/howardwang/kicad_work/OPTB_LDO_V11_VERIFY_2026-12-07/V11A/Option_B_LDO_V3.kicad_pcb",
+    "sha256": "587a3c8fb2abd34a85f033feaa58b37282d032e26e4a3ef1f14e29e1cb62f088"
+   },
+   "copy_board_sha256": "587a3c8fb2abd34a85f033feaa58b37282d032e26e4a3ef1f14e29e1cb62f088"
+  },
+  "B": {
+   "order_folder": "Test_Pad_Plan_B/order_V4_Plan_B/",
+   "files": {
+    "JLC_ORDER_NOTES.txt": 10177,
+    "Option_B_LDO_V3_Layout_V11_Plan_B_BOM_JLC.csv": 2709,
+    "Option_B_LDO_V3_Layout_V11_Plan_B_CPL_JLC.csv": 3698,
+    "Option_B_LDO_V3_Layout_V11_Plan_B_Gerbers.zip": 354935,
+    "Option_B_LDO_V3_Layout_V11_Plan_B_Pin1_Table.csv": 1727,
+    "Option_B_LDO_V3_Layout_V11_Plan_B_assembly_bottom.pdf": 206053,
+    "Option_B_LDO_V3_Layout_V11_Plan_B_assembly_top.pdf": 181830,
+    "Option_B_LDO_V3_Layout_V11_Plan_B_layers.pdf": 1440179,
+    "Option_B_LDO_V3_schematic_Plan_B.pdf": 625773,
+    "parts_status.csv": 2988
+   },
+   "checks_passed": 111,
+   "checks_failed": 0,
+   "notes": 4,
+   "result": "PASS",
+   "failed_checks": [],
+   "board": {
+    "title": {
+     "title": "Option B LDO Board V3 \u00b7 Layout V11 \u00b7 Test Pad Plan B \u00b7 Schematic V4",
+     "rev": "V11 Plan B",
+     "date": "2026-12-07"
+    },
+    "sha256": "d435866a42dd825f0321c4d9f3718fc07411efd810887566b838fb380ffa67ff",
+    "footprints": 127,
+    "vias": 752
+   },
+   "source_board": {
+    "path": "/Users/howardwang/kicad_work/OPTB_LDO_V11_VERIFY_2026-12-07/V11B/Option_B_LDO_V3.kicad_pcb",
+    "sha256": "d435866a42dd825f0321c4d9f3718fc07411efd810887566b838fb380ffa67ff"
+   },
+   "copy_board_sha256": "d435866a42dd825f0321c4d9f3718fc07411efd810887566b838fb380ffa67ff"
+  }
+ },
+ "stock_read": "2026-12-07 19:47 CST"
+}

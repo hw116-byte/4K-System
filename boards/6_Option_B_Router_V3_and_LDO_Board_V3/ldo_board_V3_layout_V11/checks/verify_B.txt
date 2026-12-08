@@ -1,0 +1,155 @@
+== outline  src (88.63, 117.609, 111.37, 158.76)  new (88.63, 117.609, 111.37, 158.76)  SAME
+== layers    SAME ['L1_TOP_SIG_PWR', 'L2_AGND_PLANE', 'L3_GND_PLANE', 'L4_AGND_PLANE', 'L5_PWR_PLANE', 'L6_GND_PLANE', 'L7_SIG_RAILS', 'L8_BOT_PWR']
+== pad nets: changed 0, pads gone/moved 0, pads new/moved 0
+== ref.pad -> net differences (position ignored): 0
+== footprints: 127 src, 127 new, different 0
+== via types (top, bottom, drill, pad): count src -> new
+   ('L1_TOP_SIG_PWR', 'L2_AGND_PLANE', 0.1, 0.26)  239 ->  244
+   ('L1_TOP_SIG_PWR', 'L8_BOT_PWR', 0.15, 0.35)   88 ->   89
+   ('L2_AGND_PLANE', 'L7_SIG_RAILS', 0.15, 0.35)  195 ->  201
+   ('L2_AGND_PLANE', 'L7_SIG_RAILS', 0.2, 0.4)    72 ->   72
+   ('L7_SIG_RAILS', 'L8_BOT_PWR', 0.1, 0.26)     143 ->  146
+== narrowest track per layer: src -> new
+   L1_TOP_SIG_PWR     0.1 -> 0.1
+   L2_AGND_PLANE      0.1 -> 0.1
+   L3_GND_PLANE       0.4 -> 0.4
+   L5_PWR_PLANE       0.2 -> 0.2
+   L7_SIG_RAILS       0.1 -> 0.1
+   L8_BOT_PWR         0.1 -> 0.1
+== power nets, before then after
+  STIM_NEG_12V
+     src: vias   1 | pour mm2 L1:19(1pc) L8:25(1pc) | trk L1:8.7mm[0.2,0.25] L8:11.4mm[0.25,0.3]
+     new: vias   1 | pour mm2 L1:19(1pc) L8:25(1pc) | trk L1:8.7mm[0.2,0.25] L8:11.4mm[0.25,0.3]
+  STIM_POS_12V
+     src: vias   3 | pour mm2 L1:21(1pc) L8:17(3pc) | trk L1:11.1mm[0.2,0.25] L7:8.5mm[0.3] L8:4.4mm[0.25,0.3]
+     new: vias   3 | pour mm2 L1:21(1pc) L8:17(3pc) | trk L1:11.1mm[0.2,0.25] L7:8.5mm[0.3] L8:4.4mm[0.25,0.3]
+  VIN_3V3
+     src: vias  33 | pour mm2 L1:81(5pc) L5:227(1pc) L8:93(2pc) | trk L1:11.0mm[0.23,0.6,0.64,0.8] L7:8.6mm[0.74,0.8] L8:99.1mm[0.25,0.29,0.36,0.46,0.47,0.51,0.54,0.55,0.57,0.59,0.6,0.61,0.64,0.65,0.68,0.72,0.74,0.79,0.8]
+     new: vias  35 | pour mm2 L1:81(5pc) L5:240(1pc) L8:93(2pc) | trk L1:11.0mm[0.23,0.6,0.64,0.8] L7:9.2mm[0.3,0.74,0.8] L8:99.9mm[0.25,0.36,0.4,0.45,0.46,0.47,0.51,0.54,0.55,0.57,0.59,0.6,0.61,0.64,0.65,0.68,0.72,0.74,0.79,0.8]
+  VIN_5V
+     src: vias   1 | pour mm2  | trk L1:8.5mm[0.2]
+     new: vias   1 | pour mm2  | trk L1:8.5mm[0.2]
+  AGND
+     src: vias  97 | pour mm2 L2:532(2pc) L4:799(1pc) | trk L1:3.7mm[0.23,0.3,0.6] L7:4.5mm[0.15,0.31,0.41,0.54,0.6] L8:81.6mm[0.18,0.19,0.25,0.29,0.33,0.34,0.38,0.39,0.4,0.42,0.44,0.46,0.47,0.54,0.55,0.56,0.6]
+     new: vias 101 | pour mm2 L2:535(1pc) L4:797(1pc) | trk L1:4.1mm[0.23,0.3,0.6] L7:4.4mm[0.15,0.31,0.35,0.41,0.54,0.6] L8:81.6mm[0.18,0.19,0.25,0.29,0.33,0.34,0.35,0.36,0.38,0.39,0.4,0.42,0.44,0.46,0.47,0.49,0.54,0.55,0.56,0.6]
+  ASIC_DVDD
+     src: vias  14 | pour mm2 L5:18(1pc) | trk L1:8.5mm[0.18,0.23] L5:8.9mm[0.24,0.25,0.33] L7:8.4mm[0.12,0.2,0.24] L8:6.3mm[0.29,0.35,0.6]
+     new: vias  14 | pour mm2 L5:50(1pc) | trk L1:8.5mm[0.18,0.23] L5:8.9mm[0.24,0.25,0.33] L7:8.4mm[0.12,0.2,0.24] L8:6.3mm[0.29,0.6]
+  ASIC_REF_VCM
+     src: vias  14 | pour mm2 L5:17(1pc) L8:5(1pc) | trk L1:31.2mm[0.12,0.19,0.2,0.23,0.25,0.33,0.36,0.6] L5:10.1mm[0.24,0.25,0.33] L7:7.6mm[0.15,0.2,0.23,0.29] L8:7.6mm[0.25,0.3,0.6]
+     new: vias  14 | pour mm2 L5:17(1pc) L8:5(1pc) | trk L1:31.2mm[0.12,0.19,0.2,0.23,0.25,0.33,0.36,0.6] L5:10.1mm[0.24,0.25,0.33] L7:7.6mm[0.15,0.2,0.23,0.29] L8:7.6mm[0.25,0.3,0.6]
+  ASIC_REF_VDD
+     src: vias  15 | pour mm2 L5:13(1pc) L8:4(1pc) | trk L1:26.7mm[0.12,0.2,0.23,0.32,0.33,0.6] L5:10.0mm[0.2,0.24,0.25,0.33] L7:8.4mm[0.12,0.16,0.2,0.23,0.33] L8:6.2mm[0.25,0.3,0.32,0.6]
+     new: vias  15 | pour mm2 L5:13(1pc) L8:4(1pc) | trk L1:26.7mm[0.12,0.2,0.23,0.32,0.33,0.6] L5:10.0mm[0.2,0.24,0.25,0.33] L7:8.4mm[0.12,0.16,0.2,0.23,0.33] L8:6.2mm[0.25,0.3,0.32,0.6]
+  ASIC_VDD10
+     src: vias  13 | pour mm2 L5:3(1pc) | trk L1:3.8mm[0.23,0.31] L5:9.6mm[0.24,0.25,0.33] L7:7.7mm[0.2,0.23,0.29] L8:13.3mm[0.25,0.29,0.43,0.55,0.6]
+     new: vias  13 | pour mm2 L5:6(1pc) | trk L1:3.8mm[0.23,0.31] L5:9.6mm[0.24,0.25,0.33] L7:7.7mm[0.2,0.23,0.29] L8:13.3mm[0.25,0.29,0.43,0.55,0.6]
+  ASIC_VDD_ADC
+     src: vias  12 | pour mm2 L5:5(1pc) | trk L1:10.4mm[0.2,0.23] L5:12.6mm[0.24,0.25,0.3,0.5] L7:9.9mm[0.12,0.16,0.2,0.43,0.47,0.52,0.6] L8:5.2mm[0.2,0.39,0.6]
+     new: vias  15 | pour mm2 L5:140(1pc) | trk L1:10.8mm[0.2,0.23] L5:10.8mm[0.2,0.24,0.3,0.5] L7:9.9mm[0.12,0.16,0.2,0.43,0.47,0.52,0.6] L8:5.6mm[0.2,0.35,0.39,0.6]
+  ASIC_VDD_CGEN
+     src: vias  25 | pour mm2 L5:89(1pc) | trk L1:45.5mm[0.2,0.23,0.26,0.29,0.39,0.43,0.48,0.55,0.56,0.6] L7:7.7mm[0.6] L8:1.9mm[0.6]
+     new: vias  25 | pour mm2 L5:89(1pc) | trk L1:45.5mm[0.2,0.23,0.26,0.29,0.39,0.43,0.48,0.55,0.56,0.6] L7:7.7mm[0.6] L8:1.9mm[0.6]
+  ASIC_VDD_DRIVER
+     src: vias  17 | pour mm2 L5:13(1pc) | trk L1:17.0mm[0.12,0.15,0.16,0.19,0.23,0.24,0.33] L5:9.5mm[0.24,0.25,0.33] L7:11.7mm[0.12,0.2,0.54] L8:4.1mm[0.3,0.35,0.6]
+     new: vias  17 | pour mm2 L5:11(1pc) | trk L1:17.0mm[0.12,0.15,0.16,0.19,0.23,0.24,0.33] L5:9.5mm[0.24,0.25,0.33] L7:11.7mm[0.12,0.2,0.54] L8:4.1mm[0.3,0.35,0.6]
+  ASIC_VDD_FE
+     src: vias  14 | pour mm2 L5:25(1pc) L8:4(1pc) | trk L1:27.4mm[0.12,0.15,0.16,0.2,0.23,0.29,0.39,0.6] L5:9.8mm[0.24,0.25,0.33] L7:9.1mm[0.12,0.16,0.2,0.29] L8:4.9mm[0.25,0.29]
+     new: vias  14 | pour mm2 L5:25(1pc) L8:4(1pc) | trk L1:27.4mm[0.12,0.15,0.16,0.2,0.23,0.29,0.39,0.6] L5:9.8mm[0.24,0.25,0.33] L7:9.1mm[0.12,0.16,0.2,0.29] L8:4.9mm[0.25,0.29]
+  ASIC_VSS10
+     src: vias   9 | pour mm2 L5:5(1pc) | trk L1:12.1mm[0.15,0.23,0.35,0.39] L5:9.3mm[0.24,0.25,0.33] L7:9.2mm[0.12,0.16,0.2,0.23,0.29] L8:19.9mm[0.15,0.2,0.25,0.29,0.33,0.39,0.51,0.6]
+     new: vias  13 | pour mm2 L5:11(1pc) | trk L1:12.3mm[0.15,0.23,0.35,0.39] L5:9.7mm[0.24,0.25,0.33] L7:9.2mm[0.12,0.16,0.2,0.23,0.29] L8:19.9mm[0.15,0.25,0.29,0.34,0.37,0.39,0.51,0.6]
+  GND
+     src: vias  87 | pour mm2 L3:770(1pc) L6:771(1pc) | trk L1:70.2mm[0.1,0.15,0.2,0.23,0.9,1.0] L2:13.2mm[0.15,0.2] L3:7.1mm[0.4] L8:29.1mm[0.15,0.2,0.25]
+     new: vias  87 | pour mm2 L3:768(1pc) L6:769(1pc) | trk L1:70.2mm[0.1,0.15,0.2,0.23,0.9,1.0] L2:11.4mm[0.15,0.2] L3:7.1mm[0.4] L8:29.1mm[0.15,0.2,0.25]
+== other nets whose tracks/vias changed
+  ASIC1_CLK32MHz_Out           src: vias   4 | pour mm2  | trk L2:13.7mm[0.1] L7:18.3mm[0.1]
+                               new: vias   4 | pour mm2  | trk L2:13.5mm[0.1] L7:18.3mm[0.1]
+  ASIC1_DATA5                  src: vias   4 | pour mm2  | trk L2:13.7mm[0.1] L7:18.5mm[0.1]
+                               new: vias   4 | pour mm2  | trk L2:13.4mm[0.1] L7:18.5mm[0.1]
+  ASIC1_DATA6                  src: vias   4 | pour mm2  | trk L2:14.5mm[0.1] L7:17.7mm[0.1]
+                               new: vias   4 | pour mm2  | trk L2:14.3mm[0.1] L7:17.7mm[0.1]
+  ASIC1_SYNC                   src: vias   4 | pour mm2  | trk L2:12.9mm[0.1] L7:19.1mm[0.1]
+                               new: vias   4 | pour mm2  | trk L2:12.6mm[0.1] L7:19.1mm[0.1]
+  ASIC2_DATA2                  src: vias   4 | pour mm2  | trk L1:5.2mm[0.1] L2:0.6mm[0.1] L7:19.9mm[0.1]
+                               new: vias   4 | pour mm2  | trk L1:5.2mm[0.1] L2:0.6mm[0.1] L7:19.9mm[0.1]
+  ASIC2_DATA3                  src: vias   4 | pour mm2  | trk L1:4.8mm[0.1] L2:0.6mm[0.1] L7:20.7mm[0.1]
+                               new: vias   4 | pour mm2  | trk L1:4.8mm[0.1] L2:0.6mm[0.1] L7:20.7mm[0.1]
+  BOARD1_SPI_CLK               src: vias   5 | pour mm2  | trk L1:6.6mm[0.1] L2:0.6mm[0.1] L7:21.0mm[0.1] L8:0.4mm[0.15]
+                               new: vias   5 | pour mm2  | trk L1:6.6mm[0.1] L2:0.6mm[0.1] L7:21.0mm[0.1] L8:0.4mm[0.15]
+  BOARD1_SPI_LATCH             src: vias   5 | pour mm2  | trk L1:6.9mm[0.1] L2:0.6mm[0.1] L7:20.5mm[0.1]
+                               new: vias   5 | pour mm2  | trk L1:6.9mm[0.1] L2:0.6mm[0.1] L7:20.5mm[0.1]
+  FE_RESET_SHARED              src: vias   5 | pour mm2  | trk L1:8.5mm[0.1,0.12] L2:0.6mm[0.1] L7:21.8mm[0.1]
+                               new: vias   5 | pour mm2  | trk L1:8.5mm[0.1,0.12] L2:0.6mm[0.1] L7:21.8mm[0.1]
+  IMP_TST_SHARED               src: vias   5 | pour mm2  | trk L1:8.2mm[0.1,0.12] L2:0.6mm[0.1] L7:21.9mm[0.1]
+                               new: vias   5 | pour mm2  | trk L1:8.2mm[0.1,0.12] L2:0.6mm[0.1] L7:21.9mm[0.1]
+  STIM_CHIP1_SPI_DL            src: vias   4 | pour mm2  | trk L1:7.3mm[0.1] L2:0.6mm[0.1] L7:19.8mm[0.1]
+                               new: vias   4 | pour mm2  | trk L1:7.3mm[0.1] L2:0.6mm[0.1] L7:19.8mm[0.1]
+  STIM_CHIP1_SPI_DR            src: vias   4 | pour mm2  | trk L1:7.6mm[0.1] L2:0.6mm[0.1] L7:19.8mm[0.1]
+                               new: vias   4 | pour mm2  | trk L1:7.6mm[0.1] L2:0.6mm[0.1] L7:19.8mm[0.1]
+  STIM_CLK_SHARED              src: vias   5 | pour mm2  | trk L1:3.1mm[0.1,0.12] L2:9.0mm[0.1] L7:25.8mm[0.1] L8:0.3mm[0.15]
+                               new: vias   7 | pour mm2  | trk L1:10.0mm[0.1,0.12] L2:1.6mm[0.1] L7:25.8mm[0.1] L8:0.3mm[0.15]
+  STIM_EN_SHARED               src: vias   5 | pour mm2  | trk L1:3.7mm[0.1,0.12] L2:0.8mm[0.1] L7:33.6mm[0.1]
+                               new: vias   5 | pour mm2  | trk L1:3.7mm[0.1,0.12] L2:0.6mm[0.1] L7:33.6mm[0.1]
+  STIM_START_SHARED            src: vias   5 | pour mm2  | trk L1:11.5mm[0.1,0.12] L7:26.5mm[0.1]
+                               new: vias   5 | pour mm2  | trk L1:11.5mm[0.1,0.12] L7:26.6mm[0.1]
+   total changed signal nets: 15
+== inner plane layers in NEW: what is on them
+  L2_AGND_PLANE: 85 nets (signal layer)
+  L3_GND_PLANE: GND[trk 7.1mm pour 768mm2 1pc]
+  L4_AGND_PLANE: AGND[pour 797mm2 1pc]
+  L5_PWR_PLANE: ASIC_DVDD[trk 8.9mm pour 50mm2 1pc]; ASIC_REF_VCM[trk 10.1mm pour 17mm2 1pc]; ASIC_REF_VDD[trk 10.0mm pour 13mm2 1pc]; ASIC_VDD10[trk 9.6mm pour 6mm2 1pc]; ASIC_VDD_ADC[trk 10.8mm pour 140mm2 1pc]; ASIC_VDD_CGEN[pour 89mm2 1pc]; ASIC_VDD_DRIVER[trk 9.5mm pour 11mm2 1pc]; ASIC_VDD_FE[trk 9.8mm pour 25mm2 1pc]; ASIC_VSS10[trk 9.7mm pour 11mm2 1pc]; VIN_3V3[pour 240mm2 1pc]
+  L6_GND_PLANE: GND[pour 769mm2 1pc]
+  L7_SIG_RAILS: 80 nets (signal layer)
+== vias of the same net within 1.5 mm / 3 mm of each connector (J*) power pad: src -> new
+   J1   14   GND                1.5mm:  3 ->  3    3mm:  8 ->  8
+   J1   15   GND                1.5mm:  3 ->  3    3mm:  7 ->  7
+   J1   27   GND                1.5mm:  3 ->  3    3mm:  9 ->  9
+   J1   30   GND                1.5mm:  4 ->  4    3mm:  8 ->  8
+   J1   32   VIN_5V             1.5mm:  0 ->  0    3mm:  0 ->  0
+   J1   34   GND                1.5mm:  4 ->  4    3mm:  7 ->  7
+   J1   41   GND                1.5mm:  0 ->  0    3mm:  6 ->  6
+   J1   50   GND                1.5mm:  1 ->  1    3mm:  1 ->  1
+   J1   66   GND                1.5mm:  3 ->  3    3mm:  3 ->  3
+   J2   14   GND                1.5mm:  3 ->  3    3mm:  5 ->  5
+   J2   15   GND                1.5mm:  0 ->  0    3mm:  3 ->  3
+   J2   27   GND                1.5mm:  0 ->  0    3mm:  4 ->  4
+   J2   34   GND                1.5mm:  3 ->  3    3mm:  3 ->  3
+   J2   41   GND                1.5mm:  2 ->  2    3mm:  4 ->  4
+   J2   50   GND                1.5mm:  1 ->  1    3mm:  2 ->  2
+   J2   66   GND                1.5mm:  4 ->  4    3mm:  6 ->  6
+   J2   68   VIN_3V3            1.5mm:  0 ->  0    3mm: 10 -> 10
+   J2   69   VIN_3V3            1.5mm:  1 ->  1    3mm:  8 ->  8
+   J2   70   VIN_3V3            1.5mm:  2 ->  2    3mm: 13 -> 13
+   J5   1    ASIC_VDD_CGEN      1.5mm:  7 ->  7    3mm: 11 -> 11
+   J5   3    GND                1.5mm:  4 ->  4    3mm: 10 -> 10
+   J5   5    GND                1.5mm:  4 ->  4    3mm:  8 ->  8
+   J5   34   ASIC_DVDD          1.5mm:  5 ->  5    3mm:  5 ->  5
+   J5   36   ASIC_VDD10         1.5mm:  5 ->  5    3mm:  5 ->  5
+   J5   38   ASIC_VDD_DRIVER    1.5mm:  5 ->  5    3mm:  5 ->  5
+   J5   40   ASIC_REF_VCM       1.5mm:  5 ->  5    3mm:  5 ->  5
+   J5   42   AGND               1.5mm:  9 -> 11    3mm:  9 -> 13
+   J5   44   AGND               1.5mm:  9 -> 11    3mm:  9 -> 11
+   J5   46   GND                1.5mm:  6 ->  6    3mm:  6 ->  6
+   J5   48   GND                1.5mm:  6 ->  6    3mm:  6 ->  6
+   J5   50   ASIC_VDD_FE        1.5mm:  5 ->  5    3mm:  5 ->  5
+   J5   52   ASIC_REF_VDD       1.5mm:  5 ->  5    3mm:  5 ->  5
+   J5   54   ASIC_VSS10         1.5mm:  3 ->  5    3mm:  3 ->  5
+   J5   56   ASIC_VDD_ADC       1.5mm:  3 ->  5    3mm:  3 ->  5
+   J6   2    ASIC_VDD_CGEN      1.5mm:  6 ->  6    3mm: 11 -> 11
+   J6   4    GND                1.5mm:  4 ->  4    3mm:  8 ->  8
+   J6   6    GND                1.5mm:  4 ->  4    3mm:  8 ->  8
+   J6   33   ASIC_DVDD          1.5mm:  5 ->  5    3mm:  6 ->  6
+   J6   35   ASIC_VDD10         1.5mm:  5 ->  5    3mm:  5 ->  5
+   J6   37   ASIC_VDD_DRIVER    1.5mm:  5 ->  5    3mm:  6 ->  6
+   J6   39   ASIC_REF_VCM       1.5mm:  5 ->  5    3mm:  5 ->  5
+   J6   41   AGND               1.5mm: 10 -> 10    3mm: 10 -> 10
+   J6   43   AGND               1.5mm: 10 -> 10    3mm: 11 -> 11
+   J6   45   GND                1.5mm:  4 ->  4    3mm:  4 ->  4
+   J6   47   GND                1.5mm:  4 ->  4    3mm:  4 ->  4
+   J6   49   ASIC_VDD_FE        1.5mm:  5 ->  5    3mm:  5 ->  5
+   J6   51   ASIC_REF_VDD       1.5mm:  5 ->  5    3mm:  5 ->  5
+   J6   53   ASIC_VSS10         1.5mm:  5 ->  5    3mm:  5 ->  5
+   J6   55   ASIC_VDD_ADC       1.5mm:  5 ->  5    3mm:  5 ->  5
+   JP1  1    STIM_POS_12V       1.5mm:  1 ->  1    3mm:  1 ->  1
+   JP2  1    STIM_NEG_12V       1.5mm:  0 ->  0    3mm:  0 ->  0

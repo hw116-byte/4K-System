@@ -1,0 +1,242 @@
+{
+ "plan": "B",
+ "folder": "/Users/howardwang/kicad_work/OPTB_LDO_V11_ORDER/B/out/order_V4_Plan_B/",
+ "zip_files": [
+  "Option_B_LDO_V3-B_Mask.gbs",
+  "Option_B_LDO_V3-B_Paste.gbp",
+  "Option_B_LDO_V3-B_Silkscreen.gbo",
+  "Option_B_LDO_V3-Edge_Cuts.gm1",
+  "Option_B_LDO_V3-F_Mask.gts",
+  "Option_B_LDO_V3-F_Paste.gtp",
+  "Option_B_LDO_V3-F_Silkscreen.gto",
+  "Option_B_LDO_V3-L1_TOP_SIG_PWR.gtl",
+  "Option_B_LDO_V3-L2_AGND_PLANE.g1",
+  "Option_B_LDO_V3-L3_GND_PLANE.g2",
+  "Option_B_LDO_V3-L4_AGND_PLANE.g3",
+  "Option_B_LDO_V3-L5_PWR_PLANE.g4",
+  "Option_B_LDO_V3-L6_GND_PLANE.g5",
+  "Option_B_LDO_V3-L7_SIG_RAILS.g6",
+  "Option_B_LDO_V3-L8_BOT_PWR.gbl",
+  "Option_B_LDO_V3-PTH.drl",
+  "Option_B_LDO_V3-front-in1.drl",
+  "Option_B_LDO_V3-in1-in6.drl",
+  "Option_B_LDO_V3-in6-back.drl"
+ ],
+ "layer_order": [
+  [
+   ".gtl",
+   "L1",
+   "L1_TOP_SIG_PWR"
+  ],
+  [
+   ".g1",
+   "L2",
+   "L2_AGND_PLANE"
+  ],
+  [
+   ".g2",
+   "L3",
+   "L3_GND_PLANE"
+  ],
+  [
+   ".g3",
+   "L4",
+   "L4_AGND_PLANE"
+  ],
+  [
+   ".g4",
+   "L5",
+   "L5_PWR_PLANE"
+  ],
+  [
+   ".g5",
+   "L6",
+   "L6_GND_PLANE"
+  ],
+  [
+   ".g6",
+   "L7",
+   "L7_SIG_RAILS"
+  ],
+  [
+   ".gbl",
+   "L8",
+   "L8_BOT_PWR"
+  ]
+ ],
+ "bom_lines": 22,
+ "placements": 92,
+ "top": 9,
+ "bottom": 83,
+ "pin1_rows": 16,
+ "vias_total": 752,
+ "vias": {
+  "L1-L2 0.10/0.26": 244,
+  "L1-L8 0.15/0.35": 89,
+  "L2-L7 0.15/0.35": 201,
+  "L2-L7 0.20/0.40": 72,
+  "L7-L8 0.10/0.26": 146
+ },
+ "via_in_pad": {
+  "laser_top": 178,
+  "through_bottom": 37,
+  "through_top": 4,
+  "laser_bottom": 34
+ },
+ "stacked": {
+  "L1-L2 on L2-L7": 115,
+  "L7-L8 on L2-L7": 86
+ },
+ "stack_points": 149,
+ "stacked_three_high": 52,
+ "stack_kinds": {
+  "buried 0.15 + L1-L2": 61,
+  "buried 0.15 + L1-L2 + L7-L8": 51,
+  "buried 0.15 + L7-L8": 34,
+  "buried 0.20 + L1-L2": 2,
+  "buried 0.20 + L1-L2 + L7-L8": 1
+ },
+ "pth_by_size": {
+  "0.15": 89,
+  "0.6": 13
+ },
+ "buried_by_size": {
+  "0.15": 201,
+  "0.2": 72
+ },
+ "drill_hits": {
+  "PTH": 102,
+  "NPTH": 0,
+  "front-in1": 244,
+  "in1-in6": 273,
+  "in6-back": 146
+ },
+ "measured": {
+  "least_track": 0.1,
+  "least_copper_spacing": 0.1,
+  "least_hole_to_copper": 0.2,
+  "least_copper_to_edge": 0.3005,
+  "least_half_hole_wall_to_other_net_copper": 0.2505
+ },
+ "stackup_as_in_board_file": "L1 / 1078 0.071 / L2 / 7628 0.201 / L3 / core 0.30 / L4 / 7628 0.201 / L5 / core 0.30 / L6 / 7628 0.201 / L7 / 1078 0.071 / L8",
+ "stackup_copper_and_dielectric_total": 1.595,
+ "board_thickness_field": 1.615,
+ "size": [
+  22.69,
+  41.101
+ ],
+ "outline": [
+  88.655,
+  117.634,
+  111.345,
+  158.735
+ ],
+ "closest_courtyard_to_edge": [
+  0.33,
+  [
+   "R23",
+   "R4"
+  ]
+ ],
+ "half_holes": {
+  "n": 13,
+  "by_edge": {
+   "east": 6,
+   "south": 5,
+   "west": 2
+  },
+  "drill": [
+   0.6
+  ],
+  "pad": [
+   [
+    1.1,
+    1.1
+   ]
+  ],
+  "least_corner": [
+   3.095,
+   "TP21"
+  ],
+  "least_hole_gap": [
+   0.75,
+   "TP22",
+   "TP23"
+  ],
+  "least_pitch": [
+   1.35,
+   "TP22",
+   "TP23"
+  ],
+  "max_centre_off_outline": 0.0
+ },
+ "free_edge_stretches": {
+  "north": [
+   [
+    89.66,
+    110.34
+   ]
+  ],
+  "south": [],
+  "west": [
+   [
+    118.63,
+    140.9
+   ],
+   [
+    152.4,
+    157.74
+   ]
+  ],
+  "east": [
+   [
+    118.63,
+    124.15
+   ],
+   [
+    130.7,
+    140.41
+   ]
+  ]
+ },
+ "bare": [
+  "JP1",
+  "JP2",
+  "NT1",
+  "TP1",
+  "TP10",
+  "TP11",
+  "TP12",
+  "TP13",
+  "TP14",
+  "TP15",
+  "TP16",
+  "TP17",
+  "TP18",
+  "TP19",
+  "TP2",
+  "TP20",
+  "TP21",
+  "TP22",
+  "TP23",
+  "TP24",
+  "TP25",
+  "TP26",
+  "TP27",
+  "TP28",
+  "TP29",
+  "TP3",
+  "TP30",
+  "TP31",
+  "TP33",
+  "TP34",
+  "TP4",
+  "TP5",
+  "TP6",
+  "TP8",
+  "TP9"
+ ],
+ "remark_pcb_chars": 198,
+ "remark_assembly_chars": 428,
+ "notes_lines": 85
+}

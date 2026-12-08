@@ -1,0 +1,810 @@
+{
+ "model_dir": "/Users/howardwang/kicad_work/LDO_A_V31_ORDER/out/order_frame_V7_Plan_A",
+ "header_rows": 20,
+ "header_cells_different_from_v31": [
+  {
+   "pin": "10",
+   "column": "reaches_board_at",
+   "v31": "TP3 (south-east tab, top)",
+   "v33": "TP3 (south-east tab, top; the edge trace starts on its track)"
+  },
+  {
+   "pin": "12",
+   "column": "reaches_board_at",
+   "v31": "TP6 (south-east tab, top)",
+   "v33": "J7 (south-east tab, top; the edge trace crosses its pad)"
+  },
+  {
+   "pin": "18",
+   "column": "reaches_board_at",
+   "v31": "TP9 (south-east tab, top)",
+   "v33": "TP9 (south-east tab, top; the edge trace starts on its track)"
+  }
+ ],
+ "header_edge_trace_facts": {
+  "1": {
+   "stub": "E1",
+   "reaches_pads": [
+    "TP7.1"
+   ],
+   "start": {
+    "stub": "E1",
+    "first_point": [
+     110.2,
+     111.5
+    ],
+    "pads_at_first_point": [
+     "TP7.1"
+    ],
+    "board_tracks_at_first_point": 1,
+    "pours_at_first_point": [],
+    "on_copper_of_its_net": true,
+    "reaches": "pad at the first point"
+   },
+   "width": 0.2,
+   "length": 1.02,
+   "frame_trace": 14.64
+  },
+  "3": {
+   "stub": "E2",
+   "reaches_pads": [
+    "R4.1"
+   ],
+   "start": {
+    "stub": "E2",
+    "first_point": [
+     110.5,
+     115.14
+    ],
+    "pads_at_first_point": [
+     "R4.1"
+    ],
+    "board_tracks_at_first_point": 1,
+    "pours_at_first_point": [],
+    "on_copper_of_its_net": true,
+    "reaches": "pad at the first point"
+   },
+   "width": 0.2,
+   "length": 0.72,
+   "frame_trace": 14.19
+  },
+  "4": {
+   "stub": "S2",
+   "reaches_pads": [
+    "TP2.1"
+   ],
+   "start": {
+    "stub": "S2",
+    "first_point": [
+     92.5,
+     146.0
+    ],
+    "pads_at_first_point": [
+     "TP2.1"
+    ],
+    "board_tracks_at_first_point": 1,
+    "pours_at_first_point": [
+     "L1_PWR_STIM_POS_12V"
+    ],
+    "on_copper_of_its_net": true,
+    "reaches": "pad at the first point"
+   },
+   "width": 0.25,
+   "length": 0.975,
+   "frame_trace": 81.99
+  },
+  "5": {
+   "stub": "E3",
+   "reaches_pads": [
+    "R2.1"
+   ],
+   "start": {
+    "stub": "E3",
+    "first_point": [
+     110.46,
+     116.45
+    ],
+    "pads_at_first_point": [
+     "R2.1"
+    ],
+    "board_tracks_at_first_point": 1,
+    "pours_at_first_point": [],
+    "on_copper_of_its_net": true,
+    "reaches": "pad at the first point"
+   },
+   "width": 0.2,
+   "length": 0.76,
+   "frame_trace": 14.7
+  },
+  "6": {
+   "stub": "S3",
+   "reaches_pads": [
+    "TP4.1"
+   ],
+   "start": {
+    "stub": "S3",
+    "first_point": [
+     94.1,
+     146.0
+    ],
+    "pads_at_first_point": [
+     "TP4.1"
+    ],
+    "board_tracks_at_first_point": 1,
+    "pours_at_first_point": [],
+    "on_copper_of_its_net": true,
+    "reaches": "pad at the first point"
+   },
+   "width": 0.25,
+   "length": 0.975,
+   "frame_trace": 75.45
+  },
+  "7": {
+   "stub": "E4",
+   "reaches_pads": [
+    "R5.1"
+   ],
+   "start": {
+    "stub": "E4",
+    "first_point": [
+     110.46,
+     117.4
+    ],
+    "pads_at_first_point": [
+     "R5.1"
+    ],
+    "board_tracks_at_first_point": 1,
+    "pours_at_first_point": [],
+    "on_copper_of_its_net": true,
+    "reaches": "pad at the first point"
+   },
+   "width": 0.2,
+   "length": 0.76,
+   "frame_trace": 15.36
+  },
+  "9": {
+   "stub": "E5",
+   "reaches_pads": [
+    "TP25.1"
+   ],
+   "start": {
+    "stub": "E5",
+    "first_point": [
+     110.46,
+     119.3
+    ],
+    "pads_at_first_point": [
+     "TP25.1"
+    ],
+    "board_tracks_at_first_point": 1,
+    "pours_at_first_point": [],
+    "on_copper_of_its_net": true,
+    "reaches": "pad at the first point"
+   },
+   "width": 0.2,
+   "length": 0.76,
+   "frame_trace": 15.62
+  },
+  "10": {
+   "stub": "S6",
+   "reaches_pads": [
+    "TP3.1"
+   ],
+   "start": {
+    "stub": "S6",
+    "first_point": [
+     108.0,
+     145.9
+    ],
+    "pads_at_first_point": [],
+    "board_tracks_at_first_point": 2,
+    "pours_at_first_point": [
+     "L1_PWR_STIM_NEG_12V"
+    ],
+    "on_copper_of_its_net": true,
+    "reaches": "board track of its net from the first point to ['TP3.1']"
+   },
+   "width": 0.25,
+   "length": 1.075,
+   "frame_trace": 54.07
+  },
+  "11": {
+   "stub": "E7",
+   "reaches_pads": [
+    "TP12.1"
+   ],
+   "start": {
+    "stub": "E7",
+    "first_point": [
+     109.95,
+     120.61
+    ],
+    "pads_at_first_point": [
+     "TP12.1"
+    ],
+    "board_tracks_at_first_point": 0,
+    "pours_at_first_point": [
+     "L8_PWR_ASIC_VDD_ADC"
+    ],
+    "on_copper_of_its_net": true,
+    "reaches": "pad at the first point"
+   },
+   "width": 0.25,
+   "length": 1.245,
+   "frame_trace": 16.16
+  },
+  "12": {
+   "stub": "S7",
+   "reaches_pads": [
+    "J7.1"
+   ],
+   "start": {
+    "stub": "S7",
+    "first_point": [
+     108.0,
+     144.3
+    ],
+    "pads_at_first_point": [],
+    "board_tracks_at_first_point": 0,
+    "pours_at_first_point": [],
+    "on_copper_of_its_net": false,
+    "reaches": "crosses ['J7.1'] (first point on no other copper)"
+   },
+   "width": 0.2,
+   "length": 3.031,
+   "frame_trace": 48.31
+  },
+  "13": {
+   "stub": "S8",
+   "reaches_pads": [
+    "C1.1"
+   ],
+   "start": {
+    "stub": "S8",
+    "first_point": [
+     108.95,
+     145.6
+    ],
+    "pads_at_first_point": [
+     "C1.1"
+    ],
+    "board_tracks_at_first_point": 1,
+    "pours_at_first_point": [
+     "L8_PWR_VIN_3V3"
+    ],
+    "on_copper_of_its_net": true,
+    "reaches": "pad at the first point"
+   },
+   "width": 0.5,
+   "length": 1.25,
+   "frame_trace": 37.91
+  },
+  "15": {
+   "stub": "S8",
+   "reaches_pads": [
+    "C1.1"
+   ],
+   "start": {
+    "stub": "S8",
+    "first_point": [
+     108.95,
+     145.6
+    ],
+    "pads_at_first_point": [
+     "C1.1"
+    ],
+    "board_tracks_at_first_point": 1,
+    "pours_at_first_point": [
+     "L8_PWR_VIN_3V3"
+    ],
+    "on_copper_of_its_net": true,
+    "reaches": "pad at the first point"
+   },
+   "width": 0.5,
+   "length": 1.25,
+   "frame_trace": 2.54
+  },
+  "18": {
+   "stub": "S9",
+   "reaches_pads": [
+    "TP9.1"
+   ],
+   "start": {
+    "stub": "S9",
+    "first_point": [
+     109.6,
+     144.3
+    ],
+    "pads_at_first_point": [],
+    "board_tracks_at_first_point": 1,
+    "pours_at_first_point": [
+     "L1_PWR_STIM_PRE_NEG"
+    ],
+    "on_copper_of_its_net": true,
+    "reaches": "board track of its net from the first point to ['TP9.1']"
+   },
+   "width": 0.25,
+   "length": 2.675,
+   "frame_trace": 37.51
+  },
+  "19": {
+   "stub": "S1",
+   "reaches_pads": [
+    "TP16.1"
+   ],
+   "start": {
+    "stub": "S1",
+    "first_point": [
+     90.24,
+     145.81
+    ],
+    "pads_at_first_point": [
+     "TP16.1"
+    ],
+    "board_tracks_at_first_point": 0,
+    "pours_at_first_point": [
+     "L8_PWR_ASIC_VDD_CGEN"
+    ],
+    "on_copper_of_its_net": true,
+    "reaches": "pad at the first point"
+   },
+   "width": 0.25,
+   "length": 1.165,
+   "frame_trace": 50.87
+  }
+ },
+ "edge_trace_starts": {
+  "E1": {
+   "stub": "E1",
+   "first_point": [
+    110.2,
+    111.5
+   ],
+   "pads_at_first_point": [
+    "TP7.1"
+   ],
+   "board_tracks_at_first_point": 1,
+   "pours_at_first_point": [],
+   "on_copper_of_its_net": true,
+   "reaches": "pad at the first point"
+  },
+  "S4": {
+   "stub": "S4",
+   "first_point": [
+    95.42,
+    144.525
+   ],
+   "pads_at_first_point": [
+    "C15.2"
+   ],
+   "board_tracks_at_first_point": 0,
+   "pours_at_first_point": [],
+   "on_copper_of_its_net": true,
+   "reaches": "pad at the first point"
+  },
+  "E6": {
+   "stub": "E6",
+   "first_point": [
+    110.93,
+    119.5
+   ],
+   "pads_at_first_point": [],
+   "board_tracks_at_first_point": 1,
+   "pours_at_first_point": [],
+   "on_copper_of_its_net": true,
+   "reaches": "board track of its net from the first point to ['R23.2', 'J2.15']"
+  },
+  "E2": {
+   "stub": "E2",
+   "first_point": [
+    110.5,
+    115.14
+   ],
+   "pads_at_first_point": [
+    "R4.1"
+   ],
+   "board_tracks_at_first_point": 1,
+   "pours_at_first_point": [],
+   "on_copper_of_its_net": true,
+   "reaches": "pad at the first point"
+  },
+  "S2": {
+   "stub": "S2",
+   "first_point": [
+    92.5,
+    146.0
+   ],
+   "pads_at_first_point": [
+    "TP2.1"
+   ],
+   "board_tracks_at_first_point": 1,
+   "pours_at_first_point": [
+    "L1_PWR_STIM_POS_12V"
+   ],
+   "on_copper_of_its_net": true,
+   "reaches": "pad at the first point"
+  },
+  "E3": {
+   "stub": "E3",
+   "first_point": [
+    110.46,
+    116.45
+   ],
+   "pads_at_first_point": [
+    "R2.1"
+   ],
+   "board_tracks_at_first_point": 1,
+   "pours_at_first_point": [],
+   "on_copper_of_its_net": true,
+   "reaches": "pad at the first point"
+  },
+  "S3": {
+   "stub": "S3",
+   "first_point": [
+    94.1,
+    146.0
+   ],
+   "pads_at_first_point": [
+    "TP4.1"
+   ],
+   "board_tracks_at_first_point": 1,
+   "pours_at_first_point": [],
+   "on_copper_of_its_net": true,
+   "reaches": "pad at the first point"
+  },
+  "E4": {
+   "stub": "E4",
+   "first_point": [
+    110.46,
+    117.4
+   ],
+   "pads_at_first_point": [
+    "R5.1"
+   ],
+   "board_tracks_at_first_point": 1,
+   "pours_at_first_point": [],
+   "on_copper_of_its_net": true,
+   "reaches": "pad at the first point"
+  },
+  "E5": {
+   "stub": "E5",
+   "first_point": [
+    110.46,
+    119.3
+   ],
+   "pads_at_first_point": [
+    "TP25.1"
+   ],
+   "board_tracks_at_first_point": 1,
+   "pours_at_first_point": [],
+   "on_copper_of_its_net": true,
+   "reaches": "pad at the first point"
+  },
+  "S6": {
+   "stub": "S6",
+   "first_point": [
+    108.0,
+    145.9
+   ],
+   "pads_at_first_point": [],
+   "board_tracks_at_first_point": 2,
+   "pours_at_first_point": [
+    "L1_PWR_STIM_NEG_12V"
+   ],
+   "on_copper_of_its_net": true,
+   "reaches": "board track of its net from the first point to ['TP3.1']"
+  },
+  "E7": {
+   "stub": "E7",
+   "first_point": [
+    109.95,
+    120.61
+   ],
+   "pads_at_first_point": [
+    "TP12.1"
+   ],
+   "board_tracks_at_first_point": 0,
+   "pours_at_first_point": [
+    "L8_PWR_ASIC_VDD_ADC"
+   ],
+   "on_copper_of_its_net": true,
+   "reaches": "pad at the first point"
+  },
+  "S7": {
+   "stub": "S7",
+   "first_point": [
+    108.0,
+    144.3
+   ],
+   "pads_at_first_point": [],
+   "board_tracks_at_first_point": 0,
+   "pours_at_first_point": [],
+   "on_copper_of_its_net": false,
+   "reaches": "crosses ['J7.1'] (first point on no other copper)"
+  },
+  "S8": {
+   "stub": "S8",
+   "first_point": [
+    108.95,
+    145.6
+   ],
+   "pads_at_first_point": [
+    "C1.1"
+   ],
+   "board_tracks_at_first_point": 1,
+   "pours_at_first_point": [
+    "L8_PWR_VIN_3V3"
+   ],
+   "on_copper_of_its_net": true,
+   "reaches": "pad at the first point"
+  },
+  "S9": {
+   "stub": "S9",
+   "first_point": [
+    109.6,
+    144.3
+   ],
+   "pads_at_first_point": [],
+   "board_tracks_at_first_point": 1,
+   "pours_at_first_point": [
+    "L1_PWR_STIM_PRE_NEG"
+   ],
+   "on_copper_of_its_net": true,
+   "reaches": "board track of its net from the first point to ['TP9.1']"
+  },
+  "S1": {
+   "stub": "S1",
+   "first_point": [
+    90.24,
+    145.81
+   ],
+   "pads_at_first_point": [
+    "TP16.1"
+   ],
+   "board_tracks_at_first_point": 0,
+   "pours_at_first_point": [
+    "L8_PWR_ASIC_VDD_CGEN"
+   ],
+   "on_copper_of_its_net": true,
+   "reaches": "pad at the first point"
+  }
+ },
+ "edge_traces_not_starting_on_copper_of_their_net": [
+  "S7"
+ ],
+ "probe_rows_substituted_from_model": [
+  {
+   "model_ref": "TP6",
+   "columns": {
+    "ref": [
+     "TP6",
+     "J7"
+    ],
+    "kind": [
+     "existing test pad",
+     "upright pin (layout V33, on the place of TP6)"
+    ],
+    "function": [
+     "AGND (analog return)",
+     "AGND (analog return): animal-ground pin, XKB X4611WVS-01I-C40D44R2 (C2882892), pin 2.0 mm base"
+    ],
+    "pad_mm": [
+     "1.5 x 2.5",
+     ""
+    ],
+    "note": [
+     "layout V31 footprint AnimalGround_Pad_1.5x2.5mm",
+     "solder pad 0.89 x 3.5 mm; the pin stands at its south end (pin axis 108.8, 145.9); TP6 (bare AGND pad) of layout V31 is gone"
+    ]
+   }
+  },
+  {
+   "model_ref": "TP7",
+   "columns": {
+    "nearest_gnd_pad": [
+     "TP6 AGND, 32.4 mm",
+     "J7 AGND, 32.4 mm"
+    ]
+   }
+  },
+  {
+   "model_ref": "TP9",
+   "columns": {
+    "nearest_gnd_pad": [
+     "TP6 AGND, 1.6 mm",
+     "J7 AGND, 1.6 mm"
+    ]
+   }
+  },
+  {
+   "model_ref": "TP11",
+   "columns": {
+    "nearest_gnd_pad": [
+     "TP6 AGND, 10.4 mm",
+     "J7 AGND, 10.4 mm"
+    ]
+   }
+  },
+  {
+   "model_ref": "TP15",
+   "columns": {
+    "nearest_gnd_pad": [
+     "TP6 AGND, 8.7 mm",
+     "J7 AGND, 8.7 mm"
+    ]
+   }
+  },
+  {
+   "model_ref": "TP17",
+   "columns": {
+    "nearest_gnd_pad": [
+     "TP6 AGND, 15.3 mm",
+     "J7 AGND, 15.3 mm"
+    ]
+   }
+  }
+ ],
+ "frame_gnd_pour_layers": [
+  "L3",
+  "L6"
+ ],
+ "frame_gnd_via": [
+  0.6,
+  0.3
+ ],
+ "probe_rows": 44,
+ "probe_cells_different_from_v31": [
+  {
+   "ref": "TP3",
+   "column": "x_mm",
+   "v31": "108.0",
+   "v33": "106.6"
+  },
+  {
+   "ref": "TP3",
+   "column": "y_mm",
+   "v31": "145.9",
+   "v33": "146.0"
+  },
+  {
+   "ref": "TP3",
+   "column": "nearest_gnd_pad",
+   "v31": "TP5 GND, 15.6 mm",
+   "v33": "TP5 GND, 14.2 mm"
+  },
+  {
+   "ref": "J7",
+   "column": "x_mm",
+   "v31": "108.03",
+   "v33": "108.8"
+  },
+  {
+   "ref": "J7",
+   "column": "y_mm",
+   "v31": "143.8",
+   "v33": "144.95"
+  },
+  {
+   "ref": "J7",
+   "column": "pad_mm",
+   "v31": "1.5 x 2.5",
+   "v33": "0.89 x 3.5"
+  },
+  {
+   "ref": "J7",
+   "column": "note",
+   "v31": "layout V31 footprint AnimalGround_Pad_1.5x2.5mm",
+   "v33": "solder pad 0.89 x 3.5 mm; the pin stands at its south end (pin axis 108.8, 145.9); TP6 (bare AGND pad) of layout V31 is gone"
+  },
+  {
+   "ref": "TP7",
+   "column": "nearest_gnd_pad",
+   "v31": "TP6 AGND, 32.4 mm",
+   "v33": "J7 AGND, 33.5 mm"
+  },
+  {
+   "ref": "TP9",
+   "column": "x_mm",
+   "v31": "109.6",
+   "v33": "110.15"
+  },
+  {
+   "ref": "TP9",
+   "column": "y_mm",
+   "v31": "144.3",
+   "v33": "143.7"
+  },
+  {
+   "ref": "TP9",
+   "column": "nearest_gnd_pad",
+   "v31": "TP6 AGND, 1.6 mm",
+   "v33": "J7 AGND, 1.8 mm"
+  },
+  {
+   "ref": "TP11",
+   "column": "nearest_gnd_pad",
+   "v31": "TP6 AGND, 10.4 mm",
+   "v33": "J7 AGND, 11.7 mm"
+  },
+  {
+   "ref": "TP15",
+   "column": "nearest_gnd_pad",
+   "v31": "TP6 AGND, 8.7 mm",
+   "v33": "J7 AGND, 10.1 mm"
+  },
+  {
+   "ref": "TP17",
+   "column": "nearest_gnd_pad",
+   "v31": "TP6 AGND, 15.3 mm",
+   "v33": "J7 AGND, 16.6 mm"
+  }
+ ],
+ "test_pads_on_board": [
+  "TP1",
+  "TP10",
+  "TP11",
+  "TP12",
+  "TP14",
+  "TP15",
+  "TP16",
+  "TP17",
+  "TP2",
+  "TP20",
+  "TP21",
+  "TP22",
+  "TP23",
+  "TP24",
+  "TP25",
+  "TP26",
+  "TP27",
+  "TP28",
+  "TP29",
+  "TP3",
+  "TP30",
+  "TP31",
+  "TP4",
+  "TP5",
+  "TP7",
+  "TP8",
+  "TP9"
+ ],
+ "test_pads_in_table": [
+  "TP1",
+  "TP10",
+  "TP11",
+  "TP12",
+  "TP14",
+  "TP15",
+  "TP16",
+  "TP17",
+  "TP2",
+  "TP20",
+  "TP21",
+  "TP22",
+  "TP23",
+  "TP24",
+  "TP25",
+  "TP26",
+  "TP27",
+  "TP28",
+  "TP29",
+  "TP3",
+  "TP30",
+  "TP31",
+  "TP4",
+  "TP5",
+  "TP7",
+  "TP8",
+  "TP9"
+ ],
+ "test_pads_missing_from_table": [],
+ "carried_over_text_not_measured": [
+  "function",
+  "kind",
+  "reachable_assembled",
+  "note (except the added footprint remark)",
+  "which ground pad a PROBE_MAP row refers to",
+  "the J7 row text (written here for layout V33)"
+ ],
+ "not_made": "PROBE_MAP.png (the V24 picture of the probe points) was not drawn again (not in the V31 set either)"
+}

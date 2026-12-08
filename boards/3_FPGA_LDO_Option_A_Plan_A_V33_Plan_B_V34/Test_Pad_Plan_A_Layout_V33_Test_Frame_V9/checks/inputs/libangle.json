@@ -1,0 +1,3962 @@
+[
+ {
+  "ref": "C1",
+  "lcsc": "C602037",
+  "side": "Bottom",
+  "kicad_angle": 180.0,
+  "kicad_angle_in_jlc_reading": 0.0,
+  "anchor": [
+   108.0,
+   -145.6
+  ],
+  "package": "C_0805_2012Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0805",
+  "err_fixed": {
+   "0": 0.05,
+   "90": 1.379,
+   "180": 0.05,
+   "270": 1.379
+  },
+  "err_free": {
+   "0": 0.05,
+   "90": 1.379,
+   "180": 0.05,
+   "270": 1.379
+  },
+  "best": 0,
+  "err_at_kicad_angle_fixed": 0.05,
+  "err_best_fixed": 0.05,
+  "err_best_free": 0.05,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/VIN_3V3",
+   "x": 108.95,
+   "y": -145.6
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C2",
+  "lcsc": "C307331",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   110.4,
+   -145.6
+  ],
+  "package": "C_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0402",
+  "err_fixed": {
+   "0": 0.638,
+   "90": 0.06,
+   "180": 0.638,
+   "270": 0.06
+  },
+  "err_free": {
+   "0": 0.42,
+   "90": 0.06,
+   "180": 0.42,
+   "270": 0.06
+  },
+  "best": 270,
+  "err_at_kicad_angle_fixed": 0.06,
+  "err_best_fixed": 0.06,
+  "err_best_free": 0.06,
+  "shift": [
+   0.0,
+   -0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/VIN_3V3",
+   "x": 110.4,
+   "y": -145.12
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C3",
+  "lcsc": "C1705",
+  "side": "Bottom",
+  "kicad_angle": 180.0,
+  "kicad_angle_in_jlc_reading": 0.0,
+  "anchor": [
+   106.9,
+   -140.3
+  ],
+  "package": "C_0603_1608Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0603",
+  "err_fixed": {
+   "0": 0.075,
+   "90": 1.044,
+   "180": 0.075,
+   "270": 1.044
+  },
+  "err_free": {
+   "0": 0.075,
+   "90": 0.7,
+   "180": 0.075,
+   "270": 0.7
+  },
+  "best": 0,
+  "err_at_kicad_angle_fixed": 0.075,
+  "err_best_fixed": 0.075,
+  "err_best_free": 0.075,
+  "shift": [
+   -0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/EN_ASIC_RAILS",
+   "x": 107.675,
+   "y": -140.3
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C11",
+  "lcsc": "C1705",
+  "side": "Bottom",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 180.0,
+  "anchor": [
+   103.9,
+   -140.3
+  ],
+  "package": "C_0603_1608Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0603",
+  "err_fixed": {
+   "0": 0.075,
+   "90": 1.044,
+   "180": 0.075,
+   "270": 1.044
+  },
+  "err_free": {
+   "0": 0.075,
+   "90": 0.7,
+   "180": 0.075,
+   "270": 0.7
+  },
+  "best": 180,
+  "err_at_kicad_angle_fixed": 0.075,
+  "err_best_fixed": 0.075,
+  "err_best_free": 0.075,
+  "shift": [
+   -0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/VIN_3V3",
+   "x": 103.125,
+   "y": -140.3
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C14",
+  "lcsc": "C602037",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   92.7,
+   -143.4
+  ],
+  "package": "C_0805_2012Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0805",
+  "err_fixed": {
+   "0": 1.379,
+   "90": 0.05,
+   "180": 1.379,
+   "270": 0.05
+  },
+  "err_free": {
+   "0": 1.0,
+   "90": 0.05,
+   "180": 1.0,
+   "270": 0.05
+  },
+  "best": 270,
+  "err_at_kicad_angle_fixed": 0.05,
+  "err_best_fixed": 0.05,
+  "err_best_free": 0.05,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/STIM_POS_12V",
+   "x": 92.7,
+   "y": -142.45
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C15",
+  "lcsc": "C5673",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   95.0,
+   -143.75
+  ],
+  "package": "C_0603_1608Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0603",
+  "err_fixed": {
+   "0": 1.044,
+   "90": 0.075,
+   "180": 1.044,
+   "270": 0.075
+  },
+  "err_free": {
+   "0": 0.7,
+   "90": 0.075,
+   "180": 0.7,
+   "270": 0.075
+  },
+  "best": 270,
+  "err_at_kicad_angle_fixed": 0.075,
+  "err_best_fixed": 0.075,
+  "err_best_free": 0.075,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/CAPP",
+   "x": 95.0,
+   "y": -142.975
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C16",
+  "lcsc": "C15195",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   98.5,
+   -146.0
+  ],
+  "package": "C_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0402",
+  "err_fixed": {
+   "0": 0.638,
+   "90": 0.06,
+   "180": 0.638,
+   "270": 0.06
+  },
+  "err_free": {
+   "0": 0.42,
+   "90": 0.06,
+   "180": 0.638,
+   "270": 0.06
+  },
+  "best": 270,
+  "err_at_kicad_angle_fixed": 0.06,
+  "err_best_fixed": 0.06,
+  "err_best_free": 0.06,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/RAMPP",
+   "x": 98.5,
+   "y": -145.52
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C17",
+  "lcsc": "C15195",
+  "side": "Bottom",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 180.0,
+  "anchor": [
+   100.6,
+   -146.2
+  ],
+  "package": "C_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0402",
+  "err_fixed": {
+   "0": 0.06,
+   "90": 0.638,
+   "180": 0.06,
+   "270": 0.638
+  },
+  "err_free": {
+   "0": 0.06,
+   "90": 0.42,
+   "180": 0.06,
+   "270": 0.42
+  },
+  "best": 180,
+  "err_at_kicad_angle_fixed": 0.06,
+  "err_best_fixed": 0.06,
+  "err_best_free": 0.06,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/RAMPN",
+   "x": 100.12,
+   "y": -146.2
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C21",
+  "lcsc": "C602037",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   106.6,
+   -142.8
+  ],
+  "package": "C_0805_2012Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0805",
+  "err_fixed": {
+   "0": 1.379,
+   "90": 0.05,
+   "180": 1.379,
+   "270": 0.05
+  },
+  "err_free": {
+   "0": 1.0,
+   "90": 0.05,
+   "180": 1.0,
+   "270": 0.05
+  },
+  "best": 270,
+  "err_at_kicad_angle_fixed": 0.05,
+  "err_best_fixed": 0.05,
+  "err_best_free": 0.05,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/STIM_NEG_12V",
+   "x": 106.6,
+   "y": -141.85
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C51",
+  "lcsc": "C14445",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   101.0,
+   -122.7
+  ],
+  "package": "C_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0402",
+  "err_fixed": {
+   "0": 0.638,
+   "90": 0.06,
+   "180": 0.638,
+   "270": 0.06
+  },
+  "err_free": {
+   "0": 0.42,
+   "90": 0.06,
+   "180": 0.42,
+   "270": 0.06
+  },
+  "best": 270,
+  "err_at_kicad_angle_fixed": 0.06,
+  "err_best_fixed": 0.06,
+  "err_best_free": 0.06,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC_VDD_FE",
+   "x": 101.0,
+   "y": -122.22
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C53",
+  "lcsc": "C14445",
+  "side": "Bottom",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 180.0,
+  "anchor": [
+   98.15,
+   -122.199999
+  ],
+  "package": "C_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0402",
+  "err_fixed": {
+   "0": 0.06,
+   "90": 0.638,
+   "180": 0.06,
+   "270": 0.638
+  },
+  "err_free": {
+   "0": 0.06,
+   "90": 0.42,
+   "180": 0.06,
+   "270": 0.42
+  },
+  "best": 180,
+  "err_at_kicad_angle_fixed": 0.06,
+  "err_best_fixed": 0.06,
+  "err_best_free": 0.06,
+  "shift": [
+   -0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC_VDD_DRIVER",
+   "x": 97.67,
+   "y": -122.2
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C54",
+  "lcsc": "C14445",
+  "side": "Bottom",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 180.0,
+  "anchor": [
+   89.95,
+   -122.199999
+  ],
+  "package": "C_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0402",
+  "err_fixed": {
+   "0": 0.06,
+   "90": 0.638,
+   "180": 0.06,
+   "270": 0.638
+  },
+  "err_free": {
+   "0": 0.06,
+   "90": 0.42,
+   "180": 0.06,
+   "270": 0.42
+  },
+  "best": 180,
+  "err_at_kicad_angle_fixed": 0.06,
+  "err_best_fixed": 0.06,
+  "err_best_free": 0.06,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC_DVDD",
+   "x": 89.47,
+   "y": -122.2
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C55",
+  "lcsc": "C14445",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   102.0,
+   -122.7
+  ],
+  "package": "C_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0402",
+  "err_fixed": {
+   "0": 0.638,
+   "90": 0.06,
+   "180": 0.638,
+   "270": 0.06
+  },
+  "err_free": {
+   "0": 0.42,
+   "90": 0.06,
+   "180": 0.42,
+   "270": 0.06
+  },
+  "best": 270,
+  "err_at_kicad_angle_fixed": 0.06,
+  "err_best_fixed": 0.06,
+  "err_best_free": 0.06,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC_REF_VDD",
+   "x": 102.0,
+   "y": -122.22
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C56",
+  "lcsc": "C14445",
+  "side": "Bottom",
+  "kicad_angle": 180.0,
+  "kicad_angle_in_jlc_reading": 0.0,
+  "anchor": [
+   90.3,
+   -144.4
+  ],
+  "package": "C_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0402",
+  "err_fixed": {
+   "0": 0.06,
+   "90": 0.638,
+   "180": 0.06,
+   "270": 0.638
+  },
+  "err_free": {
+   "0": 0.06,
+   "90": 0.42,
+   "180": 0.06,
+   "270": 0.42
+  },
+  "best": 0,
+  "err_at_kicad_angle_fixed": 0.06,
+  "err_best_fixed": 0.06,
+  "err_best_free": 0.06,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC_VDD_CGEN",
+   "x": 90.78,
+   "y": -144.4
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C57",
+  "lcsc": "C14445",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   99.59,
+   -122.7
+  ],
+  "package": "C_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0402",
+  "err_fixed": {
+   "0": 0.638,
+   "90": 0.06,
+   "180": 0.638,
+   "270": 0.06
+  },
+  "err_free": {
+   "0": 0.42,
+   "90": 0.06,
+   "180": 0.42,
+   "270": 0.06
+  },
+  "best": 270,
+  "err_at_kicad_angle_fixed": 0.06,
+  "err_best_fixed": 0.06,
+  "err_best_free": 0.06,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC_REF_VCM",
+   "x": 99.59,
+   "y": -122.22
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C201",
+  "lcsc": "C19702",
+  "side": "Bottom",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 180.0,
+  "anchor": [
+   98.625,
+   -132.479999
+  ],
+  "package": "C_0603_1608Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0603",
+  "err_fixed": {
+   "0": 0.075,
+   "90": 1.044,
+   "180": 0.075,
+   "270": 1.044
+  },
+  "err_free": {
+   "0": 0.075,
+   "90": 0.7,
+   "180": 0.075,
+   "270": 0.7
+  },
+  "best": 180,
+  "err_at_kicad_angle_fixed": 0.075,
+  "err_best_fixed": 0.075,
+  "err_best_free": 0.075,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/VIN_3V3",
+   "x": 97.85,
+   "y": -132.48
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C202",
+  "lcsc": "C19702",
+  "side": "Bottom",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 180.0,
+  "anchor": [
+   98.625,
+   -138.57
+  ],
+  "package": "C_0603_1608Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0603",
+  "err_fixed": {
+   "0": 0.075,
+   "90": 1.044,
+   "180": 0.075,
+   "270": 1.044
+  },
+  "err_free": {
+   "0": 0.075,
+   "90": 0.7,
+   "180": 0.075,
+   "270": 0.7
+  },
+  "best": 180,
+  "err_at_kicad_angle_fixed": 0.075,
+  "err_best_fixed": 0.075,
+  "err_best_free": 0.075,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC_VDD_FE",
+   "x": 97.85,
+   "y": -138.57
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C203",
+  "lcsc": "C14445",
+  "side": "Bottom",
+  "kicad_angle": 90.0,
+  "kicad_angle_in_jlc_reading": 90.0,
+  "anchor": [
+   102.205,
+   -135.9
+  ],
+  "package": "C_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0402",
+  "err_fixed": {
+   "0": 0.638,
+   "90": 0.06,
+   "180": 0.638,
+   "270": 0.06
+  },
+  "err_free": {
+   "0": 0.42,
+   "90": 0.06,
+   "180": 0.42,
+   "270": 0.06
+  },
+  "best": 90,
+  "err_at_kicad_angle_fixed": 0.06,
+  "err_best_fixed": 0.06,
+  "err_best_free": 0.06,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "Net-(U2-SET)",
+   "x": 102.205,
+   "y": -136.38
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C301",
+  "lcsc": "C14445",
+  "side": "Bottom",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 180.0,
+  "anchor": [
+   110.25,
+   -126.33
+  ],
+  "package": "C_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0402",
+  "err_fixed": {
+   "0": 0.06,
+   "90": 0.638,
+   "180": 0.06,
+   "270": 0.638
+  },
+  "err_free": {
+   "0": 0.06,
+   "90": 0.42,
+   "180": 0.06,
+   "270": 0.42
+  },
+  "best": 180,
+  "err_at_kicad_angle_fixed": 0.06,
+  "err_best_fixed": 0.06,
+  "err_best_free": 0.06,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/VIN_3V3",
+   "x": 109.77,
+   "y": -126.33
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C302",
+  "lcsc": "C14445",
+  "side": "Bottom",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 180.0,
+  "anchor": [
+   110.25,
+   -123.369999
+  ],
+  "package": "C_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0402",
+  "err_fixed": {
+   "0": 0.06,
+   "90": 0.638,
+   "180": 0.06,
+   "270": 0.638
+  },
+  "err_free": {
+   "0": 0.06,
+   "90": 0.42,
+   "180": 0.06,
+   "270": 0.42
+  },
+  "best": 180,
+  "err_at_kicad_angle_fixed": 0.06,
+  "err_best_fixed": 0.06,
+  "err_best_free": 0.06,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC_VDD_ADC",
+   "x": 109.77,
+   "y": -123.37
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C401",
+  "lcsc": "C14445",
+  "side": "Bottom",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 180.0,
+  "anchor": [
+   98.15,
+   -126.33
+  ],
+  "package": "C_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0402",
+  "err_fixed": {
+   "0": 0.06,
+   "90": 0.638,
+   "180": 0.06,
+   "270": 0.638
+  },
+  "err_free": {
+   "0": 0.06,
+   "90": 0.42,
+   "180": 0.06,
+   "270": 0.42
+  },
+  "best": 180,
+  "err_at_kicad_angle_fixed": 0.06,
+  "err_best_fixed": 0.06,
+  "err_best_free": 0.06,
+  "shift": [
+   -0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/VIN_3V3",
+   "x": 97.67,
+   "y": -126.33
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C402",
+  "lcsc": "C14445",
+  "side": "Bottom",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 180.0,
+  "anchor": [
+   98.15,
+   -123.369999
+  ],
+  "package": "C_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0402",
+  "err_fixed": {
+   "0": 0.06,
+   "90": 0.638,
+   "180": 0.06,
+   "270": 0.638
+  },
+  "err_free": {
+   "0": 0.06,
+   "90": 0.42,
+   "180": 0.06,
+   "270": 0.42
+  },
+  "best": 180,
+  "err_at_kicad_angle_fixed": 0.06,
+  "err_best_fixed": 0.06,
+  "err_best_free": 0.06,
+  "shift": [
+   -0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC_VDD_DRIVER",
+   "x": 97.67,
+   "y": -123.37
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C501",
+  "lcsc": "C14445",
+  "side": "Bottom",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 180.0,
+  "anchor": [
+   89.95,
+   -126.33
+  ],
+  "package": "C_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0402",
+  "err_fixed": {
+   "0": 0.06,
+   "90": 0.638,
+   "180": 0.06,
+   "270": 0.638
+  },
+  "err_free": {
+   "0": 0.06,
+   "90": 0.42,
+   "180": 0.06,
+   "270": 0.42
+  },
+  "best": 180,
+  "err_at_kicad_angle_fixed": 0.06,
+  "err_best_fixed": 0.06,
+  "err_best_free": 0.06,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/VIN_3V3",
+   "x": 89.47,
+   "y": -126.33
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C502",
+  "lcsc": "C14445",
+  "side": "Bottom",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 180.0,
+  "anchor": [
+   89.95,
+   -123.369999
+  ],
+  "package": "C_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0402",
+  "err_fixed": {
+   "0": 0.06,
+   "90": 0.638,
+   "180": 0.06,
+   "270": 0.638
+  },
+  "err_free": {
+   "0": 0.06,
+   "90": 0.42,
+   "180": 0.06,
+   "270": 0.42
+  },
+  "best": 180,
+  "err_at_kicad_angle_fixed": 0.06,
+  "err_best_fixed": 0.06,
+  "err_best_free": 0.06,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC_DVDD",
+   "x": 89.47,
+   "y": -123.37
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C601",
+  "lcsc": "C19702",
+  "side": "Bottom",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 180.0,
+  "anchor": [
+   104.275,
+   -132.479999
+  ],
+  "package": "C_0603_1608Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0603",
+  "err_fixed": {
+   "0": 0.075,
+   "90": 1.044,
+   "180": 0.075,
+   "270": 1.044
+  },
+  "err_free": {
+   "0": 0.075,
+   "90": 0.7,
+   "180": 0.075,
+   "270": 0.7
+  },
+  "best": 180,
+  "err_at_kicad_angle_fixed": 0.075,
+  "err_best_fixed": 0.075,
+  "err_best_free": 0.075,
+  "shift": [
+   -0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/VIN_3V3",
+   "x": 103.5,
+   "y": -132.48
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C602",
+  "lcsc": "C19702",
+  "side": "Bottom",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 180.0,
+  "anchor": [
+   104.275,
+   -138.57
+  ],
+  "package": "C_0603_1608Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0603",
+  "err_fixed": {
+   "0": 0.075,
+   "90": 1.044,
+   "180": 0.075,
+   "270": 1.044
+  },
+  "err_free": {
+   "0": 0.075,
+   "90": 0.7,
+   "180": 0.075,
+   "270": 0.7
+  },
+  "best": 180,
+  "err_at_kicad_angle_fixed": 0.075,
+  "err_best_fixed": 0.075,
+  "err_best_free": 0.075,
+  "shift": [
+   -0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC_REF_VDD",
+   "x": 103.5,
+   "y": -138.57
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C603",
+  "lcsc": "C14445",
+  "side": "Bottom",
+  "kicad_angle": 90.0,
+  "kicad_angle_in_jlc_reading": 90.0,
+  "anchor": [
+   107.855,
+   -135.9
+  ],
+  "package": "C_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0402",
+  "err_fixed": {
+   "0": 0.638,
+   "90": 0.06,
+   "180": 0.638,
+   "270": 0.06
+  },
+  "err_free": {
+   "0": 0.42,
+   "90": 0.06,
+   "180": 0.42,
+   "270": 0.06
+  },
+  "best": 90,
+  "err_at_kicad_angle_fixed": 0.06,
+  "err_best_fixed": 0.06,
+  "err_best_free": 0.06,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "Net-(U6-SET)",
+   "x": 107.855,
+   "y": -136.38
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C701",
+  "lcsc": "C14445",
+  "side": "Bottom",
+  "kicad_angle": 180.0,
+  "kicad_angle_in_jlc_reading": 0.0,
+  "anchor": [
+   89.95,
+   -140.02
+  ],
+  "package": "C_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0402",
+  "err_fixed": {
+   "0": 0.06,
+   "90": 0.638,
+   "180": 0.06,
+   "270": 0.638
+  },
+  "err_free": {
+   "0": 0.06,
+   "90": 0.42,
+   "180": 0.06,
+   "270": 0.42
+  },
+  "best": 0,
+  "err_at_kicad_angle_fixed": 0.06,
+  "err_best_fixed": 0.06,
+  "err_best_free": 0.06,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/VIN_3V3",
+   "x": 90.43,
+   "y": -140.02
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C702",
+  "lcsc": "C14445",
+  "side": "Bottom",
+  "kicad_angle": 180.0,
+  "kicad_angle_in_jlc_reading": 0.0,
+  "anchor": [
+   89.95,
+   -142.98
+  ],
+  "package": "C_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0402",
+  "err_fixed": {
+   "0": 0.06,
+   "90": 0.638,
+   "180": 0.06,
+   "270": 0.638
+  },
+  "err_free": {
+   "0": 0.06,
+   "90": 0.42,
+   "180": 0.06,
+   "270": 0.42
+  },
+  "best": 0,
+  "err_at_kicad_angle_fixed": 0.06,
+  "err_best_fixed": 0.06,
+  "err_best_free": 0.06,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC_VDD_CGEN",
+   "x": 90.43,
+   "y": -142.98
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C801",
+  "lcsc": "C19702",
+  "side": "Bottom",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 180.0,
+  "anchor": [
+   92.975,
+   -132.479999
+  ],
+  "package": "C_0603_1608Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0603",
+  "err_fixed": {
+   "0": 0.075,
+   "90": 1.044,
+   "180": 0.075,
+   "270": 1.044
+  },
+  "err_free": {
+   "0": 0.075,
+   "90": 0.7,
+   "180": 0.075,
+   "270": 0.7
+  },
+  "best": 180,
+  "err_at_kicad_angle_fixed": 0.075,
+  "err_best_fixed": 0.075,
+  "err_best_free": 0.075,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/VIN_3V3",
+   "x": 92.2,
+   "y": -132.48
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C802",
+  "lcsc": "C19702",
+  "side": "Bottom",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 180.0,
+  "anchor": [
+   92.975,
+   -138.57
+  ],
+  "package": "C_0603_1608Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0603",
+  "err_fixed": {
+   "0": 0.075,
+   "90": 1.044,
+   "180": 0.075,
+   "270": 1.044
+  },
+  "err_free": {
+   "0": 0.075,
+   "90": 0.7,
+   "180": 0.075,
+   "270": 0.7
+  },
+  "best": 180,
+  "err_at_kicad_angle_fixed": 0.075,
+  "err_best_fixed": 0.075,
+  "err_best_free": 0.075,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC_REF_VCM",
+   "x": 92.2,
+   "y": -138.57
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C803",
+  "lcsc": "C14445",
+  "side": "Bottom",
+  "kicad_angle": 90.0,
+  "kicad_angle_in_jlc_reading": 90.0,
+  "anchor": [
+   96.555,
+   -135.9
+  ],
+  "package": "C_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0402",
+  "err_fixed": {
+   "0": 0.638,
+   "90": 0.06,
+   "180": 0.638,
+   "270": 0.06
+  },
+  "err_free": {
+   "0": 0.42,
+   "90": 0.06,
+   "180": 0.42,
+   "270": 0.06
+  },
+  "best": 90,
+  "err_at_kicad_angle_fixed": 0.06,
+  "err_best_fixed": 0.06,
+  "err_best_free": 0.06,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "Net-(U8-SET)",
+   "x": 96.555,
+   "y": -136.38
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C901",
+  "lcsc": "C15850",
+  "side": "Bottom",
+  "kicad_angle": 180.0,
+  "kicad_angle_in_jlc_reading": 0.0,
+  "anchor": [
+   95.45,
+   -129.71
+  ],
+  "package": "C_0805_2012Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0805",
+  "err_fixed": {
+   "0": 0.05,
+   "90": 1.379,
+   "180": 0.05,
+   "270": 1.379
+  },
+  "err_free": {
+   "0": 0.05,
+   "90": 1.379,
+   "180": 0.05,
+   "270": 1.379
+  },
+  "best": 0,
+  "err_at_kicad_angle_fixed": 0.05,
+  "err_best_fixed": 0.05,
+  "err_best_free": 0.05,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/STIM_PRE_POS",
+   "x": 96.4,
+   "y": -129.71
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C902",
+  "lcsc": "C12891",
+  "side": "Bottom",
+  "kicad_angle": 180.0,
+  "kicad_angle_in_jlc_reading": 0.0,
+  "anchor": [
+   94.925,
+   -122.95
+  ],
+  "package": "C_1206_3216Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C1206",
+  "err_fixed": {
+   "0": 0.118,
+   "90": 2.171,
+   "180": 0.118,
+   "270": 2.171
+  },
+  "err_free": {
+   "0": 0.118,
+   "90": 1.593,
+   "180": 0.118,
+   "270": 1.593
+  },
+  "best": 0,
+  "err_at_kicad_angle_fixed": 0.118,
+  "err_best_fixed": 0.118,
+  "err_best_free": 0.118,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC_VDD10",
+   "x": 96.4,
+   "y": -122.95
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C903",
+  "lcsc": "C5673",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   91.775,
+   -126.04
+  ],
+  "package": "C_0603_1608Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0603",
+  "err_fixed": {
+   "0": 1.044,
+   "90": 0.075,
+   "180": 1.044,
+   "270": 0.075
+  },
+  "err_free": {
+   "0": 0.7,
+   "90": 0.075,
+   "180": 0.7,
+   "270": 0.075
+  },
+  "best": 270,
+  "err_at_kicad_angle_fixed": 0.075,
+  "err_best_fixed": 0.075,
+  "err_best_free": 0.075,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "Net-(U9-SET)",
+   "x": 91.775,
+   "y": -125.265
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C1001",
+  "lcsc": "C15850",
+  "side": "Bottom",
+  "kicad_angle": 180.0,
+  "kicad_angle_in_jlc_reading": 0.0,
+  "anchor": [
+   107.725,
+   -129.71
+  ],
+  "package": "C_0805_2012Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0805",
+  "err_fixed": {
+   "0": 0.05,
+   "90": 1.379,
+   "180": 0.05,
+   "270": 1.379
+  },
+  "err_free": {
+   "0": 0.05,
+   "90": 1.0,
+   "180": 0.05,
+   "270": 1.0
+  },
+  "best": 0,
+  "err_at_kicad_angle_fixed": 0.05,
+  "err_best_fixed": 0.05,
+  "err_best_free": 0.05,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/STIM_PRE_NEG",
+   "x": 108.675,
+   "y": -129.71
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C1002",
+  "lcsc": "C12891",
+  "side": "Bottom",
+  "kicad_angle": 180.0,
+  "kicad_angle_in_jlc_reading": 0.0,
+  "anchor": [
+   106.75,
+   -122.95
+  ],
+  "package": "C_1206_3216Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C1206",
+  "err_fixed": {
+   "0": 0.118,
+   "90": 2.171,
+   "180": 0.118,
+   "270": 2.171
+  },
+  "err_free": {
+   "0": 0.118,
+   "90": 1.593,
+   "180": 0.118,
+   "270": 2.171
+  },
+  "best": 0,
+  "err_at_kicad_angle_fixed": 0.118,
+  "err_best_fixed": 0.118,
+  "err_best_free": 0.118,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC_VSS10",
+   "x": 108.225,
+   "y": -122.95
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C1003",
+  "lcsc": "C5673",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   103.925,
+   -126.04
+  ],
+  "package": "C_0603_1608Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0603",
+  "err_fixed": {
+   "0": 1.044,
+   "90": 0.075,
+   "180": 1.044,
+   "270": 0.075
+  },
+  "err_free": {
+   "0": 0.7,
+   "90": 0.075,
+   "180": 0.7,
+   "270": 0.075
+  },
+  "best": 270,
+  "err_at_kicad_angle_fixed": 0.075,
+  "err_best_fixed": 0.075,
+  "err_best_free": 0.075,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "Net-(U10-SET)",
+   "x": 103.925,
+   "y": -125.265
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "C1004",
+  "lcsc": "C15850",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   103.45,
+   -122.85
+  ],
+  "package": "C_0805_2012Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "C0805",
+  "err_fixed": {
+   "0": 1.379,
+   "90": 0.05,
+   "180": 1.379,
+   "270": 0.05
+  },
+  "err_free": {
+   "0": 1.0,
+   "90": 0.05,
+   "180": 1.0,
+   "270": 0.05
+  },
+  "best": 270,
+  "err_at_kicad_angle_fixed": 0.05,
+  "err_best_fixed": 0.05,
+  "err_best_free": 0.05,
+  "shift": [
+   0.0,
+   -0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC_VSS10",
+   "x": 103.45,
+   "y": -121.9
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "D11",
+  "lcsc": "C668860",
+  "side": "Bottom",
+  "kicad_angle": 90.0,
+  "kicad_angle_in_jlc_reading": 90.0,
+  "anchor": [
+   96.8,
+   -142.4
+  ],
+  "package": "D_SOD-323",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "SOD-323_L1.8-W1.3-LS2.5-FD",
+  "err_fixed": {
+   "0": 1.594,
+   "90": 2.25,
+   "180": 1.594,
+   "270": 0.15
+  },
+  "err_free": {
+   "0": 1.594,
+   "90": 2.25,
+   "180": 1.594,
+   "270": 0.15
+  },
+  "best": 270,
+  "err_at_kicad_angle_fixed": 2.25,
+  "err_best_fixed": 0.15,
+  "err_best_free": 0.15,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": false,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "A",
+   "board_pad": "2",
+   "board_pad_tag": "2",
+   "net": "/SW_P",
+   "x": 96.8,
+   "y": -141.35
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "D12",
+  "lcsc": "C668860",
+  "side": "Bottom",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 180.0,
+  "anchor": [
+   103.9,
+   -145.5
+  ],
+  "package": "D_SOD-323",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "SOD-323_L1.8-W1.3-LS2.5-FD",
+  "err_fixed": {
+   "0": 0.15,
+   "90": 1.594,
+   "180": 2.25,
+   "270": 1.594
+  },
+  "err_free": {
+   "0": 0.15,
+   "90": 1.594,
+   "180": 2.25,
+   "270": 1.594
+  },
+  "best": 0,
+  "err_at_kicad_angle_fixed": 2.25,
+  "err_best_fixed": 0.15,
+  "err_best_free": 0.15,
+  "shift": [
+   -0.0,
+   0.0
+  ],
+  "symmetric": false,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "A",
+   "board_pad": "2",
+   "board_pad_tag": "2",
+   "net": "/STIM_NEG_12V",
+   "x": 104.95,
+   "y": -145.5
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "J1",
+  "lcsc": "C2692097",
+  "side": "Top",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   91.255,
+   -127.0
+  ],
+  "package": "Hirose_DF40C-70DP-0.4V_2x35-1MP_P0.4mm",
+  "reading": "top: turned counter-clockwise by R",
+  "lib": "CONN-SMD_DF40C-70DP-0.4V-51",
+  "err_fixed": {
+   "0": 9.803,
+   "90": 13.605,
+   "180": 9.809,
+   "270": 0.014
+  },
+  "err_free": {
+   "0": 9.803,
+   "90": 13.6,
+   "180": 9.809,
+   "270": 0.01
+  },
+  "best": 270,
+  "err_at_kicad_angle_fixed": 0.014,
+  "err_best_fixed": 0.014,
+  "err_best_free": 0.01,
+  "shift": [
+   0.0,
+   -0.0041
+  ],
+  "symmetric": false,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "2",
+   "board_pad_tag": "2",
+   "net": "/BOARD3_CLK",
+   "x": 89.9,
+   "y": -120.2
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "J2",
+  "lcsc": "C2692097",
+  "side": "Top",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   108.755,
+   -127.0
+  ],
+  "package": "Hirose_DF40C-70DP-0.4V_2x35-1MP_P0.4mm",
+  "reading": "top: turned counter-clockwise by R",
+  "lib": "CONN-SMD_DF40C-70DP-0.4V-51",
+  "err_fixed": {
+   "0": 9.803,
+   "90": 13.605,
+   "180": 9.809,
+   "270": 0.014
+  },
+  "err_free": {
+   "0": 9.803,
+   "90": 13.6,
+   "180": 9.809,
+   "270": 0.01
+  },
+  "best": 270,
+  "err_at_kicad_angle_fixed": 0.014,
+  "err_best_fixed": 0.014,
+  "err_best_free": 0.01,
+  "shift": [
+   0.0,
+   -0.0041
+  ],
+  "symmetric": false,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "2",
+   "board_pad_tag": "2",
+   "net": "/ASIC5_READ",
+   "x": 107.4,
+   "y": -120.2
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "J3",
+  "lcsc": "C294544",
+  "side": "Top",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 0.0,
+  "anchor": [
+   99.783,
+   -113.513
+  ],
+  "package": "Hirose_DF40C-80DP-0.4V_2x40-1MP_P0.4mm",
+  "reading": "top: turned counter-clockwise by R",
+  "lib": "CONN-SMD_DF40C-80DP-0.4V-51",
+  "err_fixed": {
+   "0": 0.0,
+   "90": 11.196,
+   "180": 15.6,
+   "270": 11.196
+  },
+  "err_free": {
+   "0": 0.0,
+   "90": 11.196,
+   "180": 15.6,
+   "270": 11.196
+  },
+  "best": 0,
+  "err_at_kicad_angle_fixed": 0.0,
+  "err_best_fixed": 0.0,
+  "err_best_free": 0.0,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": false,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "2",
+   "board_pad_tag": "2",
+   "net": "/ASIC8_READ",
+   "x": 91.983,
+   "y": -114.868
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "J4",
+  "lcsc": "C312960",
+  "side": "Bottom",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 180.0,
+  "anchor": [
+   99.783,
+   -113.518
+  ],
+  "package": "Hirose_DF40C-80DS-0.4V_2x40_P0.4mm",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "CONN-SMD_DF40C-80DS-0.4V-51",
+  "err_fixed": {
+   "0": 15.602,
+   "90": 11.062,
+   "180": 0.22,
+   "270": 11.062
+  },
+  "err_free": {
+   "0": 15.602,
+   "90": 11.062,
+   "180": 0.22,
+   "270": 11.062
+  },
+  "best": 180,
+  "err_at_kicad_angle_fixed": 0.22,
+  "err_best_fixed": 0.22,
+  "err_best_free": 0.22,
+  "shift": [
+   -0.0001,
+   0.0
+  ],
+  "symmetric": false,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC_VDD_CGEN",
+   "x": 91.983,
+   "y": -111.978
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "J5",
+  "lcsc": "C3405",
+  "side": "Top",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 0.0,
+  "anchor": [
+   124.0,
+   -116.0
+  ],
+  "package": "IDC-Header_2x10_P2.54mm_Vertical",
+  "reading": "top: turned counter-clockwise by R",
+  "lib": "IDC-TH_20P-P2.54-V-R2-C10-S2.54",
+  "err_fixed": {
+   "0": 25.716,
+   "90": 34.501,
+   "180": 26.7,
+   "270": 11.5
+  },
+  "err_free": {
+   "0": 16.264,
+   "90": 23.001,
+   "180": 16.264,
+   "270": 0.0
+  },
+  "best": 270,
+  "err_at_kicad_angle_fixed": 25.716,
+  "err_best_fixed": 11.5,
+  "err_best_free": 0.0,
+  "shift": [
+   1.27,
+   -11.43
+  ],
+  "symmetric": false,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC_AC_IN",
+   "x": 124.0,
+   "y": -116.0
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "J7",
+  "lcsc": "C2882892",
+  "side": "Top",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 0.0,
+  "anchor": [
+   108.8,
+   -144.95
+  ],
+  "package": "XKB_X4611WVS-01I-C40D44_PinHeader_1x01_P2.00mm_Vertical_SMD",
+  "reading": "top: turned counter-clockwise by R",
+  "lib": "HDR-SMD_1P-V-M_XKB_R1",
+  "err_fixed": {
+   "0": 0.0,
+   "90": 0.0,
+   "180": 0.0,
+   "270": 0.0
+  },
+  "err_free": {
+   "0": 0.0,
+   "90": 0.0,
+   "180": 0.0,
+   "270": 0.0
+  },
+  "best": 0,
+  "err_at_kicad_angle_fixed": 0.0,
+  "err_best_fixed": 0.0,
+  "err_best_free": 0.0,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": false,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "AGND",
+   "x": 108.8,
+   "y": -144.95
+  },
+  "all_pads_on_matching_board_pad": true,
+  "pin_check": {
+   "jlc_footprint": "HDR-SMD_1P-V-M_XKB_R1",
+   "jlc_library": "\u7acb\u521bEDA\u5b98\u65b9\u5c01\u88c5\u5e93",
+   "jlc_model_uuid": "ac7f9ba6162e45ae9c55fbafbfa19840",
+   "jlc_pad": {
+    "num": "1",
+    "x": 0.0,
+    "y": -0.0,
+    "sx": 0.89,
+    "sy": 3.5,
+    "shape": "OVAL"
+   },
+   "jlc_body_box_library_frame_y_up": [
+    -1.0,
+    -1.9499,
+    1.0,
+    0.0501
+   ],
+   "jlc_body_centre_from_pad_centre_library_frame_y_up": [
+    0.0,
+    -0.9499
+   ],
+   "board_pad": {
+    "x": 108.8,
+    "y": 144.95,
+    "size": [
+     0.89,
+     3.5
+    ],
+    "bbox": [
+     108.355,
+     143.2,
+     109.245,
+     146.7
+    ],
+    "net": "AGND",
+    "paste": true,
+    "mask": true
+   },
+   "board_body_rect": [
+    107.8,
+    144.9,
+    109.8,
+    146.9
+   ],
+   "board_pin_axis": [
+    108.8,
+    145.9
+   ],
+   "board_tail_rect": [
+    108.55,
+    143.7,
+    109.05,
+    144.9
+   ],
+   "board_pin_end": "south",
+   "board_kicad_rotation": 0.0,
+   "by_angle": {
+    "0": {
+     "pad_centre_error": 0.0,
+     "pad_box_error": 0.0,
+     "body_box_error": 0.0001,
+     "worst": 0.0001,
+     "jlc_pad_box_on_board": [
+      108.355,
+      143.2,
+      109.245,
+      146.7
+     ],
+     "jlc_body_box_on_board": [
+      107.8,
+      144.8999,
+      109.8,
+      146.8999
+     ],
+     "jlc_body_centre_on_board": [
+      108.8,
+      145.8999
+     ],
+     "jlc_body_centre_to_board_pin_axis": 0.0001
+    },
+    "90": {
+     "pad_centre_error": 0.0,
+     "pad_box_error": 1.305,
+     "body_box_error": 0.95,
+     "worst": 1.305,
+     "jlc_pad_box_on_board": [
+      107.05,
+      144.505,
+      110.55,
+      145.395
+     ],
+     "jlc_body_box_on_board": [
+      108.7499,
+      143.95,
+      110.7499,
+      145.95
+     ],
+     "jlc_body_centre_on_board": [
+      109.7499,
+      144.95
+     ],
+     "jlc_body_centre_to_board_pin_axis": 1.3434
+    },
+    "180": {
+     "pad_centre_error": 0.0,
+     "pad_box_error": 0.0,
+     "body_box_error": 1.8999,
+     "worst": 1.8999,
+     "jlc_pad_box_on_board": [
+      108.355,
+      143.2,
+      109.245,
+      146.7
+     ],
+     "jlc_body_box_on_board": [
+      107.8,
+      143.0001,
+      109.8,
+      145.0001
+     ],
+     "jlc_body_centre_on_board": [
+      108.8,
+      144.0001
+     ],
+     "jlc_body_centre_to_board_pin_axis": 1.8999
+    },
+    "270": {
+     "pad_centre_error": 0.0,
+     "pad_box_error": 1.305,
+     "body_box_error": 0.95,
+     "worst": 1.305,
+     "jlc_pad_box_on_board": [
+      107.05,
+      144.505,
+      110.55,
+      145.395
+     ],
+     "jlc_body_box_on_board": [
+      106.8501,
+      143.95,
+      108.8501,
+      145.95
+     ],
+     "jlc_body_centre_on_board": [
+      107.8501,
+      144.95
+     ],
+     "jlc_body_centre_to_board_pin_axis": 1.3434
+    }
+   },
+   "angle": 0,
+   "worst_error_at_angle": 0.0001,
+   "least_worst_error_at_another_angle": 1.305,
+   "pad_size_difference_mm": [
+    0.0,
+    0.0
+   ],
+   "jlc_lead_shape_box_on_board": [
+    108.55,
+    143.7999,
+    109.05,
+    145.7999
+   ],
+   "jlc_lead_shape_inside_board_pad": true,
+   "jlc_3d_outline_box_on_board": [
+    107.8,
+    143.712,
+    109.8,
+    146.912
+   ],
+   "board_base_plus_tail_box": [
+    107.8,
+    143.7,
+    109.8,
+    146.9
+   ],
+   "origin": "JLC origin (head) = the centre of its one pad = KiCad anchor",
+   "method": "one pad at the library origin: its centre fits at every angle, so the angle is the one where the pad box and the body box (JLC component-shape layer 99) cover the board pad and the base drawn on the board"
+  }
+ },
+ {
+  "ref": "L11",
+  "lcsc": "C501945",
+  "side": "Bottom",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 180.0,
+  "anchor": [
+   94.45,
+   -140.55
+  ],
+  "package": "L_Murata_DFE201610P",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "IND-SMD_L2.0-W1.6",
+  "err_fixed": {
+   "0": 0.103,
+   "90": 1.101,
+   "180": 0.103,
+   "270": 1.101
+  },
+  "err_free": {
+   "0": 0.103,
+   "90": 0.828,
+   "180": 0.103,
+   "270": 0.828
+  },
+  "best": 180,
+  "err_at_kicad_angle_fixed": 0.103,
+  "err_best_fixed": 0.103,
+  "err_best_free": 0.103,
+  "shift": [
+   -0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "2",
+   "board_pad_tag": "2",
+   "net": "/SW_P",
+   "x": 95.175,
+   "y": -140.55
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "L12",
+  "lcsc": "C501945",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   103.85,
+   -142.9
+  ],
+  "package": "L_Murata_DFE201610P",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "IND-SMD_L2.0-W1.6",
+  "err_fixed": {
+   "0": 1.101,
+   "90": 0.103,
+   "180": 1.101,
+   "270": 0.103
+  },
+  "err_free": {
+   "0": 0.828,
+   "90": 0.103,
+   "180": 1.101,
+   "270": 0.103
+  },
+  "best": 270,
+  "err_at_kicad_angle_fixed": 0.103,
+  "err_best_fixed": 0.103,
+  "err_best_free": 0.103,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "2",
+   "board_pad_tag": "2",
+   "net": "GND",
+   "x": 103.85,
+   "y": -143.625
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "R1",
+  "lcsc": "C25744",
+  "side": "Bottom",
+  "kicad_angle": 180.0,
+  "kicad_angle_in_jlc_reading": 0.0,
+  "anchor": [
+   109.4,
+   -140.3
+  ],
+  "package": "R_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "R0402",
+  "err_fixed": {
+   "0": 0.077,
+   "90": 0.669,
+   "180": 0.077,
+   "270": 0.669
+  },
+  "err_free": {
+   "0": 0.077,
+   "90": 0.433,
+   "180": 0.077,
+   "270": 0.433
+  },
+  "best": 0,
+  "err_at_kicad_angle_fixed": 0.077,
+  "err_best_fixed": 0.077,
+  "err_best_free": 0.077,
+  "shift": [
+   -0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/VIN_3V3",
+   "x": 109.91,
+   "y": -140.3
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "R2",
+  "lcsc": "C25744",
+  "side": "Bottom",
+  "kicad_angle": 180.0,
+  "kicad_angle_in_jlc_reading": 0.0,
+  "anchor": [
+   109.95,
+   -116.45
+  ],
+  "package": "R_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "R0402",
+  "err_fixed": {
+   "0": 0.077,
+   "90": 0.669,
+   "180": 0.077,
+   "270": 0.669
+  },
+  "err_free": {
+   "0": 0.077,
+   "90": 0.433,
+   "180": 0.077,
+   "270": 0.433
+  },
+  "best": 0,
+  "err_at_kicad_angle_fixed": 0.077,
+  "err_best_fixed": 0.077,
+  "err_best_free": 0.077,
+  "shift": [
+   -0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/STIM_EN_SHARED",
+   "x": 110.46,
+   "y": -116.45
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "R3",
+  "lcsc": "C25744",
+  "side": "Bottom",
+  "kicad_angle": 180.0,
+  "kicad_angle_in_jlc_reading": 0.0,
+  "anchor": [
+   109.95,
+   -118.35
+  ],
+  "package": "R_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "R0402",
+  "err_fixed": {
+   "0": 0.077,
+   "90": 0.669,
+   "180": 0.077,
+   "270": 0.669
+  },
+  "err_free": {
+   "0": 0.077,
+   "90": 0.433,
+   "180": 0.077,
+   "270": 0.433
+  },
+  "best": 0,
+  "err_at_kicad_angle_fixed": 0.077,
+  "err_best_fixed": 0.077,
+  "err_best_free": 0.077,
+  "shift": [
+   -0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/STIM_START_SHARED",
+   "x": 110.46,
+   "y": -118.35
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "R4",
+  "lcsc": "C25744",
+  "side": "Top",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   110.5,
+   -115.65
+  ],
+  "package": "R_0402_1005Metric",
+  "reading": "top: turned counter-clockwise by R",
+  "lib": "R0402",
+  "err_fixed": {
+   "0": 0.669,
+   "90": 0.077,
+   "180": 0.669,
+   "270": 0.077
+  },
+  "err_free": {
+   "0": 0.433,
+   "90": 0.077,
+   "180": 0.433,
+   "270": 0.077
+  },
+  "best": 270,
+  "err_at_kicad_angle_fixed": 0.077,
+  "err_best_fixed": 0.077,
+  "err_best_free": 0.077,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/STIM_CHB_SHARED",
+   "x": 110.5,
+   "y": -115.14
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "R5",
+  "lcsc": "C25744",
+  "side": "Bottom",
+  "kicad_angle": 180.0,
+  "kicad_angle_in_jlc_reading": 0.0,
+  "anchor": [
+   109.95,
+   -117.4
+  ],
+  "package": "R_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "R0402",
+  "err_fixed": {
+   "0": 0.077,
+   "90": 0.669,
+   "180": 0.077,
+   "270": 0.669
+  },
+  "err_free": {
+   "0": 0.077,
+   "90": 0.433,
+   "180": 0.077,
+   "270": 0.433
+  },
+  "best": 0,
+  "err_at_kicad_angle_fixed": 0.077,
+  "err_best_fixed": 0.077,
+  "err_best_free": 0.077,
+  "shift": [
+   -0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/STIM_CLK_SHARED",
+   "x": 110.46,
+   "y": -117.4
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "R6",
+  "lcsc": "C25744",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   110.4,
+   -111.45
+  ],
+  "package": "R_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "R0402",
+  "err_fixed": {
+   "0": 0.669,
+   "90": 0.077,
+   "180": 0.669,
+   "270": 0.077
+  },
+  "err_free": {
+   "0": 0.433,
+   "90": 0.077,
+   "180": 0.433,
+   "270": 0.077
+  },
+  "best": 270,
+  "err_at_kicad_angle_fixed": 0.077,
+  "err_best_fixed": 0.077,
+  "err_best_free": 0.077,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC_AC_IN",
+   "x": 110.4,
+   "y": -110.94
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "R16",
+  "lcsc": "C25744",
+  "side": "Bottom",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 180.0,
+  "anchor": [
+   101.08,
+   -125.85
+  ],
+  "package": "R_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "R0402",
+  "err_fixed": {
+   "0": 0.077,
+   "90": 0.669,
+   "180": 0.077,
+   "270": 0.669
+  },
+  "err_free": {
+   "0": 0.077,
+   "90": 0.433,
+   "180": 0.077,
+   "270": 0.669
+  },
+  "best": 180,
+  "err_at_kicad_angle_fixed": 0.077,
+  "err_best_fixed": 0.077,
+  "err_best_free": 0.077,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/FE_RESET_SHARED",
+   "x": 100.57,
+   "y": -125.85
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "R17",
+  "lcsc": "C25744",
+  "side": "Bottom",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 180.0,
+  "anchor": [
+   101.08,
+   -126.8
+  ],
+  "package": "R_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "R0402",
+  "err_fixed": {
+   "0": 0.077,
+   "90": 0.669,
+   "180": 0.077,
+   "270": 0.669
+  },
+  "err_free": {
+   "0": 0.077,
+   "90": 0.433,
+   "180": 0.077,
+   "270": 0.669
+  },
+  "best": 180,
+  "err_at_kicad_angle_fixed": 0.077,
+  "err_best_fixed": 0.077,
+  "err_best_free": 0.077,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/IMP_TST_SHARED",
+   "x": 100.57,
+   "y": -126.8
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "R18",
+  "lcsc": "C25744",
+  "side": "Bottom",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 180.0,
+  "anchor": [
+   101.08,
+   -124.9
+  ],
+  "package": "R_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "R0402",
+  "err_fixed": {
+   "0": 0.077,
+   "90": 0.669,
+   "180": 0.077,
+   "270": 0.669
+  },
+  "err_free": {
+   "0": 0.077,
+   "90": 0.433,
+   "180": 0.077,
+   "270": 0.669
+  },
+  "best": 180,
+  "err_at_kicad_angle_fixed": 0.077,
+  "err_best_fixed": 0.077,
+  "err_best_free": 0.077,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/BOARD1_SPI_LATCH",
+   "x": 100.57,
+   "y": -124.9
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "R19",
+  "lcsc": "C25744",
+  "side": "Bottom",
+  "kicad_angle": 180.0,
+  "kicad_angle_in_jlc_reading": 0.0,
+  "anchor": [
+   101.08,
+   -127.75
+  ],
+  "package": "R_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "R0402",
+  "err_fixed": {
+   "0": 0.077,
+   "90": 0.669,
+   "180": 0.077,
+   "270": 0.669
+  },
+  "err_free": {
+   "0": 0.077,
+   "90": 0.433,
+   "180": 0.077,
+   "270": 0.669
+  },
+  "best": 0,
+  "err_at_kicad_angle_fixed": 0.077,
+  "err_best_fixed": 0.077,
+  "err_best_free": 0.077,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/CHIP_RESET_SHARED",
+   "x": 101.59,
+   "y": -127.75
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "R20",
+  "lcsc": "C25744",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   89.55,
+   -116.95
+  ],
+  "package": "R_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "R0402",
+  "err_fixed": {
+   "0": 0.669,
+   "90": 0.077,
+   "180": 0.669,
+   "270": 0.077
+  },
+  "err_free": {
+   "0": 0.433,
+   "90": 0.077,
+   "180": 0.433,
+   "270": 0.077
+  },
+  "best": 270,
+  "err_at_kicad_angle_fixed": 0.077,
+  "err_best_fixed": 0.077,
+  "err_best_free": 0.077,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/BOARD1_CLK",
+   "x": 89.55,
+   "y": -116.44
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "R21",
+  "lcsc": "C25744",
+  "side": "Bottom",
+  "kicad_angle": 90.0,
+  "kicad_angle_in_jlc_reading": 90.0,
+  "anchor": [
+   89.55,
+   -118.92
+  ],
+  "package": "R_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "R0402",
+  "err_fixed": {
+   "0": 0.669,
+   "90": 0.077,
+   "180": 0.669,
+   "270": 0.077
+  },
+  "err_free": {
+   "0": 0.433,
+   "90": 0.077,
+   "180": 0.433,
+   "270": 0.077
+  },
+  "best": 90,
+  "err_at_kicad_angle_fixed": 0.077,
+  "err_best_fixed": 0.077,
+  "err_best_free": 0.077,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/BOARD3_CLK",
+   "x": 89.55,
+   "y": -119.43
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "R22",
+  "lcsc": "C25744",
+  "side": "Bottom",
+  "kicad_angle": 90.0,
+  "kicad_angle_in_jlc_reading": 90.0,
+  "anchor": [
+   100.05,
+   -129.85
+  ],
+  "package": "R_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "R0402",
+  "err_fixed": {
+   "0": 0.669,
+   "90": 0.077,
+   "180": 0.669,
+   "270": 0.077
+  },
+  "err_free": {
+   "0": 0.433,
+   "90": 0.077,
+   "180": 0.433,
+   "270": 0.077
+  },
+  "best": 90,
+  "err_at_kicad_angle_fixed": 0.077,
+  "err_best_fixed": 0.077,
+  "err_best_free": 0.077,
+  "shift": [
+   0.0,
+   -0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/BOARD1_SPI_CLK",
+   "x": 100.05,
+   "y": -130.36
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "R23",
+  "lcsc": "C25744",
+  "side": "Top",
+  "kicad_angle": 90.0,
+  "kicad_angle_in_jlc_reading": 90.0,
+  "anchor": [
+   110.42,
+   -117.65
+  ],
+  "package": "R_0402_1005Metric",
+  "reading": "top: turned counter-clockwise by R",
+  "lib": "R0402",
+  "err_fixed": {
+   "0": 0.669,
+   "90": 0.077,
+   "180": 0.669,
+   "270": 0.077
+  },
+  "err_free": {
+   "0": 0.433,
+   "90": 0.077,
+   "180": 0.433,
+   "270": 0.077
+  },
+  "best": 90,
+  "err_at_kicad_angle_fixed": 0.077,
+  "err_best_fixed": 0.077,
+  "err_best_free": 0.077,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/BOARD3_SPI_CLK",
+   "x": 110.42,
+   "y": -118.16
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "R24",
+  "lcsc": "C25744",
+  "side": "Bottom",
+  "kicad_angle": 90.0,
+  "kicad_angle_in_jlc_reading": 90.0,
+  "anchor": [
+   104.65,
+   -129.85
+  ],
+  "package": "R_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "R0402",
+  "err_fixed": {
+   "0": 0.669,
+   "90": 0.077,
+   "180": 0.669,
+   "270": 0.077
+  },
+  "err_free": {
+   "0": 0.433,
+   "90": 0.077,
+   "180": 0.433,
+   "270": 0.077
+  },
+  "best": 90,
+  "err_at_kicad_angle_fixed": 0.077,
+  "err_best_fixed": 0.077,
+  "err_best_free": 0.077,
+  "shift": [
+   0.0,
+   -0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC3_4_TOP_SPI_CLK",
+   "x": 104.65,
+   "y": -130.36
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "R25",
+  "lcsc": "C25744",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   108.5,
+   -116.95
+  ],
+  "package": "R_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "R0402",
+  "err_fixed": {
+   "0": 0.669,
+   "90": 0.077,
+   "180": 0.669,
+   "270": 0.077
+  },
+  "err_free": {
+   "0": 0.433,
+   "90": 0.077,
+   "180": 0.433,
+   "270": 0.077
+  },
+  "best": 270,
+  "err_at_kicad_angle_fixed": 0.077,
+  "err_best_fixed": 0.077,
+  "err_best_free": 0.077,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC7_8_TOP_SPI_CLK",
+   "x": 108.5,
+   "y": -116.44
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "R26",
+  "lcsc": "C25744",
+  "side": "Bottom",
+  "kicad_angle": 90.0,
+  "kicad_angle_in_jlc_reading": 90.0,
+  "anchor": [
+   103.45,
+   -129.85
+  ],
+  "package": "R_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "R0402",
+  "err_fixed": {
+   "0": 0.669,
+   "90": 0.077,
+   "180": 0.669,
+   "270": 0.077
+  },
+  "err_free": {
+   "0": 0.433,
+   "90": 0.077,
+   "180": 0.433,
+   "270": 0.077
+  },
+  "best": 90,
+  "err_at_kicad_angle_fixed": 0.077,
+  "err_best_fixed": 0.077,
+  "err_best_free": 0.077,
+  "shift": [
+   0.0,
+   -0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC3_4_TOP_SPI_LATCH",
+   "x": 103.45,
+   "y": -130.36
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "R27",
+  "lcsc": "C25744",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   108.5,
+   -118.92
+  ],
+  "package": "R_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "R0402",
+  "err_fixed": {
+   "0": 0.669,
+   "90": 0.077,
+   "180": 0.669,
+   "270": 0.077
+  },
+  "err_free": {
+   "0": 0.433,
+   "90": 0.077,
+   "180": 0.433,
+   "270": 0.077
+  },
+  "best": 270,
+  "err_at_kicad_angle_fixed": 0.077,
+  "err_best_fixed": 0.077,
+  "err_best_free": 0.077,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC7_8_TOP_SPI_LATCH",
+   "x": 108.5,
+   "y": -118.41
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "R28",
+  "lcsc": "C25744",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   89.45,
+   -111.55
+  ],
+  "package": "R_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "R0402",
+  "err_fixed": {
+   "0": 0.669,
+   "90": 0.077,
+   "180": 0.669,
+   "270": 0.077
+  },
+  "err_free": {
+   "0": 0.433,
+   "90": 0.077,
+   "180": 0.433,
+   "270": 0.077
+  },
+  "best": 270,
+  "err_at_kicad_angle_fixed": 0.077,
+  "err_best_fixed": 0.077,
+  "err_best_free": 0.077,
+  "shift": [
+   0.0,
+   -0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/BOARD3_SPI_LATCH",
+   "x": 89.45,
+   "y": -111.04
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "R201",
+  "lcsc": "C25756",
+  "side": "Bottom",
+  "kicad_angle": 90.0,
+  "kicad_angle_in_jlc_reading": 90.0,
+  "anchor": [
+   101.175,
+   -135.9
+  ],
+  "package": "R_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "R0402",
+  "err_fixed": {
+   "0": 0.669,
+   "90": 0.077,
+   "180": 0.669,
+   "270": 0.077
+  },
+  "err_free": {
+   "0": 0.433,
+   "90": 0.077,
+   "180": 0.433,
+   "270": 0.077
+  },
+  "best": 90,
+  "err_at_kicad_angle_fixed": 0.077,
+  "err_best_fixed": 0.077,
+  "err_best_free": 0.077,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "Net-(U2-SET)",
+   "x": 101.175,
+   "y": -136.41
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "R601",
+  "lcsc": "C25756",
+  "side": "Bottom",
+  "kicad_angle": 90.0,
+  "kicad_angle_in_jlc_reading": 90.0,
+  "anchor": [
+   106.825,
+   -135.9
+  ],
+  "package": "R_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "R0402",
+  "err_fixed": {
+   "0": 0.669,
+   "90": 0.077,
+   "180": 0.669,
+   "270": 0.077
+  },
+  "err_free": {
+   "0": 0.433,
+   "90": 0.077,
+   "180": 0.433,
+   "270": 0.077
+  },
+  "best": 90,
+  "err_at_kicad_angle_fixed": 0.077,
+  "err_best_fixed": 0.077,
+  "err_best_free": 0.077,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "Net-(U6-SET)",
+   "x": 106.825,
+   "y": -136.41
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "R801",
+  "lcsc": "C25918",
+  "side": "Bottom",
+  "kicad_angle": 90.0,
+  "kicad_angle_in_jlc_reading": 90.0,
+  "anchor": [
+   95.525,
+   -135.9
+  ],
+  "package": "R_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "R0402",
+  "err_fixed": {
+   "0": 0.669,
+   "90": 0.077,
+   "180": 0.669,
+   "270": 0.077
+  },
+  "err_free": {
+   "0": 0.433,
+   "90": 0.077,
+   "180": 0.433,
+   "270": 0.077
+  },
+  "best": 90,
+  "err_at_kicad_angle_fixed": 0.077,
+  "err_best_fixed": 0.077,
+  "err_best_free": 0.077,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "Net-(U8-SET)",
+   "x": 95.525,
+   "y": -136.41
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "R802",
+  "lcsc": "C25792",
+  "side": "Top",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   95.0,
+   -137.2
+  ],
+  "package": "R_0402_1005Metric",
+  "reading": "top: turned counter-clockwise by R",
+  "lib": "R0402",
+  "err_fixed": {
+   "0": 0.669,
+   "90": 0.077,
+   "180": 0.669,
+   "270": 0.077
+  },
+  "err_free": {
+   "0": 0.433,
+   "90": 0.077,
+   "180": 0.433,
+   "270": 0.077
+  },
+  "best": 270,
+  "err_at_kicad_angle_fixed": 0.077,
+  "err_best_fixed": 0.077,
+  "err_best_free": 0.077,
+  "shift": [
+   0.0,
+   -0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC_REF_VCM",
+   "x": 95.0,
+   "y": -136.69
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "R901",
+  "lcsc": "C25921",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   93.075,
+   -126.04
+  ],
+  "package": "R_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "R0402",
+  "err_fixed": {
+   "0": 0.669,
+   "90": 0.077,
+   "180": 0.669,
+   "270": 0.077
+  },
+  "err_free": {
+   "0": 0.433,
+   "90": 0.077,
+   "180": 0.433,
+   "270": 0.077
+  },
+  "best": 270,
+  "err_at_kicad_angle_fixed": 0.077,
+  "err_best_fixed": 0.077,
+  "err_best_free": 0.077,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "Net-(U9-SET)",
+   "x": 93.075,
+   "y": -125.53
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "R1001",
+  "lcsc": "C25921",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   105.225,
+   -126.04
+  ],
+  "package": "R_0402_1005Metric",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "R0402",
+  "err_fixed": {
+   "0": 0.669,
+   "90": 0.077,
+   "180": 0.669,
+   "270": 0.077
+  },
+  "err_free": {
+   "0": 0.433,
+   "90": 0.077,
+   "180": 0.433,
+   "270": 0.077
+  },
+  "best": 270,
+  "err_at_kicad_angle_fixed": 0.077,
+  "err_best_fixed": 0.077,
+  "err_best_free": 0.077,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "Net-(U10-SET)",
+   "x": 105.225,
+   "y": -125.53
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "U1",
+  "lcsc": "C670975",
+  "side": "Bottom",
+  "kicad_angle": 180.0,
+  "kicad_angle_in_jlc_reading": 0.0,
+  "anchor": [
+   100.0,
+   -142.6
+  ],
+  "package": "QFN-16-1EP_3x3mm_P0.5mm_EP1.45x1.45mm",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "VQFN-16_L3.0-W3.0-P0.50-TL-EP1.5",
+  "err_fixed": {
+   "0": 0.062,
+   "90": 2.353,
+   "180": 3.298,
+   "270": 2.353
+  },
+  "err_free": {
+   "0": 0.062,
+   "90": 2.353,
+   "180": 3.298,
+   "270": 2.353
+  },
+  "best": 0,
+  "err_at_kicad_angle_fixed": 0.062,
+  "err_best_fixed": 0.062,
+  "err_best_free": 0.062,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": false,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "CA",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "GND",
+   "x": 101.438,
+   "y": -141.85
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "U2",
+  "lcsc": "C580010",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   98.85,
+   -135.6
+  ],
+  "package": "DFN-10-1EP_3x3mm_P0.5mm_EP1.65x2.38mm",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "TDFN-10_L3.0-W3.0-P0.50-BL-EP",
+  "err_fixed": {
+   "0": 3.488,
+   "90": 2.484,
+   "180": 0.043,
+   "270": 2.484
+  },
+  "err_free": {
+   "0": 3.488,
+   "90": 2.484,
+   "180": 0.043,
+   "270": 2.484
+  },
+  "best": 180,
+  "err_at_kicad_angle_fixed": 2.484,
+  "err_best_fixed": 0.043,
+  "err_best_free": 0.043,
+  "shift": [
+   -0.0001,
+   -0.0
+  ],
+  "symmetric": false,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "IN",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/VIN_3V3",
+   "x": 97.85,
+   "y": -134.15
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "U3",
+  "lcsc": "C2862700",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   110.25,
+   -124.85
+  ],
+  "package": "Texas_X2SON-4_1x1mm_P0.65mm",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "X2SON-4_L1.0-W1.0-P0.65-TL-EP",
+  "err_fixed": {
+   "0": 0.762,
+   "90": 1.078,
+   "180": 0.762,
+   "270": 0.0
+  },
+  "err_free": {
+   "0": 0.762,
+   "90": 1.078,
+   "180": 0.762,
+   "270": 0.0
+  },
+  "best": 270,
+  "err_at_kicad_angle_fixed": 0.0,
+  "err_best_fixed": 0.0,
+  "err_best_free": 0.0,
+  "shift": [
+   0.0001,
+   -0.0
+  ],
+  "symmetric": false,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "OUT",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC_VDD_ADC",
+   "x": 109.925,
+   "y": -124.42
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "U4",
+  "lcsc": "C2862700",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   98.15,
+   -124.85
+  ],
+  "package": "Texas_X2SON-4_1x1mm_P0.65mm",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "X2SON-4_L1.0-W1.0-P0.65-TL-EP",
+  "err_fixed": {
+   "0": 0.762,
+   "90": 1.078,
+   "180": 0.762,
+   "270": 0.0
+  },
+  "err_free": {
+   "0": 0.762,
+   "90": 1.078,
+   "180": 0.762,
+   "270": 0.0
+  },
+  "best": 270,
+  "err_at_kicad_angle_fixed": 0.0,
+  "err_best_fixed": 0.0,
+  "err_best_free": 0.0,
+  "shift": [
+   0.0001,
+   -0.0
+  ],
+  "symmetric": false,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "OUT",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC_VDD_DRIVER",
+   "x": 97.825,
+   "y": -124.42
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "U5",
+  "lcsc": "C2862700",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   89.95,
+   -124.85
+  ],
+  "package": "Texas_X2SON-4_1x1mm_P0.65mm",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "X2SON-4_L1.0-W1.0-P0.65-TL-EP",
+  "err_fixed": {
+   "0": 0.762,
+   "90": 1.078,
+   "180": 0.762,
+   "270": 0.0
+  },
+  "err_free": {
+   "0": 0.762,
+   "90": 1.078,
+   "180": 0.762,
+   "270": 0.0
+  },
+  "best": 270,
+  "err_at_kicad_angle_fixed": 0.0,
+  "err_best_fixed": 0.0,
+  "err_best_free": 0.0,
+  "shift": [
+   0.0001,
+   -0.0
+  ],
+  "symmetric": false,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "OUT",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC_DVDD",
+   "x": 89.625,
+   "y": -124.42
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "U6",
+  "lcsc": "C580010",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   104.5,
+   -135.6
+  ],
+  "package": "DFN-10-1EP_3x3mm_P0.5mm_EP1.65x2.38mm",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "TDFN-10_L3.0-W3.0-P0.50-BL-EP",
+  "err_fixed": {
+   "0": 3.488,
+   "90": 2.484,
+   "180": 0.043,
+   "270": 2.484
+  },
+  "err_free": {
+   "0": 3.488,
+   "90": 2.484,
+   "180": 0.043,
+   "270": 2.484
+  },
+  "best": 180,
+  "err_at_kicad_angle_fixed": 2.484,
+  "err_best_fixed": 0.043,
+  "err_best_free": 0.043,
+  "shift": [
+   -0.0001,
+   -0.0
+  ],
+  "symmetric": false,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "IN",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/VIN_3V3",
+   "x": 103.5,
+   "y": -134.15
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "U7",
+  "lcsc": "C2862700",
+  "side": "Bottom",
+  "kicad_angle": 90.0,
+  "kicad_angle_in_jlc_reading": 90.0,
+  "anchor": [
+   89.95,
+   -141.5
+  ],
+  "package": "Texas_X2SON-4_1x1mm_P0.65mm",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "X2SON-4_L1.0-W1.0-P0.65-TL-EP",
+  "err_fixed": {
+   "0": 0.762,
+   "90": 0.0,
+   "180": 0.762,
+   "270": 1.078
+  },
+  "err_free": {
+   "0": 0.762,
+   "90": 0.0,
+   "180": 0.762,
+   "270": 1.078
+  },
+  "best": 90,
+  "err_at_kicad_angle_fixed": 0.0,
+  "err_best_fixed": 0.0,
+  "err_best_free": 0.0,
+  "shift": [
+   -0.0001,
+   0.0
+  ],
+  "symmetric": false,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "OUT",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC_VDD_CGEN",
+   "x": 90.275,
+   "y": -141.93
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "U8",
+  "lcsc": "C580010",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "kicad_angle_in_jlc_reading": 270.0,
+  "anchor": [
+   93.2,
+   -135.6
+  ],
+  "package": "DFN-10-1EP_3x3mm_P0.5mm_EP1.65x2.38mm",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "TDFN-10_L3.0-W3.0-P0.50-BL-EP",
+  "err_fixed": {
+   "0": 3.488,
+   "90": 2.484,
+   "180": 0.043,
+   "270": 2.484
+  },
+  "err_free": {
+   "0": 3.488,
+   "90": 2.484,
+   "180": 0.043,
+   "270": 2.484
+  },
+  "best": 180,
+  "err_at_kicad_angle_fixed": 2.484,
+  "err_best_fixed": 0.043,
+  "err_best_free": 0.043,
+  "shift": [
+   -0.0001,
+   -0.0
+  ],
+  "symmetric": false,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "IN",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/VIN_3V3",
+   "x": 92.2,
+   "y": -134.15
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "U9",
+  "lcsc": "C580010",
+  "side": "Bottom",
+  "kicad_angle": 90.0,
+  "kicad_angle_in_jlc_reading": 90.0,
+  "anchor": [
+   95.4,
+   -126.34
+  ],
+  "package": "DFN-10-1EP_3x3mm_P0.5mm_EP1.65x2.38mm",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "TDFN-10_L3.0-W3.0-P0.50-BL-EP",
+  "err_fixed": {
+   "0": 0.043,
+   "90": 2.484,
+   "180": 3.488,
+   "270": 2.484
+  },
+  "err_free": {
+   "0": 0.043,
+   "90": 2.484,
+   "180": 3.488,
+   "270": 2.484
+  },
+  "best": 0,
+  "err_at_kicad_angle_fixed": 2.484,
+  "err_best_fixed": 0.043,
+  "err_best_free": 0.043,
+  "shift": [
+   0.0001,
+   0.0
+  ],
+  "symmetric": false,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "IN",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/STIM_PRE_POS",
+   "x": 96.4,
+   "y": -127.79
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "U10",
+  "lcsc": "C670492",
+  "side": "Bottom",
+  "kicad_angle": 90.0,
+  "kicad_angle_in_jlc_reading": 90.0,
+  "anchor": [
+   107.55,
+   -126.34
+  ],
+  "package": "DFN-12-1EP_3x3mm_P0.45mm_EP1.65x2.38mm",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "WDFN-12_L3.0-W3.0-P0.45-BL-EP",
+  "err_fixed": {
+   "0": 0.043,
+   "90": 2.59,
+   "180": 3.637,
+   "270": 2.59
+  },
+  "err_free": {
+   "0": 0.043,
+   "90": 2.59,
+   "180": 3.637,
+   "270": 2.59
+  },
+  "best": 0,
+  "err_at_kicad_angle_fixed": 2.59,
+  "err_best_fixed": 0.043,
+  "err_best_free": 0.043,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": false,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "IN",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/STIM_PRE_NEG",
+   "x": 108.675,
+   "y": -127.79
+  },
+  "all_pads_on_matching_board_pad": true
+ }
+]

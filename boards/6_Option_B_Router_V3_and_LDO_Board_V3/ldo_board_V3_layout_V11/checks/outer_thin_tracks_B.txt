@@ -1,0 +1,260 @@
+LAYOUT V10 (before)
+VIN_3V3          L1 (107.400,144.210)-(107.400,144.610) len  0.40 w 0.23  clears 0.23 (median 0.23) 
+VIN_3V3          L1 (107.400,144.610)-(110.110,144.610) len  2.71 w 0.23  clears 0.23 (median 0.60) part
+VIN_3V3          L8 (100.220,147.860)-(99.850,147.860) len  0.37 w 0.25  clears 0.25 (median 0.25) 
+VIN_3V3          L8 (94.570,147.860)-(94.200,147.860) len  0.37 w 0.25  clears 0.25 (median 0.25) 
+VIN_3V3          L8 (110.850,151.410)-(110.850,155.410) len  4.00 w 0.36  clears 0.36 (median 0.36) 
+VIN_3V3          L8 (103.500,143.290)-(103.500,144.960) len  1.67 w 0.25  clears 0.25 (median 0.60) part
+VIN_3V3          L8 (98.350,143.990)-(98.350,144.960) len  0.97 w 0.25  clears 0.25 (median 0.25) 
+VIN_3V3          L8 (105.870,147.860)-(105.500,147.860) len  0.37 w 0.25  clears 0.25 (median 0.25) 
+VIN_3V3          L8 (104.000,143.990)-(104.000,144.960) len  0.97 w 0.25  clears 0.25 (median 0.25) 
+VIN_3V3          L8 (110.850,155.410)-(110.330,155.930) len  0.74 w 0.36  clears 0.36 (median 0.60) 
+VIN_3V3          L8 (92.200,143.290)-(92.200,144.960) len  1.67 w 0.25  clears 0.25 (median 0.51) part
+VIN_3V3          L8 (110.850,154.860)-(110.900,154.860) len  0.05 w 0.25  clears 0.26 (median 0.31) 
+VIN_3V3          L8 (110.550,151.110)-(110.850,151.410) len  0.42 w 0.36  clears 0.36 (median 0.60) 
+VIN_3V3          L8 (92.700,143.990)-(92.700,144.960) len  0.97 w 0.25  clears 0.25 (median 0.25) 
+VIN_3V3          L8 (100.600,138.050)-(100.600,133.710) len  4.34 w 0.29  clears 0.29 (median 0.29) 
+VIN_3V3          L8 (97.850,143.290)-(97.850,144.960) len  1.67 w 0.25  clears 0.25 (median 0.60) part
+VIN_3V3          L8 (100.750,154.850)-(100.750,155.660) len  0.81 w 0.25  clears 0.25 (median 0.25) 
+ASIC_VDD_FE      L1 (100.150,145.900)-(99.900,145.650) len  0.35 w 0.16  clears 0.16 (median 0.18) 
+ASIC_VDD_FE      L1 (101.583,127.401)-(101.583,126.555) len  0.85 w 0.23  clears 0.23 (median 0.23) 
+ASIC_VDD_FE      L1 (101.583,136.212)-(101.583,127.401) len  8.81 w 0.39  clears 0.39 (median 0.39) 
+ASIC_VDD_FE      L1 (101.583,136.617)-(101.583,136.212) len  0.41 w 0.20  clears 0.19 (median 0.39) 
+ASIC_VDD_FE      L1 (99.900,145.300)-(99.900,141.250) len  4.05 w 0.23  clears 0.23 (median 0.28) 
+ASIC_VDD_FE      L1 (101.583,126.800)-(101.583,127.200) len  0.40 w 0.23  clears 0.23 (median 0.23) 
+ASIC_VDD_FE      L1 (99.000,140.350)-(99.000,139.200) len  1.15 w 0.20  clears 0.19 (median 0.33) part
+ASIC_VDD_FE      L1 (101.583,118.600)-(101.583,118.170) len  0.43 w 0.23  clears 0.23 (median 0.23) 
+ASIC_VDD_FE      L1 (99.000,139.200)-(101.583,136.617) len  3.65 w 0.12  clears 0.11 (median 0.19) 
+ASIC_VDD_FE      L1 (100.150,147.160)-(100.150,145.900) len  1.26 w 0.16  clears 0.16 (median 0.15) 
+ASIC_VDD_FE      L1 (99.900,141.250)-(99.000,140.350) len  1.27 w 0.15  clears 0.15 (median 0.23) part
+ASIC_VDD_FE      L1 (99.900,145.650)-(99.900,145.300) len  0.35 w 0.29  clears 0.29 (median 0.29) 
+ASIC_VDD_FE      L8 (98.350,147.860)-(98.350,149.080) len  1.22 w 0.25  clears 0.25 (median 0.33) part
+ASIC_VDD_FE      L8 (97.850,147.860)-(97.850,149.080) len  1.22 w 0.25  clears 0.25 (median 0.60) part
+ASIC_VDD_FE      L8 (101.583,118.670)-(101.583,119.770) len  1.10 w 0.29  clears 0.29 (median 0.47) part
+ASIC_VDD_FE      L8 (101.583,126.730)-(101.583,125.330) len  1.40 w 0.29  clears 0.29 (median 0.34) 
+ASIC_REF_VCM     L1 (99.583,118.600)-(99.583,118.420) len  0.18 w 0.23  clears 0.23 (median 0.23) 
+ASIC_REF_VCM     L1 (99.583,126.800)-(99.583,126.950) len  0.15 w 0.23  clears 0.23 (median 0.23) 
+ASIC_REF_VCM     L1 (99.550,141.300)-(98.630,140.380) len  1.30 w 0.12  clears 0.12 (median 0.20) part
+ASIC_REF_VCM     L1 (99.750,137.900)-(99.750,130.900) len  7.00 w 0.25  clears 0.25 (median 0.24) 
+ASIC_REF_VCM     L1 (99.550,146.360)-(99.550,141.300) len  5.06 w 0.20  clears 0.20 (median 0.26) 
+ASIC_REF_VCM     L1 (99.583,129.150)-(99.583,128.800) len  0.35 w 0.12  clears 0.12 (median 0.35) 
+ASIC_REF_VCM     L1 (98.630,139.200)-(99.750,138.080) len  1.58 w 0.12  clears 0.11 (median 0.19) 
+ASIC_REF_VCM     L1 (99.750,130.900)-(99.750,130.500) len  0.40 w 0.12  clears 0.12 (median 0.24) 
+ASIC_REF_VCM     L1 (99.970,130.280)-(99.970,129.537) len  0.74 w 0.33  clears 0.33 (median 0.32) 
+ASIC_REF_VCM     L1 (99.583,128.800)-(99.583,127.386) len  1.41 w 0.36  clears 0.36 (median 0.35) 
+ASIC_REF_VCM     L1 (99.583,127.386)-(99.583,126.555) len  0.83 w 0.23  clears 0.23 (median 0.23) 
+ASIC_REF_VCM     L1 (98.630,140.380)-(98.630,139.200) len  1.18 w 0.20  clears 0.19 (median 0.19) 
+ASIC_REF_VCM     L1 (99.970,129.537)-(99.583,129.150) len  0.55 w 0.12  clears 0.12 (median 0.12) 
+ASIC_REF_VCM     L1 (99.750,138.080)-(99.750,137.900) len  0.18 w 0.19  clears 0.19 (median 0.25) 
+ASIC_REF_VCM     L1 (99.750,130.500)-(99.970,130.280) len  0.31 w 0.12  clears 0.12 (median 0.15) 
+ASIC_REF_VCM     L8 (92.200,147.860)-(92.200,149.080) len  1.22 w 0.25  clears 0.25 (median 0.60) part
+ASIC_REF_VCM     L8 (92.700,147.860)-(92.700,149.080) len  1.22 w 0.25  clears 0.25 (median 0.33) part
+ASIC_REF_VCM     L8 (99.583,126.380)-(99.583,125.330) len  1.05 w 0.30  clears 0.30 (median 0.55) part
+ASIC_REF_VCM     L8 (99.583,119.020)-(99.583,119.770) len  0.75 w 0.30  clears 0.30 (median 0.55) 
+ASIC_REF_VDD     L1 (99.370,140.320)-(99.370,139.200) len  1.12 w 0.20  clears 0.19 (median 0.33) part
+ASIC_REF_VDD     L1 (100.250,145.300)-(100.250,141.200) len  4.10 w 0.20  clears 0.20 (median 0.25) 
+ASIC_REF_VDD     L1 (101.983,126.800)-(101.983,126.950) len  0.15 w 0.23  clears 0.23 (median 0.23) 
+ASIC_REF_VDD     L1 (99.370,139.200)-(101.983,136.587) len  3.70 w 0.12  clears 0.11 (median 0.19) 
+ASIC_REF_VDD     L1 (101.983,136.587)-(101.983,126.555) len 10.03 w 0.20  clears 0.20 (median 0.19) 
+ASIC_REF_VDD     L1 (100.500,146.710)-(100.500,145.900) len  0.81 w 0.33  clears 0.33 (median 0.32) 
+ASIC_REF_VDD     L1 (100.250,141.200)-(99.370,140.320) len  1.24 w 0.12  clears 0.12 (median 0.20) part
+ASIC_REF_VDD     L1 (101.983,118.600)-(101.983,118.420) len  0.18 w 0.23  clears 0.23 (median 0.23) 
+ASIC_REF_VDD     L1 (100.500,145.900)-(100.250,145.650) len  0.35 w 0.12  clears 0.12 (median 0.14) 
+ASIC_REF_VDD     L1 (100.250,145.650)-(100.250,145.300) len  0.35 w 0.12  clears 0.12 (median 0.19) 
+ASIC_REF_VDD     L1 (101.300,147.510)-(100.500,146.710) len  1.13 w 0.32  clears 0.32 (median 0.38) 
+ASIC_REF_VDD     L8 (104.000,147.860)-(104.000,149.080) len  1.22 w 0.25  clears 0.25 (median 0.33) part
+ASIC_REF_VDD     L8 (101.983,125.950)-(102.603,125.330) len  0.88 w 0.30  clears 0.30 (median 0.55) 
+ASIC_REF_VDD     L8 (101.983,126.380)-(101.983,125.950) len  0.43 w 0.30  clears 0.30 (median 0.30) 
+ASIC_REF_VDD     L8 (103.500,147.860)-(103.500,149.080) len  1.22 w 0.25  clears 0.25 (median 0.60) part
+ASIC_REF_VDD     L8 (100.700,121.770)-(101.600,121.770) len  0.90 w 0.32  clears 0.32 (median 0.60) 
+ASIC_DVDD        L1 (98.383,126.300)-(98.383,125.250) len  1.05 w 0.23  clears 0.23 (median 0.23) 
+ASIC_DVDD        L1 (98.430,132.830)-(98.430,126.600) len  6.23 w 0.18  clears 0.18 (median 0.18) 
+ASIC_DVDD        L1 (99.000,133.400)-(98.430,132.830) len  0.81 w 0.18  clears 0.18 (median 0.52) 
+ASIC_DVDD        L1 (98.383,118.600)-(98.383,118.170) len  0.43 w 0.23  clears 0.23 (median 0.23) 
+ASIC_DVDD        L8 (99.000,133.400)-(99.000,132.950) len  0.45 w 0.35  clears 0.60 (median 0.60) WIDER OK
+ASIC_DVDD        L8 (98.383,126.730)-(98.383,125.330) len  1.40 w 0.29  clears 0.29 (median 0.48) part
+ASIC_VDD_DRIVER  L1 (99.400,130.500)-(99.620,130.280) len  0.31 w 0.16  clears 0.16 (median 0.19) 
+ASIC_VDD_DRIVER  L1 (99.183,129.100)-(99.183,126.555) len  2.54 w 0.23  clears 0.23 (median 0.22) 
+ASIC_VDD_DRIVER  L1 (99.400,138.060)-(99.400,137.850) len  0.21 w 0.19  clears 0.19 (median 0.24) 
+ASIC_VDD_DRIVER  L1 (99.150,141.600)-(99.150,141.300) len  0.30 w 0.23  clears 0.23 (median 0.38) 
+ASIC_VDD_DRIVER  L1 (99.150,141.300)-(98.260,140.410) len  1.26 w 0.15  clears 0.15 (median 0.23) part
+ASIC_VDD_DRIVER  L1 (99.620,129.537)-(99.183,129.100) len  0.62 w 0.16  clears 0.16 (median 0.16) 
+ASIC_VDD_DRIVER  L1 (99.183,118.600)-(99.183,118.170) len  0.43 w 0.23  clears 0.23 (median 0.23) 
+ASIC_VDD_DRIVER  L1 (99.400,137.850)-(99.400,130.500) len  7.35 w 0.24  clears 0.24 (median 0.23) 
+ASIC_VDD_DRIVER  L1 (98.260,139.200)-(99.400,138.060) len  1.61 w 0.12  clears 0.11 (median 0.19) 
+ASIC_VDD_DRIVER  L1 (98.260,140.410)-(98.260,139.200) len  1.21 w 0.33  clears 0.33 (median 0.32) 
+ASIC_VDD_DRIVER  L1 (99.183,126.800)-(99.183,127.200) len  0.40 w 0.23  clears 0.23 (median 0.23) 
+ASIC_VDD_DRIVER  L1 (99.620,130.280)-(99.620,129.537) len  0.74 w 0.16  clears 0.16 (median 0.15) 
+ASIC_VDD_DRIVER  L8 (99.183,127.900)-(99.400,128.120) len  0.31 w 0.30  clears 0.30 (median 0.51) 
+ASIC_VDD_DRIVER  L8 (99.660,141.600)-(99.150,141.600) len  0.51 w 0.35  clears 0.35 (median 0.60) 
+ASIC_VDD_DRIVER  L8 (99.300,141.150)-(99.300,141.600) len  0.45 w 0.30  clears 0.30 (median 0.60) 
+ASIC_VDD_DRIVER  L8 (99.183,126.730)-(99.183,127.900) len  1.17 w 0.30  clears 0.30 (median 0.30) 
+ASIC_VSS10       L1 (102.383,127.400)-(102.383,126.555) len  0.85 w 0.23  clears 0.23 (median 0.23) 
+ASIC_VSS10       L1 (102.383,137.680)-(102.383,136.400) len  1.28 w 0.15  clears 0.17 (median 0.24) part
+ASIC_VSS10       L1 (102.750,138.050)-(102.383,137.680) len  0.52 w 0.35  clears 0.35 (median 0.44) 
+ASIC_VSS10       L1 (102.383,136.400)-(102.383,127.400) len  9.00 w 0.39  clears 0.39 (median 0.38) 
+ASIC_VSS10       L1 (102.383,118.600)-(102.383,118.170) len  0.43 w 0.23  clears 0.23 (median 0.23) 
+ASIC_VSS10       L8 (109.225,134.610)-(109.225,135.700) len  1.09 w 0.25  clears 0.25 (median 0.25) 
+ASIC_VSS10       L8 (103.950,135.000)-(104.170,135.220) len  0.31 w 0.15  clears -0.05 (median 0.03) 
+ASIC_VSS10       L8 (104.170,135.596)-(104.170,137.350) len  1.75 w 0.33  clears 0.33 (median 0.60) part
+ASIC_VSS10       L8 (104.170,135.220)-(104.170,135.596) len  0.38 w 0.15  clears 0.01 (median 0.38) 
+ASIC_VSS10       L8 (103.950,133.741)-(103.950,135.000) len  1.26 w 0.15  clears 0.15 (median 0.23) part
+ASIC_VSS10       L8 (102.383,118.670)-(102.383,119.770) len  1.10 w 0.29  clears 0.29 (median 0.47) part
+ASIC_VSS10       L8 (103.470,138.050)-(102.750,138.050) len  0.72 w 0.39  clears 0.39 (median 0.38) 
+ASIC_VSS10       L8 (109.675,134.610)-(109.675,135.700) len  1.09 w 0.25  clears 0.25 (median 0.25) 
+ASIC_VSS10       L8 (104.170,137.350)-(103.470,138.050) len  0.99 w 0.20  clears 0.20 (median 0.23) 
+ASIC_VSS10       L8 (110.125,134.610)-(110.125,135.700) len  1.09 w 0.25  clears 0.25 (median 0.25) 
+ASIC_VSS10       L8 (102.383,126.730)-(102.383,127.300) len  0.57 w 0.39  clears 0.39 (median 0.39) 
+ASIC_VSS10       L8 (102.383,127.300)-(101.600,128.083) len  1.11 w 0.39  clears 0.39 (median 0.60) part
+ASIC_VDD_ADC     L1 (102.783,136.750)-(102.783,126.555) len 10.20 w 0.20  clears 0.20 (median 0.20) 
+ASIC_VDD_ADC     L1 (102.783,118.600)-(102.783,118.420) len  0.18 w 0.23  clears 0.23 (median 0.23) 
+ASIC_VDD_ADC     L8 (101.400,136.750)-(102.750,136.750) len  1.35 w 0.39  clears 0.39 (median 0.47) 
+ASIC_VDD_ADC     L8 (102.783,126.380)-(102.783,128.270) len  1.89 w 0.20  clears 0.20 (median 0.29) part
+ASIC_VDD10       L1 (99.250,129.850)-(98.783,129.380) len  0.66 w 0.31  clears 0.31 (median 0.54) 
+ASIC_VDD10       L1 (98.783,126.800)-(98.783,126.950) len  0.15 w 0.23  clears 0.23 (median 0.23) 
+ASIC_VDD10       L1 (98.783,127.365)-(98.783,126.555) len  0.81 w 0.23  clears 0.23 (median 0.23) 
+ASIC_VDD10       L1 (98.783,129.380)-(98.783,127.365) len  2.01 w 0.31  clears 0.31 (median 0.31) 
+ASIC_VDD10       L1 (98.783,118.600)-(98.783,118.420) len  0.18 w 0.23  clears 0.23 (median 0.23) 
+ASIC_VDD10       L8 (94.650,133.760)-(94.650,135.700) len  1.94 w 0.25  clears 0.25 (median 0.60) part
+ASIC_VDD10       L8 (98.783,126.380)-(98.783,128.270) len  1.89 w 0.29  clears 0.29 (median 0.29) 
+ASIC_VDD10       L8 (94.150,134.710)-(94.150,135.700) len  0.99 w 0.25  clears 0.25 (median 0.25) 
+ASIC_VDD_CGEN    L1 (89.250,138.328)-(89.250,137.277) len  1.05 w 0.29  clears 0.29 (median 0.42) part
+ASIC_VDD_CGEN    L1 (89.250,142.900)-(89.100,142.900) len  0.15 w 0.26  clears 0.26 (median 0.39) 
+ASIC_VDD_CGEN    L1 (91.983,121.555)-(91.983,123.845) len  2.29 w 0.23  clears 0.23 (median 0.23) 
+ASIC_VDD_CGEN    L1 (89.250,149.600)-(89.250,149.255) len  0.35 w 0.29  clears 0.29 (median 0.56) 
+ASIC_VDD_CGEN    L1 (89.250,151.200)-(89.550,150.900) len  0.42 w 0.20  clears 0.20 (median 0.26) 
+ASIC_VDD_CGEN    L1 (89.250,151.690)-(89.250,151.200) len  0.49 w 0.29  clears 0.29 (median 0.56) 
+ASIC_VDD_CGEN    L1 (91.983,122.700)-(90.900,122.700) len  1.08 w 0.39  clears 0.39 (median 0.60) part
+ASIC_VDD_CGEN    L1 (89.550,149.900)-(89.250,149.600) len  0.42 w 0.20  clears 0.20 (median 0.26) 
+
+mm under 0.4 per net/layer: {('VIN_3V3', 1): 3.1, ('VIN_3V3', 8): 19.4, ('ASIC_VDD_FE', 1): 23.0, ('ASIC_VDD_FE', 8): 4.9, ('ASIC_REF_VCM', 1): 21.2, ('ASIC_REF_VCM', 8): 4.2, ('ASIC_REF_VDD', 1): 23.2, ('ASIC_REF_VDD', 8): 4.6, ('ASIC_DVDD', 1): 8.5, ('ASIC_DVDD', 8): 1.8, ('ASIC_VDD_DRIVER', 1): 17.0, ('ASIC_VDD_DRIVER', 8): 2.4, ('ASIC_VSS10', 1): 12.1, ('ASIC_VSS10', 8): 11.5, ('ASIC_VDD_ADC', 1): 10.4, ('ASIC_VDD_ADC', 8): 3.2, ('ASIC_VDD10', 1): 3.8, ('ASIC_VDD10', 8): 4.8, ('ASIC_VDD_CGEN', 1): 6.3} total 185.5
+
+LAYOUT V11 (after)
+VIN_3V3          L1 (107.400,144.210)-(107.400,144.610) len  0.40 w 0.23  clears 0.23 (median 0.23) 
+VIN_3V3          L1 (107.400,144.610)-(110.110,144.610) len  2.71 w 0.23  clears 0.23 (median 0.60) part
+VIN_3V3          L8 (100.220,147.860)-(99.850,147.860) len  0.37 w 0.25  clears 0.25 (median 0.25) 
+VIN_3V3          L8 (94.570,147.860)-(94.200,147.860) len  0.37 w 0.25  clears 0.25 (median 0.25) 
+VIN_3V3          L8 (110.850,151.410)-(110.850,155.410) len  4.00 w 0.36  clears 0.36 (median 0.36) 
+VIN_3V3          L8 (103.500,143.290)-(103.500,144.960) len  1.67 w 0.25  clears 0.25 (median 0.60) part
+VIN_3V3          L8 (98.350,143.990)-(98.350,144.960) len  0.97 w 0.25  clears 0.25 (median 0.25) 
+VIN_3V3          L8 (105.870,147.860)-(105.500,147.860) len  0.37 w 0.25  clears 0.25 (median 0.25) 
+VIN_3V3          L8 (104.000,143.990)-(104.000,144.960) len  0.97 w 0.25  clears 0.25 (median 0.25) 
+VIN_3V3          L8 (110.850,155.410)-(110.330,155.930) len  0.74 w 0.36  clears 0.36 (median 0.60) 
+VIN_3V3          L8 (92.200,143.290)-(92.200,144.960) len  1.67 w 0.25  clears 0.25 (median 0.51) part
+VIN_3V3          L8 (110.850,154.860)-(110.900,154.860) len  0.05 w 0.25  clears 0.26 (median 0.31) 
+VIN_3V3          L8 (110.550,151.110)-(110.850,151.410) len  0.42 w 0.36  clears 0.36 (median 0.60) 
+VIN_3V3          L8 (92.700,143.990)-(92.700,144.960) len  0.97 w 0.25  clears 0.25 (median 0.25) 
+VIN_3V3          L8 (97.850,143.290)-(97.850,144.960) len  1.67 w 0.25  clears 0.25 (median 0.60) part
+VIN_3V3          L8 (100.750,154.850)-(100.750,155.660) len  0.81 w 0.25  clears 0.25 (median 0.25) 
+ASIC_VDD_FE      L1 (100.150,145.900)-(99.900,145.650) len  0.35 w 0.16  clears 0.16 (median 0.18) 
+ASIC_VDD_FE      L1 (101.583,127.401)-(101.583,126.555) len  0.85 w 0.23  clears 0.23 (median 0.23) 
+ASIC_VDD_FE      L1 (101.583,136.212)-(101.583,127.401) len  8.81 w 0.39  clears 0.39 (median 0.39) 
+ASIC_VDD_FE      L1 (101.583,136.617)-(101.583,136.212) len  0.41 w 0.20  clears 0.19 (median 0.39) 
+ASIC_VDD_FE      L1 (99.900,145.300)-(99.900,141.250) len  4.05 w 0.23  clears 0.23 (median 0.28) 
+ASIC_VDD_FE      L1 (101.583,126.800)-(101.583,127.200) len  0.40 w 0.23  clears 0.23 (median 0.23) 
+ASIC_VDD_FE      L1 (99.000,140.350)-(99.000,139.200) len  1.15 w 0.20  clears 0.19 (median 0.33) part
+ASIC_VDD_FE      L1 (101.583,118.600)-(101.583,118.170) len  0.43 w 0.23  clears 0.23 (median 0.23) 
+ASIC_VDD_FE      L1 (99.000,139.200)-(101.583,136.617) len  3.65 w 0.12  clears 0.11 (median 0.19) 
+ASIC_VDD_FE      L1 (100.150,147.160)-(100.150,145.900) len  1.26 w 0.16  clears 0.16 (median 0.15) 
+ASIC_VDD_FE      L1 (99.900,141.250)-(99.000,140.350) len  1.27 w 0.15  clears 0.15 (median 0.23) part
+ASIC_VDD_FE      L1 (99.900,145.650)-(99.900,145.300) len  0.35 w 0.29  clears 0.29 (median 0.29) 
+ASIC_VDD_FE      L8 (98.350,147.860)-(98.350,149.080) len  1.22 w 0.25  clears 0.25 (median 0.33) part
+ASIC_VDD_FE      L8 (97.850,147.860)-(97.850,149.080) len  1.22 w 0.25  clears 0.25 (median 0.60) part
+ASIC_VDD_FE      L8 (101.583,118.670)-(101.583,119.770) len  1.10 w 0.29  clears 0.29 (median 0.47) part
+ASIC_VDD_FE      L8 (101.583,126.730)-(101.583,125.330) len  1.40 w 0.29  clears 0.29 (median 0.34) 
+ASIC_REF_VCM     L1 (99.583,118.600)-(99.583,118.420) len  0.18 w 0.23  clears 0.23 (median 0.23) 
+ASIC_REF_VCM     L1 (99.583,126.800)-(99.583,126.950) len  0.15 w 0.23  clears 0.23 (median 0.23) 
+ASIC_REF_VCM     L1 (99.550,141.300)-(98.630,140.380) len  1.30 w 0.12  clears 0.12 (median 0.20) part
+ASIC_REF_VCM     L1 (99.750,137.900)-(99.750,130.900) len  7.00 w 0.25  clears 0.25 (median 0.24) 
+ASIC_REF_VCM     L1 (99.550,146.360)-(99.550,141.300) len  5.06 w 0.20  clears 0.20 (median 0.26) 
+ASIC_REF_VCM     L1 (99.583,129.150)-(99.583,128.800) len  0.35 w 0.12  clears 0.12 (median 0.35) 
+ASIC_REF_VCM     L1 (98.630,139.200)-(99.750,138.080) len  1.58 w 0.12  clears 0.11 (median 0.19) 
+ASIC_REF_VCM     L1 (99.750,130.900)-(99.750,130.500) len  0.40 w 0.12  clears 0.12 (median 0.24) 
+ASIC_REF_VCM     L1 (99.970,130.280)-(99.970,129.537) len  0.74 w 0.33  clears 0.33 (median 0.32) 
+ASIC_REF_VCM     L1 (99.583,128.800)-(99.583,127.386) len  1.41 w 0.36  clears 0.36 (median 0.35) 
+ASIC_REF_VCM     L1 (99.583,127.386)-(99.583,126.555) len  0.83 w 0.23  clears 0.23 (median 0.23) 
+ASIC_REF_VCM     L1 (98.630,140.380)-(98.630,139.200) len  1.18 w 0.20  clears 0.19 (median 0.19) 
+ASIC_REF_VCM     L1 (99.970,129.537)-(99.583,129.150) len  0.55 w 0.12  clears 0.12 (median 0.12) 
+ASIC_REF_VCM     L1 (99.750,138.080)-(99.750,137.900) len  0.18 w 0.19  clears 0.19 (median 0.25) 
+ASIC_REF_VCM     L1 (99.750,130.500)-(99.970,130.280) len  0.31 w 0.12  clears 0.12 (median 0.15) 
+ASIC_REF_VCM     L8 (92.200,147.860)-(92.200,149.080) len  1.22 w 0.25  clears 0.25 (median 0.60) part
+ASIC_REF_VCM     L8 (92.700,147.860)-(92.700,149.080) len  1.22 w 0.25  clears 0.25 (median 0.33) part
+ASIC_REF_VCM     L8 (99.583,126.380)-(99.583,125.330) len  1.05 w 0.30  clears 0.30 (median 0.55) part
+ASIC_REF_VCM     L8 (99.583,119.020)-(99.583,119.770) len  0.75 w 0.30  clears 0.30 (median 0.55) 
+ASIC_REF_VDD     L1 (99.370,140.320)-(99.370,139.200) len  1.12 w 0.20  clears 0.19 (median 0.33) part
+ASIC_REF_VDD     L1 (100.250,145.300)-(100.250,141.200) len  4.10 w 0.20  clears 0.20 (median 0.25) 
+ASIC_REF_VDD     L1 (101.983,126.800)-(101.983,126.950) len  0.15 w 0.23  clears 0.23 (median 0.23) 
+ASIC_REF_VDD     L1 (99.370,139.200)-(101.983,136.587) len  3.70 w 0.12  clears 0.11 (median 0.19) 
+ASIC_REF_VDD     L1 (101.983,136.587)-(101.983,126.555) len 10.03 w 0.20  clears 0.20 (median 0.19) 
+ASIC_REF_VDD     L1 (100.500,146.710)-(100.500,145.900) len  0.81 w 0.33  clears 0.33 (median 0.32) 
+ASIC_REF_VDD     L1 (100.250,141.200)-(99.370,140.320) len  1.24 w 0.12  clears 0.12 (median 0.20) part
+ASIC_REF_VDD     L1 (101.983,118.600)-(101.983,118.420) len  0.18 w 0.23  clears 0.23 (median 0.23) 
+ASIC_REF_VDD     L1 (100.500,145.900)-(100.250,145.650) len  0.35 w 0.12  clears 0.12 (median 0.14) 
+ASIC_REF_VDD     L1 (100.250,145.650)-(100.250,145.300) len  0.35 w 0.12  clears 0.12 (median 0.19) 
+ASIC_REF_VDD     L1 (101.300,147.510)-(100.500,146.710) len  1.13 w 0.32  clears 0.32 (median 0.38) 
+ASIC_REF_VDD     L8 (104.000,147.860)-(104.000,149.080) len  1.22 w 0.25  clears 0.25 (median 0.33) part
+ASIC_REF_VDD     L8 (101.983,125.950)-(102.603,125.330) len  0.88 w 0.30  clears 0.30 (median 0.55) 
+ASIC_REF_VDD     L8 (101.983,126.380)-(101.983,125.950) len  0.43 w 0.30  clears 0.30 (median 0.30) 
+ASIC_REF_VDD     L8 (103.500,147.860)-(103.500,149.080) len  1.22 w 0.25  clears 0.25 (median 0.60) part
+ASIC_REF_VDD     L8 (100.700,121.770)-(101.600,121.770) len  0.90 w 0.32  clears 0.32 (median 0.60) 
+ASIC_DVDD        L1 (98.383,126.300)-(98.383,125.250) len  1.05 w 0.23  clears 0.23 (median 0.23) 
+ASIC_DVDD        L1 (98.430,132.830)-(98.430,126.600) len  6.23 w 0.18  clears 0.18 (median 0.18) 
+ASIC_DVDD        L1 (99.000,133.400)-(98.430,132.830) len  0.81 w 0.18  clears 0.18 (median 0.52) 
+ASIC_DVDD        L1 (98.383,118.600)-(98.383,118.170) len  0.43 w 0.23  clears 0.23 (median 0.23) 
+ASIC_DVDD        L8 (98.383,126.730)-(98.383,125.330) len  1.40 w 0.29  clears 0.29 (median 0.48) part
+ASIC_VDD_DRIVER  L1 (99.400,130.500)-(99.620,130.280) len  0.31 w 0.16  clears 0.16 (median 0.19) 
+ASIC_VDD_DRIVER  L1 (99.183,129.100)-(99.183,126.555) len  2.54 w 0.23  clears 0.23 (median 0.22) 
+ASIC_VDD_DRIVER  L1 (99.400,138.060)-(99.400,137.850) len  0.21 w 0.19  clears 0.19 (median 0.24) 
+ASIC_VDD_DRIVER  L1 (99.150,141.600)-(99.150,141.300) len  0.30 w 0.23  clears 0.23 (median 0.38) 
+ASIC_VDD_DRIVER  L1 (99.150,141.300)-(98.260,140.410) len  1.26 w 0.15  clears 0.15 (median 0.23) part
+ASIC_VDD_DRIVER  L1 (99.620,129.537)-(99.183,129.100) len  0.62 w 0.16  clears 0.16 (median 0.16) 
+ASIC_VDD_DRIVER  L1 (99.183,118.600)-(99.183,118.170) len  0.43 w 0.23  clears 0.23 (median 0.23) 
+ASIC_VDD_DRIVER  L1 (99.400,137.850)-(99.400,130.500) len  7.35 w 0.24  clears 0.24 (median 0.23) 
+ASIC_VDD_DRIVER  L1 (98.260,139.200)-(99.400,138.060) len  1.61 w 0.12  clears 0.11 (median 0.19) 
+ASIC_VDD_DRIVER  L1 (98.260,140.410)-(98.260,139.200) len  1.21 w 0.33  clears 0.33 (median 0.32) 
+ASIC_VDD_DRIVER  L1 (99.183,126.800)-(99.183,127.200) len  0.40 w 0.23  clears 0.23 (median 0.23) 
+ASIC_VDD_DRIVER  L1 (99.620,130.280)-(99.620,129.537) len  0.74 w 0.16  clears 0.16 (median 0.15) 
+ASIC_VDD_DRIVER  L8 (99.183,127.900)-(99.400,128.120) len  0.31 w 0.30  clears 0.30 (median 0.51) 
+ASIC_VDD_DRIVER  L8 (99.660,141.600)-(99.150,141.600) len  0.51 w 0.35  clears 0.35 (median 0.60) 
+ASIC_VDD_DRIVER  L8 (99.300,141.150)-(99.300,141.600) len  0.45 w 0.30  clears 0.30 (median 0.60) 
+ASIC_VDD_DRIVER  L8 (99.183,126.730)-(99.183,127.900) len  1.17 w 0.30  clears 0.30 (median 0.30) 
+ASIC_VSS10       L1 (102.383,127.400)-(102.383,126.555) len  0.85 w 0.23  clears 0.23 (median 0.23) 
+ASIC_VSS10       L1 (102.383,138.070)-(102.383,136.400) len  1.67 w 0.15  clears 0.17 (median 0.22) 
+ASIC_VSS10       L1 (102.383,136.400)-(102.383,127.400) len  9.00 w 0.39  clears 0.39 (median 0.38) 
+ASIC_VSS10       L1 (102.383,118.600)-(102.383,118.170) len  0.43 w 0.23  clears 0.23 (median 0.23) 
+ASIC_VSS10       L1 (102.383,138.070)-(102.750,138.070) len  0.37 w 0.35  clears 0.35 (median 0.42) 
+ASIC_VSS10       L8 (109.225,134.610)-(109.225,135.700) len  1.09 w 0.25  clears 0.25 (median 0.25) 
+ASIC_VSS10       L8 (103.950,135.000)-(104.170,135.220) len  0.31 w 0.15  clears -0.05 (median 0.03) 
+ASIC_VSS10       L8 (104.170,135.596)-(104.170,137.390) len  1.79 w 0.37  clears 0.37 (median 0.60) part
+ASIC_VSS10       L8 (104.170,135.220)-(104.170,135.596) len  0.38 w 0.15  clears 0.01 (median 0.38) 
+ASIC_VSS10       L8 (103.950,133.741)-(103.950,135.000) len  1.26 w 0.15  clears 0.15 (median 0.23) part
+ASIC_VSS10       L8 (102.383,118.670)-(102.383,119.770) len  1.10 w 0.29  clears 0.29 (median 0.47) part
+ASIC_VSS10       L8 (109.675,134.610)-(109.675,135.700) len  1.09 w 0.25  clears 0.25 (median 0.25) 
+ASIC_VSS10       L8 (102.750,138.070)-(103.490,138.070) len  0.74 w 0.34  clears 0.34 (median 0.34) 
+ASIC_VSS10       L8 (110.125,134.610)-(110.125,135.700) len  1.09 w 0.25  clears 0.25 (median 0.25) 
+ASIC_VSS10       L8 (102.383,126.730)-(102.383,127.300) len  0.57 w 0.39  clears 0.39 (median 0.39) 
+ASIC_VSS10       L8 (102.383,127.300)-(101.600,128.083) len  1.11 w 0.39  clears 0.39 (median 0.60) part
+ASIC_VSS10       L8 (103.490,138.070)-(104.170,137.390) len  0.96 w 0.37  clears 0.37 (median 0.38) 
+ASIC_VDD_ADC     L1 (102.783,137.160)-(102.783,126.555) len 10.61 w 0.20  clears 0.20 (median 0.20) 
+ASIC_VDD_ADC     L1 (102.783,118.600)-(102.783,118.420) len  0.18 w 0.23  clears 0.23 (median 0.23) 
+ASIC_VDD_ADC     L8 (101.400,136.750)-(102.750,136.750) len  1.35 w 0.39  clears 0.39 (median 0.47) 
+ASIC_VDD_ADC     L8 (102.750,136.750)-(102.750,137.160) len  0.41 w 0.35  clears 0.35 (median 0.51) 
+ASIC_VDD_ADC     L8 (102.783,126.380)-(102.783,128.270) len  1.89 w 0.20  clears 0.20 (median 0.29) part
+ASIC_VDD10       L1 (99.250,129.850)-(98.783,129.380) len  0.66 w 0.31  clears 0.31 (median 0.54) 
+ASIC_VDD10       L1 (98.783,126.800)-(98.783,126.950) len  0.15 w 0.23  clears 0.23 (median 0.23) 
+ASIC_VDD10       L1 (98.783,127.365)-(98.783,126.555) len  0.81 w 0.23  clears 0.23 (median 0.23) 
+ASIC_VDD10       L1 (98.783,129.380)-(98.783,127.365) len  2.01 w 0.31  clears 0.31 (median 0.31) 
+ASIC_VDD10       L1 (98.783,118.600)-(98.783,118.420) len  0.18 w 0.23  clears 0.23 (median 0.23) 
+ASIC_VDD10       L8 (94.650,133.760)-(94.650,135.700) len  1.94 w 0.25  clears 0.25 (median 0.60) part
+ASIC_VDD10       L8 (98.783,126.380)-(98.783,128.270) len  1.89 w 0.29  clears 0.29 (median 0.29) 
+ASIC_VDD10       L8 (94.150,134.710)-(94.150,135.700) len  0.99 w 0.25  clears 0.25 (median 0.25) 
+ASIC_VDD_CGEN    L1 (89.250,138.328)-(89.250,137.277) len  1.05 w 0.29  clears 0.29 (median 0.42) part
+ASIC_VDD_CGEN    L1 (89.250,142.900)-(89.100,142.900) len  0.15 w 0.26  clears 0.26 (median 0.39) 
+ASIC_VDD_CGEN    L1 (91.983,121.555)-(91.983,123.845) len  2.29 w 0.23  clears 0.23 (median 0.23) 
+ASIC_VDD_CGEN    L1 (89.250,149.600)-(89.250,149.255) len  0.35 w 0.29  clears 0.29 (median 0.56) 
+ASIC_VDD_CGEN    L1 (89.250,151.200)-(89.550,150.900) len  0.42 w 0.20  clears 0.20 (median 0.26) 
+ASIC_VDD_CGEN    L1 (89.250,151.690)-(89.250,151.200) len  0.49 w 0.29  clears 0.29 (median 0.56) 
+ASIC_VDD_CGEN    L1 (91.983,122.700)-(90.900,122.700) len  1.08 w 0.39  clears 0.39 (median 0.60) part
+ASIC_VDD_CGEN    L1 (89.550,149.900)-(89.250,149.600) len  0.42 w 0.20  clears 0.20 (median 0.26) 
+
+mm under 0.4 per net/layer: {('VIN_3V3', 1): 3.1, ('VIN_3V3', 8): 15.0, ('ASIC_VDD_FE', 1): 23.0, ('ASIC_VDD_FE', 8): 4.9, ('ASIC_REF_VCM', 1): 21.2, ('ASIC_REF_VCM', 8): 4.2, ('ASIC_REF_VDD', 1): 23.2, ('ASIC_REF_VDD', 8): 4.6, ('ASIC_DVDD', 1): 8.5, ('ASIC_DVDD', 8): 1.4, ('ASIC_VDD_DRIVER', 1): 17.0, ('ASIC_VDD_DRIVER', 8): 2.4, ('ASIC_VSS10', 1): 12.3, ('ASIC_VSS10', 8): 11.5, ('ASIC_VDD_ADC', 1): 10.8, ('ASIC_VDD_ADC', 8): 3.6, ('ASIC_VDD10', 1): 3.8, ('ASIC_VDD10', 8): 4.8, ('ASIC_VDD_CGEN', 1): 6.3} total 181.8

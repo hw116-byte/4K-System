@@ -1,0 +1,32 @@
+FPGA-LDO A layout V34 in frame V10 against the model order files (layout V32 in frame V8, order_frame_V8_Plan_B), row by row.
+
+CPL: 83 rows here, 82 in the model; designators only here: ['J7']; only in the model: none; rows identical in all five columns: 82
+  new row: J7,109.2000mm,-144.9500mm,Top,0.0
+  CPL row order, the new J7 row left out: identical
+  no other CPL row differs: every fitted part of layout V32 sits in layout V34 at the same place, side and angle (checked above against the V34 board file itself, not only against the model).
+
+BOM: 24 lines here, 23 in the model; part numbers only here: ['C2882892']; only in the model: none
+  new line: Comment: XKB Connection X4611WVS-01I-C40D44R2 upright pin, 1 pin, 0.5 mm square, 2.0 mm base (board value: ANIMAL_GND X4611WVS-01I-C40D44R2) | Designator: J7 | Footprint: XKB_X4611WVS-01I-C40D44_PinHeader_1x01_P2.00mm_Vertical_SMD | JLCPCB Part #: C2882892 | Qty: 1 | Note: J7, top: upright pin (animal ground). Its solder tail lies on the one pad (paste on the pad); the plastic base and the pin stand at the SOUTH end of the pad. Rotation 0 checked against your library footprint (pad and body).
+  BOM C501945 (L11,L12) column Note:
+      model: JLC stock read 2026-12-07 20:34 CST: 6 free to order, 10 needed for 5 boards: short. Schematic MPN field: TDK VLS201612HBX-6R8M-1 (6.8 uH 20 %, 2.0x1.6x1.2 mm, Isat 0.91 A, Itemp 0.87 A).
+      here:  JLC stock read 2026-12-07 22:17 CST: 6 free to order, 10 needed for 5 boards: short; also held in our JLC parts library. Schematic MPN field: TDK VLS201612HBX-6R8M-1 (6.8 uH 20 %, 2.0x1.6x1.2 mm, Isat 0.91 A, Itemp 0.87 A).
+  BOM C670975 (U1) column Note:
+      model: JLC stock read 2026-12-07 20:34 CST: 0 free to order, 5 needed for 5 boards: out of stock. Only the -12 version is acceptable (LT3582EUD-12#PBF or #TRPBF); no base LT3582 and no -5.
+      here:  JLC stock read 2026-12-07 22:17 CST: 0 free to order, 5 needed for 5 boards: out of stock; bought for this board in our paid JLC parts order (Global Sourcing), expected in our JLC parts library about 29 Dec 2026. Only the -12 version is acceptable (LT3582EUD-12#PBF or #TRPBF); no base LT3582 and no -5.
+  BOM C2862700 (U3,U4,U5,U7) column Note:
+      model: JLC stock read 2026-12-07 20:34 CST: 0 free to order, 20 needed for 5 boards: out of stock.
+      here:  JLC stock read 2026-12-07 22:17 CST: 0 free to order, 20 needed for 5 boards: out of stock; bought for this board in our paid JLC parts order (Global Sourcing), expected in our JLC parts library about 29 Dec 2026.
+  BOM line order, the new line left out: identical; the new line sits at place 14 (designator order)
+
+Pin-1 table: 18 lines here (with the header), 17 in the model; added: the J7 row; other lines that differ: 0
+  new row: J7,C2882892,Top,0,109.200,-144.950,the one pad (pin at its south end),AGND,1,0.000,0.000
+  every other line identical in every cell, header included.
+
+parts_status.csv: 24 part numbers here, 23 in the model; only here: ['C2882892']. Stock numbers are today's read (2026-12-07 22:17 CST); model read 2026-12-07 20:34 CST.
+  C2882892 X4611WVS-01I-C40D44R2: new, "in stock" (orderable 8279, need 5)
+
+Gerber ZIP: model 20 files -> here 20 files; names the same apart from the project name: True.
+  outline file: same segments as the model. NPTH file: same 24 holes. PTH file: the same 15 half-hole hits; through vias model 150 -> here 150.
+
+PROBE_MAP.csv: 16 cells differ from the model table (kind 1, nearest_gnd_pad 6, note 1, pad_mm 1, ref 1, x_mm 3, y_mm 3); list in checks/probe_map_vs_model_V32.json.
+  TP6 (AGND test pad, 1.5 x 2.5 mm, V32) is now J7, the upright AGND pin (C2882892) on a 0.89 x 3.5 mm pad at (109.20, 144.95), pin at (109.20, 145.90); TP3 and TP9 moved to make room; the rows that measure to the nearest ground pad change with them.

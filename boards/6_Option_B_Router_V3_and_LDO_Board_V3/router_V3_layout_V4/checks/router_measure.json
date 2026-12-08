@@ -1,0 +1,2031 @@
+{
+ "outline": {
+  "items": 4,
+  "shapes": [
+   "S_SEGMENT"
+  ],
+  "line_width": [
+   0.05
+  ],
+  "west": 88.655,
+  "east": 111.345,
+  "north": 110.315,
+  "south": 127.935,
+  "size": [
+   22.69,
+   17.62
+  ],
+  "closed_rectangle": true,
+  "note": "west/east/north/south = centre of the Edge.Cuts lines (KiCad coordinates, mm); the Gerber outline is the same line, Gerber Y = minus KiCad Y"
+ },
+ "vias_total": 394,
+ "vias": [
+  {
+   "span": "L1-L2",
+   "kind": "laser",
+   "hole": 0.1,
+   "land": 0.26,
+   "ring": 0.08,
+   "count": 48
+  },
+  {
+   "span": "L1-L6",
+   "kind": "through",
+   "hole": 0.15,
+   "land": 0.35,
+   "ring": 0.1,
+   "count": 149
+  },
+  {
+   "span": "L2-L5",
+   "kind": "buried",
+   "hole": 0.15,
+   "land": 0.35,
+   "ring": 0.1,
+   "count": 65
+  },
+  {
+   "span": "L5-L6",
+   "kind": "laser",
+   "hole": 0.1,
+   "land": 0.26,
+   "ring": 0.08,
+   "count": 132
+  }
+ ],
+ "arcs": 0,
+ "pads_total": 328,
+ "pads_with_hole": 0,
+ "pad_sizes": {
+  "J3": {
+   "0.23 x 0.66": 80,
+   "0.35 x 0.66": 4
+  },
+  "J4": {
+   "0.2 x 0.7": 80
+  },
+  "J5": {
+   "0.2 x 0.7": 80
+  },
+  "J6": {
+   "0.2 x 0.7": 80
+  },
+  "J7": {
+   "0.89 x 3.5": 1
+  },
+  "R6": {
+   "0.54 x 0.64": 2
+  },
+  "TP7": {
+   "1 x 1": 1
+  }
+ },
+ "pads_by_part": {
+  "J3": {
+   "pads": 84,
+   "with_paste": 84,
+   "with_mask_opening": 84,
+   "side": [
+    "top"
+   ]
+  },
+  "J4": {
+   "pads": 80,
+   "with_paste": 80,
+   "with_mask_opening": 80,
+   "side": [
+    "bottom"
+   ]
+  },
+  "J5": {
+   "pads": 80,
+   "with_paste": 80,
+   "with_mask_opening": 80,
+   "side": [
+    "bottom"
+   ]
+  },
+  "J6": {
+   "pads": 80,
+   "with_paste": 80,
+   "with_mask_opening": 80,
+   "side": [
+    "bottom"
+   ]
+  },
+  "J7": {
+   "pads": 1,
+   "with_paste": 1,
+   "with_mask_opening": 1,
+   "side": [
+    "top"
+   ]
+  },
+  "R6": {
+   "pads": 2,
+   "with_paste": 2,
+   "with_mask_opening": 2,
+   "side": [
+    "top"
+   ]
+  },
+  "TP7": {
+   "pads": 1,
+   "with_paste": 0,
+   "with_mask_opening": 1,
+   "side": [
+    "top"
+   ]
+  }
+ },
+ "nearest_pad_to_edge": {
+  "west_any_pad": {
+   "distance": 2.678,
+   "ref": "J3",
+   "pad": "MP",
+   "side": "top",
+   "paste": true,
+   "x": 91.508,
+   "y": 112.158
+  },
+  "west_pad_with_paste": {
+   "distance": 2.678,
+   "ref": "J3",
+   "pad": "MP",
+   "side": "top",
+   "paste": true,
+   "x": 91.508,
+   "y": 112.158
+  },
+  "east_any_pad": {
+   "distance": 0.315,
+   "ref": "R6",
+   "pad": "2",
+   "side": "top",
+   "paste": true,
+   "x": 110.76,
+   "y": 117.8
+  },
+  "east_pad_with_paste": {
+   "distance": 0.315,
+   "ref": "R6",
+   "pad": "2",
+   "side": "top",
+   "paste": true,
+   "x": 110.76,
+   "y": 117.8
+  },
+  "north_any_pad": {
+   "distance": 1.313,
+   "ref": "J4",
+   "pad": "1",
+   "side": "bottom",
+   "paste": true,
+   "x": 91.983,
+   "y": 111.978
+  },
+  "north_pad_with_paste": {
+   "distance": 1.313,
+   "ref": "J4",
+   "pad": "1",
+   "side": "bottom",
+   "paste": true,
+   "x": 91.983,
+   "y": 111.978
+  },
+  "south_any_pad": {
+   "distance": 0.835,
+   "ref": "J7",
+   "pad": "1",
+   "side": "top",
+   "paste": true,
+   "x": 110.0,
+   "y": 125.35
+  },
+  "south_pad_with_paste": {
+   "distance": 0.835,
+   "ref": "J7",
+   "pad": "1",
+   "side": "top",
+   "paste": true,
+   "x": 110.0,
+   "y": 125.35
+  }
+ },
+ "via_ends_in_pads": [
+  {
+   "kind": "laser",
+   "ref": "J3",
+   "side": "top",
+   "count": 39,
+   "land_wider_than_pad": 39
+  },
+  {
+   "kind": "laser",
+   "ref": "J4",
+   "side": "bottom",
+   "count": 39,
+   "land_wider_than_pad": 39
+  },
+  {
+   "kind": "laser",
+   "ref": "J5",
+   "side": "bottom",
+   "count": 40,
+   "land_wider_than_pad": 40
+  },
+  {
+   "kind": "laser",
+   "ref": "J6",
+   "side": "bottom",
+   "count": 41,
+   "land_wider_than_pad": 41
+  },
+  {
+   "kind": "laser",
+   "ref": "J7",
+   "side": "top",
+   "count": 4,
+   "land_wider_than_pad": 0
+  },
+  {
+   "kind": "laser",
+   "ref": "TP7",
+   "side": "top",
+   "count": 1,
+   "land_wider_than_pad": 0
+  },
+  {
+   "kind": "through",
+   "ref": "J3",
+   "side": "top",
+   "count": 2,
+   "land_wider_than_pad": 2
+  },
+  {
+   "kind": "through",
+   "ref": "J4",
+   "side": "bottom",
+   "count": 2,
+   "land_wider_than_pad": 2
+  },
+  {
+   "kind": "through",
+   "ref": "J5",
+   "side": "bottom",
+   "count": 40,
+   "land_wider_than_pad": 40
+  }
+ ],
+ "via_ends_in_pads_total": {
+  "laser": 164,
+  "through": 44,
+  "buried": 0
+ },
+ "through_vias_in_a_pad_on_both_sides": [
+  {
+   "x": 92.383,
+   "y": 112.068,
+   "pads": [
+    "J3.3",
+    "J4.3"
+   ]
+  },
+  {
+   "x": 92.783,
+   "y": 112.068,
+   "pads": [
+    "J3.5",
+    "J4.5"
+   ]
+  }
+ ],
+ "through_vias_with_an_end_in_a_pad": 42,
+ "stacks": {
+  "count": 42,
+  "by_kinds": {
+   "buried+laser": 42
+  },
+  "same_net": 42,
+  "by_bottom_part": {
+   "J5": 40,
+   "J6": 2
+  },
+  "by_top_part": {
+   "none": 42
+  },
+  "by_row_y": {
+   "123.485": 20,
+   "121.915": 2,
+   "123.835": 20
+  },
+  "list": [
+   {
+    "x": 91.983,
+    "y": 123.485,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/ASIC_VDD_CGEN"
+    ],
+    "bottom_pad": "J5.1",
+    "top_pad": null
+   },
+   {
+    "x": 92.383,
+    "y": 121.915,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "GND"
+    ],
+    "bottom_pad": "J6.4",
+    "top_pad": null
+   },
+   {
+    "x": 92.383,
+    "y": 123.835,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "GND"
+    ],
+    "bottom_pad": "J5.3",
+    "top_pad": null
+   },
+   {
+    "x": 92.783,
+    "y": 121.915,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "GND"
+    ],
+    "bottom_pad": "J6.6",
+    "top_pad": null
+   },
+   {
+    "x": 92.783,
+    "y": 123.485,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "GND"
+    ],
+    "bottom_pad": "J5.5",
+    "top_pad": null
+   },
+   {
+    "x": 93.183,
+    "y": 123.835,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/BOARD3_CLK"
+    ],
+    "bottom_pad": "J5.7",
+    "top_pad": null
+   },
+   {
+    "x": 93.583,
+    "y": 123.485,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/ASIC6_READ"
+    ],
+    "bottom_pad": "J5.9",
+    "top_pad": null
+   },
+   {
+    "x": 93.983,
+    "y": 123.835,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/ASIC6_DATA8"
+    ],
+    "bottom_pad": "J5.11",
+    "top_pad": null
+   },
+   {
+    "x": 94.383,
+    "y": 123.485,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/ASIC6_DATA7"
+    ],
+    "bottom_pad": "J5.13",
+    "top_pad": null
+   },
+   {
+    "x": 94.783,
+    "y": 123.835,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/ASIC6_DATA6"
+    ],
+    "bottom_pad": "J5.15",
+    "top_pad": null
+   },
+   {
+    "x": 95.183,
+    "y": 123.485,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/ASIC6_DATA5"
+    ],
+    "bottom_pad": "J5.17",
+    "top_pad": null
+   },
+   {
+    "x": 95.583,
+    "y": 123.835,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/ASIC6_CLK32MHz_Out"
+    ],
+    "bottom_pad": "J5.19",
+    "top_pad": null
+   },
+   {
+    "x": 95.983,
+    "y": 123.485,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/ASIC6_SYNC"
+    ],
+    "bottom_pad": "J5.21",
+    "top_pad": null
+   },
+   {
+    "x": 96.383,
+    "y": 123.835,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/STIM_CHIP4_SPI_DR"
+    ],
+    "bottom_pad": "J5.23",
+    "top_pad": null
+   },
+   {
+    "x": 96.783,
+    "y": 123.485,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/STIM_CHIP4_SPI_DL"
+    ],
+    "bottom_pad": "J5.25",
+    "top_pad": null
+   },
+   {
+    "x": 97.183,
+    "y": 123.835,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/ASIC6_DATA4"
+    ],
+    "bottom_pad": "J5.27",
+    "top_pad": null
+   },
+   {
+    "x": 97.583,
+    "y": 123.485,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/ASIC6_DATA3"
+    ],
+    "bottom_pad": "J5.29",
+    "top_pad": null
+   },
+   {
+    "x": 97.983,
+    "y": 123.835,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/ASIC6_DATA2"
+    ],
+    "bottom_pad": "J5.31",
+    "top_pad": null
+   },
+   {
+    "x": 98.383,
+    "y": 123.485,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/ASIC6_DATA1"
+    ],
+    "bottom_pad": "J5.33",
+    "top_pad": null
+   },
+   {
+    "x": 98.783,
+    "y": 123.835,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/ASIC5_READ"
+    ],
+    "bottom_pad": "J5.35",
+    "top_pad": null
+   },
+   {
+    "x": 99.183,
+    "y": 123.485,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/ASIC5_DATA8"
+    ],
+    "bottom_pad": "J5.37",
+    "top_pad": null
+   },
+   {
+    "x": 99.583,
+    "y": 123.835,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/ASIC5_DATA7"
+    ],
+    "bottom_pad": "J5.39",
+    "top_pad": null
+   },
+   {
+    "x": 99.983,
+    "y": 123.485,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/ASIC5_DATA6"
+    ],
+    "bottom_pad": "J5.41",
+    "top_pad": null
+   },
+   {
+    "x": 100.383,
+    "y": 123.835,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/ASIC5_DATA5"
+    ],
+    "bottom_pad": "J5.43",
+    "top_pad": null
+   },
+   {
+    "x": 100.783,
+    "y": 123.485,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/ASIC5_CLK32MHz_Out"
+    ],
+    "bottom_pad": "J5.45",
+    "top_pad": null
+   },
+   {
+    "x": 101.183,
+    "y": 123.835,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/ASIC5_SYNC"
+    ],
+    "bottom_pad": "J5.47",
+    "top_pad": null
+   },
+   {
+    "x": 101.583,
+    "y": 123.485,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/STIM_CHB_SHARED"
+    ],
+    "bottom_pad": "J5.49",
+    "top_pad": null
+   },
+   {
+    "x": 101.983,
+    "y": 123.835,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/STIM_EN_SHARED"
+    ],
+    "bottom_pad": "J5.51",
+    "top_pad": null
+   },
+   {
+    "x": 102.383,
+    "y": 123.485,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/STIM_CLK_SHARED"
+    ],
+    "bottom_pad": "J5.53",
+    "top_pad": null
+   },
+   {
+    "x": 102.783,
+    "y": 123.835,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/STIM_START_SHARED"
+    ],
+    "bottom_pad": "J5.55",
+    "top_pad": null
+   },
+   {
+    "x": 103.183,
+    "y": 123.485,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/STIM_CHIP3_SPI_DR"
+    ],
+    "bottom_pad": "J5.57",
+    "top_pad": null
+   },
+   {
+    "x": 103.583,
+    "y": 123.835,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/STIM_CHIP3_SPI_DL"
+    ],
+    "bottom_pad": "J5.59",
+    "top_pad": null
+   },
+   {
+    "x": 103.983,
+    "y": 123.485,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/BOARD3_SPI_LATCH"
+    ],
+    "bottom_pad": "J5.61",
+    "top_pad": null
+   },
+   {
+    "x": 104.383,
+    "y": 123.835,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/BOARD3_SPI_CLK"
+    ],
+    "bottom_pad": "J5.63",
+    "top_pad": null
+   },
+   {
+    "x": 104.783,
+    "y": 123.485,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/FE_RESET_SHARED"
+    ],
+    "bottom_pad": "J5.65",
+    "top_pad": null
+   },
+   {
+    "x": 105.183,
+    "y": 123.835,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/IMP_TST_SHARED"
+    ],
+    "bottom_pad": "J5.67",
+    "top_pad": null
+   },
+   {
+    "x": 105.583,
+    "y": 123.485,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/ASIC_AC_IN"
+    ],
+    "bottom_pad": "J5.69",
+    "top_pad": null
+   },
+   {
+    "x": 105.983,
+    "y": 123.835,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/CHIP_RESET_SHARED"
+    ],
+    "bottom_pad": "J5.71",
+    "top_pad": null
+   },
+   {
+    "x": 106.383,
+    "y": 123.485,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/ASIC5_DATA4"
+    ],
+    "bottom_pad": "J5.73",
+    "top_pad": null
+   },
+   {
+    "x": 106.783,
+    "y": 123.835,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/ASIC5_DATA3"
+    ],
+    "bottom_pad": "J5.75",
+    "top_pad": null
+   },
+   {
+    "x": 107.183,
+    "y": 123.485,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/ASIC5_DATA2"
+    ],
+    "bottom_pad": "J5.77",
+    "top_pad": null
+   },
+   {
+    "x": 107.583,
+    "y": 123.835,
+    "spans": [
+     "L2-L5",
+     "L5-L6"
+    ],
+    "kinds": [
+     "buried",
+     "laser"
+    ],
+    "nets": [
+     "/ASIC5_DATA1"
+    ],
+    "bottom_pad": "J5.79",
+    "top_pad": null
+   }
+  ]
+ },
+ "zones": {
+  "L1": [
+   {
+    "net": "GND",
+    "filled_pieces": 1,
+    "outline_segments": 104
+   },
+   {
+    "net": "/AGND",
+    "filled_pieces": 1,
+    "outline_segments": 20
+   },
+   {
+    "net": "GND",
+    "filled_pieces": 1,
+    "outline_segments": 4
+   },
+   {
+    "net": "GND",
+    "filled_pieces": 1,
+    "outline_segments": 20
+   },
+   {
+    "net": "/AGND",
+    "filled_pieces": 1,
+    "outline_segments": 48
+   },
+   {
+    "net": "GND",
+    "filled_pieces": 2,
+    "outline_segments": 152
+   },
+   {
+    "net": "GND",
+    "filled_pieces": 2,
+    "outline_segments": 12
+   }
+  ],
+  "L2": [
+   {
+    "net": "/ASIC_VDD_CGEN",
+    "filled_pieces": 1,
+    "outline_segments": 92
+   },
+   {
+    "net": "GND",
+    "filled_pieces": 1,
+    "outline_segments": 12
+   },
+   {
+    "net": "/AGND",
+    "filled_pieces": 1,
+    "outline_segments": 75
+   }
+  ],
+  "L3": [
+   {
+    "net": "GND",
+    "filled_pieces": 1,
+    "outline_segments": 3158
+   }
+  ],
+  "L4": [
+   {
+    "net": "GND",
+    "filled_pieces": 1,
+    "outline_segments": 3158
+   }
+  ],
+  "L5": [
+   {
+    "net": "/AGND",
+    "filled_pieces": 1,
+    "outline_segments": 61
+   },
+   {
+    "net": "GND",
+    "filled_pieces": 1,
+    "outline_segments": 24
+   },
+   {
+    "net": "/ASIC_VDD_CGEN",
+    "filled_pieces": 1,
+    "outline_segments": 56
+   }
+  ],
+  "L6": [
+   {
+    "net": "GND",
+    "filled_pieces": 1,
+    "outline_segments": 8
+   },
+   {
+    "net": "GND",
+    "filled_pieces": 1,
+    "outline_segments": 26
+   },
+   {
+    "net": "GND",
+    "filled_pieces": 3,
+    "outline_segments": 20
+   },
+   {
+    "net": "GND",
+    "filled_pieces": 1,
+    "outline_segments": 25
+   },
+   {
+    "net": "GND",
+    "filled_pieces": 2,
+    "outline_segments": 12
+   },
+   {
+    "net": "GND",
+    "filled_pieces": 4,
+    "outline_segments": 180
+   },
+   {
+    "net": "GND",
+    "filled_pieces": 1,
+    "outline_segments": 22
+   },
+   {
+    "net": "GND",
+    "filled_pieces": 1,
+    "outline_segments": 269
+   },
+   {
+    "net": "/AGND",
+    "filled_pieces": 1,
+    "outline_segments": 12
+   }
+  ]
+ },
+ "zones_by_layer": {
+  "L1": {
+   "GND": 5,
+   "/AGND": 2
+  },
+  "L2": {
+   "/ASIC_VDD_CGEN": 1,
+   "GND": 1,
+   "/AGND": 1
+  },
+  "L3": {
+   "GND": 1
+  },
+  "L4": {
+   "GND": 1
+  },
+  "L5": {
+   "/AGND": 1,
+   "GND": 1,
+   "/ASIC_VDD_CGEN": 1
+  },
+  "L6": {
+   "GND": 8,
+   "/AGND": 1
+  }
+ },
+ "rule_areas": [
+  {
+   "name": "LOWER_ASIC_SIDE_PIN_KO",
+   "layers": [
+    "L6"
+   ]
+  }
+ ],
+ "copper_spacing_different_nets": {
+  "L1": {
+   "least": 0.1,
+   "between": [
+    "track 0.300 wide (100.783, 125.000)-(101.183, 125.000) [GND]",
+    "track 0.300 wide (99.983, 125.000)-(100.383, 125.000) [/AGND]"
+   ]
+  },
+  "L2": {
+   "least": 0.1005,
+   "between": [
+    "track 0.100 wide (105.583, 123.950)-(105.883, 124.250) [/ASIC_AC_IN]",
+    "zone fill /AGND [/AGND]"
+   ]
+  },
+  "L3": {
+   "least": 0.1005,
+   "between": [
+    "through via L1-L6 land 0.35 (100.183, 124.500) [/AGND]",
+    "zone fill GND [GND]"
+   ]
+  },
+  "L4": {
+   "least": 0.1005,
+   "between": [
+    "through via L1-L6 land 0.35 (100.183, 124.500) [/AGND]",
+    "zone fill GND [GND]"
+   ]
+  },
+  "L5": {
+   "least": 0.1005,
+   "between": [
+    "through via L1-L6 land 0.35 (92.383, 112.068) [GND]",
+    "zone fill /ASIC_VDD_CGEN [/ASIC_VDD_CGEN]"
+   ]
+  },
+  "L6": {
+   "least": 0.1,
+   "between": [
+    "track 0.300 wide (100.783, 116.850)-(101.183, 116.850) [GND]",
+    "track 0.300 wide (99.983, 116.850)-(100.383, 116.850) [/AGND]"
+   ]
+  }
+ },
+ "copper_spacing_by_kind": {
+  "L1": {
+   "pad-pad": {
+    "least": 0.17,
+    "between": [
+     "pad J3.2 (91.983, 114.868) [/ASIC8_READ]",
+     "pad J3.4 (92.383, 114.868) [/ASIC8_DATA8]"
+    ]
+   },
+   "pad-track": {
+    "least": 0.185,
+    "between": [
+     "track 0.200 wide (92.383, 112.158)-(92.383, 112.900) [GND]",
+     "pad J3.1 (91.983, 112.158) [/ASIC_VDD_CGEN]"
+    ]
+   },
+   "pad-via": {
+    "least": 0.11,
+    "between": [
+     "through via L1-L6 land 0.35 (92.383, 112.068) [GND]",
+     "pad J3.1 (91.983, 112.158) [/ASIC_VDD_CGEN]"
+    ]
+   },
+   "pad-zone": {
+    "least": 0.1005,
+    "between": [
+     "pad R6.1 (109.740, 117.800) [/ASIC_AC_IN]",
+     "zone fill GND [GND]"
+    ]
+   },
+   "track-track": {
+    "least": 0.1,
+    "between": [
+     "track 0.300 wide (100.783, 125.000)-(101.183, 125.000) [GND]",
+     "track 0.300 wide (99.983, 125.000)-(100.383, 125.000) [/AGND]"
+    ]
+   },
+   "track-via": {
+    "least": 0.105,
+    "between": [
+     "track 0.240 wide (101.583, 125.100)-(101.583, 127.265) [/ASIC_VDD_FE_J5]",
+     "through via L1-L6 land 0.35 (101.183, 125.515) [GND]"
+    ]
+   },
+   "track-zone": {
+    "least": 0.1005,
+    "between": [
+     "track 0.200 wide (108.600, 117.800)-(109.740, 117.800) [/ASIC_AC_IN]",
+     "zone fill GND [GND]"
+    ]
+   },
+   "via-via": {
+    "least": 0.1288,
+    "between": [
+     "laser via L1-L2 land 0.26 (91.983, 111.900) [/ASIC_VDD_CGEN]",
+     "through via L1-L6 land 0.35 (92.383, 112.068) [GND]"
+    ]
+   },
+   "via-zone": {
+    "least": 0.1005,
+    "between": [
+     "through via L1-L6 land 0.35 (101.583, 125.865) [/ASIC_VDD_FE_J5]",
+     "zone fill GND [GND]"
+    ]
+   },
+   "zone-zone": {
+    "least": 0.1003,
+    "between": [
+     "zone fill /AGND [/AGND]",
+     "zone fill GND [GND]"
+    ]
+   }
+  },
+  "L2": {
+   "track-track": {
+    "least": 0.15,
+    "between": [
+     "track 0.100 wide (101.483, 120.400)-(101.183, 120.700) [/ASIC5_SYNC]",
+     "track 0.100 wide (101.733, 112.750)-(101.733, 120.550) [/STIM_CHB_SHARED]"
+    ]
+   },
+   "track-via": {
+    "least": 0.105,
+    "between": [
+     "track 0.100 wide (100.513, 115.400)-(100.513, 118.350) [/ASIC5_DATA5]",
+     "through via L1-L6 land 0.35 (100.183, 115.900) [/AGND]"
+    ]
+   },
+   "track-zone": {
+    "least": 0.1005,
+    "between": [
+     "track 0.100 wide (105.583, 123.950)-(105.883, 124.250) [/ASIC_AC_IN]",
+     "zone fill /AGND [/AGND]"
+    ]
+   },
+   "via-via": {
+    "least": 0.1288,
+    "between": [
+     "laser via L1-L2 land 0.26 (91.983, 111.900) [/ASIC_VDD_CGEN]",
+     "through via L1-L6 land 0.35 (92.383, 112.068) [GND]"
+    ]
+   },
+   "via-zone": {
+    "least": 0.1005,
+    "between": [
+     "through via L1-L6 land 0.35 (92.383, 112.068) [GND]",
+     "zone fill /ASIC_VDD_CGEN [/ASIC_VDD_CGEN]"
+    ]
+   },
+   "zone-zone": {
+    "least": 0.152,
+    "between": [
+     "zone fill /ASIC_VDD_CGEN [/ASIC_VDD_CGEN]",
+     "zone fill GND [GND]"
+    ]
+   }
+  },
+  "L3": {
+   "via-via": {
+    "least": 0.1815,
+    "between": [
+     "buried via L2-L5 land 0.35 (91.983, 123.485) [/ASIC_VDD_CGEN]",
+     "buried via L2-L5 land 0.35 (92.383, 123.835) [GND]"
+    ]
+   },
+   "via-zone": {
+    "least": 0.1005,
+    "between": [
+     "through via L1-L6 land 0.35 (100.183, 124.500) [/AGND]",
+     "zone fill GND [GND]"
+    ]
+   }
+  },
+  "L4": {
+   "via-via": {
+    "least": 0.1815,
+    "between": [
+     "buried via L2-L5 land 0.35 (91.983, 123.485) [/ASIC_VDD_CGEN]",
+     "buried via L2-L5 land 0.35 (92.383, 123.835) [GND]"
+    ]
+   },
+   "via-zone": {
+    "least": 0.1005,
+    "between": [
+     "through via L1-L6 land 0.35 (100.183, 124.500) [/AGND]",
+     "zone fill GND [GND]"
+    ]
+   }
+  },
+  "L5": {
+   "track-track": {
+    "least": 0.15,
+    "between": [
+     "track 0.100 wide (101.733, 112.750)-(101.733, 120.550) [/STIM_CHB_SHARED]",
+     "track 0.100 wide (101.183, 112.600)-(101.483, 112.900) [/ASIC1_SYNC]"
+    ]
+   },
+   "track-via": {
+    "least": 0.105,
+    "between": [
+     "track 0.100 wide (100.513, 115.400)-(100.513, 118.350) [/ASIC1_DATA5]",
+     "through via L1-L6 land 0.35 (100.183, 115.900) [/AGND]"
+    ]
+   },
+   "track-zone": {
+    "least": 0.177,
+    "between": [
+     "track 0.200 wide (91.983, 111.800)-(91.983, 123.485) [/ASIC_VDD_CGEN]",
+     "zone fill GND [GND]"
+    ]
+   },
+   "via-via": {
+    "least": 0.1316,
+    "between": [
+     "laser via L5-L6 land 0.26 (91.983, 121.740) [/ASIC_VDD_CGEN]",
+     "buried via L2-L5 land 0.35 (92.383, 121.915) [GND]"
+    ]
+   },
+   "via-zone": {
+    "least": 0.1005,
+    "between": [
+     "through via L1-L6 land 0.35 (92.383, 112.068) [GND]",
+     "zone fill /ASIC_VDD_CGEN [/ASIC_VDD_CGEN]"
+    ]
+   },
+   "zone-zone": {
+    "least": 0.152,
+    "between": [
+     "zone fill GND [GND]",
+     "zone fill /ASIC_VDD_CGEN [/ASIC_VDD_CGEN]"
+    ]
+   }
+  },
+  "L6": {
+   "pad-pad": {
+    "least": 0.2,
+    "between": [
+     "pad J4.50 (101.583, 115.058) [/ASIC_VDD_FE_J6]",
+     "pad J4.52 (101.983, 115.058) [/ASIC_REF_VDD_J6]"
+    ]
+   },
+   "pad-track": {
+    "least": 0.2,
+    "between": [
+     "track 0.200 wide (91.983, 123.660)-(91.620, 123.660) [/ASIC_VDD_CGEN]",
+     "pad J5.3 (92.383, 123.660) [GND]"
+    ]
+   },
+   "pad-via": {
+    "least": 0.125,
+    "between": [
+     "through via L1-L6 land 0.35 (92.383, 112.068) [GND]",
+     "pad J4.1 (91.983, 111.978) [/ASIC_VDD_CGEN]"
+    ]
+   },
+   "pad-zone": {
+    "least": 0.102,
+    "between": [
+     "pad J4.7 (93.183, 111.978) [/BOARD1_CLK]",
+     "zone fill GND [GND]"
+    ]
+   },
+   "track-track": {
+    "least": 0.1,
+    "between": [
+     "track 0.300 wide (100.783, 116.850)-(101.183, 116.850) [GND]",
+     "track 0.300 wide (99.983, 116.850)-(100.383, 116.850) [/AGND]"
+    ]
+   },
+   "track-via": {
+    "least": 0.125,
+    "between": [
+     "track 0.200 wide (101.183, 125.900)-(101.183, 125.000) [GND]",
+     "through via L1-L6 land 0.35 (101.583, 125.865) [/ASIC_VDD_FE_J5]"
+    ]
+   },
+   "track-zone": {
+    "least": 0.1005,
+    "between": [
+     "track 0.200 wide (98.383, 126.740)-(98.383, 125.865) [/ASIC_DVDD_J5]",
+     "zone fill GND [GND]"
+    ]
+   },
+   "via-via": {
+    "least": 0.1345,
+    "between": [
+     "laser via L5-L6 land 0.26 (91.983, 112.250) [/ASIC_VDD_CGEN]",
+     "through via L1-L6 land 0.35 (92.383, 112.068) [GND]"
+    ]
+   },
+   "via-zone": {
+    "least": 0.1005,
+    "between": [
+     "through via L1-L6 land 0.35 (100.183, 124.500) [/AGND]",
+     "zone fill GND [GND]"
+    ]
+   },
+   "zone-zone": {
+    "least": 0.1055,
+    "between": [
+     "zone fill GND [GND]",
+     "zone fill /AGND [/AGND]"
+    ]
+   }
+  }
+ },
+ "hole_wall_to_other_net_copper": {
+  "L1": {
+   "least": 0.2005,
+   "between": [
+    "through via hole 0.15 L1-L6 (101.583, 125.865) [/ASIC_VDD_FE_J5]",
+    "zone fill GND [GND]"
+   ]
+  },
+  "L2": {
+   "least": 0.2005,
+   "between": [
+    "through via hole 0.15 L1-L6 (92.383, 112.068) [GND]",
+    "zone fill /ASIC_VDD_CGEN [/ASIC_VDD_CGEN]"
+   ]
+  },
+  "L3": {
+   "least": 0.2005,
+   "between": [
+    "through via hole 0.15 L1-L6 (100.183, 124.500) [/AGND]",
+    "zone fill GND [GND]"
+   ]
+  },
+  "L4": {
+   "least": 0.2005,
+   "between": [
+    "through via hole 0.15 L1-L6 (100.183, 124.500) [/AGND]",
+    "zone fill GND [GND]"
+   ]
+  },
+  "L5": {
+   "least": 0.2005,
+   "between": [
+    "through via hole 0.15 L1-L6 (92.383, 112.068) [GND]",
+    "zone fill /ASIC_VDD_CGEN [/ASIC_VDD_CGEN]"
+   ]
+  },
+  "L6": {
+   "least": 0.2005,
+   "between": [
+    "through via hole 0.15 L1-L6 (100.183, 124.500) [/AGND]",
+    "zone fill GND [GND]"
+   ]
+  }
+ },
+ "copper_to_board_edge": {
+  "L1": {
+   "least": 0.3005,
+   "item": "zone fill GND [GND]",
+   "edge": "east"
+  },
+  "L2": {
+   "least": 0.315,
+   "item": "zone fill /AGND [/AGND]",
+   "edge": "east"
+  },
+  "L3": {
+   "least": 0.3005,
+   "item": "zone fill GND [GND]",
+   "edge": "east"
+  },
+  "L4": {
+   "least": 0.3005,
+   "item": "zone fill GND [GND]",
+   "edge": "east"
+  },
+  "L5": {
+   "least": 0.315,
+   "item": "zone fill /AGND [/AGND]",
+   "edge": "east"
+  },
+  "L6": {
+   "least": 0.3005,
+   "item": "zone fill GND [GND]",
+   "edge": "east"
+  }
+ },
+ "least_copper_spacing": 0.1,
+ "least_hole_to_copper": 0.2005,
+ "least_copper_to_edge": 0.3005,
+ "least_via_hole_edge_to_board_edge": {
+  "least": 0.46,
+  "via": "through via L1-L6 (109.200, 110.850) [GND]"
+ },
+ "least_via_hole_edge_to_board_edge_by_kind": {
+  "laser": {
+   "least": 0.995,
+   "via": "(110.300, 120.650) [/AGND]"
+  },
+  "buried": {
+   "least": 2.12,
+   "via": "(90.850, 118.300) [/ASIC_VDD_CGEN]"
+  },
+  "through": {
+   "least": 0.46,
+   "via": "(109.200, 110.850) [GND]"
+  }
+ },
+ "track_widths": {
+  "L1": {
+   "0.1": 28,
+   "0.2": 19,
+   "0.24": 8,
+   "0.296": 8,
+   "0.3": 5
+  },
+  "L2": {
+   "0.1": 59,
+   "0.2": 1
+  },
+  "L3": {},
+  "L4": {},
+  "L5": {
+   "0.1": 53,
+   "0.2": 4
+  },
+  "L6": {
+   "0.1": 28,
+   "0.2": 53,
+   "0.296": 8,
+   "0.3": 2
+  }
+ },
+ "least_track_width": 0.1,
+ "legend_text": {
+  "count": 9,
+  "by_layer": {
+   "F.Silkscreen": 5,
+   "B.Silkscreen": 4
+  },
+  "sizes": {
+   "1 high / 0.15 stroke": 9
+  },
+  "least_height": 1.0,
+  "least_stroke": 0.15,
+  "items": [
+   {
+    "layer": "F.Silkscreen",
+    "text": "J3",
+    "owner": "board",
+    "height": 1.0,
+    "width": 1.0,
+    "stroke": 0.15,
+    "x": 99.783,
+    "y": 116.4
+   },
+   {
+    "layer": "F.Silkscreen",
+    "text": "OPT-B ROUTER V3",
+    "owner": "board",
+    "height": 1.0,
+    "width": 1.0,
+    "stroke": 0.15,
+    "x": 99.783,
+    "y": 119.2
+   },
+   {
+    "layer": "F.Silkscreen",
+    "text": "LAYOUT V4",
+    "owner": "board",
+    "height": 1.0,
+    "width": 1.0,
+    "stroke": 0.15,
+    "x": 99.783,
+    "y": 121.0
+   },
+   {
+    "layer": "F.Silkscreen",
+    "text": "J7 AGND",
+    "owner": "board",
+    "height": 1.0,
+    "width": 1.0,
+    "stroke": 0.15,
+    "x": 104.5345,
+    "y": 124.4
+   },
+   {
+    "layer": "F.Silkscreen",
+    "text": "TP7 R6",
+    "owner": "board",
+    "height": 1.0,
+    "width": 1.0,
+    "stroke": 0.15,
+    "x": 104.6,
+    "y": 117.8
+   },
+   {
+    "layer": "B.Silkscreen",
+    "text": "OPT-B ROUTER V3",
+    "owner": "board",
+    "height": 1.0,
+    "width": 1.0,
+    "stroke": 0.15,
+    "x": 99.783,
+    "y": 116.85
+   },
+   {
+    "layer": "B.Silkscreen",
+    "text": "J4",
+    "owner": "board",
+    "height": 1.0,
+    "width": 1.0,
+    "stroke": 0.15,
+    "x": 110.15,
+    "y": 113.518
+   },
+   {
+    "layer": "B.Silkscreen",
+    "text": "J6",
+    "owner": "board",
+    "height": 1.0,
+    "width": 1.0,
+    "stroke": 0.15,
+    "x": 110.15,
+    "y": 120.2
+   },
+   {
+    "layer": "B.Silkscreen",
+    "text": "J5",
+    "owner": "board",
+    "height": 1.0,
+    "width": 1.0,
+    "stroke": 0.15,
+    "x": 110.15,
+    "y": 125.2
+   }
+  ]
+ },
+ "legend_graphics_by_owner_and_width": {
+  "F.Silkscreen": {
+   "J3 0.12": 9
+  },
+  "B.Silkscreen": {
+   "J5 0.12": 9,
+   "J4 0.12": 9,
+   "J6 0.12": 9
+  }
+ },
+ "stackup": [
+  {
+   "layer": "F.SilkS",
+   "type": "Top Silk Screen",
+   "thickness": null,
+   "material": null
+  },
+  {
+   "layer": "F.Paste",
+   "type": "Top Solder Paste",
+   "thickness": null,
+   "material": null
+  },
+  {
+   "layer": "F.Mask",
+   "type": "Top Solder Mask",
+   "thickness": 0.01,
+   "material": null
+  },
+  {
+   "layer": "F.Cu",
+   "type": "copper",
+   "thickness": 0.035,
+   "material": null
+  },
+  {
+   "layer": "dielectric 1",
+   "type": "prepreg",
+   "thickness": 0.071,
+   "material": "1078 RC69% (S1000-2M)"
+  },
+  {
+   "layer": "In1.Cu",
+   "type": "copper",
+   "thickness": 0.03,
+   "material": null
+  },
+  {
+   "layer": "dielectric 2",
+   "type": "prepreg",
+   "thickness": 0.201,
+   "material": "7628 RC50% (S1000-2M)"
+  },
+  {
+   "layer": "In2.Cu",
+   "type": "copper",
+   "thickness": 0.03,
+   "material": null
+  },
+  {
+   "layer": "dielectric 3",
+   "type": "core",
+   "thickness": 0.83,
+   "material": "S1000-2M core 0.9 mm with 1/1 oz copper"
+  },
+  {
+   "layer": "In3.Cu",
+   "type": "copper",
+   "thickness": 0.03,
+   "material": null
+  },
+  {
+   "layer": "dielectric 4",
+   "type": "prepreg",
+   "thickness": 0.201,
+   "material": "7628 RC50% (S1000-2M)"
+  },
+  {
+   "layer": "In4.Cu",
+   "type": "copper",
+   "thickness": 0.03,
+   "material": null
+  },
+  {
+   "layer": "dielectric 5",
+   "type": "prepreg",
+   "thickness": 0.071,
+   "material": "1078 RC69% (S1000-2M)"
+  },
+  {
+   "layer": "B.Cu",
+   "type": "copper",
+   "thickness": 0.035,
+   "material": null
+  },
+  {
+   "layer": "B.Mask",
+   "type": "Bottom Solder Mask",
+   "thickness": 0.01,
+   "material": null
+  },
+  {
+   "layer": "B.Paste",
+   "type": "Bottom Solder Paste",
+   "thickness": null,
+   "material": null
+  },
+  {
+   "layer": "B.SilkS",
+   "type": "Bottom Silk Screen",
+   "thickness": null,
+   "material": null
+  }
+ ],
+ "stackup_copper_and_dielectric_total": 1.564,
+ "board_thickness_setting": 1.584,
+ "title_block": {
+  "title": "Option B Router V3 \u00b7 Layout V4",
+  "rev": "V4",
+  "date": "2026-12-07"
+ },
+ "J7": {
+  "footprint": "XKB_X4611WVS-01I-C40D44_PinHeader_1x01_P2.00mm_Vertical_SMD",
+  "x": 110.0,
+  "y": 125.35,
+  "rot": 180.0,
+  "side": "top",
+  "body_rect": [
+   109.0,
+   123.4,
+   111.0,
+   125.4
+  ],
+  "pin_rect": [
+   109.75,
+   124.15,
+   110.25,
+   124.65
+  ],
+  "pin_axis": [
+   110.0,
+   124.4
+  ],
+  "pin_size": [
+   0.5,
+   0.5
+  ],
+  "tail_rect": [
+   109.75,
+   125.4,
+   110.25,
+   126.6
+  ],
+  "courtyard": [
+   108.75,
+   123.15,
+   111.25,
+   127.35
+  ],
+  "pin_end": "north",
+  "pin_axis_from_pad_centre": [
+   0.0,
+   -0.95
+  ],
+  "body_centre": [
+   110.0,
+   124.4
+  ],
+  "pin_axis_from_body_centre": [
+   0.0,
+   0.0
+  ],
+  "body_to_east_edge": 0.345,
+  "body_to_west_edge": 20.345,
+  "body_north_end_to_north_edge": 13.085,
+  "body_south_end_to_south_edge": 2.535,
+  "tail_end_to_south_edge": 1.335,
+  "tail_inside_pad": true,
+  "pin_inside_pad_in_plan": true,
+  "courtyard_to_east_edge": 0.095,
+  "courtyard_past_east_edge": -0.095,
+  "courtyard_to_south_edge": 0.585,
+  "courtyard_north_end_to_north_edge": 12.835,
+  "east_edge_outer_side_of_drawn_line": 111.37,
+  "body_to_outer_side_of_drawn_east_line": 0.37,
+  "pads": [
+   {
+    "x": 110.0,
+    "y": 125.35,
+    "size": [
+     0.89,
+     3.5
+    ],
+    "bbox": [
+     109.555,
+     123.6,
+     110.445,
+     127.1
+    ],
+    "net": "/AGND",
+    "paste": true,
+    "mask": true,
+    "num": "1"
+   }
+  ],
+  "pad_to_south_edge": 0.835,
+  "pad_to_east_edge": 0.9,
+  "pad_north_end_to_north_edge": 13.285,
+  "pad_past_body_south": 1.7,
+  "pad_under_body": 1.8,
+  "nearest_other_top_pads_to_body": [
+   {
+    "gap": 5.1002,
+    "ref": "TP7",
+    "pad": "1"
+   },
+   {
+    "gap": 5.28,
+    "ref": "R6",
+    "pad": "1"
+   },
+   {
+    "gap": 5.28,
+    "ref": "R6",
+    "pad": "2"
+   }
+  ],
+  "nearest_other_top_pads_to_J7_pad": [
+   {
+    "gap": 5.3344,
+    "ref": "TP7",
+    "pad": "1"
+   },
+   {
+    "gap": 5.48,
+    "ref": "R6",
+    "pad": "1"
+   },
+   {
+    "gap": 5.4802,
+    "ref": "R6",
+    "pad": "2"
+   }
+  ],
+  "via_ends_in_J7_pads": [
+   [
+    "laser",
+    "J7",
+    "1",
+    "top",
+    109.7,
+    125.6,
+    "/AGND"
+   ],
+   [
+    "laser",
+    "J7",
+    "1",
+    "top",
+    110.0,
+    126.62,
+    "/AGND"
+   ],
+   [
+    "laser",
+    "J7",
+    "1",
+    "top",
+    110.3,
+    125.6,
+    "/AGND"
+   ],
+   [
+    "laser",
+    "J7",
+    "1",
+    "top",
+    110.3,
+    126.62,
+    "/AGND"
+   ]
+  ],
+  "vias_under_body": 0,
+  "models": [
+   "${KIPRJMOD}/models/XKB/XKB_X4611WVS-01I-C40D44.wrl"
+  ]
+ }
+}

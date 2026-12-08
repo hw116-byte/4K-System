@@ -1,0 +1,60 @@
+Option B Router V3, layout V4 (J7 = upright pin) : JLC order files V2. Build log, 7 Dec 2026 (America/Chicago).
+Work folder ~/kicad_work/ROUTER_V3_L4_ORDER/ (new). Nothing uploaded to JLC, nothing copied to the Desktop workspace, no commit.
+Tools: kicad-cli 10.0.6 and KiCad's Python 3.9 (/Applications/KiCad/KiCad.app/...). System python3 -I only for jlc_stock.py (as the JLC parts rule says),
+easyeda_lib.py, libangle.py, pin_model.py and reading JSON. No KiCad window, no desktop control.
+
+Source (read only): ~/kicad_work/OPTB_ROUTER_V3_LAYOUT_V4/project/ (17 files)
+  Option_B_Router_V3.kicad_pcb  SHA-256 73138ba0dc00af882b42a618329dfe3d062d7efc81c546d1968e3ad3eb3f1afd  (edited 7 Dec 2026, 21:33 CST)
+  Option_B_Router_V3.kicad_sch  SHA-256 31149767ba4c40666e658ce19198bb4f3348c8401ece42a811cc600ed4b7b328  (edited 7 Dec 2026, 21:33 CST)
+  out/Option_B_Router_V3_Layout_V4_KiCad.zip   SHA-256 c107dd945014d8c98ae813e0711c80016db22efe5447710ac296942a7d15de33
+  out/Option_B_Router_V3_schematic_V4.pdf      SHA-256 03efd38ae177adb7a6c3220143488326608caaa71416f97e721819ec614ca4c7
+Model (read only, none of its scripts run in place): ~/kicad_work/ROUTER_V3_L3_ORDER/ (layout V3 order files V1, WAGO wire terminal).
+
+21:37  rsync of the source project -> router/src/ ; all 17 files byte for byte (checked again after every export and check).
+21:37  14 scripts copied from the model's scripts/ and rewritten: ROUTER_V3_L3_ORDER -> ROUTER_V3_L4_ORDER, OPTB_ROUTER_V3_LAYOUT_V3 -> ..._V4,
+       "layout V3" -> "layout V4", order_V1 -> order_V2, Layout_V3 -> Layout_V4, schematic_V3 -> schematic_V4. Grep for absolute paths, ~/, cd and other
+       folders before the first run: every path left points into this work folder, or (read only) at the layout V4 source. deliver.sh, facts.py,
+       readback.py, readback_extra.py, gerber_cmp.py were not copied and not run.
+21:37  export_router.sh (zsh): 13 Gerbers, 5 drill files, drill maps and report, placement, assembly / layer / schematic PDFs, schematic BOM.
+21:38  board_dump.py -> router/aux/board.json ; fields.py -> aux/router/fields.json ; body_centres.py -> router/aux/body_centres.json.
+21:38  JLC library footprints read again with curl (default client name; only the part number is sent) for C294544, C312960, C25744, C2882892
+       -> aux/easyeda/ + read_time.txt ; easyeda_lib.py -> aux/lib_easyeda.json. The C2882892 footprint is the same as the 21:23 read of the layout
+       session; the other three are the same as the model's 18:26 read.
+21:39  ERC and DRC (--schematic-parity --severity-all, saved and --refill-zones) on router/src -> checks/router_erc.json, router_drc.json,
+       router_drc_refill.json : 0 ERC violations; 0 errors, 0 unconnected, 0 parity, 42 holes_co_located warnings, both DRC runs.
+21:39  jlc_measure.py -> checks/router_jlc_hdi_measure_raw.txt.
+21:40  measure_board.py -> router/aux/measure.json. J7 BLOCK REWRITTEN for the pin: base (2.0 x 2.0 mm), pin (0.5 mm square) and solder tail from the
+       three F.Fab rectangles of the footprint, the one pad, the courtyard, and their distances to the east and south edges.
+21:41  libangle.py -> router/aux/libangle.json. J7 CHECK REWRITTEN: one pad at the library origin fits at every angle, so the angle is the one where
+       JLC's pad box and JLC's component-shape layer (the base) lie on the board's pad and base. 180 deg: pad centre 0.000, pad box 0.000,
+       body box 0.0001 mm. 0 deg 1.900, 90 deg 1.305, 270 deg 1.305 mm.
+21:42  JLC's 3D model of the pin (uuid ac7f9ba6162e45ae9c55fbafbfa19840, the layout session's download, same SHA-256) -> aux/easyeda_3d/ ;
+       pin_model.py (new) -> router/aux/pin_model.json : 0.5 x 0.5 mm pin on the centre of the base, 4.0 mm above the base, tail reaching 2.2 mm.
+       The model draws the tail 0.75 to 1.25 mm BELOW the underside of the base; not checked against the datasheet, not used in the notes.
+21:42  Live JLC stock: python3 -I ~/.claude/skills/jlc-parts/jlc_stock.py --need <qty> <C-number> for the 4 BOM lines (read 2026-12-07 21:42 CST)
+       -> router/aux/jlc_stock_text.txt, jlc_stock_raw.json. (A first call with a wrongly split argument failed inside jlc_stock.py; repeated.)
+21:45  build_orders.py -> out/order_V2/ (12 files). REWRITTEN for the pin: own solve of the J7 angle (pad box + body box), pin-1 table row,
+       pin-1 drawing (base outline, pin, tail), BOM note, notes and both remarks. First run stopped on its own check: assembly remark 508 of 500
+       characters; shortened to 496. PCB remark 198 of 200 (text unchanged from order files V1: "No tabs: south edge, east edge at J7";
+       the Y range -123.000 to -127.935 is in the notes, it does not fit the 200 characters).
+21:47  readback2.py on router/gerber -> checks/router_readback.json : 0 problems.
+21:47  KiCad ZIP of the layout record unpacked into zipcheck/ ; DRC (saved, refill) and ERC there -> checks/router_drc_from_kicad_zip.json,
+       router_drc_from_kicad_zip_refill.json, router_erc_from_kicad_zip.json : same result as the direct run.
+21:48  build_orders.py again (drawing colours only), then verify_orders.py -> checks/order_verify.txt, router_readback_from_zip.json,
+       router_drill_counts.txt : all 68 checks passed, 0 failed, 0 skipped. (The model had 63; its 10 J7 / WAGO checks are replaced by 15 for the pin.)
+21:48  limits_table.py -> checks/router_jlc_hdi_limits.txt. JLC limit column carried over from the 26 Nov table; JLC's pages NOT read again.
+       J7 rows rewritten; two texts that were written out in the model are now read from the measurements.
+21:49  ~/kicad_work/final_check_2026-11-26/check_order.py (independent, read only, run with -B) -> checks/router_check_order_independent.txt.
+21:50  stage.py -> stage/ (order_V2/, checks/, scripts/, sha256.txt).
+
+Checks rewritten against the model (no limit made wider):
+  libangle.py / build_orders.py   angle of J7: the model compared pad centres (two pads); a one-pad part fits at every angle, so the pad box and the
+                                  body box are compared instead. Same limits: under 0.30 mm at the chosen angle, over 1.0 mm at every other angle.
+  verify_orders.py                J7 CPL row (now 110.0000, -125.3500, Top, 180.0); pad landing (under 0.001 mm, as before) plus body on body (0.001 mm);
+                                  other angles (the model's fixed pad-error numbers for the WAGO are replaced by "over 1.0 mm"); land pattern (size
+                                  difference 0, as before; pitch does not apply to one pad); "same wire-entry end" replaced by "tail inside the pad,
+                                  JLC 3D outline on the board's base + tail within 0.05 mm"; paste Gerber (one opening instead of two; mask and
+                                  copper added); notes statements (14 instead of 8); remark boxes; new: nothing of the WAGO left in the files;
+                                  new: the no-tab stretch covers the J7 courtyard and starts south of R6.
+  measure_board.py, limits_table.py   J7 block and J7 rows.
+Not done here: JLC's limit pages were not read again; no order was uploaded; the pin's height above the board was not checked.

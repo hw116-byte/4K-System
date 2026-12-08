@@ -1,0 +1,370 @@
+{
+ "MB3": {
+  "value": "mech tab W1, 5 x 0.60 mm holes",
+  "holes": [
+   [
+    88.46,
+    135.14
+   ],
+   [
+    88.46,
+    136.09
+   ],
+   [
+    88.46,
+    137.04
+   ],
+   [
+    88.46,
+    137.99
+   ],
+   [
+    88.46,
+    138.94
+   ]
+  ],
+  "smallest_gap_mm": 0.22,
+  "smallest_on": "L1",
+  "smallest_item": "pour: /ASIC_VDD_CGEN (L1_PWR_ASIC_VDD_CGEN)",
+  "per_layer": {
+   "L1": {
+    "gap": 0.22,
+    "item": "pour: /ASIC_VDD_CGEN (L1_PWR_ASIC_VDD_CGEN)"
+   },
+   "L2": {
+    "gap": 0.22,
+    "item": "pour: AGND (L2_AGND_PLANE)"
+   },
+   "L3": {
+    "gap": 0.22,
+    "item": "pour: GND (L3_GND_PLANE)"
+   },
+   "L4": {
+    "gap": 0.22,
+    "item": "pour: AGND (L4_AGND_PLANE)"
+   },
+   "L5": {
+    "gap": 0.22,
+    "item": "pour: /VIN_3V3 (L5_PWR_VIN_3V3)"
+   },
+   "L6": {
+    "gap": 0.22,
+    "item": "pour: GND (L6_GND_PLANE)"
+   },
+   "L7": {
+    "gap": 0.496,
+    "item": "track: /EN_ASIC_RAILS 0.15 mm wide, (89.200, 139.400)-(93.200, 139.400)"
+   },
+   "L8": {
+    "gap": 0.22,
+    "item": "pour: /STIM_PRE_POS (L8_PWR_STIM_PRE_POS)"
+   }
+  },
+  "nearest_by_kind": {
+   "track": {
+    "gap": 0.315,
+    "layer": "L1",
+    "item": "/ASIC_VDD_CGEN 0.35 mm wide, (89.250, 144.850)-(89.250, 134.550)"
+   },
+   "via": {
+    "gap": 1.031,
+    "layer": "L2",
+    "item": "AGND at (89.900, 135.650)"
+   },
+   "pad": {
+    "gap": 0.641,
+    "layer": "L8",
+    "item": "JP1.2 /STIM_PRE_POS"
+   },
+   "pour": {
+    "gap": 0.22,
+    "layer": "L1",
+    "item": "/ASIC_VDD_CGEN (L1_PWR_ASIC_VDD_CGEN)"
+   }
+  },
+  "tab_rectangle": [
+   86.68,
+   134.54,
+   88.68,
+   139.54
+  ],
+  "frame_items_in_tab_rectangle": [],
+  "tracks_crossing_tab": []
+ },
+ "MB4": {
+  "value": "mech tab E1, 5 x 0.60 mm holes",
+  "holes": [
+   [
+    111.54,
+    138.075
+   ],
+   [
+    111.54,
+    139.025
+   ],
+   [
+    111.54,
+    139.975
+   ],
+   [
+    111.54,
+    140.925
+   ],
+   [
+    111.54,
+    141.875
+   ]
+  ],
+  "smallest_gap_mm": 0.22,
+  "smallest_on": "L1",
+  "smallest_item": "pour: /VIN_3V3 (L1_PWR_VIN_3V3)",
+  "per_layer": {
+   "L1": {
+    "gap": 0.22,
+    "item": "pour: /VIN_3V3 (L1_PWR_VIN_3V3)"
+   },
+   "L2": {
+    "gap": 0.22,
+    "item": "pour: AGND (L2_AGND_PLANE)"
+   },
+   "L3": {
+    "gap": 0.22,
+    "item": "pour: GND (L3_GND_PLANE)"
+   },
+   "L4": {
+    "gap": 0.22,
+    "item": "pour: AGND (L4_AGND_PLANE)"
+   },
+   "L5": {
+    "gap": 0.22,
+    "item": "pour: /VIN_3V3 (L5_PWR_VIN_3V3)"
+   },
+   "L6": {
+    "gap": 0.22,
+    "item": "pour: GND (L6_GND_PLANE)"
+   },
+   "L7": {
+    "gap": 0.415,
+    "item": "track: /STIM_PRE_NEG 0.25 mm wide, (110.700, 141.500)-(110.700, 134.900)"
+   },
+   "L8": {
+    "gap": 0.22,
+    "item": "pour: /VIN_3V3 (L8_PWR_VIN_3V3)"
+   }
+  },
+  "nearest_by_kind": {
+   "track": {
+    "gap": 0.265,
+    "layer": "L8",
+    "item": "/VIN_3V3 0.25 mm wide, (110.850, 140.600)-(110.850, 144.600)"
+   },
+   "via": {
+    "gap": 1.373,
+    "layer": "L1",
+    "item": "/VIN_3V3 at (109.700, 137.900)"
+   },
+   "pad": {
+    "gap": 0.7,
+    "layer": "L1",
+    "item": "TP9.1 /STIM_PRE_NEG"
+   },
+   "pour": {
+    "gap": 0.22,
+    "layer": "L2",
+    "item": "AGND (L2_AGND_PLANE)"
+   }
+  },
+  "tab_rectangle": [
+   111.32,
+   137.475,
+   113.32,
+   142.475
+  ],
+  "frame_items_in_tab_rectangle": [],
+  "tracks_crossing_tab": []
+ },
+ "MB1": {
+  "value": "mech tab N1, 5 x 0.60 mm holes",
+  "holes": [
+   [
+    94.13,
+    110.12
+   ],
+   [
+    95.08,
+    110.12
+   ],
+   [
+    96.03,
+    110.12
+   ],
+   [
+    96.98,
+    110.12
+   ],
+   [
+    97.93,
+    110.12
+   ]
+  ],
+  "smallest_gap_mm": 0.22,
+  "smallest_on": "L2",
+  "smallest_item": "pour: AGND (L2_AGND_PLANE)",
+  "per_layer": {
+   "L1": {
+    "gap": 0.83,
+    "item": "track: /BOARD3_SPI_LATCH 0.10 mm wide, (93.550, 111.300)-(103.683, 111.300)"
+   },
+   "L2": {
+    "gap": 0.22,
+    "item": "pour: AGND (L2_AGND_PLANE)"
+   },
+   "L3": {
+    "gap": 0.22,
+    "item": "pour: GND (L3_GND_PLANE)"
+   },
+   "L4": {
+    "gap": 0.22,
+    "item": "pour: AGND (L4_AGND_PLANE)"
+   },
+   "L5": {
+    "gap": 0.807,
+    "item": "via: AGND at (95.950, 111.400)"
+   },
+   "L6": {
+    "gap": 0.22,
+    "item": "pour: GND (L6_GND_PLANE)"
+   },
+   "L7": {
+    "gap": 0.807,
+    "item": "via: AGND at (95.950, 111.400)"
+   },
+   "L8": {
+    "gap": 1.208,
+    "item": "pad: J4.21 /ASIC2_SYNC"
+   }
+  },
+  "nearest_by_kind": {
+   "track": {
+    "gap": 0.83,
+    "layer": "L1",
+    "item": "/BOARD3_SPI_LATCH 0.10 mm wide, (93.550, 111.300)-(103.683, 111.300)"
+   },
+   "via": {
+    "gap": 0.807,
+    "layer": "L2",
+    "item": "AGND at (95.950, 111.400)"
+   },
+   "pad": {
+    "gap": 1.208,
+    "layer": "L8",
+    "item": "J4.21 /ASIC2_SYNC"
+   },
+   "pour": {
+    "gap": 0.22,
+    "layer": "L2",
+    "item": "AGND (L2_AGND_PLANE)"
+   }
+  },
+  "tab_rectangle": [
+   93.53,
+   108.34,
+   98.53,
+   110.34
+  ],
+  "frame_items_in_tab_rectangle": [],
+  "tracks_crossing_tab": []
+ },
+ "MB2": {
+  "value": "mech tab S1, 5 x 0.60 mm holes",
+  "holes": [
+   [
+    101.9,
+    147.32
+   ],
+   [
+    102.85,
+    147.32
+   ],
+   [
+    103.8,
+    147.32
+   ],
+   [
+    104.75,
+    147.32
+   ],
+   [
+    105.7,
+    147.32
+   ]
+  ],
+  "smallest_gap_mm": 0.22,
+  "smallest_on": "L1",
+  "smallest_item": "pour: /VIN_3V3 (L1_PWR_VIN_3V3)",
+  "per_layer": {
+   "L1": {
+    "gap": 0.22,
+    "item": "pour: /VIN_3V3 (L1_PWR_VIN_3V3)"
+   },
+   "L2": {
+    "gap": 0.22,
+    "item": "pour: AGND (L2_AGND_PLANE)"
+   },
+   "L3": {
+    "gap": 0.22,
+    "item": "pour: GND (L3_GND_PLANE)"
+   },
+   "L4": {
+    "gap": 0.22,
+    "item": "pour: AGND (L4_AGND_PLANE)"
+   },
+   "L5": {
+    "gap": 0.22,
+    "item": "pour: /VIN_3V3 (L5_PWR_VIN_3V3)"
+   },
+   "L6": {
+    "gap": 0.22,
+    "item": "pour: GND (L6_GND_PLANE)"
+   },
+   "L7": {
+    "gap": 0.913,
+    "item": "via: GND at (101.080, 146.200)"
+   },
+   "L8": {
+    "gap": 0.495,
+    "item": "pour: /STIM_NEG_12V (L8_PWR_STIM_NEG_12V)"
+   }
+  },
+  "nearest_by_kind": {
+   "track": {
+    "gap": 0.903,
+    "layer": "L1",
+    "item": "/STIM_NEG_12V 0.25 mm wide, (105.450, 145.600)-(105.850, 146.000)"
+   },
+   "via": {
+    "gap": 0.913,
+    "layer": "L1",
+    "item": "GND at (101.080, 146.200)"
+   },
+   "pad": {
+    "gap": 0.73,
+    "layer": "L8",
+    "item": "C17.2 GND"
+   },
+   "pour": {
+    "gap": 0.22,
+    "layer": "L1",
+    "item": "/VIN_3V3 (L1_PWR_VIN_3V3)"
+   }
+  },
+  "tab_rectangle": [
+   101.3,
+   147.1,
+   106.3,
+   149.1
+  ],
+  "frame_items_in_tab_rectangle": [],
+  "tracks_crossing_tab": []
+ }
+}

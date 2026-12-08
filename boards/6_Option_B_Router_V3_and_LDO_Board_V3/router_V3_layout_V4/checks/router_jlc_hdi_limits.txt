@@ -1,0 +1,37 @@
+Option B Router V3, layout V4 (board file edited 7 Dec 2026, 21:33 CST) against JLC's published limits.
+JLC limit column: carried over from the layout V1 table of 26 Nov 2026; JLC's pages were NOT read again on 7 Dec 2026.
+  HDI limits read 19 Nov 2026: https://jlcpcb.com/pcb-fabrication/hdi-pcb and https://jlcpcb.com/help/article/hdi-pcb-capabilities-faq
+  Panel limits read 26 Nov 2026: https://jlcpcb.com/capabilities/pcb-capabilities and https://jlcpcb.com/help/article/pcb-panelization
+Layout V4 column: measured in this run with scripts/jlc_measure.py (raw output: router_jlc_hdi_measure_raw.txt), scripts/measure_board.py (router_measure.json),
+  board_dump.py and the Gerber read-back of the unpacked ZIP (router_readback_from_zip.json).
+
+Item                          JLC limit                                                             Router V3 layout V4                                                                                                   Result
+laser via hole                0.075 - 0.15 mm                                                       0.10 mm (48 L1-L2, 132 L5-L6)                                                                                         pass
+laser via land                hole + 0.15 = 0.25 mm                                                 0.26 mm                                                                                                               pass, 0.01 mm over the minimum
+laser via ring                0.075 mm                                                              0.080 mm                                                                                                              pass, 0.005 mm over the minimum
+laser dielectric, aspect      0.05 - 0.127 mm, 1:1 or less                                          0.071 mm (1078 prepreg), 0.71:1                                                                                       pass
+buried via hole (L2-L5)       0.15 - 0.55 mm                                                        0.15 mm (65)                                                                                                          pass, AT THE MINIMUM
+buried via land               hole + 0.15 = 0.30 mm                                                 0.35 mm                                                                                                               pass
+buried via core, aspect       core 0.30 mm or more, 16:1                                            core 0.83 mm, span 1.35 mm = 9.0:1                                                                                    pass
+through via hole              0.15 mm or more                                                       0.15 mm (149)                                                                                                         pass, AT THE MINIMUM (10.6:1 in 1.584 mm)
+through via land              hole + 0.10 = 0.25 mm                                                 0.35 mm                                                                                                               pass
+hole to hole, different nets  0.24 mm                                                               0.30 mm (same span), 0.309 mm (spans sharing a layer)                                                                 pass
+hole to hole, same net        0.13 mm                                                               0.19 mm (two L5-L6 laser vias in J6 pad 2; not counting the 42 stacks)                                                pass (was 0.25 mm on layout V1)
+hole to track                 0.15 mm                                                               0.201 mm least hole wall to copper of another net (measured), DRC 0 errors                                            pass
+blind via to routed edge      0.35 mm                                                               0.995 mm least laser via hole edge to outline (through via 0.46 mm)                                                   pass
+track / space                 3 / 3 mil (0.076 mm)                                                  0.10 / 0.100 mm (space measured on each layer: L1 0.1, L2 0.1005, L3 0.1005, L4 0.1005, L5 0.1005, L6 0.1)            pass; the space is AT THE BOARD'S OWN 0.10 mm RULE
+copper to routed edge         0.20 mm (routed / stamp-hole)                                         0.300 mm (L1 0.3005, L2 0.315, L3 0.3005, L4 0.3005, L5 0.315, L6 0.3005)                                             pass
+copper to V-cut edge          0.40 mm                                                               0.300 mm                                                                                                              UNDER: the board cannot be V-cut; panel with routed edges and stamp-hole tabs
+legend line width             0.15 mm                                                               0.12 mm on 9 top + 27 bottom lines (text stroke 0.15 mm)                                                              UNDER: connector outlines; notes ask JLC to widen them
+stacked vias                  stacked laser vias supported                                          42 L5-L6 laser vias on a L2-L5 buried via (same centre, same net) under J5 (40) and J6 (2)                            needs JLC's confirmation for this board
+                              (laser on buried accepted at capability level, JLC mail 20 Nov 2026)                                                                                                                        
+vias in pads                  accepted in principle, JLC checks                                     164 laser vias + 44 through-via ends in pads; 159 of the laser vias are in 0.20 / 0.23 mm wide pads at 0.4 mm pitch,  needs JLC's check
+                              0.4 mm pitch pads (20 Nov mail)                                       where the 0.26 and 0.35 mm lands are wider than the pads (0.10 mm clearance to the next pad holds, DRC 0 errors);     
+                                                                                                    4 in the J7 pad and 1 in TP7 lie inside the pad                                                                       
+assembly panel                70 x 70 mm minimum, Standard PCBA                                     22.69 x 17.62 mm board                                                                                                UNDER: needs a panel with rails
+part body to board edge (J7)  no JLC limit read                                                     J7 base 0.345 mm inside the east edge; its courtyard 0.095 mm inside the east edge                                    NOT CHECKED against a limit; no tab there (notes); needs JLC's check
+solder pad to board edge      no JLC limit read                                                     east 0.315 mm (R6 pad 2), south 0.835 mm (J7 pad 1), north 1.313 mm, west 2.678 mm                                    NOT CHECKED against a limit; needs JLC's check
+
+At or under a limit: buried via hole 0.15 mm and through via hole 0.15 mm (both the published minimum), laser land / ring (0.01 / 0.005 mm over),
+legend lines 0.12 mm, copper 0.30 mm from the edge (rules out V-cut), board size (needs a panel), copper spacing 0.10 mm (the board's own rule, above JLC's 0.076 mm).
+No limit read for: J7 base 0.345 mm from the east edge, R6 pad 0.315 mm from the east edge, J7 pad 0.835 mm from the south edge.

@@ -1,0 +1,1276 @@
+{
+ "folder": "/Users/howardwang/kicad_work/LDO_A_V33_ORDER/out/order_frame_V9_Plan_A/",
+ "made": "7 Dec 2026, 22:21 CST",
+ "gerber_zip": "FPGA_LDO_A_V33_Test_Frame_V9_gerbers.zip",
+ "gerber_files": [
+  "FPGA_LDO_A_V33_Test_Frame_V9-B_Mask.gbs",
+  "FPGA_LDO_A_V33_Test_Frame_V9-B_Paste.gbp",
+  "FPGA_LDO_A_V33_Test_Frame_V9-B_Silkscreen.gbo",
+  "FPGA_LDO_A_V33_Test_Frame_V9-Edge_Cuts.gm1",
+  "FPGA_LDO_A_V33_Test_Frame_V9-F_Mask.gts",
+  "FPGA_LDO_A_V33_Test_Frame_V9-F_Paste.gtp",
+  "FPGA_LDO_A_V33_Test_Frame_V9-F_Silkscreen.gto",
+  "FPGA_LDO_A_V33_Test_Frame_V9-L1_TOP_SIG_PWR.gtl",
+  "FPGA_LDO_A_V33_Test_Frame_V9-L2_AGND_PLANE.g1",
+  "FPGA_LDO_A_V33_Test_Frame_V9-L3_GND_PLANE.g2",
+  "FPGA_LDO_A_V33_Test_Frame_V9-L4_AGND_PLANE.g3",
+  "FPGA_LDO_A_V33_Test_Frame_V9-L5_PWR_PLANE.g4",
+  "FPGA_LDO_A_V33_Test_Frame_V9-L6_GND_PLANE.g5",
+  "FPGA_LDO_A_V33_Test_Frame_V9-L7_SIG_RAILS.g6",
+  "FPGA_LDO_A_V33_Test_Frame_V9-L8_BOT_PWR.gbl",
+  "FPGA_LDO_A_V33_Test_Frame_V9-NPTH.drl",
+  "FPGA_LDO_A_V33_Test_Frame_V9-PTH.drl",
+  "FPGA_LDO_A_V33_Test_Frame_V9-front-in1.drl",
+  "FPGA_LDO_A_V33_Test_Frame_V9-in1-in6.drl",
+  "FPGA_LDO_A_V33_Test_Frame_V9-in6-back.drl"
+ ],
+ "bom_lines": 25,
+ "placements": 84,
+ "top": 8,
+ "bottom": 76,
+ "cpl": [
+  [
+   "C1",
+   "Bottom",
+   108.0,
+   -145.6,
+   0,
+   180.0,
+   0.05
+  ],
+  [
+   "C2",
+   "Bottom",
+   110.4,
+   -145.6,
+   270,
+   270.0,
+   0.06
+  ],
+  [
+   "C3",
+   "Bottom",
+   106.9,
+   -140.3,
+   0,
+   180.0,
+   0.075
+  ],
+  [
+   "C11",
+   "Bottom",
+   103.9,
+   -140.3,
+   180,
+   0.0,
+   0.075
+  ],
+  [
+   "C14",
+   "Bottom",
+   92.7,
+   -143.4,
+   270,
+   270.0,
+   0.05
+  ],
+  [
+   "C15",
+   "Bottom",
+   95.0,
+   -143.75,
+   270,
+   270.0,
+   0.075
+  ],
+  [
+   "C16",
+   "Bottom",
+   98.5,
+   -146.0,
+   270,
+   270.0,
+   0.06
+  ],
+  [
+   "C17",
+   "Bottom",
+   100.6,
+   -146.2,
+   180,
+   0.0,
+   0.06
+  ],
+  [
+   "C21",
+   "Bottom",
+   106.6,
+   -142.8,
+   270,
+   270.0,
+   0.05
+  ],
+  [
+   "C51",
+   "Bottom",
+   101.0,
+   -122.7,
+   270,
+   270.0,
+   0.06
+  ],
+  [
+   "C53",
+   "Bottom",
+   98.15,
+   -122.2,
+   180,
+   0.0,
+   0.06
+  ],
+  [
+   "C54",
+   "Bottom",
+   89.95,
+   -122.2,
+   180,
+   0.0,
+   0.06
+  ],
+  [
+   "C55",
+   "Bottom",
+   102.0,
+   -122.7,
+   270,
+   270.0,
+   0.06
+  ],
+  [
+   "C56",
+   "Bottom",
+   90.3,
+   -144.4,
+   0,
+   180.0,
+   0.06
+  ],
+  [
+   "C57",
+   "Bottom",
+   99.59,
+   -122.7,
+   270,
+   270.0,
+   0.06
+  ],
+  [
+   "C201",
+   "Bottom",
+   98.625,
+   -132.48,
+   180,
+   0.0,
+   0.075
+  ],
+  [
+   "C202",
+   "Bottom",
+   98.625,
+   -138.57,
+   180,
+   0.0,
+   0.075
+  ],
+  [
+   "C203",
+   "Bottom",
+   102.205,
+   -135.9,
+   90,
+   90.0,
+   0.06
+  ],
+  [
+   "C301",
+   "Bottom",
+   110.25,
+   -126.33,
+   180,
+   0.0,
+   0.06
+  ],
+  [
+   "C302",
+   "Bottom",
+   110.25,
+   -123.37,
+   180,
+   0.0,
+   0.06
+  ],
+  [
+   "C401",
+   "Bottom",
+   98.15,
+   -126.33,
+   180,
+   0.0,
+   0.06
+  ],
+  [
+   "C402",
+   "Bottom",
+   98.15,
+   -123.37,
+   180,
+   0.0,
+   0.06
+  ],
+  [
+   "C501",
+   "Bottom",
+   89.95,
+   -126.33,
+   180,
+   0.0,
+   0.06
+  ],
+  [
+   "C502",
+   "Bottom",
+   89.95,
+   -123.37,
+   180,
+   0.0,
+   0.06
+  ],
+  [
+   "C601",
+   "Bottom",
+   104.275,
+   -132.48,
+   180,
+   0.0,
+   0.075
+  ],
+  [
+   "C602",
+   "Bottom",
+   104.275,
+   -138.57,
+   180,
+   0.0,
+   0.075
+  ],
+  [
+   "C603",
+   "Bottom",
+   107.855,
+   -135.9,
+   90,
+   90.0,
+   0.06
+  ],
+  [
+   "C701",
+   "Bottom",
+   89.95,
+   -140.02,
+   0,
+   180.0,
+   0.06
+  ],
+  [
+   "C702",
+   "Bottom",
+   89.95,
+   -142.98,
+   0,
+   180.0,
+   0.06
+  ],
+  [
+   "C801",
+   "Bottom",
+   92.975,
+   -132.48,
+   180,
+   0.0,
+   0.075
+  ],
+  [
+   "C802",
+   "Bottom",
+   92.975,
+   -138.57,
+   180,
+   0.0,
+   0.075
+  ],
+  [
+   "C803",
+   "Bottom",
+   96.555,
+   -135.9,
+   90,
+   90.0,
+   0.06
+  ],
+  [
+   "C901",
+   "Bottom",
+   95.45,
+   -129.71,
+   0,
+   180.0,
+   0.05
+  ],
+  [
+   "C902",
+   "Bottom",
+   94.925,
+   -122.95,
+   0,
+   180.0,
+   0.118
+  ],
+  [
+   "C903",
+   "Bottom",
+   91.775,
+   -126.04,
+   270,
+   270.0,
+   0.075
+  ],
+  [
+   "C1001",
+   "Bottom",
+   107.725,
+   -129.71,
+   0,
+   180.0,
+   0.05
+  ],
+  [
+   "C1002",
+   "Bottom",
+   106.75,
+   -122.95,
+   0,
+   180.0,
+   0.118
+  ],
+  [
+   "C1003",
+   "Bottom",
+   103.925,
+   -126.04,
+   270,
+   270.0,
+   0.075
+  ],
+  [
+   "C1004",
+   "Bottom",
+   103.45,
+   -122.85,
+   270,
+   270.0,
+   0.05
+  ],
+  [
+   "D11",
+   "Bottom",
+   96.8,
+   -142.4,
+   270,
+   90.0,
+   0.15
+  ],
+  [
+   "D12",
+   "Bottom",
+   103.9,
+   -145.5,
+   0,
+   0.0,
+   0.15
+  ],
+  [
+   "J1",
+   "Top",
+   91.255,
+   -127.0,
+   270,
+   270.0,
+   0.014
+  ],
+  [
+   "J2",
+   "Top",
+   108.755,
+   -127.0,
+   270,
+   270.0,
+   0.014
+  ],
+  [
+   "J3",
+   "Top",
+   99.783,
+   -113.513,
+   0,
+   0.0,
+   0.0
+  ],
+  [
+   "J4",
+   "Bottom",
+   99.783,
+   -113.518,
+   180,
+   0.0,
+   0.22
+  ],
+  [
+   "J5",
+   "Top",
+   125.27,
+   -127.43,
+   270,
+   0.0,
+   0.0
+  ],
+  [
+   "J7",
+   "Top",
+   108.8,
+   -144.95,
+   0,
+   0.0,
+   0.0
+  ],
+  [
+   "L11",
+   "Bottom",
+   94.45,
+   -140.55,
+   180,
+   0.0,
+   0.103
+  ],
+  [
+   "L12",
+   "Bottom",
+   103.85,
+   -142.9,
+   270,
+   270.0,
+   0.103
+  ],
+  [
+   "R1",
+   "Bottom",
+   109.4,
+   -140.3,
+   0,
+   180.0,
+   0.077
+  ],
+  [
+   "R2",
+   "Bottom",
+   109.95,
+   -116.45,
+   0,
+   180.0,
+   0.077
+  ],
+  [
+   "R3",
+   "Bottom",
+   109.95,
+   -118.35,
+   0,
+   180.0,
+   0.077
+  ],
+  [
+   "R4",
+   "Top",
+   110.5,
+   -115.65,
+   270,
+   270.0,
+   0.077
+  ],
+  [
+   "R5",
+   "Bottom",
+   109.95,
+   -117.4,
+   0,
+   180.0,
+   0.077
+  ],
+  [
+   "R6",
+   "Bottom",
+   110.4,
+   -111.45,
+   270,
+   270.0,
+   0.077
+  ],
+  [
+   "R16",
+   "Bottom",
+   101.08,
+   -125.85,
+   180,
+   0.0,
+   0.077
+  ],
+  [
+   "R17",
+   "Bottom",
+   101.08,
+   -126.8,
+   180,
+   0.0,
+   0.077
+  ],
+  [
+   "R18",
+   "Bottom",
+   101.08,
+   -124.9,
+   180,
+   0.0,
+   0.077
+  ],
+  [
+   "R19",
+   "Bottom",
+   101.08,
+   -127.75,
+   0,
+   180.0,
+   0.077
+  ],
+  [
+   "R20",
+   "Bottom",
+   89.55,
+   -116.95,
+   270,
+   270.0,
+   0.077
+  ],
+  [
+   "R21",
+   "Bottom",
+   89.55,
+   -118.92,
+   90,
+   90.0,
+   0.077
+  ],
+  [
+   "R22",
+   "Bottom",
+   100.05,
+   -129.85,
+   90,
+   90.0,
+   0.077
+  ],
+  [
+   "R23",
+   "Top",
+   110.42,
+   -117.65,
+   90,
+   90.0,
+   0.077
+  ],
+  [
+   "R24",
+   "Bottom",
+   104.65,
+   -129.85,
+   90,
+   90.0,
+   0.077
+  ],
+  [
+   "R25",
+   "Bottom",
+   108.5,
+   -116.95,
+   270,
+   270.0,
+   0.077
+  ],
+  [
+   "R26",
+   "Bottom",
+   103.45,
+   -129.85,
+   90,
+   90.0,
+   0.077
+  ],
+  [
+   "R27",
+   "Bottom",
+   108.5,
+   -118.92,
+   270,
+   270.0,
+   0.077
+  ],
+  [
+   "R28",
+   "Bottom",
+   89.45,
+   -111.55,
+   270,
+   270.0,
+   0.077
+  ],
+  [
+   "R201",
+   "Bottom",
+   101.175,
+   -135.9,
+   90,
+   90.0,
+   0.077
+  ],
+  [
+   "R601",
+   "Bottom",
+   106.825,
+   -135.9,
+   90,
+   90.0,
+   0.077
+  ],
+  [
+   "R801",
+   "Bottom",
+   95.525,
+   -135.9,
+   90,
+   90.0,
+   0.077
+  ],
+  [
+   "R802",
+   "Top",
+   95.0,
+   -137.2,
+   270,
+   270.0,
+   0.077
+  ],
+  [
+   "R901",
+   "Bottom",
+   93.075,
+   -126.04,
+   270,
+   270.0,
+   0.077
+  ],
+  [
+   "R1001",
+   "Bottom",
+   105.225,
+   -126.04,
+   270,
+   270.0,
+   0.077
+  ],
+  [
+   "U1",
+   "Bottom",
+   100.0,
+   -142.6,
+   0,
+   180.0,
+   0.062
+  ],
+  [
+   "U2",
+   "Bottom",
+   98.85,
+   -135.6,
+   180,
+   270.0,
+   0.043
+  ],
+  [
+   "U3",
+   "Bottom",
+   110.25,
+   -124.85,
+   270,
+   270.0,
+   0.0
+  ],
+  [
+   "U4",
+   "Bottom",
+   98.15,
+   -124.85,
+   270,
+   270.0,
+   0.0
+  ],
+  [
+   "U5",
+   "Bottom",
+   89.95,
+   -124.85,
+   270,
+   270.0,
+   0.0
+  ],
+  [
+   "U6",
+   "Bottom",
+   104.5,
+   -135.6,
+   180,
+   270.0,
+   0.043
+  ],
+  [
+   "U7",
+   "Bottom",
+   89.95,
+   -141.5,
+   90,
+   90.0,
+   0.0
+  ],
+  [
+   "U8",
+   "Bottom",
+   93.2,
+   -135.6,
+   180,
+   270.0,
+   0.043
+  ],
+  [
+   "U9",
+   "Bottom",
+   95.4,
+   -126.34,
+   0,
+   90.0,
+   0.043
+  ],
+  [
+   "U10",
+   "Bottom",
+   107.55,
+   -126.34,
+   0,
+   90.0,
+   0.043
+  ]
+ ],
+ "angle_offset_parts": [
+  "D11",
+  "D12",
+  "J5",
+  "U2",
+  "U6",
+  "U8",
+  "U9",
+  "U10"
+ ],
+ "pcb_remark": "FIRST 8-layer build (1+6+1 HDI): please confirm stack-up JLCH081611Y1-1078, 1.6 mm, buried vias L2-L7 before production. Ship whole in frame. Tracks cross 3 tabs on purpose: keep. Vias in pads flat.",
+ "pcb_remark_len": 198,
+ "asm_remark": "One board per 70 x 70 mm frame; CPL in Gerber coordinates. Place polarised parts by the pin-1 table (U1-U10, D11, D12, J1-J5, J7); D11/D12: your library pad 1 is the anode. U1: only LT3582EUD-12 (C670975). No substitution without asking. Bottom stencil 0.10 mm or stepped at U3/U4/U5/U7 (X2SON). J7 (C2882892) upright pin, top: tail on the pad, pin vertical at the south end. TP, JP1, JP2, NT1: bare copper, no part. J5 (C3405) through-hole on the frame. Confirm placement with us before production.",
+ "asm_remark_len": 499,
+ "stock": [
+  {
+   "c": "C602037",
+   "status": "in stock",
+   "need": 15,
+   "ob": 204348,
+   "st": 295303,
+   "lib": "Extended",
+   "mpn": "CL21A226MAYNNNE",
+   "refs": [
+    "C1",
+    "C14",
+    "C21"
+   ]
+  },
+  {
+   "c": "C307331",
+   "status": "in stock",
+   "need": 5,
+   "ob": 15539440,
+   "st": 20526790,
+   "lib": "Basic",
+   "mpn": "CL05B104KB54PNC",
+   "refs": [
+    "C2"
+   ]
+  },
+  {
+   "c": "C1705",
+   "status": "in stock",
+   "need": 10,
+   "ob": 2561310,
+   "st": 2665317,
+   "lib": "Extended",
+   "mpn": "CL10A475KP8NNNC",
+   "refs": [
+    "C3",
+    "C11"
+   ]
+  },
+  {
+   "c": "C5673",
+   "status": "in stock",
+   "need": 15,
+   "ob": 6385426,
+   "st": 6429592,
+   "lib": "Extended",
+   "mpn": "CL10A105KA8NNNC",
+   "refs": [
+    "C15",
+    "C903",
+    "C1003"
+   ]
+  },
+  {
+   "c": "C15195",
+   "status": "in stock",
+   "need": 10,
+   "ob": 4259175,
+   "st": 5503828,
+   "lib": "Basic",
+   "mpn": "CL05B103KB5NNNC",
+   "refs": [
+    "C16",
+    "C17"
+   ]
+  },
+  {
+   "c": "C14445",
+   "status": "in stock",
+   "need": 85,
+   "ob": 6409041,
+   "st": 6640569,
+   "lib": "Extended",
+   "mpn": "CL05A105KP5NNNC",
+   "refs": [
+    "C51",
+    "C53",
+    "C54",
+    "C55",
+    "C56",
+    "C57",
+    "C203",
+    "C301",
+    "C302",
+    "C401",
+    "C402",
+    "C501",
+    "C502",
+    "C603",
+    "C701",
+    "C702",
+    "C803"
+   ]
+  },
+  {
+   "c": "C19702",
+   "status": "in stock",
+   "need": 30,
+   "ob": 6797628,
+   "st": 9151280,
+   "lib": "Basic",
+   "mpn": "CL10A106KP8NNNC",
+   "refs": [
+    "C201",
+    "C202",
+    "C601",
+    "C602",
+    "C801",
+    "C802"
+   ]
+  },
+  {
+   "c": "C15850",
+   "status": "in stock",
+   "need": 15,
+   "ob": 7273130,
+   "st": 9167338,
+   "lib": "Basic",
+   "mpn": "CL21A106KAYNNNE",
+   "refs": [
+    "C901",
+    "C1001",
+    "C1004"
+   ]
+  },
+  {
+   "c": "C12891",
+   "status": "in stock",
+   "need": 10,
+   "ob": 2712288,
+   "st": 3094285,
+   "lib": "Basic",
+   "mpn": "CL31A226KAHNNNE",
+   "refs": [
+    "C902",
+    "C1002"
+   ]
+  },
+  {
+   "c": "C668860",
+   "status": "in stock",
+   "need": 10,
+   "ob": 2858,
+   "st": 2911,
+   "lib": "Extended",
+   "mpn": "B0540WS-TP",
+   "refs": [
+    "D11",
+    "D12"
+   ]
+  },
+  {
+   "c": "C2692097",
+   "status": "in stock",
+   "need": 10,
+   "ob": 1808,
+   "st": 1844,
+   "lib": "Extended",
+   "mpn": "DF40C-70DP-0.4V(51)",
+   "refs": [
+    "J1",
+    "J2"
+   ]
+  },
+  {
+   "c": "C294544",
+   "status": "in stock",
+   "need": 5,
+   "ob": 8972,
+   "st": 9082,
+   "lib": "Extended",
+   "mpn": "DF40C-80DP-0.4V(51)",
+   "refs": [
+    "J3"
+   ]
+  },
+  {
+   "c": "C312960",
+   "status": "in stock",
+   "need": 5,
+   "ob": 4509,
+   "st": 4668,
+   "lib": "Extended",
+   "mpn": "DF40C-80DS-0.4V(51)",
+   "refs": [
+    "J4"
+   ]
+  },
+  {
+   "c": "C3405",
+   "status": "in stock",
+   "need": 5,
+   "ob": 40153,
+   "st": 41515,
+   "lib": "Extended",
+   "mpn": "2.54-2*10P2.54 mm pitch 2\u00d75 pin IDC box header",
+   "refs": [
+    "J5"
+   ]
+  },
+  {
+   "c": "C2882892",
+   "status": "in stock",
+   "need": 5,
+   "ob": 8279,
+   "st": 8295,
+   "lib": "Extended",
+   "mpn": "X4611WVS-01I-C40D44R2",
+   "refs": [
+    "J7"
+   ]
+  },
+  {
+   "c": "C501945",
+   "status": "SHORT",
+   "need": 10,
+   "ob": 6,
+   "st": 12,
+   "lib": "Extended",
+   "mpn": "VLS201612HBX-6R8M-1",
+   "refs": [
+    "L11",
+    "L12"
+   ]
+  },
+  {
+   "c": "C25744",
+   "status": "in stock",
+   "need": 95,
+   "ob": 19256839,
+   "st": 25053329,
+   "lib": "Basic",
+   "mpn": "0402WGF1002TCE",
+   "refs": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "R20",
+    "R21",
+    "R22",
+    "R23",
+    "R24",
+    "R25",
+    "R26",
+    "R27",
+    "R28"
+   ]
+  },
+  {
+   "c": "C25756",
+   "status": "in stock",
+   "need": 10,
+   "ob": 1235558,
+   "st": 1452817,
+   "lib": "Basic",
+   "mpn": "0402WGF1502TCE",
+   "refs": [
+    "R201",
+    "R601"
+   ]
+  },
+  {
+   "c": "C25918",
+   "status": "in stock",
+   "need": 5,
+   "ob": 690280,
+   "st": 768480,
+   "lib": "Extended (preferred)",
+   "mpn": "0402WGF7501TCE",
+   "refs": [
+    "R801"
+   ]
+  },
+  {
+   "c": "C25792",
+   "status": "in stock",
+   "need": 5,
+   "ob": 3979320,
+   "st": 4507519,
+   "lib": "Basic",
+   "mpn": "0402WGF4702TCE",
+   "refs": [
+    "R802"
+   ]
+  },
+  {
+   "c": "C25921",
+   "status": "in stock",
+   "need": 10,
+   "ob": 97218,
+   "st": 106984,
+   "lib": "Extended",
+   "mpn": "0402WGF8062TCE",
+   "refs": [
+    "R901",
+    "R1001"
+   ]
+  },
+  {
+   "c": "C670975",
+   "status": "OUT OF STOCK",
+   "need": 5,
+   "ob": 0,
+   "st": 0,
+   "lib": "Extended",
+   "mpn": "LT3582EUD-12#PBF",
+   "refs": [
+    "U1"
+   ]
+  },
+  {
+   "c": "C580010",
+   "status": "in stock",
+   "need": 20,
+   "ob": 3284,
+   "st": 3449,
+   "lib": "Extended",
+   "mpn": "LT3042EDD#TRPBF",
+   "refs": [
+    "U2",
+    "U6",
+    "U8",
+    "U9"
+   ]
+  },
+  {
+   "c": "C2862700",
+   "status": "OUT OF STOCK",
+   "need": 20,
+   "ob": -1,
+   "st": 0,
+   "lib": "Extended",
+   "mpn": "TPS7A2015PDQNR",
+   "refs": [
+    "U3",
+    "U4",
+    "U5",
+    "U7"
+   ]
+  },
+  {
+   "c": "C670492",
+   "status": "in stock",
+   "need": 5,
+   "ob": 131,
+   "st": 204,
+   "lib": "Extended",
+   "mpn": "LT3094EDD#PBF",
+   "refs": [
+    "U10"
+   ]
+  }
+ ],
+ "stock_read": "2026-12-07 22:17 CST",
+ "j7": {
+  "cpl": [
+   "J7",
+   "Top",
+   108.8,
+   -144.95,
+   0
+  ],
+  "pin_fit_by_angle": {
+   "0": {
+    "worst": 0.0001,
+    "pad_centre": 0.0,
+    "pad_box": 0.0,
+    "body_box": 0.0001,
+    "body_centre": [
+     108.8,
+     145.8999
+    ]
+   },
+   "90": {
+    "worst": 1.305,
+    "pad_centre": 0.0,
+    "pad_box": 1.305,
+    "body_box": 0.95,
+    "body_centre": [
+     109.7499,
+     144.95
+    ]
+   },
+   "180": {
+    "worst": 1.8999,
+    "pad_centre": 0.0,
+    "pad_box": 0.0,
+    "body_box": 1.8999,
+    "body_centre": [
+     108.8,
+     144.0001
+    ]
+   },
+   "270": {
+    "worst": 1.305,
+    "pad_centre": 0.0,
+    "pad_box": 1.305,
+    "body_box": 0.95,
+    "body_centre": [
+     107.8501,
+     144.95
+    ]
+   }
+  },
+  "body_err": 0.0001,
+  "pad_box_err": 0.0,
+  "next_best_angle_worst": 1.305,
+  "body_to_south_edge": 0.2
+ },
+ "frame_board_sha256": "ae6f1e53fa170ace88a73accf6ec23385e962be45d9aad12cc849c3790c9e1af",
+ "v33_board_sha256": "bc0b7dca971f5cc3ec7bd47315ac87aaf17515d8ee644aab1585f32d8e0992d0",
+ "schematic_sha256": "b7d0e7c0da69c58d3753dc92e0e18c2c2ff082cf4260245c1585fe0554f9f66c",
+ "library_read": "2026-12-07 22:17 CST",
+ "not_fitted": [
+  "JP1",
+  "JP2",
+  "NT1",
+  "TP1",
+  "TP2",
+  "TP3",
+  "TP4",
+  "TP5",
+  "TP7",
+  "TP8",
+  "TP9",
+  "TP10",
+  "TP11",
+  "TP12",
+  "TP14",
+  "TP15",
+  "TP16",
+  "TP17",
+  "TP20",
+  "TP21",
+  "TP22",
+  "TP23",
+  "TP24",
+  "TP25",
+  "TP26",
+  "TP27",
+  "TP28",
+  "TP29",
+  "TP30",
+  "TP31"
+ ],
+ "frame_footprints": [
+  "FID1",
+  "FID2",
+  "FID3",
+  "FID4",
+  "FID5",
+  "FID6",
+  "J5",
+  "MB1",
+  "MB2",
+  "MB3",
+  "MB4",
+  "MB5",
+  "MB6",
+  "MB7",
+  "TH1",
+  "TH2",
+  "TH3",
+  "TH4"
+ ]
+}

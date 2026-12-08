@@ -1,0 +1,25 @@
+FPGA-LDO A layout V34 in frame V10: ERC and DRC, kicad-cli, all severities.
+Commands: kicad-cli sch erc --severity-all --format json ; kicad-cli pcb drc --schematic-parity --severity-all --format json [--refill-zones]
+No exclusion was added, no severity changed, no rule edited: the project file and the rule file are the layout V34 ones (checks/project_rules_after_all_exports.txt).
+
+DRC  frame project (frame/), as saved                                   KiCad 10.0.6  severities in the report: error, warning, exclusion
+       violations 0 (none of any type) | unconnected items 0 | schematic parity 0 | excluded 0 | file checks/drc_frame_as_saved.json
+DRC  frame project (frame/), --refill-zones                             KiCad 10.0.6  severities in the report: error, warning, exclusion
+       violations 0 (none of any type) | unconnected items 0 | schematic parity 0 | excluded 0 | file checks/drc_frame_refilled.json
+DRC  unpacked KiCad ZIP, as saved                                       KiCad 10.0.6  severities in the report: error, warning, exclusion
+       violations 0 (none of any type) | unconnected items 0 | schematic parity 0 | excluded 0 | file checks/drc_from_kicad_zip_as_saved.json
+DRC  unpacked KiCad ZIP, --refill-zones                                 KiCad 10.0.6  severities in the report: error, warning, exclusion
+       violations 0 (none of any type) | unconnected items 0 | schematic parity 0 | excluded 0 | file checks/drc_from_kicad_zip_refilled.json
+DRC  layout V34 alone (work copy src_v34), as saved; for comparison only KiCad 10.0.6  severities in the report: error, warning, exclusion
+       violations 0 (none of any type) | unconnected items 0 | schematic parity 0 | excluded 0 | file checks/drc_v34_standalone_for_comparison.json
+ERC  frame project (frame/)                                             KiCad 10.0.6  severities in the report: error, warning, exclusion
+       violations 0 (none of any type) | excluded 0 | sheets 1 | file checks/erc_frame.json
+ERC  unpacked KiCad ZIP                                                 KiCad 10.0.6  severities in the report: error, warning, exclusion
+       violations 0 (none of any type) | excluded 0 | sheets 1 | file checks/erc_from_kicad_zip.json
+
+Total over all 7 reports: 0 violations, unconnected items and parity items.
+DRC check types the project sets to "ignore" (inherited from layout V34; kicad-cli does not run them): footprint_filters_mismatch, footprint_type_mismatch, lib_footprint_issues, lib_footprint_mismatch, missing_courtyard, track_not_centered_on_via, tuning_profile_track_geometries
+  the same list as reported by kicad-cli in the DRC reports: True
+ERC check types kicad-cli reports as ignored: footprint_filter, four_way_junction, simulation_model_issue, single_global_label
+  ERC severities set in the project file: none (so the ignored ERC types are KiCad's defaults, not a project setting)
+DRC exclusions in the project file: 0 ; ERC exclusions in the project file: 0

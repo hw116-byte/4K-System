@@ -1,0 +1,366 @@
+{
+ "stubs": [
+  {
+   "stub": "S1",
+   "net": "/ASIC_VDD_CGEN",
+   "layer": "L8",
+   "edge_point": [
+    90.24,
+    146.975
+   ],
+   "board_track_width": 0.25,
+   "frame_track_width": 0.25,
+   "joined": true,
+   "standalone_dangling_warning": true
+  },
+  {
+   "stub": "S2",
+   "net": "/STIM_POS_12V",
+   "layer": "L1",
+   "edge_point": [
+    92.5,
+    146.975
+   ],
+   "board_track_width": 0.25,
+   "frame_track_width": 0.25,
+   "joined": true,
+   "standalone_dangling_warning": true
+  },
+  {
+   "stub": "S3",
+   "net": "/EN_ASIC_RAILS",
+   "layer": "L1",
+   "edge_point": [
+    94.1,
+    146.975
+   ],
+   "board_track_width": 0.25,
+   "frame_track_width": 0.25,
+   "joined": true,
+   "standalone_dangling_warning": true
+  },
+  {
+   "stub": "S4",
+   "net": "GND",
+   "layer": "L8",
+   "edge_point": [
+    95.42,
+    146.95
+   ],
+   "board_track_width": 0.3,
+   "frame_track_width": 0.3,
+   "joined": true,
+   "standalone_dangling_warning": true
+  },
+  {
+   "stub": "S6",
+   "net": "/STIM_NEG_12V",
+   "layer": "L1",
+   "edge_point": [
+    108.0,
+    146.975
+   ],
+   "board_track_width": 0.25,
+   "frame_track_width": 0.25,
+   "joined": true,
+   "standalone_dangling_warning": true
+  },
+  {
+   "stub": "S7",
+   "net": "AGND",
+   "layer": "L1",
+   "edge_point": [
+    108.8,
+    147.0
+   ],
+   "board_track_width": 0.2,
+   "frame_track_width": 0.2,
+   "joined": true,
+   "standalone_dangling_warning": true
+  },
+  {
+   "stub": "S8",
+   "net": "/VIN_3V3",
+   "layer": "L8",
+   "edge_point": [
+    108.95,
+    146.85
+   ],
+   "board_track_width": 0.5,
+   "frame_track_width": 0.5,
+   "joined": true,
+   "standalone_dangling_warning": false
+  },
+  {
+   "stub": "S9",
+   "net": "/STIM_PRE_NEG",
+   "layer": "L1",
+   "edge_point": [
+    109.6,
+    146.975
+   ],
+   "board_track_width": 0.25,
+   "frame_track_width": 0.25,
+   "joined": true,
+   "standalone_dangling_warning": true
+  },
+  {
+   "stub": "E1",
+   "net": "/ASIC_AC_IN",
+   "layer": "L1",
+   "edge_point": [
+    111.22,
+    111.5
+   ],
+   "board_track_width": 0.2,
+   "frame_track_width": 0.2,
+   "joined": true,
+   "standalone_dangling_warning": true
+  },
+  {
+   "stub": "E2",
+   "net": "/STIM_CHB_SHARED",
+   "layer": "L1",
+   "edge_point": [
+    111.22,
+    115.14
+   ],
+   "board_track_width": 0.2,
+   "frame_track_width": 0.2,
+   "joined": true,
+   "standalone_dangling_warning": true
+  },
+  {
+   "stub": "E3",
+   "net": "/STIM_EN_SHARED",
+   "layer": "L8",
+   "edge_point": [
+    111.22,
+    116.45
+   ],
+   "board_track_width": 0.2,
+   "frame_track_width": 0.2,
+   "joined": true,
+   "standalone_dangling_warning": true
+  },
+  {
+   "stub": "E4",
+   "net": "/STIM_CLK_SHARED",
+   "layer": "L8",
+   "edge_point": [
+    111.22,
+    117.4
+   ],
+   "board_track_width": 0.2,
+   "frame_track_width": 0.2,
+   "joined": true,
+   "standalone_dangling_warning": true
+  },
+  {
+   "stub": "E5",
+   "net": "/STIM_START_SHARED",
+   "layer": "L8",
+   "edge_point": [
+    111.22,
+    119.3
+   ],
+   "board_track_width": 0.2,
+   "frame_track_width": 0.2,
+   "joined": true,
+   "standalone_dangling_warning": true
+  },
+  {
+   "stub": "E6",
+   "net": "GND",
+   "layer": "L1",
+   "edge_point": [
+    111.22,
+    119.5
+   ],
+   "board_track_width": 0.2,
+   "frame_track_width": 0.2,
+   "joined": true,
+   "standalone_dangling_warning": true
+  },
+  {
+   "stub": "E7",
+   "net": "/ASIC_VDD_ADC",
+   "layer": "L8",
+   "edge_point": [
+    111.195,
+    120.61
+   ],
+   "board_track_width": 0.25,
+   "frame_track_width": 0.25,
+   "joined": true,
+   "standalone_dangling_warning": true
+  }
+ ],
+ "stubs_joined": 15,
+ "stubs_total": 15,
+ "all_joined": true,
+ "warnings_matched_to_stubs": {
+  "S3": [
+   0.0
+  ],
+  "S1": [
+   0.0
+  ],
+  "E6": [
+   0.0
+  ],
+  "S4": [
+   0.0
+  ],
+  "S7": [
+   0.0
+  ],
+  "E2": [
+   0.0
+  ],
+  "E3": [
+   0.0
+  ],
+  "E4": [
+   0.0
+  ],
+  "E5": [
+   0.0
+  ],
+  "E7": [
+   0.0
+  ],
+  "E1": [
+   0.0
+  ],
+  "S6": [
+   0.0
+  ],
+  "S2": [
+   0.0
+  ],
+  "S9": [
+   0.0
+  ]
+ },
+ "stubs_without_standalone_warning": [
+  {
+   "stub": "S8",
+   "net": "/VIN_3V3",
+   "layer": "B",
+   "pts": [
+    [
+     108.95,
+     145.6
+    ],
+    [
+     108.95,
+     146.85
+    ]
+   ]
+  }
+ ],
+ "track_dangling_standalone_v33": 14,
+ "track_dangling_in_frame": 0,
+ "standalone_v33_dangling": [
+  {
+   "desc": "Track [/EN_ASIC_RAILS] on L1_TOP_SIG_PWR, length 0.9750 mm",
+   "at": [
+    94.1,
+    146.0
+   ]
+  },
+  {
+   "desc": "Track [/ASIC_VDD_CGEN] on L8_BOT_PWR, length 1.1650 mm",
+   "at": [
+    90.24,
+    145.81
+   ]
+  },
+  {
+   "desc": "Track [GND] on L1_TOP_SIG_PWR, length 0.2900 mm",
+   "at": [
+    110.93,
+    119.5
+   ]
+  },
+  {
+   "desc": "Track [GND] on L8_BOT_PWR, length 2.4250 mm",
+   "at": [
+    95.42,
+    144.525
+   ]
+  },
+  {
+   "desc": "Track [AGND] on L1_TOP_SIG_PWR, length 1.9000 mm",
+   "at": [
+    108.8,
+    145.1
+   ]
+  },
+  {
+   "desc": "Track [/STIM_CHB_SHARED] on L1_TOP_SIG_PWR, length 0.7200 mm",
+   "at": [
+    110.5,
+    115.14
+   ]
+  },
+  {
+   "desc": "Track [/STIM_EN_SHARED] on L8_BOT_PWR, length 0.7600 mm",
+   "at": [
+    110.46,
+    116.45
+   ]
+  },
+  {
+   "desc": "Track [/STIM_CLK_SHARED] on L8_BOT_PWR, length 0.7600 mm",
+   "at": [
+    110.46,
+    117.4
+   ]
+  },
+  {
+   "desc": "Track [/STIM_START_SHARED] on L8_BOT_PWR, length 0.7600 mm",
+   "at": [
+    110.46,
+    119.3
+   ]
+  },
+  {
+   "desc": "Track [/ASIC_VDD_ADC] on L8_BOT_PWR, length 1.2450 mm",
+   "at": [
+    109.95,
+    120.61
+   ]
+  },
+  {
+   "desc": "Track [/ASIC_AC_IN] on L1_TOP_SIG_PWR, length 1.0200 mm",
+   "at": [
+    110.2,
+    111.5
+   ]
+  },
+  {
+   "desc": "Track [/STIM_NEG_12V] on L1_TOP_SIG_PWR, length 1.0750 mm",
+   "at": [
+    108.0,
+    145.9
+   ]
+  },
+  {
+   "desc": "Track [/STIM_POS_12V] on L1_TOP_SIG_PWR, length 0.9750 mm",
+   "at": [
+    92.5,
+    146.0
+   ]
+  },
+  {
+   "desc": "Track [/STIM_PRE_NEG] on L1_TOP_SIG_PWR, length 2.6750 mm",
+   "at": [
+    109.6,
+    144.3
+   ]
+  }
+ ],
+ "note": "15 stubs, 14 standalone track_dangling warnings; stub(s) without a standalone warning: S8 (/VIN_3V3) (its inner end sits on other copper of the same net, so KiCad does not call it dangling). In the frame every stub continues into a frame track and no warning is left."
+}

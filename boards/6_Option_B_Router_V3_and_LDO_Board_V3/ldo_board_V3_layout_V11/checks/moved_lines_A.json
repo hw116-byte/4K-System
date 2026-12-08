@@ -1,0 +1,964 @@
+{
+ "data": [
+  {
+   "net": "ASIC2_DATA2",
+   "layers": [
+    "L7"
+   ],
+   "length_v10": 25.645,
+   "length_v11": 25.645,
+   "length_change": -0.0,
+   "length_change_per_layer": {
+    "L7": 0.0
+   },
+   "largest_shift": 0.12,
+   "largest_shift_at": [
+    98.61,
+    134.66,
+    "L7"
+   ],
+   "segments_removed": 3,
+   "segments_added": 3,
+   "widths_removed": [
+    0.1
+   ],
+   "widths_added": [
+    0.1
+   ],
+   "not_0_45_90": 0,
+   "vias_removed": [],
+   "vias_added": [],
+   "gap_before": 0.11,
+   "gap_before_to": "track ASIC2_DATA3 L7 near (98.61,132.53)",
+   "gap_after": 0.11,
+   "gap_after_to": "track ASIC2_DATA3 L7 near (98.61,132.53)",
+   "changed_segments_mm_not_over_reference_v10": 0.0,
+   "changed_segments_mm_not_over_reference_v11": 0.1,
+   "vias_moved": [],
+   "vias_new": [],
+   "vias_gone": []
+  },
+  {
+   "net": "ASIC2_DATA3",
+   "layers": [
+    "L7"
+   ],
+   "length_v10": 26.116,
+   "length_v11": 26.116,
+   "length_change": 0.0,
+   "length_change_per_layer": {
+    "L7": 0.0
+   },
+   "largest_shift": 0.03,
+   "largest_shift_at": [
+    98.4,
+    134.63,
+    "L7"
+   ],
+   "segments_removed": 3,
+   "segments_added": 3,
+   "widths_removed": [
+    0.1
+   ],
+   "widths_added": [
+    0.1
+   ],
+   "not_0_45_90": 0,
+   "vias_removed": [],
+   "vias_added": [],
+   "gap_before": 0.11,
+   "gap_before_to": "track ASIC2_DATA2 L7 near (98.40,132.54)",
+   "gap_after": 0.11,
+   "gap_after_to": "track ASIC2_DATA2 L7 near (98.40,132.54)",
+   "changed_segments_mm_not_over_reference_v10": 0.0,
+   "changed_segments_mm_not_over_reference_v11": 0.0,
+   "vias_moved": [],
+   "vias_new": [],
+   "vias_gone": []
+  },
+  {
+   "net": "BOARD1_SPI_CLK",
+   "layers": [
+    "L7"
+   ],
+   "length_v10": 28.614,
+   "length_v11": 28.614,
+   "length_change": 0.0,
+   "length_change_per_layer": {
+    "L7": 0.0
+   },
+   "largest_shift": 0.198,
+   "largest_shift_at": [
+    101.74,
+    129.68,
+    "L7"
+   ],
+   "segments_removed": 3,
+   "segments_added": 3,
+   "widths_removed": [
+    0.1
+   ],
+   "widths_added": [
+    0.1
+   ],
+   "not_0_45_90": 0,
+   "vias_removed": [],
+   "vias_added": [],
+   "gap_before": 0.1,
+   "gap_before_to": "via BOARD1_SPI_LATCH L7 near (100.22,140.21)",
+   "gap_after": 0.1,
+   "gap_after_to": "via BOARD1_SPI_LATCH L7 near (100.22,140.21)",
+   "changed_segments_mm_not_over_reference_v10": 1.18,
+   "changed_segments_mm_not_over_reference_v11": 1.18,
+   "vias_moved": [],
+   "vias_new": [],
+   "vias_gone": []
+  },
+  {
+   "net": "BOARD1_SPI_LATCH",
+   "layers": [
+    "L7"
+   ],
+   "length_v10": 28.064,
+   "length_v11": 28.064,
+   "length_change": 0.0,
+   "length_change_per_layer": {
+    "L7": 0.0
+   },
+   "largest_shift": 0.198,
+   "largest_shift_at": [
+    100.11,
+    130.9,
+    "L7"
+   ],
+   "segments_removed": 3,
+   "segments_added": 3,
+   "widths_removed": [
+    0.1
+   ],
+   "widths_added": [
+    0.1
+   ],
+   "not_0_45_90": 0,
+   "vias_removed": [],
+   "vias_added": [],
+   "gap_before": 0.1,
+   "gap_before_to": "via STIM_CHIP1_SPI_DL L7 near (99.87,139.81)",
+   "gap_after": 0.1,
+   "gap_after_to": "via STIM_CHIP1_SPI_DL L7 near (99.87,139.81)",
+   "changed_segments_mm_not_over_reference_v10": 1.12,
+   "changed_segments_mm_not_over_reference_v11": 1.12,
+   "vias_moved": [],
+   "vias_new": [],
+   "vias_gone": []
+  },
+  {
+   "net": "FE_RESET_SHARED",
+   "layers": [
+    "L7"
+   ],
+   "length_v10": 30.895,
+   "length_v11": 30.895,
+   "length_change": 0.0,
+   "length_change_per_layer": {
+    "L7": 0.0
+   },
+   "largest_shift": 0.198,
+   "largest_shift_at": [
+    102.75,
+    129.06,
+    "L7"
+   ],
+   "segments_removed": 3,
+   "segments_added": 3,
+   "widths_removed": [
+    0.1
+   ],
+   "widths_added": [
+    0.1
+   ],
+   "not_0_45_90": 0,
+   "vias_removed": [],
+   "vias_added": [],
+   "gap_before": 0.1,
+   "gap_before_to": "via BOARD1_SPI_CLK L7 near (100.57,141.01)",
+   "gap_after": 0.1,
+   "gap_after_to": "via BOARD1_SPI_CLK L7 near (100.57,141.01)",
+   "changed_segments_mm_not_over_reference_v10": 1.12,
+   "changed_segments_mm_not_over_reference_v11": 1.12,
+   "vias_moved": [],
+   "vias_new": [],
+   "vias_gone": []
+  },
+  {
+   "net": "IMP_TST_SHARED",
+   "layers": [
+    "L7"
+   ],
+   "length_v10": 30.651,
+   "length_v11": 30.649,
+   "length_change": -0.002,
+   "length_change_per_layer": {
+    "L7": -0.002
+   },
+   "largest_shift": 0.201,
+   "largest_shift_at": [
+    101.7,
+    130.56,
+    "L7"
+   ],
+   "segments_removed": 4,
+   "segments_added": 4,
+   "widths_removed": [
+    0.1
+   ],
+   "widths_added": [
+    0.1
+   ],
+   "not_0_45_90": 0,
+   "vias_removed": [
+    [
+     101.585,
+     130.395,
+     "laser L7-L8",
+     "0.10/0.26"
+    ]
+   ],
+   "vias_added": [
+    [
+     101.7,
+     130.56,
+     "laser L7-L8",
+     "0.10/0.26"
+    ]
+   ],
+   "gap_before": 0.1,
+   "gap_before_to": "via FE_RESET_SHARED L7 near (100.92,141.41)",
+   "gap_after": 0.1,
+   "gap_after_to": "via FE_RESET_SHARED L7 near (100.92,141.41)",
+   "changed_segments_mm_not_over_reference_v10": 0.98,
+   "changed_segments_mm_not_over_reference_v11": 0.98,
+   "vias_moved": [
+    [
+     [
+      101.585,
+      130.395,
+      "laser L7-L8",
+      "0.10/0.26"
+     ],
+     [
+      101.7,
+      130.56,
+      "laser L7-L8",
+      "0.10/0.26"
+     ],
+     0.201
+    ]
+   ],
+   "vias_new": [],
+   "vias_gone": []
+  },
+  {
+   "net": "STIM_CHIP1_SPI_DL",
+   "layers": [
+    "L7"
+   ],
+   "length_v10": 27.684,
+   "length_v11": 27.684,
+   "length_change": 0.0,
+   "length_change_per_layer": {
+    "L7": 0.0
+   },
+   "largest_shift": 0.198,
+   "largest_shift_at": [
+    102.05,
+    128.56,
+    "L7"
+   ],
+   "segments_removed": 6,
+   "segments_added": 6,
+   "widths_removed": [
+    0.1
+   ],
+   "widths_added": [
+    0.1
+   ],
+   "not_0_45_90": 0,
+   "vias_removed": [],
+   "vias_added": [],
+   "gap_before": 0.1,
+   "gap_before_to": "via STIM_CHIP1_SPI_DR L7 near (99.52,139.41)",
+   "gap_after": 0.1,
+   "gap_after_to": "via STIM_CHIP1_SPI_DR L7 near (99.52,139.41)",
+   "changed_segments_mm_not_over_reference_v10": 0.98,
+   "changed_segments_mm_not_over_reference_v11": 0.98,
+   "vias_moved": [],
+   "vias_new": [],
+   "vias_gone": []
+  },
+  {
+   "net": "STIM_CHIP1_SPI_DR",
+   "layers": [
+    "L7"
+   ],
+   "length_v10": 28.08,
+   "length_v11": 28.08,
+   "length_change": 0.0,
+   "length_change_per_layer": {
+    "L7": 0.0
+   },
+   "largest_shift": 0.219,
+   "largest_shift_at": [
+    99.54,
+    130.7,
+    "L7"
+   ],
+   "segments_removed": 6,
+   "segments_added": 6,
+   "widths_removed": [
+    0.1
+   ],
+   "widths_added": [
+    0.1
+   ],
+   "not_0_45_90": 0,
+   "vias_removed": [],
+   "vias_added": [],
+   "gap_before": 0.11,
+   "gap_before_to": "track STIM_CHIP1_SPI_DL L7 near (99.36,134.42)",
+   "gap_after": 0.11,
+   "gap_after_to": "track STIM_CHIP1_SPI_DL L7 near (99.36,135.32)",
+   "changed_segments_mm_not_over_reference_v10": 1.42,
+   "changed_segments_mm_not_over_reference_v11": 1.56,
+   "vias_moved": [],
+   "vias_new": [],
+   "vias_gone": []
+  },
+  {
+   "net": "STIM_CLK_SHARED",
+   "layers": [
+    "L1",
+    "L2"
+   ],
+   "length_v10": 37.396,
+   "length_v11": 36.927,
+   "length_change": -0.469,
+   "length_change_per_layer": {
+    "L1": 6.461,
+    "L2": -6.93
+   },
+   "largest_shift": 0.472,
+   "largest_shift_at": [
+    102.86,
+    120.48,
+    "L2"
+   ],
+   "segments_removed": 4,
+   "segments_added": 5,
+   "widths_removed": [
+    0.1
+   ],
+   "widths_added": [
+    0.1
+   ],
+   "not_0_45_90": 0,
+   "vias_removed": [],
+   "vias_added": [
+    [
+     103.113,
+     120.22,
+     "laser L1-L2",
+     "0.10/0.26"
+    ],
+    [
+     109.4,
+     119.8,
+     "laser L1-L2",
+     "0.10/0.26"
+    ]
+   ],
+   "gap_before": 0.212,
+   "gap_before_to": "via STIM_EN_SHARED L2 near (102.38,121.56)",
+   "gap_after": 0.212,
+   "gap_after_to": "via STIM_EN_SHARED L2 near (102.38,121.56)",
+   "changed_segments_mm_not_over_reference_v10": 0.4,
+   "changed_segments_mm_not_over_reference_v11": 0.63,
+   "vias_moved": [],
+   "vias_new": [
+    [
+     103.113,
+     120.22,
+     "laser L1-L2",
+     "0.10/0.26"
+    ],
+    [
+     109.4,
+     119.8,
+     "laser L1-L2",
+     "0.10/0.26"
+    ]
+   ],
+   "vias_gone": []
+  }
+ ],
+ "power": [
+  {
+   "net": "AGND",
+   "layers": [
+    "L1",
+    "L7",
+    "L8"
+   ],
+   "length_v10": 88.606,
+   "length_v11": 88.932,
+   "length_change": 0.326,
+   "length_change_per_layer": {
+    "L1": 0.385,
+    "L7": -0.058,
+    "L8": -0.001
+   },
+   "largest_shift": 0.217,
+   "largest_shift_at": [
+    99.98,
+    126.17,
+    "L1"
+   ],
+   "segments_removed": 4,
+   "segments_added": 6,
+   "widths_removed": [
+    0.41,
+    0.6
+   ],
+   "widths_added": [
+    0.23,
+    0.35,
+    0.36,
+    0.41,
+    0.49
+   ],
+   "not_0_45_90": 0,
+   "vias_removed": [
+    [
+     102.75,
+     137.4,
+     "through L1-L8",
+     "0.15/0.35"
+    ],
+    [
+     107.33,
+     136.21,
+     "buried L2-L7",
+     "0.15/0.35"
+    ]
+   ],
+   "vias_added": [
+    [
+     99.27,
+     129.38,
+     "buried L2-L7",
+     "0.15/0.35"
+    ],
+    [
+     99.27,
+     129.38,
+     "laser L7-L8",
+     "0.10/0.26"
+    ],
+    [
+     99.983,
+     126.17,
+     "buried L2-L7",
+     "0.15/0.35"
+    ],
+    [
+     99.983,
+     126.17,
+     "laser L1-L2",
+     "0.10/0.26"
+    ],
+    [
+     102.75,
+     137.615,
+     "through L1-L8",
+     "0.15/0.35"
+    ],
+    [
+     107.36,
+     136.14,
+     "buried L2-L7",
+     "0.15/0.35"
+    ]
+   ],
+   "vias_moved": [
+    [
+     [
+      102.75,
+      137.4,
+      "through L1-L8",
+      "0.15/0.35"
+     ],
+     [
+      102.75,
+      137.615,
+      "through L1-L8",
+      "0.15/0.35"
+     ],
+     0.215
+    ],
+    [
+     [
+      107.33,
+      136.21,
+      "buried L2-L7",
+      "0.15/0.35"
+     ],
+     [
+      107.36,
+      136.14,
+      "buried L2-L7",
+      "0.15/0.35"
+     ],
+     0.076
+    ]
+   ],
+   "vias_new": [
+    [
+     99.27,
+     129.38,
+     "buried L2-L7",
+     "0.15/0.35"
+    ],
+    [
+     99.27,
+     129.38,
+     "laser L7-L8",
+     "0.10/0.26"
+    ],
+    [
+     99.983,
+     126.17,
+     "buried L2-L7",
+     "0.15/0.35"
+    ],
+    [
+     99.983,
+     126.17,
+     "laser L1-L2",
+     "0.10/0.26"
+    ]
+   ],
+   "vias_gone": []
+  },
+  {
+   "net": "ASIC_DVDD",
+   "layers": [
+    "L8"
+   ],
+   "length_v10": 32.175,
+   "length_v11": 32.175,
+   "length_change": 0.0,
+   "length_change_per_layer": {
+    "L8": 0.0
+   },
+   "largest_shift": 0.0,
+   "largest_shift_at": [
+    99.0,
+    133.22,
+    "L8"
+   ],
+   "segments_removed": 1,
+   "segments_added": 1,
+   "widths_removed": [
+    0.35
+   ],
+   "widths_added": [
+    0.6
+   ],
+   "not_0_45_90": 0,
+   "vias_removed": [],
+   "vias_added": [],
+   "vias_moved": [],
+   "vias_new": [],
+   "vias_gone": []
+  },
+  {
+   "net": "ASIC_VDD_ADC",
+   "layers": [
+    "L1",
+    "L5",
+    "L8"
+   ],
+   "length_v10": 38.046,
+   "length_v11": 37.041,
+   "length_change": -1.005,
+   "length_change_per_layer": {
+    "L1": 0.41,
+    "L5": -1.825,
+    "L8": 0.41
+   },
+   "largest_shift": 1.451,
+   "largest_shift_at": [
+    105.9,
+    138.75,
+    "L5"
+   ],
+   "segments_removed": 5,
+   "segments_added": 4,
+   "widths_removed": [
+    0.2,
+    0.25
+   ],
+   "widths_added": [
+    0.2,
+    0.35
+   ],
+   "not_0_45_90": 0,
+   "vias_removed": [],
+   "vias_added": [
+    [
+     102.75,
+     137.16,
+     "through L1-L8",
+     "0.15/0.35"
+    ],
+    [
+     102.783,
+     126.95,
+     "buried L2-L7",
+     "0.15/0.35"
+    ],
+    [
+     102.783,
+     126.95,
+     "laser L1-L2",
+     "0.10/0.26"
+    ]
+   ],
+   "vias_moved": [],
+   "vias_new": [
+    [
+     102.75,
+     137.16,
+     "through L1-L8",
+     "0.15/0.35"
+    ],
+    [
+     102.783,
+     126.95,
+     "buried L2-L7",
+     "0.15/0.35"
+    ],
+    [
+     102.783,
+     126.95,
+     "laser L1-L2",
+     "0.10/0.26"
+    ]
+   ],
+   "vias_gone": []
+  },
+  {
+   "net": "ASIC_VSS10",
+   "layers": [
+    "L1",
+    "L5",
+    "L8"
+   ],
+   "length_v10": 50.384,
+   "length_v11": 51.122,
+   "length_change": 0.738,
+   "length_change_per_layer": {
+    "L1": 0.236,
+    "L5": 0.47,
+    "L8": 0.032
+   },
+   "largest_shift": 0.275,
+   "largest_shift_at": [
+    102.38,
+    138.07,
+    "L1"
+   ],
+   "segments_removed": 5,
+   "segments_added": 6,
+   "widths_removed": [
+    0.15,
+    0.2,
+    0.33,
+    0.35,
+    0.39
+   ],
+   "widths_added": [
+    0.15,
+    0.24,
+    0.34,
+    0.35,
+    0.37
+   ],
+   "not_0_45_90": 0,
+   "vias_removed": [
+    [
+     102.75,
+     138.05,
+     "through L1-L8",
+     "0.15/0.35"
+    ]
+   ],
+   "vias_added": [
+    [
+     102.383,
+     127.2,
+     "buried L2-L7",
+     "0.15/0.35"
+    ],
+    [
+     102.383,
+     127.2,
+     "laser L1-L2",
+     "0.10/0.26"
+    ],
+    [
+     102.75,
+     138.07,
+     "through L1-L8",
+     "0.15/0.35"
+    ],
+    [
+     103.77,
+     137.79,
+     "buried L2-L7",
+     "0.15/0.35"
+    ],
+    [
+     103.77,
+     137.79,
+     "laser L7-L8",
+     "0.10/0.26"
+    ]
+   ],
+   "vias_moved": [
+    [
+     [
+      102.75,
+      138.05,
+      "through L1-L8",
+      "0.15/0.35"
+     ],
+     [
+      102.75,
+      138.07,
+      "through L1-L8",
+      "0.15/0.35"
+     ],
+     0.02
+    ]
+   ],
+   "vias_new": [
+    [
+     102.383,
+     127.2,
+     "buried L2-L7",
+     "0.15/0.35"
+    ],
+    [
+     102.383,
+     127.2,
+     "laser L1-L2",
+     "0.10/0.26"
+    ],
+    [
+     103.77,
+     137.79,
+     "buried L2-L7",
+     "0.15/0.35"
+    ],
+    [
+     103.77,
+     137.79,
+     "laser L7-L8",
+     "0.10/0.26"
+    ]
+   ],
+   "vias_gone": []
+  },
+  {
+   "net": "GND",
+   "layers": [
+    "L2"
+   ],
+   "length_v10": 112.46,
+   "length_v11": 110.73,
+   "length_change": -1.73,
+   "length_change_per_layer": {
+    "L2": -1.73
+   },
+   "largest_shift": 0.0,
+   "largest_shift_at": [
+    91.95,
+    140.61,
+    "L2"
+   ],
+   "segments_removed": 3,
+   "segments_added": 1,
+   "widths_removed": [
+    0.15
+   ],
+   "widths_added": [
+    0.15
+   ],
+   "not_0_45_90": 0,
+   "vias_removed": [
+    [
+     91.25,
+     144.41,
+     "buried L2-L7",
+     "0.20/0.40"
+    ],
+    [
+     94.0,
+     140.61,
+     "buried L2-L7",
+     "0.20/0.40"
+    ],
+    [
+     108.75,
+     144.41,
+     "buried L2-L7",
+     "0.20/0.40"
+    ]
+   ],
+   "vias_added": [
+    [
+     91.25,
+     143.81,
+     "buried L2-L7",
+     "0.20/0.40"
+    ],
+    [
+     93.47,
+     140.61,
+     "buried L2-L7",
+     "0.20/0.40"
+    ],
+    [
+     108.75,
+     143.81,
+     "buried L2-L7",
+     "0.20/0.40"
+    ]
+   ],
+   "vias_moved": [
+    [
+     [
+      91.25,
+      144.41,
+      "buried L2-L7",
+      "0.20/0.40"
+     ],
+     [
+      91.25,
+      143.81,
+      "buried L2-L7",
+      "0.20/0.40"
+     ],
+     0.6
+    ],
+    [
+     [
+      94.0,
+      140.61,
+      "buried L2-L7",
+      "0.20/0.40"
+     ],
+     [
+      93.47,
+      140.61,
+      "buried L2-L7",
+      "0.20/0.40"
+     ],
+     0.53
+    ],
+    [
+     [
+      108.75,
+      144.41,
+      "buried L2-L7",
+      "0.20/0.40"
+     ],
+     [
+      108.75,
+      143.81,
+      "buried L2-L7",
+      "0.20/0.40"
+     ],
+     0.6
+    ]
+   ],
+   "vias_new": [],
+   "vias_gone": []
+  },
+  {
+   "net": "VIN_3V3",
+   "layers": [
+    "L7",
+    "L8"
+   ],
+   "length_v10": 118.738,
+   "length_v11": 120.107,
+   "length_change": 1.368,
+   "length_change_per_layer": {
+    "L7": 0.6,
+    "L8": 0.768
+   },
+   "largest_shift": 1.399,
+   "largest_shift_at": [
+    98.98,
+    134.6,
+    "L7"
+   ],
+   "segments_removed": 2,
+   "segments_added": 4,
+   "widths_removed": [
+    0.29,
+    0.8
+   ],
+   "widths_added": [
+    0.3,
+    0.4,
+    0.45,
+    0.8
+   ],
+   "not_0_45_90": 0,
+   "vias_removed": [],
+   "vias_added": [
+    [
+     98.985,
+     134.6,
+     "buried L2-L7",
+     "0.15/0.35"
+    ],
+    [
+     98.985,
+     135.2,
+     "laser L7-L8",
+     "0.10/0.26"
+    ]
+   ],
+   "vias_moved": [],
+   "vias_new": [
+    [
+     98.985,
+     134.6,
+     "buried L2-L7",
+     "0.15/0.35"
+    ],
+    [
+     98.985,
+     135.2,
+     "laser L7-L8",
+     "0.10/0.26"
+    ]
+   ],
+   "vias_gone": []
+  }
+ ]
+}

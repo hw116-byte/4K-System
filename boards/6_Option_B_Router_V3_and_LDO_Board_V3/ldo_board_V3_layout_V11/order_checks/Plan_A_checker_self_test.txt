@@ -1,0 +1,30 @@
+Checker self-test, Plan A, 2026-12-07 20:06 CST. Five deliberate errors were put into a copy state of the order folder, verify_order.py was run, and the folder was restored byte for byte afterwards.
+Errors put in: (1) placement file U1 angle 0 -> 90; (2) placement file C1 X +0.010 mm; (3) BOM line C307331 (C2) removed; (4) notes 'Vias (747)' -> 'Vias (746)'; (5) one hit removed from -front-in1.drl inside the ZIP.
+Result of verify_order.py on the damaged folder:
+PASSED 82 FAILED 24 NOTES 3
+FAIL: 1 Gerber ZIP | every ZIP member is byte-identical to the file kicad-cli exported | ['Option_B_LDO_V3-front-in1.drl']
+FAIL: 1 Gerber ZIP | drill file -front-in1.drl (span L1-L2): every hit is a board hole of that span at the same place and size, and the reverse | file 243 hits {'0.1': 243}; board 244 vias {'0.1': 244}
+FAIL: 1 Gerber ZIP | four via spans only (laser L1-L2, laser L7-L8, buried L2-L7, through L1-L8); no via without a drill file | 747 vias + 0 plated pad holes = 746 hits in the four files
+FAIL: 1 Gerber ZIP | KiCad's own drill report gives the same totals | report plated totals [87, 244, 270, 146], unplated [0]
+FAIL: 2 copper layers | readback.py on the unpacked ZIP: every finding is of a kind that is tested by an explicit check here; no other finding | findings: ['through vias and plated pad holes are in the PTH file (readback.py expects a -front-back.drl / an empty PTH file) -> group 1: drill file -PTH.drl against the board', 'mask o
+FAIL: 3 placement file | X and Y of every row = footprint position on the board, within 0.001 mm (Y negative), values written in mm | worst difference 0.010000 mm
+FAIL: 3 placement file | angle rule: top rows = KiCad angle, bottom rows = 180 minus KiCad's bottom angle, for every part the library solver did not turn; the turned parts are exactly the solver's list | 80 rows follow the rule directly; turned by the library offset: ['D11', 'D12', 'U1', 'U2', 'U3', 'U4', 'U5', 'U6', 'U7', 'U8',
+FAIL: 3 placement file | independent fit in JLC's reading (their library footprint turned by the file angle; bottom parts mirrored left-right): for every one of these 18 parts the file angle is the angle at which the library pads land on the board pads | ['library footprint fits at 0, file says 90.0: U1']
+FAIL: 3 placement file | at the file angle the library pads land within 0.25 mm of the board pads for every one of these parts | worst 2.353 mm (U1)
+FAIL: 3 placement file | rows of the placement file = designators of the BOM = placed parts | 92 / 91 / 92
+FAIL: 4 BOM | every placed designator appears once and only once | 91 designators on 21 lines
+FAIL: 4 BOM | Qty of every line = number of its designators; the quantities add up to the placements | sum 91
+FAIL: 4 BOM | BOM = the schematic: same fitted references, same C-number and value in the schematic BOM export | 92 schematic parts not DNP / not excluded; mismatches []; schematic rows DNP or excluded: []
+FAIL: 5 pin-1 table | angle, side and C-number of every row = the placement file and the BOM | ['U1']
+FAIL: 5 pin-1 table | in JLC's reading the library's own pin 1 (the cathode pad for the diodes; pad 70 / 80 of the DF40C plugs, which JLC numbers round the part) lands on the table point, within 0.25 mm | failing ['U1']; {'U1': ('13', 0.062), 'U2': ('1', 0.043), 'U3': ('1', 0.03), 'U4': ('1', 0.03), 'U5': ('1', 0.029), 'U6': ('1
+FAIL: 7 notes | via counts per span and size in the notes = counted here from the board | 747 = 244 + 146 + 199 + 71 + 87
+FAIL: 7 notes | drill-file line in the notes = the hit counts read from the four drill files in the ZIP | {'-front-in1.drl': {0.1: 243}, '-in1-in6.drl': {0.15: 199, 0.2: 71}, '-in6-back.drl': {0.1: 146}, '-PTH.drl': {0.15: 87}}
+FAIL: 7 notes | placements, BOM lines and side counts in the notes (both remark and full list) = the files | Double-sided Standard PCBA, 92 placements, 21 BOM lines: 83 bottom, 9 top (C701, C702, J1, J2, J5, J6, R4, R23, U7).
+FAIL: 7 notes | the list of parts whose angle carries a library offset in the notes = the parts actually turned | ['D11', 'D12', 'U1', 'U2', 'U3', 'U4', 'U5', 'U6', 'U7', 'U8', 'U9', 'U10']
+FAIL: 8 stock file | one line per BOM line, same C-numbers, same designators, same quantity per board | 22 lines
+FAIL: 8 stock file | JLC's listing for every C-number is the part the BOM line names (maker part number contained in the BOM comment) | ['C307331']
+FAIL: 9 order folder | BOM_JLC in the folder is the file build_bom_cpl.py / bottom_angles.py wrote | 
+FAIL: 9 order folder | CPL_JLC in the folder is the file build_bom_cpl.py / bottom_angles.py wrote | 
+FAIL: 9 order folder | BOM, placement file and pin-1 table in the folder are the files build_bom_cpl.py and bottom_angles.py wrote; the bottom-angle step was applied once | 
+Order folder restored: sha256 of all 10 files equal to before the test.
+After restoring, verify_order.py A: PASSED 104 FAILED 0 NOTES 3

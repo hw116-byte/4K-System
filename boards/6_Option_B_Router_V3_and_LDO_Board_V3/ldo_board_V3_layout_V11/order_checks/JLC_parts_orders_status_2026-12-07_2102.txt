@@ -1,0 +1,26 @@
+JLC Parts Order History, read in JLCONE on 7 Dec 2026, 21:02 CST by the carrier session (Claude) after Howard: "Check. Jlcone and u should see it is being placed".
+Read only: the main JLCONE tab was opened on Parts Order History, its text was read, nothing was clicked, and the tab was put back on Order History.
+
+All 9 bulk parts orders of 5-6 Dec are paid: no order is "Awaiting Payment" any more; every line is "Complete" (in your JLC parts library) or "Purchasing" (Global Sourcing, being bought).
+
+The three parts the two LDO boards need and JLC's public stock does not have:
+  LT3582EUD-12#PBF        O07 COB202612061121783  105  Purchasing, estimated lead time 2026-12-29 (Digi-Key 505-LT3582EUD-12#PBF-ND)
+                          O09 COB202612061134787   12  line hidden behind "Show All" (not opened); the order's shown lines are Purchasing, 2026-12-29
+  TPS7A2015PDQNR C2862700 O07 COB202612061121783  416  Purchasing, estimated lead time 2026-12-29
+  VLS201612HBX-6R8M-1     O06 COB202612061113782   69  Complete (C501945)
+                          O08 COB202612070002121    6  Complete (C501945)
+                          O07 COB202612061121783  141  Purchasing, 2026-12-29
+                          O09 COB202612061134787   15  Purchasing, 2026-12-29
+O07 shows "Ready for Assembly: 2026-12-29".
+
+Per order (status of its lines): O03 COB202612070010124 13 Complete, 1 Cancelled, 1 Awaiting Quote; O01 COB202612070007123 78 Complete; O04 COB202612070004122 35 Complete; O08 COB202612070002121 43 Complete, 1 Cancelled; O09 COB202612061134787 5 Purchasing shown; O05 COB202612061129786 5 Purchasing (lead times 2026-12-24 and 2026-12-29); O02 COB202612061126784 1 Purchasing; O07 COB202612061121783 3 Purchasing; O06 COB202612061113782 21 Complete.
+
+Seen in passing, not part of the LDO boards:
+  O03: GRM21BR61A226ME44L (C441864) x 315 is "Cancelled", "Refunded"; the order total is now $2,032.97 (was $2,083.60). MPM3833CGRH-Z (C6306422) x 522 is still "Awaiting Quote" (pre-order).
+  O08: PJ-102AH (C3096093) x 12 is "Cancelled", "Refunded"; the order total is now $477.02 (was $487.48).
+Not checked: Quartzy, the invoices, the parts library counts, the board orders (W...).
+
+Added 7 Dec 2026, 21:12 CST, after Howard asked whether the three unsecured bulk parts must be the same part or may be exchanged (stock read 21:10 CST):
+  GRM21BR61A226ME44L (Frontend C206, C207 on VIN_5V; C208 on VIN_3V3; 22 uF / 10 V, 0805): exchangeable. Any 22 uF, 10 V or more, X5R, 0805 part fits. In JLC stock: Samsung CL21A226MPQNNNE (C29277, 666,774 orderable) and CL21A226MAYNNNE (C602037, 205,787 orderable, already used on the LDO boards). DC-bias curves were not compared. Nothing was changed in any schematic or BOM.
+  PJ-102AH (4K carrier J3, 12 V input jack, through-hole, holes at 0 / 6.0 mm and 4.7 mm to the side): keep the same part. JLC has 12 orderable = the need, no spare. Same Sky PJ-102A (C20518877, 820 orderable) is the sister part; its datasheet was NOT compared with PJ-102AH (footprint, centre pin, current).
+  MPM3833CGRH-Z (Frontend U2, U3, U4, U13, U16): must be this chip; only its other reel sizes are the same part (MPM3833CGRH-P C5382965, MPM3833CGRH C2830865), both 0 at JLC. The pre-order is still "Awaiting Quote".

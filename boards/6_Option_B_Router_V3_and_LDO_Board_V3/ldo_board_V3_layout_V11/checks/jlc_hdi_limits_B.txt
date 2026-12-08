@@ -1,0 +1,25 @@
+LAYOUT V10 (before)
+layers 8 | vias 737
+  L1-L2    drill 0.10 pad 0.26 ring 0.080 : 239
+  L1-L8    drill 0.15 pad 0.35 ring 0.100 : 88
+  L2-L7    drill 0.15 pad 0.35 ring 0.100 : 195
+  L2-L7    drill 0.20 pad 0.40 ring 0.100 : 72
+  L7-L8    drill 0.10 pad 0.26 ring 0.080 : 143
+least hole edge to hole edge, same net, same span: (0.25, ((92.783, 124.02, 'GND', 'L2-L7'), (92.383, 124.02, 'GND', 'L2-L7')))
+least hole edge to hole edge, different nets, same span: (0.284, ((95.73, 129.64, 'ASIC3_DATA7', 'L7-L8'), (95.43, 129.4, 'ASIC3_DATA8', 'L7-L8')))
+least hole edge to hole edge, different nets, different spans that share a layer: (0.305, ((110.11, 144.24, 'STIM_START_SHARED', 'L2-L7'), (110.11, 143.81, 'STIM_CLK_SHARED', 'L1-L2')))
+least via hole edge to board outline: 0.461 mm (outline 22.69 x 41.10)
+track widths: [(0.1, 940), (0.12, 38), (0.15, 124), (0.16, 9), (0.18, 4), (0.19, 3)]
+
+LAYOUT V11 (after)
+layers 8 | vias 752
+  L1-L2    drill 0.10 pad 0.26 ring 0.080 : 244
+  L1-L8    drill 0.15 pad 0.35 ring 0.100 : 89
+  L2-L7    drill 0.15 pad 0.35 ring 0.100 : 201
+  L2-L7    drill 0.20 pad 0.40 ring 0.100 : 72
+  L7-L8    drill 0.10 pad 0.26 ring 0.080 : 146
+least hole edge to hole edge, same net, same span: (0.25, ((92.783, 124.02, 'GND', 'L2-L7'), (92.383, 124.02, 'GND', 'L2-L7')))
+least hole edge to hole edge, different nets, same span: (0.284, ((95.73, 129.64, 'ASIC3_DATA7', 'L7-L8'), (95.43, 129.4, 'ASIC3_DATA8', 'L7-L8')))
+least hole edge to hole edge, different nets, different spans that share a layer: (0.306, ((99.65, 155.4, 'AGND', 'L2-L7'), (99.25, 155.56, '/Frontend_And_Regulators/EN_ASIC_RAILS', 'L7-L8')))
+least via hole edge to board outline: 0.461 mm (outline 22.69 x 41.10)
+track widths: [(0.1, 941), (0.12, 38), (0.15, 122), (0.16, 9), (0.18, 4), (0.19, 3)]

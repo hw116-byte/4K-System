@@ -1,0 +1,22 @@
+Is the board inside test frame V9 the same board as layout V33?  (scripts/identity_check.py, read with pcbnew from the two saved files, in KiCad's integer units)
+V33 board: src_v33/FPGA_LDO_A_Layout_V33.kicad_pcb, SHA-256 bc0b7dca971f5cc3ec7bd47315ac87aaf17515d8ee644aab1585f32d8e0992d0, edited 7 Dec 2026, 22:04 CST
+Framed board: frame/FPGA_LDO_A_V33_Test_Frame_V9.kicad_pcb, SHA-256 ae6f1e53fa170ace88a73accf6ec23385e962be45d9aad12cc849c3790c9e1af, saved 7 Dec 2026, 22:14 CST
+footprints: 113 of 113 board footprints identical in the frame (library id, side, position, angle, attributes, every field, every pad); different: none; 632 pads, 632 with the same net
+  added by the frame (18): FID1, FID2, FID3, FID4, FID5, FID6, J5, MB1, MB2, MB3, MB4, MB5, MB6, MB7, TH1, TH2, TH3, TH4
+tracks: 1502 on the board, 1573 in the frame; board tracks missing or changed: 0; added by the frame: 71
+vias: 556 on the board, 558 in the frame; board vias missing or changed: 0; added by the frame: 2 (GND at [117.3, 119.85], 0.6/0.3 mm, inside the board outline: False; GND at [95.42, 150.0], 0.6/0.3 mm, inside the board outline: False)
+zones: 49 board zones, all 49 found in the frame with the same settings (different: none); added by the frame: 9 (tab E: no pour, tab SE: no pour, tab E2: no pour, tab N1: no pour, tab SW: no pour, tab N2: no pour, tab W1: no pour, frame GND In2.Cu [GND pour], frame GND In5.Cu [GND pour])
+filled copper of the board zones: 46 fill layers, 46 with the same vertices; largest area difference 0.0 mm2; board fill 3599.925812 mm2, the same zones in the frame 3599.925812 mm2
+  (the frame build fills only the two new frame pours; the saved fills of the board zones are kept as they are)
+drawings other than the outline: 55 on the board, missing or changed in the frame: 0; added by the frame: 28
+outline items: 4 (board) -> 11 (frame: panel edge and the routed slots); groups missing or changed: 0; nets 158 -> 158, same names: True; layer names the same: True; thickness [1.615, 1.615] mm; layer and setup text of the file the same: {'layers': True, 'setup': True}
+copper inside the board outline, layer by layer (board file against frame file, mm2):
+  L1_TOP_SIG_PWR   board 411.598620   frame 411.643385   only in the frame 0.044766   only in the board 0.000000   8 pieces at the board edge, reaching 0.125 mm inward: the ends of the frame tracks that join the edge traces
+  L2_AGND_PLANE    board 567.228047   frame 567.228047   only in the frame 0.000000   only in the board 0.000000   identical
+  L3_GND_PLANE     board 708.571625   frame 708.571625   only in the frame 0.000000   only in the board 0.000000   identical
+  L4_AGND_PLANE    board 736.799496   frame 736.799496   only in the frame 0.000000   only in the board 0.000000   identical
+  L5_PWR_PLANE     board 519.070724   frame 519.070724   only in the frame 0.000000   only in the board 0.000000   identical
+  L6_GND_PLANE     board 708.571545   frame 708.571545   only in the frame 0.000000   only in the board 0.000000   identical
+  L7_SIG_RAILS     board 155.051360   frame 155.051360   only in the frame 0.000000   only in the board 0.000000   identical
+  L8_BOT_PWR       board 449.026985   frame 449.090578   only in the frame 0.063593   only in the board 0.000000   7 pieces at the board edge, reaching 0.250 mm inward: the ends of the frame tracks that join the edge traces
+RESULT: the board inside the frame is layout V33, item for item; the only copper added inside the outline is where the frame tracks meet the 15 edge traces (L1 and L8)

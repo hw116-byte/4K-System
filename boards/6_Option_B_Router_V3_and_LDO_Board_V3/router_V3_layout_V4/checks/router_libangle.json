@@ -1,0 +1,452 @@
+[
+ {
+  "ref": "J3",
+  "lcsc": "C294544",
+  "side": "Top",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 0.0,
+  "anchor": [
+   99.783,
+   -113.513
+  ],
+  "package": "Hirose_DF40C-80DP-0.4V_2x40-1MP_P0.4mm",
+  "reading": "top: turned counter-clockwise by R",
+  "lib": "CONN-SMD_DF40C-80DP-0.4V-51",
+  "err_fixed": {
+   "0": 0.0,
+   "90": 11.196,
+   "180": 15.6,
+   "270": 11.196
+  },
+  "err_free": {
+   "0": 0.0,
+   "90": 11.196,
+   "180": 15.6,
+   "270": 11.196
+  },
+  "best": 0,
+  "err_at_kicad_angle_fixed": 0.0,
+  "err_best_fixed": 0.0,
+  "err_best_free": 0.0,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": false,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "2",
+   "board_pad_tag": "2",
+   "net": "/ASIC8_READ",
+   "x": 91.983,
+   "y": -114.868
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "J4",
+  "lcsc": "C312960",
+  "side": "Bottom",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 180.0,
+  "anchor": [
+   99.783,
+   -113.518
+  ],
+  "package": "Hirose_DF40C-80DS-0.4V_2x40_P0.4mm",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "CONN-SMD_DF40C-80DS-0.4V-51",
+  "err_fixed": {
+   "0": 15.602,
+   "90": 11.062,
+   "180": 0.22,
+   "270": 11.062
+  },
+  "err_free": {
+   "0": 15.602,
+   "90": 11.062,
+   "180": 0.22,
+   "270": 11.062
+  },
+  "best": 180,
+  "err_at_kicad_angle_fixed": 0.22,
+  "err_best_fixed": 0.22,
+  "err_best_free": 0.22,
+  "shift": [
+   -0.0001,
+   0.0
+  ],
+  "symmetric": false,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC_VDD_CGEN",
+   "x": 91.983,
+   "y": -111.978
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "J5",
+  "lcsc": "C312960",
+  "side": "Bottom",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 180.0,
+  "anchor": [
+   99.783,
+   -125.2
+  ],
+  "package": "Hirose_DF40C-80DS-0.4V_2x40_P0.4mm",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "CONN-SMD_DF40C-80DS-0.4V-51",
+  "err_fixed": {
+   "0": 15.602,
+   "90": 11.062,
+   "180": 0.22,
+   "270": 11.062
+  },
+  "err_free": {
+   "0": 15.602,
+   "90": 11.062,
+   "180": 0.22,
+   "270": 11.062
+  },
+  "best": 180,
+  "err_at_kicad_angle_fixed": 0.22,
+  "err_best_fixed": 0.22,
+  "err_best_free": 0.22,
+  "shift": [
+   -0.0001,
+   0.0
+  ],
+  "symmetric": false,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC_VDD_CGEN",
+   "x": 91.983,
+   "y": -123.66
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "J6",
+  "lcsc": "C312960",
+  "side": "Bottom",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 180.0,
+  "anchor": [
+   99.783,
+   -120.2
+  ],
+  "package": "Hirose_DF40C-80DS-0.4V_2x40_P0.4mm",
+  "reading": "bottom: turned counter-clockwise by R in the part view, then mirrored left-right (JLC)",
+  "lib": "CONN-SMD_DF40C-80DS-0.4V-51",
+  "err_fixed": {
+   "0": 15.602,
+   "90": 11.062,
+   "180": 0.22,
+   "270": 11.062
+  },
+  "err_free": {
+   "0": 15.602,
+   "90": 11.062,
+   "180": 0.22,
+   "270": 11.062
+  },
+  "best": 180,
+  "err_at_kicad_angle_fixed": 0.22,
+  "err_best_fixed": 0.22,
+  "err_best_free": 0.22,
+  "shift": [
+   -0.0001,
+   0.0
+  ],
+  "symmetric": false,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC4_READ",
+   "x": 91.983,
+   "y": -118.66
+  },
+  "all_pads_on_matching_board_pad": true
+ },
+ {
+  "ref": "J7",
+  "lcsc": "C2882892",
+  "side": "Top",
+  "kicad_angle": 180.0,
+  "kicad_angle_in_jlc_reading": 180.0,
+  "anchor": [
+   110.0,
+   -125.35
+  ],
+  "package": "XKB_X4611WVS-01I-C40D44_PinHeader_1x01_P2.00mm_Vertical_SMD",
+  "reading": "top: turned counter-clockwise by R",
+  "lib": "HDR-SMD_1P-V-M_XKB_R1",
+  "err_fixed": {
+   "0": 0.0,
+   "90": 0.0,
+   "180": 0.0,
+   "270": 0.0
+  },
+  "err_free": {
+   "0": 0.0,
+   "90": 0.0,
+   "180": 0.0,
+   "270": 0.0
+  },
+  "best": 180,
+  "err_at_kicad_angle_fixed": 0.0,
+  "err_best_fixed": 0.0,
+  "err_best_free": 0.0,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": false,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/AGND",
+   "x": 110.0,
+   "y": -125.35
+  },
+  "all_pads_on_matching_board_pad": true,
+  "pin_check": {
+   "jlc_footprint": "HDR-SMD_1P-V-M_XKB_R1",
+   "jlc_library": "\u7acb\u521bEDA\u5b98\u65b9\u5c01\u88c5\u5e93",
+   "jlc_model_uuid": "ac7f9ba6162e45ae9c55fbafbfa19840",
+   "jlc_pad": {
+    "num": "1",
+    "x": 0.0,
+    "y": -0.0,
+    "sx": 0.89,
+    "sy": 3.5,
+    "shape": "OVAL"
+   },
+   "jlc_body_box_library_frame_y_up": [
+    -1.0,
+    -1.9499,
+    1.0,
+    0.0501
+   ],
+   "jlc_body_centre_from_pad_centre_library_frame_y_up": [
+    0.0,
+    -0.9499
+   ],
+   "board_pad": {
+    "x": 110.0,
+    "y": 125.35,
+    "size": [
+     0.89,
+     3.5
+    ],
+    "bbox": [
+     109.555,
+     123.6,
+     110.445,
+     127.1
+    ],
+    "net": "/AGND",
+    "paste": true,
+    "mask": true
+   },
+   "board_body_rect": [
+    109.0,
+    123.4,
+    111.0,
+    125.4
+   ],
+   "board_pin_axis": [
+    110.0,
+    124.4
+   ],
+   "board_tail_rect": [
+    109.75,
+    125.4,
+    110.25,
+    126.6
+   ],
+   "board_pin_end": "north",
+   "board_kicad_rotation": 180.0,
+   "by_angle": {
+    "0": {
+     "pad_centre_error": 0.0,
+     "pad_box_error": 0.0,
+     "body_box_error": 1.8999,
+     "worst": 1.8999,
+     "jlc_pad_box_on_board": [
+      109.555,
+      123.6,
+      110.445,
+      127.1
+     ],
+     "jlc_body_box_on_board": [
+      109.0,
+      125.2999,
+      111.0,
+      127.2999
+     ],
+     "jlc_body_centre_on_board": [
+      110.0,
+      126.2999
+     ],
+     "jlc_body_centre_to_board_pin_axis": 1.8999
+    },
+    "90": {
+     "pad_centre_error": 0.0,
+     "pad_box_error": 1.305,
+     "body_box_error": 0.95,
+     "worst": 1.305,
+     "jlc_pad_box_on_board": [
+      108.25,
+      124.905,
+      111.75,
+      125.795
+     ],
+     "jlc_body_box_on_board": [
+      109.9499,
+      124.35,
+      111.9499,
+      126.35
+     ],
+     "jlc_body_centre_on_board": [
+      110.9499,
+      125.35
+     ],
+     "jlc_body_centre_to_board_pin_axis": 1.3434
+    },
+    "180": {
+     "pad_centre_error": 0.0,
+     "pad_box_error": 0.0,
+     "body_box_error": 0.0001,
+     "worst": 0.0001,
+     "jlc_pad_box_on_board": [
+      109.555,
+      123.6,
+      110.445,
+      127.1
+     ],
+     "jlc_body_box_on_board": [
+      109.0,
+      123.4001,
+      111.0,
+      125.4001
+     ],
+     "jlc_body_centre_on_board": [
+      110.0,
+      124.4001
+     ],
+     "jlc_body_centre_to_board_pin_axis": 0.0001
+    },
+    "270": {
+     "pad_centre_error": 0.0,
+     "pad_box_error": 1.305,
+     "body_box_error": 0.95,
+     "worst": 1.305,
+     "jlc_pad_box_on_board": [
+      108.25,
+      124.905,
+      111.75,
+      125.795
+     ],
+     "jlc_body_box_on_board": [
+      108.0501,
+      124.35,
+      110.0501,
+      126.35
+     ],
+     "jlc_body_centre_on_board": [
+      109.0501,
+      125.35
+     ],
+     "jlc_body_centre_to_board_pin_axis": 1.3434
+    }
+   },
+   "angle": 180,
+   "worst_error_at_angle": 0.0001,
+   "least_worst_error_at_another_angle": 1.305,
+   "pad_size_difference_mm": [
+    0.0,
+    0.0
+   ],
+   "jlc_lead_shape_box_on_board": [
+    109.75,
+    124.5001,
+    110.25,
+    126.5001
+   ],
+   "jlc_lead_shape_inside_board_pad": true,
+   "jlc_3d_outline_box_on_board": [
+    109.0,
+    123.388,
+    111.0,
+    126.588
+   ],
+   "board_base_plus_tail_box": [
+    109.0,
+    123.4,
+    111.0,
+    126.6
+   ],
+   "origin": "JLC origin (head) = the centre of its one pad = KiCad anchor",
+   "method": "one pad at the library origin: its centre fits at every angle, so the angle is the one where the pad box and the body box (JLC component-shape layer 99) cover the board pad and the base drawn on the board"
+  }
+ },
+ {
+  "ref": "R6",
+  "lcsc": "C25744",
+  "side": "Top",
+  "kicad_angle": 0.0,
+  "kicad_angle_in_jlc_reading": 0.0,
+  "anchor": [
+   110.25,
+   -117.8
+  ],
+  "package": "R_0402_1005Metric",
+  "reading": "top: turned counter-clockwise by R",
+  "lib": "R0402",
+  "err_fixed": {
+   "0": 0.077,
+   "90": 0.669,
+   "180": 0.077,
+   "270": 0.669
+  },
+  "err_free": {
+   "0": 0.077,
+   "90": 0.433,
+   "180": 0.077,
+   "270": 0.669
+  },
+  "best": 0,
+  "err_at_kicad_angle_fixed": 0.077,
+  "err_best_fixed": 0.077,
+  "err_best_free": 0.077,
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "symmetric": true,
+  "key_pad": {
+   "jlc_pad": "1",
+   "jlc_pin_name": "1",
+   "board_pad": "1",
+   "board_pad_tag": "1",
+   "net": "/ASIC_AC_IN",
+   "x": 109.74,
+   "y": -117.8
+  },
+  "all_pads_on_matching_board_pad": true
+ }
+]

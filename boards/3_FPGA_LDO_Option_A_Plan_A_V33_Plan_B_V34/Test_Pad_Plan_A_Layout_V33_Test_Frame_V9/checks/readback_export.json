@@ -1,0 +1,777 @@
+{
+ "files": {
+  "L1": {
+   "file": "FPGA_LDO_A_V33_Test_Frame_V9-L1_TOP_SIG_PWR.gtl",
+   "file_function": "Copper,L1,Top",
+   "format": "FSLAX46Y46",
+   "units": "MM",
+   "polarity": "Positive",
+   "via_pads_board": 281,
+   "via_pads_gerber": 281,
+   "via_pads_differ": 0,
+   "tracks_board": 428,
+   "tracks_gerber": 428,
+   "tracks_differ": 0,
+   "other_draws": 70,
+   "track_widths_gerber": [
+    0.1,
+    0.15,
+    0.2,
+    0.23,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.5,
+    0.9,
+    1.0
+   ],
+   "min_track_width": 0.1,
+   "pads_board": 309,
+   "pads_gerber_flashed": 272,
+   "pads_missing_as_flash": 37,
+   "pads_extra": 0,
+   "pads_missing_examples": [
+    [
+     "MB6",
+     "",
+     105.4275,
+     147.32,
+     ""
+    ],
+    [
+     "MB6",
+     "",
+     106.3775,
+     147.32,
+     ""
+    ],
+    [
+     "MB6",
+     "",
+     107.3275,
+     147.32,
+     ""
+    ],
+    [
+     "MB6",
+     "",
+     110.4825,
+     147.32,
+     ""
+    ],
+    [
+     "MB2",
+     "",
+     104.92,
+     110.12,
+     ""
+    ],
+    [
+     "MB2",
+     "",
+     105.87,
+     110.12,
+     ""
+    ]
+   ],
+   "plated_hole_lands_on_this_layer": 57,
+   "other_flashes": 0,
+   "zone_area_board": {
+    "/VIN_3V3": 91.391,
+    "/ASIC_REF_VCM": 42.914,
+    "/STIM_POS_12V": 15.659,
+    "/ASIC_VDD_CGEN": 33.951,
+    "/ASIC_DVDD": 1.537,
+    "/STIM_PRE_NEG": 7.893,
+    "/STIM_NEG_12V": 13.873,
+    "/ASIC_REF_VDD": 31.616,
+    "/ASIC_VDD_FE": 30.955
+   },
+   "zone_area_gerber": {
+    "/VIN_3V3": 91.391,
+    "/ASIC_REF_VCM": 42.914,
+    "/STIM_POS_12V": 15.659,
+    "/ASIC_VDD_CGEN": 33.951,
+    "/ASIC_DVDD": 1.537,
+    "/STIM_PRE_NEG": 7.893,
+    "/STIM_NEG_12V": 13.873,
+    "/ASIC_REF_VDD": 31.615,
+    "/ASIC_VDD_FE": 30.955
+   },
+   "aperture_shapes": {
+    "C": 20,
+    "RoundRect": 5,
+    "R": 3
+   },
+   "arcs": 0,
+   "extent": [
+    77.0,
+    97.57,
+    130.6,
+    159.87
+   ]
+  },
+  "L2": {
+   "file": "FPGA_LDO_A_V33_Test_Frame_V9-L2_AGND_PLANE.g1",
+   "file_function": "Copper,L2,Inr",
+   "format": "FSLAX46Y46",
+   "units": "MM",
+   "polarity": "Positive",
+   "via_pads_board": 431,
+   "via_pads_gerber": 431,
+   "via_pads_differ": 0,
+   "tracks_board": 211,
+   "tracks_gerber": 211,
+   "tracks_differ": 0,
+   "other_draws": 46,
+   "track_widths_gerber": [
+    0.1,
+    0.15,
+    0.2
+   ],
+   "min_track_width": 0.1,
+   "pads_board": 0,
+   "pads_gerber_flashed": 0,
+   "pads_missing_as_flash": 0,
+   "pads_extra": 0,
+   "plated_hole_lands_on_this_layer": 20,
+   "other_flashes": 0,
+   "zone_area_board": {
+    "AGND": 487.258
+   },
+   "zone_area_gerber": {
+    "AGND": 487.258
+   },
+   "aperture_shapes": {
+    "C": 10,
+    "RoundRect": 1
+   },
+   "arcs": 0,
+   "extent": [
+    88.981,
+    110.641,
+    126.54,
+    150.0
+   ]
+  },
+  "L3": {
+   "file": "FPGA_LDO_A_V33_Test_Frame_V9-L3_GND_PLANE.g2",
+   "file_function": "Copper,L3,Inr",
+   "format": "FSLAX46Y46",
+   "units": "MM",
+   "polarity": "Positive",
+   "via_pads_board": 302,
+   "via_pads_gerber": 302,
+   "via_pads_differ": 0,
+   "tracks_board": 0,
+   "tracks_gerber": 0,
+   "tracks_differ": 0,
+   "other_draws": 46,
+   "track_widths_gerber": [],
+   "min_track_width": null,
+   "pads_board": 0,
+   "pads_gerber_flashed": 0,
+   "pads_missing_as_flash": 0,
+   "pads_extra": 0,
+   "plated_hole_lands_on_this_layer": 20,
+   "other_flashes": 0,
+   "zone_area_board": {
+    "GND": 4274.602
+   },
+   "zone_area_gerber": {
+    "GND": 4274.602
+   },
+   "aperture_shapes": {
+    "C": 6,
+    "RoundRect": 1
+   },
+   "arcs": 0,
+   "extent": [
+    65.3,
+    94.02,
+    134.7,
+    163.419
+   ]
+  },
+  "L4": {
+   "file": "FPGA_LDO_A_V33_Test_Frame_V9-L4_AGND_PLANE.g3",
+   "file_function": "Copper,L4,Inr",
+   "format": "FSLAX46Y46",
+   "units": "MM",
+   "polarity": "Positive",
+   "via_pads_board": 302,
+   "via_pads_gerber": 302,
+   "via_pads_differ": 0,
+   "tracks_board": 0,
+   "tracks_gerber": 0,
+   "tracks_differ": 0,
+   "other_draws": 39,
+   "track_widths_gerber": [],
+   "min_track_width": null,
+   "pads_board": 0,
+   "pads_gerber_flashed": 0,
+   "pads_missing_as_flash": 0,
+   "pads_extra": 0,
+   "plated_hole_lands_on_this_layer": 20,
+   "other_flashes": 0,
+   "zone_area_board": {
+    "AGND": 712.235
+   },
+   "zone_area_gerber": {
+    "AGND": 712.235
+   },
+   "aperture_shapes": {
+    "C": 6,
+    "RoundRect": 1
+   },
+   "arcs": 0,
+   "extent": [
+    88.981,
+    110.641,
+    126.54,
+    150.0
+   ]
+  },
+  "L5": {
+   "file": "FPGA_LDO_A_V33_Test_Frame_V9-L5_PWR_PLANE.g4",
+   "file_function": "Copper,L5,Inr",
+   "format": "FSLAX46Y46",
+   "units": "MM",
+   "polarity": "Positive",
+   "via_pads_board": 302,
+   "via_pads_gerber": 302,
+   "via_pads_differ": 0,
+   "tracks_board": 8,
+   "tracks_gerber": 8,
+   "tracks_differ": 0,
+   "other_draws": 42,
+   "track_widths_gerber": [
+    0.2
+   ],
+   "min_track_width": 0.2,
+   "pads_board": 0,
+   "pads_gerber_flashed": 0,
+   "pads_missing_as_flash": 0,
+   "pads_extra": 0,
+   "plated_hole_lands_on_this_layer": 20,
+   "other_flashes": 0,
+   "zone_area_board": {
+    "/ASIC_VDD_FE": 27.399,
+    "/ASIC_REF_VDD": 26.323,
+    "/VIN_3V3": 287.282,
+    "/ASIC_VDD10": 29.476,
+    "/ASIC_DVDD": 45.782,
+    "/ASIC_VSS10": 14.485,
+    "/ASIC_VDD_DRIVER": 8.491,
+    "/ASIC_REF_VCM": 30.561,
+    "/ASIC_VDD_ADC": 25.474
+   },
+   "zone_area_gerber": {
+    "/ASIC_VDD_FE": 27.399,
+    "/ASIC_REF_VDD": 26.323,
+    "/VIN_3V3": 287.282,
+    "/ASIC_VDD10": 29.476,
+    "/ASIC_DVDD": 45.782,
+    "/ASIC_VSS10": 14.485,
+    "/ASIC_VDD_DRIVER": 8.491,
+    "/ASIC_REF_VCM": 30.561,
+    "/ASIC_VDD_ADC": 25.474
+   },
+   "aperture_shapes": {
+    "C": 7,
+    "RoundRect": 1
+   },
+   "arcs": 0,
+   "extent": [
+    88.981,
+    111.04,
+    126.54,
+    150.0
+   ]
+  },
+  "L6": {
+   "file": "FPGA_LDO_A_V33_Test_Frame_V9-L6_GND_PLANE.g5",
+   "file_function": "Copper,L6,Inr",
+   "format": "FSLAX46Y46",
+   "units": "MM",
+   "polarity": "Positive",
+   "via_pads_board": 302,
+   "via_pads_gerber": 302,
+   "via_pads_differ": 0,
+   "tracks_board": 0,
+   "tracks_gerber": 0,
+   "tracks_differ": 0,
+   "other_draws": 54,
+   "track_widths_gerber": [],
+   "min_track_width": null,
+   "pads_board": 0,
+   "pads_gerber_flashed": 0,
+   "pads_missing_as_flash": 0,
+   "pads_extra": 0,
+   "plated_hole_lands_on_this_layer": 20,
+   "other_flashes": 0,
+   "zone_area_board": {
+    "GND": 4274.602
+   },
+   "zone_area_gerber": {
+    "GND": 4274.602
+   },
+   "aperture_shapes": {
+    "C": 6,
+    "RoundRect": 1
+   },
+   "arcs": 0,
+   "extent": [
+    65.3,
+    94.02,
+    134.7,
+    163.419
+   ]
+  },
+  "L7": {
+   "file": "FPGA_LDO_A_V33_Test_Frame_V9-L7_SIG_RAILS.g6",
+   "file_function": "Copper,L7,Inr",
+   "format": "FSLAX46Y46",
+   "units": "MM",
+   "polarity": "Positive",
+   "via_pads_board": 429,
+   "via_pads_gerber": 429,
+   "via_pads_differ": 0,
+   "tracks_board": 422,
+   "tracks_gerber": 422,
+   "tracks_differ": 0,
+   "other_draws": 40,
+   "track_widths_gerber": [
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3
+   ],
+   "min_track_width": 0.1,
+   "pads_board": 0,
+   "pads_gerber_flashed": 0,
+   "pads_missing_as_flash": 0,
+   "pads_extra": 0,
+   "plated_hole_lands_on_this_layer": 20,
+   "other_flashes": 0,
+   "zone_area_board": {},
+   "zone_area_gerber": {},
+   "aperture_shapes": {
+    "C": 12,
+    "RoundRect": 1
+   },
+   "arcs": 0,
+   "extent": [
+    89.03,
+    111.04,
+    126.54,
+    150.0
+   ]
+  },
+  "L8": {
+   "file": "FPGA_LDO_A_V33_Test_Frame_V9-L8_BOT_PWR.gbl",
+   "file_function": "Copper,L8,Bot",
+   "format": "FSLAX46Y46",
+   "units": "MM",
+   "polarity": "Positive",
+   "via_pads_board": 279,
+   "via_pads_gerber": 279,
+   "via_pads_differ": 0,
+   "tracks_board": 504,
+   "tracks_gerber": 504,
+   "tracks_differ": 0,
+   "other_draws": 58,
+   "track_widths_gerber": [
+    0.1,
+    0.12,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6
+   ],
+   "min_track_width": 0.1,
+   "pads_board": 387,
+   "pads_gerber_flashed": 350,
+   "pads_missing_as_flash": 37,
+   "pads_extra": 0,
+   "pads_missing_examples": [
+    [
+     "MB6",
+     "",
+     105.4275,
+     147.32,
+     ""
+    ],
+    [
+     "MB6",
+     "",
+     106.3775,
+     147.32,
+     ""
+    ],
+    [
+     "MB6",
+     "",
+     107.3275,
+     147.32,
+     ""
+    ],
+    [
+     "MB6",
+     "",
+     110.4825,
+     147.32,
+     ""
+    ],
+    [
+     "MB2",
+     "",
+     104.92,
+     110.12,
+     ""
+    ],
+    [
+     "MB2",
+     "",
+     105.87,
+     110.12,
+     ""
+    ]
+   ],
+   "plated_hole_lands_on_this_layer": 57,
+   "other_flashes": 0,
+   "zone_area_board": {
+    "/ASIC_VDD_CGEN": 9.975,
+    "/STIM_POS_12V": 14.892,
+    "/ASIC_REF_VCM": 4.665,
+    "/ASIC_DVDD": 22.867,
+    "/VIN_3V3": 115.583,
+    "/STIM_PRE_POS": 22.52,
+    "/STIM_NEG_12V": 22.526,
+    "/ASIC_VDD_ADC": 11.863,
+    "/ASIC_VSS10": 13.21,
+    "/ASIC_VDD_DRIVER": 2.222,
+    "/STIM_PRE_NEG": 16.498,
+    "/ASIC_VDD10": 6.88,
+    "/ASIC_VDD_FE": 3.793,
+    "/ASIC_REF_VDD": 5.651
+   },
+   "zone_area_gerber": {
+    "": 1.1,
+    "/ASIC_VDD_CGEN": 9.975,
+    "/STIM_POS_12V": 14.892,
+    "/ASIC_REF_VCM": 4.665,
+    "/ASIC_DVDD": 22.867,
+    "/VIN_3V3": 115.583,
+    "/STIM_PRE_POS": 22.52,
+    "/STIM_NEG_12V": 22.526,
+    "/ASIC_VDD_ADC": 11.863,
+    "/ASIC_VSS10": 13.21,
+    "/ASIC_VDD_DRIVER": 2.222,
+    "/STIM_PRE_NEG": 16.498,
+    "/ASIC_VDD10": 6.88,
+    "/ASIC_VDD_FE": 3.793,
+    "/ASIC_REF_VDD": 5.651
+   },
+   "aperture_shapes": {
+    "C": 24,
+    "RoundRect": 26,
+    "FreePoly0": 1,
+    "FreePoly1": 1,
+    "FreePoly2": 2,
+    "FreePoly3": 2,
+    "FreePoly4": 2,
+    "FreePoly5": 2,
+    "R": 2
+   },
+   "arcs": 0,
+   "extent": [
+    77.0,
+    97.57,
+    126.54,
+    159.87
+   ]
+  },
+  "edge": {
+   "file": "FPGA_LDO_A_V33_Test_Frame_V9-Edge_Cuts.gm1",
+   "segments": 39,
+   "closed": true,
+   "bbox": [
+    65.0,
+    93.72,
+    135.0,
+    163.72
+   ],
+   "size": [
+    70.0,
+    70.0
+   ],
+   "line_width": [
+    0.05
+   ],
+   "file_function": "Profile,NP",
+   "arcs": 0,
+   "board_edge_items": 11
+  },
+  "drill": {
+   "L1-L2": {
+    "file": "FPGA_LDO_A_V33_Test_Frame_V9-front-in1.drl",
+    "span": "L1-L2",
+    "tools": {
+     "1": 0.1
+    },
+    "hits": 129,
+    "board_vias": 129,
+    "differ": 0,
+    "attrs": [
+     "TF.FileFunction,Plated,1,2,Blind",
+     "TA.AperFunction,Plated,Buried,ViaDrill"
+    ],
+    "units": "METRIC",
+    "slots": 0
+   },
+   "L2-L7": {
+    "file": "FPGA_LDO_A_V33_Test_Frame_V9-in1-in6.drl",
+    "span": "L2-L7",
+    "tools": {
+     "1": 0.15,
+     "2": 0.2
+    },
+    "hits": 150,
+    "board_vias": 150,
+    "differ": 0,
+    "attrs": [
+     "TF.FileFunction,Plated,2,7,Buried",
+     "TA.AperFunction,Plated,Buried,ViaDrill",
+     "TA.AperFunction,Plated,Buried,ViaDrill"
+    ],
+    "units": "METRIC",
+    "slots": 0
+   },
+   "L7-L8": {
+    "file": "FPGA_LDO_A_V33_Test_Frame_V9-in6-back.drl",
+    "span": "L7-L8",
+    "tools": {
+     "1": 0.1
+    },
+    "hits": 127,
+    "board_vias": 127,
+    "differ": 0,
+    "attrs": [
+     "TF.FileFunction,Plated,7,8,Blind",
+     "TA.AperFunction,Plated,Buried,ViaDrill"
+    ],
+    "units": "METRIC",
+    "slots": 0
+   },
+   "PTH": {
+    "file": "FPGA_LDO_A_V33_Test_Frame_V9-PTH.drl",
+    "tools": {
+     "1": 0.15,
+     "2": 0.3,
+     "3": 1.0
+    },
+    "round_holes": 172,
+    "slots": 0,
+    "board_through_vias": 152,
+    "board_plated_pad_holes": 20,
+    "differ": 0,
+    "attrs": [
+     "TF.FileFunction,Plated,1,8,PTH",
+     "TA.AperFunction,Plated,PTH,ViaDrill",
+     "TA.AperFunction,Plated,PTH,ViaDrill",
+     "TA.AperFunction,Plated,PTH,ComponentDrill"
+    ],
+    "by_size": {
+     "0.15": 150,
+     "0.3": 2,
+     "1.0": 20
+    }
+   },
+   "NPTH": {
+    "file": "FPGA_LDO_A_V33_Test_Frame_V9-NPTH.drl",
+    "tools": {
+     "1": 0.6,
+     "2": 2.0
+    },
+    "hits": 37,
+    "board_non_plated_holes": 37,
+    "differ": 0,
+    "attrs": [
+     "TF.FileFunction,NonPlated,1,8,NPTH",
+     "TA.AperFunction,NonPlated,NPTH,ComponentDrill",
+     "TA.AperFunction,NonPlated,NPTH,ComponentDrill"
+    ]
+   }
+  },
+  "mask_top": {
+   "file": "FPGA_LDO_A_V33_Test_Frame_V9-F_Mask.gts",
+   "file_function": "Soldermask,Top",
+   "polarity": "Negative",
+   "regions": 0,
+   "flashes": 309,
+   "draws": 0,
+   "pads_with_opening_on_board": 309,
+   "pads_whose_centre_is_not_open": 0,
+   "pads_without_mask_layer": 0,
+   "of_those_open_anyway": 0,
+   "vias_on_this_side": 281,
+   "vias_under_an_opening": 62,
+   "vias_open_and_not_in_a_pad": 0,
+   "open_area_mm2": 0,
+   "pad_bbox_area_mm2": 138.117,
+   "flashes_not_on_a_pad_centre": 0,
+   "pad_centres_without_flash": 0
+  },
+  "paste_top": {
+   "file": "FPGA_LDO_A_V33_Test_Frame_V9-F_Paste.gtp",
+   "file_function": "Paste,Top",
+   "flashes": 239,
+   "regions": 0,
+   "draws": 0,
+   "pads_with_paste_on_board": 239,
+   "differ": 0,
+   "paste_on_dnp_parts": 0,
+   "aperture_shapes": {
+    "RoundRect": 4,
+    "R": 3
+   }
+  },
+  "mask_bottom": {
+   "file": "FPGA_LDO_A_V33_Test_Frame_V9-B_Mask.gbs",
+   "file_function": "Soldermask,Bot",
+   "polarity": "Negative",
+   "regions": 2,
+   "flashes": 385,
+   "draws": 0,
+   "pads_with_opening_on_board": 385,
+   "pads_whose_centre_is_not_open": 0,
+   "pads_without_mask_layer": 18,
+   "of_those_open_anyway": 16,
+   "vias_on_this_side": 279,
+   "vias_under_an_opening": 16,
+   "vias_open_and_not_in_a_pad": 0,
+   "open_area_mm2": 0.9,
+   "pad_bbox_area_mm2": 232.962,
+   "flashes_not_on_a_pad_centre": 0,
+   "pad_centres_without_flash": 0
+  },
+  "paste_bottom": {
+   "file": "FPGA_LDO_A_V33_Test_Frame_V9-B_Paste.gbp",
+   "file_function": "Paste,Bot",
+   "flashes": 322,
+   "regions": 0,
+   "draws": 0,
+   "pads_with_paste_on_board": 322,
+   "differ": 0,
+   "paste_on_dnp_parts": 0,
+   "aperture_shapes": {
+    "RoundRect": 28,
+    "FreePoly0": 2,
+    "FreePoly1": 2,
+    "FreePoly2": 2,
+    "FreePoly3": 2
+   }
+  },
+  "silk_top": {
+   "file": "FPGA_LDO_A_V33_Test_Frame_V9-F_Silkscreen.gto",
+   "file_function": "Legend,Top",
+   "draws": 3109,
+   "regions": 0,
+   "flashes": 0,
+   "min_line": 0.12,
+   "line_widths": [
+    0.12,
+    0.15,
+    0.2,
+    0.325
+   ],
+   "min_straight_line": 0.12,
+   "filled_dot_diameters": [
+    0.65
+   ],
+   "lines_thinner_than_0.15": 14,
+   "line_width_count": {
+    "0.12": 14,
+    "0.15": 2951,
+    "0.2": 142
+   }
+  },
+  "silk_bottom": {
+   "file": "FPGA_LDO_A_V33_Test_Frame_V9-B_Silkscreen.gbo",
+   "file_function": "Legend,Bot",
+   "draws": 567,
+   "regions": 1,
+   "flashes": 0,
+   "min_line": 0.15,
+   "line_widths": [
+    0.15,
+    0.179999,
+    0.2,
+    0.325
+   ],
+   "min_straight_line": 0.15,
+   "filled_dot_diameters": [
+    0.36,
+    0.4,
+    0.65,
+    1.14
+   ],
+   "lines_thinner_than_0.15": 0,
+   "line_width_count": {
+    "0.15": 541
+   }
+  }
+ },
+ "problems": [
+  "L8 copper area net  board 0.000 gerber 1.100 mm2"
+ ],
+ "file_list": [
+  "FPGA_LDO_A_V33_Test_Frame_V9-B_Mask.gbs",
+  "FPGA_LDO_A_V33_Test_Frame_V9-B_Paste.gbp",
+  "FPGA_LDO_A_V33_Test_Frame_V9-B_Silkscreen.gbo",
+  "FPGA_LDO_A_V33_Test_Frame_V9-Edge_Cuts.gm1",
+  "FPGA_LDO_A_V33_Test_Frame_V9-F_Mask.gts",
+  "FPGA_LDO_A_V33_Test_Frame_V9-F_Paste.gtp",
+  "FPGA_LDO_A_V33_Test_Frame_V9-F_Silkscreen.gto",
+  "FPGA_LDO_A_V33_Test_Frame_V9-L1_TOP_SIG_PWR.gtl",
+  "FPGA_LDO_A_V33_Test_Frame_V9-L2_AGND_PLANE.g1",
+  "FPGA_LDO_A_V33_Test_Frame_V9-L3_GND_PLANE.g2",
+  "FPGA_LDO_A_V33_Test_Frame_V9-L4_AGND_PLANE.g3",
+  "FPGA_LDO_A_V33_Test_Frame_V9-L5_PWR_PLANE.g4",
+  "FPGA_LDO_A_V33_Test_Frame_V9-L6_GND_PLANE.g5",
+  "FPGA_LDO_A_V33_Test_Frame_V9-L7_SIG_RAILS.g6",
+  "FPGA_LDO_A_V33_Test_Frame_V9-L8_BOT_PWR.gbl",
+  "FPGA_LDO_A_V33_Test_Frame_V9-NPTH.drl",
+  "FPGA_LDO_A_V33_Test_Frame_V9-PTH.drl",
+  "FPGA_LDO_A_V33_Test_Frame_V9-front-in1.drl",
+  "FPGA_LDO_A_V33_Test_Frame_V9-in1-in6.drl",
+  "FPGA_LDO_A_V33_Test_Frame_V9-in6-back.drl",
+  "FPGA_LDO_A_V33_Test_Frame_V9-job.gbrjob"
+ ],
+ "file_functions": {
+  "FPGA_LDO_A_V33_Test_Frame_V9-B_Mask.gbs": "Soldermask,Bot",
+  "FPGA_LDO_A_V33_Test_Frame_V9-B_Paste.gbp": "Paste,Bot",
+  "FPGA_LDO_A_V33_Test_Frame_V9-B_Silkscreen.gbo": "Legend,Bot",
+  "FPGA_LDO_A_V33_Test_Frame_V9-Edge_Cuts.gm1": "Profile,NP",
+  "FPGA_LDO_A_V33_Test_Frame_V9-F_Mask.gts": "Soldermask,Top",
+  "FPGA_LDO_A_V33_Test_Frame_V9-F_Paste.gtp": "Paste,Top",
+  "FPGA_LDO_A_V33_Test_Frame_V9-F_Silkscreen.gto": "Legend,Top",
+  "FPGA_LDO_A_V33_Test_Frame_V9-L1_TOP_SIG_PWR.gtl": "Copper,L1,Top",
+  "FPGA_LDO_A_V33_Test_Frame_V9-L2_AGND_PLANE.g1": "Copper,L2,Inr",
+  "FPGA_LDO_A_V33_Test_Frame_V9-L3_GND_PLANE.g2": "Copper,L3,Inr",
+  "FPGA_LDO_A_V33_Test_Frame_V9-L4_AGND_PLANE.g3": "Copper,L4,Inr",
+  "FPGA_LDO_A_V33_Test_Frame_V9-L5_PWR_PLANE.g4": "Copper,L5,Inr",
+  "FPGA_LDO_A_V33_Test_Frame_V9-L6_GND_PLANE.g5": "Copper,L6,Inr",
+  "FPGA_LDO_A_V33_Test_Frame_V9-L7_SIG_RAILS.g6": "Copper,L7,Inr",
+  "FPGA_LDO_A_V33_Test_Frame_V9-L8_BOT_PWR.gbl": "Copper,L8,Bot"
+ }
+}
