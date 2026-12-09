@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1190 645" width="1190" height="645">
 <style>text{font-family:Arial,Helvetica,sans-serif;fill:#172a32}.l{font-size:11px}.lb{font-size:11px;font-weight:700}.h{font-size:14px;font-weight:700}.xs{font-size:10.5px;fill:#53656b}</style>
 <rect width="1190" height="645" fill="#fff"/>
-<text x="16" y="24" class="h">FPGA-LDO A layout V24: test points</text>
+<text x="16" y="24" class="h">FPGA-LDO A layout V33: test points and analog-ground pin J7</text>
 <text x="151.0" y="66" class="lb">Top (front) view</text>
 <rect x="151.0" y="80" width="294.3" height="477.9" rx="6" fill="#2f5e45" stroke="#1f3f2e" stroke-width="1.5"/>
 <rect x="174.5" y="89.1" width="241.7" height="61.0" fill="#3e7357" stroke="#9fc5b0" stroke-dasharray="3 2"/>
@@ -42,16 +42,16 @@
 <circle cx="336.5" cy="422.9" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
 <text x="460.3" y="421.9" text-anchor="start" class="lb">TP15</text>
 <text x="460.3" y="434.9" text-anchor="start" class="xs">ASIC_REF_VDD</text>
-<polyline points="402.2,521.5 451.3,489.9 457.3,489.9" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="402.2" cy="521.5" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="460.3" y="488.9" text-anchor="start" class="lb">TP6</text>
-<text x="460.3" y="501.9" text-anchor="start" class="xs">AGND</text>
-<polyline points="423.0,521.5 451.3,519.9 457.3,519.9" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="423.0" cy="521.5" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="460.3" y="518.9" text-anchor="start" class="lb">TP9</text>
-<text x="460.3" y="531.9" text-anchor="start" class="xs">STIM_PRE_NEG</text>
-<polyline points="402.2,542.3 451.3,549.9 457.3,549.9" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="402.2" cy="542.3" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<polyline points="430.1,513.7 451.3,489.9 457.3,489.9" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="430.1" cy="513.7" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="460.3" y="488.9" text-anchor="start" class="lb">TP9</text>
+<text x="460.3" y="501.9" text-anchor="start" class="xs">STIM_PRE_NEG</text>
+<polyline points="412.6,529.9 451.3,519.9 457.3,519.9" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="412.6" cy="529.9" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="460.3" y="518.9" text-anchor="start" class="lb">J7</text>
+<text x="460.3" y="531.9" text-anchor="start" class="xs">AGND</text>
+<polyline points="384.0,543.6 451.3,549.9 457.3,549.9" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="384.0" cy="543.6" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
 <text x="460.3" y="548.9" text-anchor="start" class="lb">TP3</text>
 <text x="460.3" y="561.9" text-anchor="start" class="xs">STIM_NEG_12V</text>
 <text x="745.3199999999998" y="66" class="lb">Back view (seen from the back, mirrored)</text>
