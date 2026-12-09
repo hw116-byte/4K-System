@@ -18,9 +18,10 @@ const INFO={
  xem8305:{name:'XEM8305',kicker:'Opal Kelly module',role:'FPGA module that mounts on the Direct LDO Carrier (MC1–MC3).',was:''},
  ldoexisting:{name:'Existing LDO board',kicker:'Plugs into carrier J1/J2',role:'The existing LDO board that the ASIC boards connect to.',was:''},
  sheep:{name:'Sheep (illustration)',kicker:'Low-poly model, approximate size',role:'Shows where the eight head stages sit. "Sheep" by Poly by Google, CC BY 3.0, via Poly Pizza. Not a surgical plan.',was:''},
- brain:{name:'Brain (nominal shape)',kicker:'Illustration only',role:'About 80 × 60 × 45 mm, drawn just under the scalp so the probe shanks reach it. Skull, scalp thickness and implant sites are not modelled.',was:''}
+ brain:{name:'Brain (nominal shape)',kicker:'Illustration only',role:'About 80 × 60 × 45 mm, drawn just under the scalp so the probe shanks reach it. Skull, scalp thickness and implant sites are not modelled.',was:''},
+ box:{name:'Backend Box (draft)',kicker:'Carter Kelly · STEP of 8 Dec 2026 · draft, can still change · on the four Option A stacks',role:'Body and cover around one Option A head stack, 25.6 × 50.1 × 18.0 mm outside. Carter shaped it on the 24 Nov stack (Frontend V14, FPGA-LDO V24, ASIC V15). The current stack (Frontend V22, FPGA-LDO V33, ASIC V16) has the same outline and clears every part by at least 0.45 mm. Press “Hide box” to see the boards.',was:''}
 };
-const SCOPE={custom:'8 head stages (4 Option A + 4 Option B) → 8 Micro-HDMI cables → HDMI Extension Board V46 + XEM8310 · Option B router V3 layout V4 and LDO board V3 layout V11',
+const SCOPE={custom:'8 head stages (4 Option A + 4 Option B) → 8 Micro-HDMI cables → HDMI Extension Board V46 + XEM8310 · Option B router V3 layout V4 and LDO board V3 layout V11 · Backend Box draft (Carter Kelly, 8 Dec) on the four Option A stacks',
  direct:'XEM8305 + G-chip Direct LDO Carrier + existing LDO board',
  head:'8 head stages on a sheep head (4 Option A + 4 Option B) · probe shanks point down into the brain · 8 Micro-HDMI cables leave toward the HDMI Extension Board · sheep: Poly by Google, CC BY 3.0'};
 // Head view: what stays on the head permanently and what unplugs after a recording. Option B follows the
@@ -84,6 +85,12 @@ function makeCable(ma,da,mb,db){const g=new THREE.Group(),aim=(p,d)=>{p.quaterni
 function applyHdmiPull(k){hdmiK=k;for(const c of hdmiCables)placeCable(c,k);boxCache=null;if(selected)highlight.box.setFromObject(selected).expandByScalar(.4);render()}
 function setHdmiOut(on){hdmiOut=on;const from=hdmiK,to=on?1:0,t0=performance.now();const step=now=>{const u=Math.min(1,(now-t0)/600),e=u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2;applyHdmiPull(from+(to-from)*e);if(u<1)requestAnimationFrame(step)};requestAnimationFrame(step);const b=$('hdmi-unplug');b.setAttribute('aria-pressed',String(on));b.textContent=on?'Plug Micro-HDMI in':'Unplug Micro-HDMI'}
 // Centre a KiCad GLB (metres, PCB X->X, PCB Y->Z, board from y=0 to thickness) on its board outline.
+// Backend Box (Carter Kelly, STEP 8 Dec 2026): body + cover around one Option A stack. backend-box-carter.glb is in the
+// Option A head stack V6 STEP frame (mm, Z up); viewer frame X = x6, Y = z6 - 6.135, Z = -y6 - 5.1447 (FPGA-LDO, Frontend, ASIC extents match).
+const boxMat=new THREE.MeshStandardMaterial({color:0x8d9ba1,roughness:.6,metalness:.05,transparent:true,opacity:.3,depthWrite:false}),coverMat=new THREE.MeshStandardMaterial({color:0x5f747b,roughness:.6,metalness:.05,transparent:true,opacity:.36,depthWrite:false}),boxEdgeMat=new THREE.LineBasicMaterial({color:0x3d4f55,transparent:true,opacity:.55});
+const boxShown={on:true},boxParts=[],headBoxParts=[];
+function makeBox(gltf){const g=new THREE.Group();g.rotation.x=-Math.PI/2;g.position.set(0,-6.135,-5.1447);const meshes=[];gltf.scene.traverse(o=>{if(o.isMesh)meshes.push(o)});for(const o of meshes){o.material=o.name==='cover'?coverMat:boxMat;o.renderOrder=3;const e=new THREE.LineSegments(new THREE.EdgesGeometry(o.geometry,30),boxEdgeMat);e.renderOrder=4;o.add(e)}g.add(gltf.scene);return g}
+function setBox(on){boxShown.on=on;for(const b of boxParts)b.visible=on&&!(headBoxParts.includes(b)&&unplugK>=.02);const bt=$('boxbtn');bt.setAttribute('aria-pressed',String(!on));bt.textContent=on?'Hide box':'Show box';if(selected?.userData.key==='box'&&!on)select(null);boxCache=null;render()}
 function nativeBoard(gltf,x,y,z,rotation=0){
  const board=compact(gltf.scene);
  board.scale.setScalar(1000);
@@ -122,6 +129,7 @@ async function buildCustom(){
  const j3B=new THREE.Vector3(113.5-112.5,1.5+1.574+MH.h,120.38-95.88);// Frontend J3 mouth (112.5, 95.88) in the Option B frame
  const asicHeightsB=[-3.10,-.80,4.60,6.90];
  Object.assign(kit,{ldo,fe,asic,asicT,asicTB,feB,asicB,routerB,ldoB,j5,j3,j3B,asicHeights,asicHeightsB,edgeA:55.803-84.47,edgeB:54.523-84.47});// ASIC board edge (board y 84.47), where the shanks leave
+ kit.box=makeBox(await loader.loadAsync('assets/backend-box-carter.glb?v=20261209-b1'));
  const ports=[53.6,66.7,79.8,92.9,106,119.1,132.2,145.3];// J617…J610 centres (13.1 mm pitch), x = 67.08
  const modules=[];
  stacks.length=0;
@@ -132,6 +140,7 @@ async function buildCustom(){
    const l=new THREE.Group();l.add(ldo.clone());m.add(tag(l,'fpgaldo','FPGA-LDO Option A',list,i===2));parts.push([l,0,-8]);
    const f=new THREE.Group();f.add(fe.clone());m.add(tag(f,'frontend','Frontend FPGA Board',list,i===1));
    const asics=new THREE.Group();asicHeights.forEach((y,k)=>{const a=(k===1||k===2?asic:asicT).clone();a.position.y=y;asics.add(a);parts.push([a,y,[-20,-14,-3,4][k]])});m.add(tag(asics,'asic','ASIC boards ×4',list,i===0));
+   const bx=new THREE.Group();bx.add(kit.box.clone());m.add(tag(bx,'box','Backend Box',list,i===3));bx.visible=boxShown.on;boxParts.push(bx);
   }else{
    const l=new THREE.Group();l.add(ldoB.clone(),j5.clone());m.add(tag(l,'fpgaldob','Option B LDO board V3',list,i===5));parts.push([l,0,-8]);
    const r=new THREE.Group();r.add(routerB.clone());m.add(tag(r,'fpgaldob','Option B router V3',list,i===6));
@@ -162,6 +171,7 @@ function headStack(opt,i,list){
  const all=new THREE.Box3().setFromObject(g),rest=new THREE.Box3();parts.forEach(p=>{if(p!==asicPart)rest.union(new THREE.Box3().setFromObject(p))});
  const contact=Math.min(opt==='A'?kit.edgeA:kit.edgeB,rest.min.z);// lowest edge above the shanks touches the scalp
  g.position.set(-(all.min.x+all.max.x)/2,-(all.min.y+all.max.y)/2,-contact);
+ if(opt==='A'&&kit.box){const bx=new THREE.Group();bx.add(kit.box.clone());g.add(tag(bx,'box','Backend Box',list,i===0));bx.visible=boxShown.on;boxParts.push(bx);headBoxParts.push(bx)}// added after the contact height, so the stack stands where it did
  const holder=new THREE.Group();holder.rotation.x=-Math.PI/2;holder.add(g);// stack -z (probe direction) → down, +z (cable) → up
  return {holder,g,parts,j3top:new THREE.Vector3(j3.x,j3.y,j3.z+MH.out),W:all.max.x-all.min.x,T:all.max.y-all.min.y,H:all.max.z-contact};
 }
@@ -204,10 +214,10 @@ async function buildHead(){
  }
  ready.head=true;
 }
-function applyUnplug(k){unplugK=k;for(const opt of ['A','B']){for(const p of headMovers[opt])p.position.z=p.userData.baseZ+LIFT*k;for(const c of headCables[opt])c.visible=k<.02}boxCache=null;if(selected)highlight.box.setFromObject(selected).expandByScalar(.4);render()}
+function applyUnplug(k){unplugK=k;for(const opt of ['A','B']){for(const p of headMovers[opt])p.position.z=p.userData.baseZ+LIFT*k;for(const c of headCables[opt])c.visible=k<.02}for(const b of headBoxParts)b.visible=boxShown.on&&k<.02;boxCache=null;if(selected)highlight.box.setFromObject(selected).expandByScalar(.4);render()}
 function setUnplugged(on){unplugged=on;const from=unplugK,to=on?1:0,t0=performance.now();const step=now=>{const u=Math.min(1,(now-t0)/500),e=u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2;applyUnplug(from+(to-from)*e);if(u<1)requestAnimationFrame(step)};requestAnimationFrame(step);const b=$('unplug');b.setAttribute('aria-pressed',String(on));b.textContent=on?'Plug parts back in':'Unplug removable parts';updateLegend()}
 function setHeadOpt(opt){headOpt=opt;for(const o of ['A','B'])if(headSets[o])headSets[o].visible=o===opt;document.querySelectorAll('[data-headopt]').forEach(b=>b.classList.toggle('active',b.dataset.headopt===opt));if(selected)select(null,{notify:false});boxCache=null;updateLegend();render()}
-function updateLegend(){const l=$('legend');if(!l)return;l.innerHTML='<strong>4 Option A + 4 Option B on the head</strong><p><b>'+PERM.stay+':</b> probes, 4 ASIC boards and the FPGA-LDO board (Option A) or the router V3 (Option B)</p><p><b>'+PERM.off+':</b> Frontend FPGA Board, Micro-HDMI cable, and the LDO board V3 (Option B)</p><p class="note">Option B: router V3 layout V1 and LDO board V3 layout V8. Press “Unplug removable parts” to lift them off.</p>'}
+function updateLegend(){const l=$('legend');if(!l)return;l.innerHTML='<strong>4 Option A + 4 Option B on the head</strong><p><b>'+PERM.stay+':</b> probes, 4 ASIC boards and the FPGA-LDO board (Option A) or the router V3 (Option B)</p><p><b>'+PERM.off+':</b> Frontend FPGA Board, Micro-HDMI cable, and the LDO board V3 (Option B)</p><p>Grey: Backend Box draft (Carter Kelly, 8 Dec) on the four Option A stacks; hidden while parts are unplugged.</p><p class="note">Option B: router V3 layout V1 and LDO board V3 layout V8. Press “Unplug removable parts” to lift them off.</p>'}
 
 // Direct approach: assembly-model.json is Z-up, centred on the carrier at native (127.5, 67.5).
 function ring(points){const p=new THREE.Path();points.forEach((v,i)=>i?p.lineTo(...v):p.moveTo(...v));p.closePath();return p}
@@ -234,7 +244,7 @@ function drawLabels(){const overlay=$('labels');overlay.replaceChildren();const 
  for(const [o,isSel] of items){const b=new THREE.Box3().setFromObject(o),a=o.userData.anchor||[.5,.5],p=new THREE.Vector3(b.min.x+(b.max.x-b.min.x)*a[0],(o.userData.below?b.min.y-3:b.max.y+1),b.min.z+(b.max.z-b.min.z)*a[1]).project(camera);if(p.z<-1||p.z>1)continue;const e=document.createElement('span');e.textContent=isSel?(INFO[o.userData.key].name+(o.userData.label.match(/\d+$/)&&o.userData.key==='cable'?' '+o.userData.label.match(/\d+$/)[0]:'')):o.userData.label;if(isSel)e.className='selected';e.style.left=((p.x+1)*stage.clientWidth/2)+'px';e.style.top=((1-p.y)*stage.clientHeight/2)+'px';if(o.userData.below)e.style.transform='translate(-50%,15%)';overlay.appendChild(e)}}
 
 const ray=new THREE.Raycaster(),ndc=new THREE.Vector2();let boxCache=null;
-function pickAt(x,y){const r=canvas.getBoundingClientRect();ndc.set((x-r.left)/r.width*2-1,-(y-r.top)/r.height*2+1);ray.setFromCamera(ndc,camera);if(!boxCache||boxCache.approach!==approach)boxCache={approach,list:pickables[approach].map(o=>[o,new THREE.Box3().setFromObject(o).expandByScalar(.6)])};let best=null,bd=Infinity,fallback=null,fd=Infinity,enc=null;for(const [o,b] of boxCache.list){let vis=true;o.traverseAncestors(a=>{if(!a.visible)vis=false});if(!o.visible||!vis)continue;const hit=ray.ray.intersectBox(b,new THREE.Vector3());if(!hit)continue;const k=o.userData.key;if(k==='pc'||k==='hdmi'||k==='directldo'||k==='sheep'){const d=hit.distanceTo(ray.ray.origin)+(k==='pc'?40:0);if(d<fd){fd=d;fallback=o}continue}const h=ray.intersectObject(o,true)[0];if(h&&h.distance<bd){bd=h.distance;best=o}}if(best&&fallback){const fh=(fallback.userData.key==='pc'||fallback.userData.key==='sheep')?null:ray.intersectObject(fallback,true)[0];if(fh&&fh.distance<bd)return fallback}return best||fallback||enc}
+function pickAt(x,y){const r=canvas.getBoundingClientRect();ndc.set((x-r.left)/r.width*2-1,-(y-r.top)/r.height*2+1);ray.setFromCamera(ndc,camera);if(!boxCache||boxCache.approach!==approach)boxCache={approach,list:pickables[approach].map(o=>[o,new THREE.Box3().setFromObject(o).expandByScalar(.6)])};let best=null,bd=Infinity,fallback=null,fd=Infinity,enc=null;for(const [o,b] of boxCache.list){let vis=true;o.traverseAncestors(a=>{if(!a.visible)vis=false});if(!o.visible||!vis)continue;const hit=ray.ray.intersectBox(b,new THREE.Vector3());if(!hit)continue;const k=o.userData.key;if(k==='pc'||k==='hdmi'||k==='directldo'||k==='sheep'||k==='box'){const d=hit.distanceTo(ray.ray.origin)+(k==='pc'?40:0);if(d<fd){fd=d;fallback=o}continue}const h=ray.intersectObject(o,true)[0];if(h&&h.distance<bd){bd=h.distance;best=o}}if(best&&fallback){const fh=(fallback.userData.key==='pc'||fallback.userData.key==='sheep'||fallback.userData.key==='box')?null:ray.intersectObject(fallback,true)[0];if(fh&&fh.distance<bd)return fallback}return best||fallback||enc}
 function select(o,{focus=false,notify=true}={}){selected=o;if(!o){highlight.visible=false;$('card').hidden=true;render();if(notify)parent.postMessage({type:'overview-select',key:null},location.origin);return}const k=o.userData.key,info=INFO[k];highlight.box.setFromObject(o).expandByScalar(.4);highlight.visible=true;$('card-kicker').textContent=info.kicker;$('card-name').textContent=info.name+(k==='cable'?' '+o.userData.label.match(/\d+$/)[0]:'');$('card-role').textContent=info.role;$('card-was').textContent=approach==='head'&&o.userData.perm?PERM[o.userData.perm]+'.':info.was;$('card').hidden=false;$('hint').hidden=true;if(focus){const b=new THREE.Box3().setFromObject(o),s=b.getSize(new THREE.Vector3());frame([b.expandByScalar(Math.max(1.5,Math.max(s.x,s.z)*.08))],new THREE.Vector3(.7,.9,1))}render();if(notify)parent.postMessage({type:'overview-select',key:k},location.origin)}
 let down=null;canvas.addEventListener('pointerdown',e=>{down={x:e.clientX,y:e.clientY};flight=null});
 canvas.addEventListener('pointerup',e=>{if(!down||Math.hypot(down.x-e.clientX,down.y-e.clientY)>5){down=null;return}down=null;select(pickAt(e.clientX,e.clientY))});
@@ -242,7 +252,7 @@ let hoverPending=false;canvas.addEventListener('pointermove',e=>{if(e.buttons||h
 canvas.addEventListener('pointerleave',()=>{$('tip').hidden=true});
 $('card-close').onclick=()=>select(null);
 $('names').onclick=()=>{showAll=!showAll;$('names').setAttribute('aria-pressed',String(showAll));render()};
-$('explode').onclick=()=>setExploded(!exploded);$('zin').onclick=()=>zoomBy(.6);$('zout').onclick=()=>zoomBy(1/.6);canvas.addEventListener('dblclick',e=>zoomToPoint(e.clientX,e.clientY));
+$('explode').onclick=()=>setExploded(!exploded);$('boxbtn').onclick=()=>setBox(!boxShown.on);$('zin').onclick=()=>zoomBy(.6);$('zout').onclick=()=>zoomBy(1/.6);canvas.addEventListener('dblclick',e=>zoomToPoint(e.clientX,e.clientY));
 $('fit').onclick=()=>{select(null,{notify:true});fitAll()};
 
 async function setApproach(next){approach=next;document.querySelectorAll('[data-approach]').forEach(b=>b.classList.toggle('active',b.dataset.approach===next));for(const k in roots)roots[k].visible=k===next;document.body.classList.toggle('head-mode',next==='head');document.body.classList.toggle('direct-mode',next==='direct');if(next==='head')updateLegend();selected=null;highlight.visible=false;$('card').hidden=true;$('scope').textContent=SCOPE[next];boxCache=null;render();

@@ -1,0 +1,46 @@
+
+==== V23 against V22 Plan A
+parts 228 vs 219 | only V23: ['TP48', 'TP49', 'TP50', 'TP51', 'TP52', 'TP53', 'TP54', 'TP55', 'TP56'] | only V22 Plan A: []
+parts that differ (footprint, place, value, side or pad nets): []
+nets 236 236 same
+track pieces 1377 vs 1370 | only V23 19 | only V22 Plan A 12
+    only V23 by net {'VCCAUX_1V8': 2, 'GND': 4, 'VIN_3V3': 1, 'VCCO_1V5': 2, 'FPGA_INIT_B': 2, 'VIN_5V': 6, 'BOOT_RAILS_PG_3V3': 2}
+    only V22 Plan A by net {'VCCAUX_1V8': 1, 'GND': 4, 'VIN_3V3': 1, 'VCCO_1V5': 1, 'FPGA_INIT_B': 2, 'VIN_5V': 1, 'BOOT_RAILS_PG_3V3': 2}
+vias 2768 vs 2768 | only V23 0 | only V22 Plan A 0
+    only V23 by net {}
+    only V22 Plan A by net {}
+zones same outline list: False 30
+fill areas that differ by more than 0.005 mm2: 9
+    (('1V4_GTP_IN', 'L4-Power'), 26.375, 26.456)
+    (('GND', 'L11-GND'), 442.239, 442.394)
+    (('GND', 'L13-GND'), 461.587, 461.734)
+    (('GND', 'L2-GND'), 460.881, 461.026)
+    (('GND', 'L7-GND'), 442.239, 442.394)
+    (('GND', 'L9-GND'), 442.239, 442.394)
+    (('VCCAUX_1V8', 'L4-Power'), 171.199, 171.248)
+    (('VCCO_1V5', 'L3-Power'), 340.901, 341.043)
+    (('VIN_3V3', 'L4-Power'), 132.897, 133.093)
+silk only V23 [('B.Silkscreen', 'PCB_SHAPE', '', 119.67, 119.11), ('B.Silkscreen', 'PCB_TEXT', 'FRONTEND V23', 103.9, 107.82), ('B.Silkscreen', 'PCB_TEXT', 'J1', 121.92, 120.27), ('B.Silkscreen', 'PCB_TEXT', 'J2', 103.44, 120.27), ('B.Silkscreen', 'PCB_TEXT', 'PLAN B 14L', 121.4, 108.62), ('F.Silkscreen', 'PCB_TEXT', 'FE V23', 110.62, 97.55)]
+silk only V22 Plan A [('B.Silkscreen', 'PCB_SHAPE', '', 120.44, 120.95), ('B.Silkscreen', 'PCB_TEXT', 'FRONTEND V22', 103.9, 107.82), ('B.Silkscreen', 'PCB_TEXT', 'J1.1', 121.37, 120.27), ('B.Silkscreen', 'PCB_TEXT', 'J2.1', 103.87, 120.27), ('B.Silkscreen', 'PCB_TEXT', 'PLAN A 14L', 121.4, 108.68), ('F.Silkscreen', 'PCB_TEXT', 'FE V22', 110.62, 97.55)]
+outline bbox [102.185, 96.475, 124.825, 121.945] [102.185, 96.475, 124.825, 121.945] | edge items same: True
+
+==== V23 against V21 Plan B
+parts 228 vs 227 | only V23: ['R66'] | only V21 Plan B: []
+parts that differ (footprint, place, value, side or pad nets): []
+nets 236 236 same
+track pieces 1377 vs 1372 | only V23 5 | only V21 Plan B 0
+    only V23 by net {'PG_AUX_1V8': 3, 'VIN_3V3': 2}
+    only V21 Plan B by net {}
+vias 2768 vs 2764 | only V23 4 | only V21 Plan B 0
+    only V23 by net {'PG_AUX_1V8': 4}
+    only V21 Plan B by net {}
+zones same outline list: True 30
+fill areas that differ by more than 0.005 mm2: 5
+    (('GND', 'L11-GND'), 442.239, 442.481)
+    (('GND', 'L13-GND'), 461.587, 461.787)
+    (('GND', 'L7-GND'), 442.239, 442.481)
+    (('GND', 'L9-GND'), 442.239, 442.481)
+    (('VCCAUX_1V8', 'L4-Power'), 171.199, 171.455)
+silk only V23 [('B.Silkscreen', 'PCB_SHAPE', '', 102.94, 120.95), ('B.Silkscreen', 'PCB_SHAPE', '', 119.67, 119.11), ('B.Silkscreen', 'PCB_TEXT', 'FRONTEND V23', 103.9, 107.82), ('B.Silkscreen', 'PCB_TEXT', 'J1', 121.92, 120.27), ('B.Silkscreen', 'PCB_TEXT', 'J2', 103.44, 120.27), ('B.Silkscreen', 'PCB_TEXT', 'PLAN B 14L', 121.4, 108.62), ('F.Silkscreen', 'PCB_TEXT', 'FE V23', 110.62, 97.55)]
+silk only V21 Plan B []
+outline bbox [102.185, 96.475, 124.825, 121.945] [102.185, 96.475, 124.825, 121.945] | edge items same: True
