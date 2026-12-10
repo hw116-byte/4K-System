@@ -12,17 +12,17 @@ window.BOARDS={
   "glb": "../../../../fab-review/hdmi-v46/3d/models/hdmi-v46.glb",
   "page3d": "../../../fab-review/hdmi-v46/3d/index.html?embed=1"
  },
- "frontend-board-v23": {
+ "frontend-board-v25": {
   "name": "Frontend FPGA Board",
-  "label": "14 layers V23 · edited 9 Dec 2026, 11:12 CST",
+  "label": "14 layers V25 · edited 9 Dec 2026, 20:37 CST",
   "sheets": [
    {
     "name": "Top sheet",
-    "src": "../../../../boards/2_Frontend_FPGA_Board_14_Layers_V23/Plan_B_V23_Frame_V13/project/Artix_Frontend_8L_V3.kicad_sch"
+    "src": "../../../../boards/2_Frontend_FPGA_Board_14_Layers_V25/V25_Frame_V14/project/Artix_Frontend_8L_V3.kicad_sch"
    }
   ],
-  "glb": "../../../../fab-review/frontend-v23/3d/models/frontend-v23.glb",
-  "page3d": "../../../fab-review/frontend-v23/3d/index.html?embed=1"
+  "glb": "../../../../fab-review/frontend-v25/3d/models/frontend-v25.glb",
+  "page3d": "../../../fab-review/frontend-v25/3d/index.html?embed=1"
  },
  "frontend-breakout-v3": {
   "name": "Frontend Breakout Board",

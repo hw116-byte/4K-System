@@ -1,0 +1,55 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-10T08:51:45",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/e23c2eb3-37e9-4a5e-a927-86e4885d6e2f",
+            "violations": [
+                {
+                    "comment": "U4 EN is driven by U3 PG: open drain with an internal 440k pull-up to its 3.3 V input (MPS MPM3833C Rev 1.0, PG pin description). The symbol cannot show the internal pull-up. Schematic V53, Howard 16 Nov 2026: R65 dropped (no layout room).",
+                    "description": "Input pin not driven by any Output pins",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 4 [EN, Input, Line]",
+                            "pos": {
+                                "x": 15.05585,
+                                "y": 9.7282
+                            },
+                            "uuid": "888a7fce-4879-49c0-990c-717c6c1596af"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                }
+            ]
+        }
+    ],
+    "source": "Artix_Frontend_8L_V3.kicad_sch"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Frontend FPGA Board 14 layers V25",
+  "revision": "14 layers V25 \u00b7 schematic V67 \u00b7 frame V14 \u00b7 half-hole test pads",
+  "sha256": "057aeff2b38987ce6dc160e703195cc86357b95950f49c026e7ffbc4067af6e5",
+  "defaults": [
+    "F.Cu",
+    "B.Cu"
+  ],
+  "expected": {
+    "copperLayers": 14
+  },
+  "native": "../../../boards/2_Frontend_FPGA_Board_14_Layers_V25/V25_Frame_V14/project/Artix_Frontend_8L_V3.kicad_pcb",
+  "vendor": "../../../presentation/meetings/2026-11-11-v1/assets/layout-viewer/vendor/kicanvas/",
+  "initialPlanes": false,
+  "source_note": "Unmodified copy of the saved native board in boards/."
+}
