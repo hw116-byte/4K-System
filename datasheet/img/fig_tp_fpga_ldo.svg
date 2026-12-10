@@ -1,152 +1,207 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1190 645" width="1190" height="645">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1281 1002" width="1281" height="1002">
 <style>text{font-family:Arial,Helvetica,sans-serif;fill:#172a32}.l{font-size:11px}.lb{font-size:11px;font-weight:700}.h{font-size:14px;font-weight:700}.xs{font-size:10.5px;fill:#53656b}</style>
-<rect width="1190" height="645" fill="#fff"/>
-<text x="16" y="24" class="h">FPGA-LDO A layout V33: test points and analog-ground pin J7</text>
+<rect width="1281" height="1002" fill="#fff"/>
+<text x="16" y="24" class="h">FPGA-LDO A layout V37: test pads, half holes and analog-ground pin J7</text>
 <text x="151.0" y="66" class="lb">Top (front) view</text>
-<rect x="151.0" y="80" width="294.3" height="477.9" rx="6" fill="#2f5e45" stroke="#1f3f2e" stroke-width="1.5"/>
-<rect x="174.5" y="89.1" width="241.7" height="61.0" fill="#3e7357" stroke="#9fc5b0" stroke-dasharray="3 2"/>
-<text x="295.3" y="123.6" text-anchor="middle" class="xs" style="fill:#d9ebe1">J3</text>
-<rect x="383.2" y="188.7" width="61.0" height="215.7" fill="#3e7357" stroke="#9fc5b0" stroke-dasharray="3 2"/>
-<text x="413.7" y="300.6" text-anchor="middle" class="xs" style="fill:#d9ebe1">J2</text>
-<rect x="155.7" y="188.7" width="61.0" height="215.7" fill="#3e7357" stroke="#9fc5b0" stroke-dasharray="3 2"/>
-<text x="186.2" y="300.6" text-anchor="middle" class="xs" style="fill:#d9ebe1">J1</text>
-<polyline points="232.5,411.1 145.0,399.9 139.0,399.9" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="232.5" cy="411.1" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="136.0" y="398.9" text-anchor="end" class="lb">TP17</text>
-<text x="136.0" y="411.9" text-anchor="end" class="xs">ASIC_REF_VCM</text>
-<polyline points="297.5,430.6 145.0,429.9 139.0,429.9" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="297.5" cy="430.6" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="136.0" y="428.9" text-anchor="end" class="lb">TP11</text>
-<text x="136.0" y="441.9" text-anchor="end" class="xs">ASIC_VDD_FE</text>
-<polyline points="200.7,522.8 145.0,459.9 139.0,459.9" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="200.7" cy="522.8" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="136.0" y="458.9" text-anchor="end" class="lb">TP5</text>
-<text x="136.0" y="471.9" text-anchor="end" class="xs">GND</text>
-<polyline points="221.5,522.8 145.0,489.9 139.0,489.9" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="221.5" cy="522.8" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="136.0" y="488.9" text-anchor="end" class="lb">TP1</text>
-<text x="136.0" y="501.9" text-anchor="end" class="xs">VIN_3V3</text>
-<polyline points="221.5,543.6 145.0,519.9 139.0,519.9" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="221.5" cy="543.6" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="136.0" y="518.9" text-anchor="end" class="lb">TP4</text>
-<text x="136.0" y="531.9" text-anchor="end" class="xs">EN_ASIC_RAILS</text>
-<polyline points="200.7,543.6 145.0,549.9 139.0,549.9" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="200.7" cy="543.6" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="136.0" y="548.9" text-anchor="end" class="lb">TP2</text>
-<text x="136.0" y="561.9" text-anchor="end" class="xs">STIM_POS_12V</text>
-<polyline points="430.8,95.1 451.3,95.1 457.3,95.1" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="430.8" cy="95.1" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="460.3" y="94.1" text-anchor="start" class="lb">TP7</text>
-<text x="460.3" y="107.1" text-anchor="start" class="xs">ASIC_AC_IN</text>
-<polyline points="336.5,422.9 451.3,422.9 457.3,422.9" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="336.5" cy="422.9" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="460.3" y="421.9" text-anchor="start" class="lb">TP15</text>
-<text x="460.3" y="434.9" text-anchor="start" class="xs">ASIC_REF_VDD</text>
-<polyline points="430.1,513.7 451.3,489.9 457.3,489.9" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="430.1" cy="513.7" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="460.3" y="488.9" text-anchor="start" class="lb">TP9</text>
-<text x="460.3" y="501.9" text-anchor="start" class="xs">STIM_PRE_NEG</text>
-<polyline points="412.6,529.9 451.3,519.9 457.3,519.9" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="412.6" cy="529.9" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="460.3" y="518.9" text-anchor="start" class="lb">J7</text>
-<text x="460.3" y="531.9" text-anchor="start" class="xs">AGND</text>
-<polyline points="384.0,543.6 451.3,549.9 457.3,549.9" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="384.0" cy="543.6" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="460.3" y="548.9" text-anchor="start" class="lb">TP3</text>
-<text x="460.3" y="561.9" text-anchor="start" class="xs">STIM_NEG_12V</text>
-<text x="745.3199999999998" y="66" class="lb">Back view (seen from the back, mirrored)</text>
-<rect x="745.3199999999998" y="80" width="294.3" height="477.9" rx="6" fill="#2f5e45" stroke="#1f3f2e" stroke-width="1.5"/>
-<rect x="767.6" y="85.7" width="255.5" height="67.0" fill="#3e7357" stroke="#9fc5b0" stroke-dasharray="3 2"/>
-<text x="895.3" y="123.2" text-anchor="middle" class="xs" style="fill:#d9ebe1">J4</text>
-<rect x="771.3" y="260.0" width="46.1" height="60.8" fill="#3e7357" stroke="#9fc5b0" stroke-dasharray="3 2"/>
-<text x="794.3" y="294.4" text-anchor="middle" class="xs" style="fill:#d9ebe1">U10</text>
-<rect x="929.2" y="260.0" width="46.2" height="60.9" fill="#3e7357" stroke="#9fc5b0" stroke-dasharray="3 2"/>
-<text x="952.3" y="294.4" text-anchor="middle" class="xs" style="fill:#d9ebe1">U9</text>
-<rect x="859.4" y="471.4" width="61.1" height="56.0" fill="#3e7357" stroke="#9fc5b0" stroke-dasharray="3 2"/>
-<text x="889.9" y="503.4" text-anchor="middle" class="xs" style="fill:#d9ebe1">U1</text>
-<polyline points="769.9,196.4 739.3,130.9 733.3,130.9" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="769.9" cy="196.4" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="730.3" y="129.9" text-anchor="end" class="lb">TP26</text>
-<text x="730.3" y="142.9" text-anchor="end" class="xs">GND</text>
-<polyline points="804.4,196.4 739.3,160.9 733.3,160.9" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="804.4" cy="196.4" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="730.3" y="159.9" text-anchor="end" class="lb">TP24</text>
-<text x="730.3" y="172.9" text-anchor="end" class="xs">ASIC3_4_TOP_SPI_CLK</text>
-<polyline points="756.5,196.5 739.3,190.9 733.3,190.9" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="756.5" cy="196.5" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="730.3" y="189.9" text-anchor="end" class="lb">TP25</text>
-<text x="730.3" y="202.9" text-anchor="end" class="xs">STIM_START_SHARED</text>
-<polyline points="763.1,213.5 739.3,220.9 733.3,220.9" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="763.1" cy="213.5" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="730.3" y="219.9" text-anchor="end" class="lb">TP12</text>
-<text x="730.3" y="232.9" text-anchor="end" class="xs">ASIC_VDD_ADC</text>
-<polyline points="888.5,218.8 739.3,250.9 733.3,250.9" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="888.5" cy="218.8" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="730.3" y="249.9" text-anchor="end" class="lb">TP30</text>
-<text x="730.3" y="262.9" text-anchor="end" class="xs">AGND</text>
-<polyline points="804.7,243.9 739.3,280.9 733.3,280.9" fill="none" stroke="#126a71" stroke-width="1"/>
-<rect x="800.2" y="239.4" width="9" height="9" fill="#9be7ff" stroke="#172a32" stroke-width="1.2"/>
-<text x="730.3" y="279.9" text-anchor="end" class="lb">C1002</text>
-<text x="730.3" y="292.9" text-anchor="end" class="xs">ASIC_VSS10</text>
-<polyline points="859.3,280.5 739.3,310.9 733.3,310.9" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="859.3" cy="280.5" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="730.3" y="309.9" text-anchor="end" class="lb">TP29</text>
-<text x="730.3" y="322.9" text-anchor="end" class="xs">GND</text>
-<polyline points="965.2,186.5 1045.6,93.7 1051.6,93.7" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="965.2" cy="186.5" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="1054.6" y="92.7" text-anchor="start" class="lb">TP22</text>
-<text x="1054.6" y="105.7" text-anchor="start" class="xs">ASIC4_DATA1</text>
-<polyline points="982.9,188.9 1045.6,123.7 1051.6,123.7" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="982.9" cy="188.9" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="1054.6" y="122.7" text-anchor="start" class="lb">TP21</text>
-<text x="1054.6" y="135.7" text-anchor="start" class="xs">ASIC4_SPI_DL</text>
-<polyline points="990.9,197.8 1045.6,153.7 1051.6,153.7" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="990.9" cy="197.8" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="1054.6" y="152.7" text-anchor="start" class="lb">TP20</text>
-<text x="1054.6" y="165.7" text-anchor="start" class="xs">ASIC4_SPI_DR</text>
-<polyline points="997.1,217.4 1045.6,183.7 1051.6,183.7" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="997.1" cy="217.4" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="1054.6" y="182.7" text-anchor="start" class="lb">TP14</text>
-<text x="1054.6" y="195.7" text-anchor="start" class="xs">ASIC_DVDD</text>
-<polyline points="1001.8,238.1 1045.6,213.7 1051.6,213.7" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="1001.8" cy="238.1" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="1054.6" y="212.7" text-anchor="start" class="lb">TP23</text>
-<text x="1054.6" y="225.7" text-anchor="start" class="xs">GND</text>
-<polyline points="958.5,243.9 1045.6,243.7 1051.6,243.7" fill="none" stroke="#126a71" stroke-width="1"/>
-<rect x="954.0" y="239.4" width="9" height="9" fill="#9be7ff" stroke="#172a32" stroke-width="1.2"/>
-<text x="1054.6" y="242.7" text-anchor="start" class="lb">C902</text>
-<text x="1054.6" y="255.7" text-anchor="start" class="xs">ASIC_VDD10</text>
-<polyline points="916.5,249.4 1045.6,273.7 1051.6,273.7" fill="none" stroke="#126a71" stroke-width="1"/>
-<rect x="912.0" y="244.9" width="9" height="9" fill="#9be7ff" stroke="#172a32" stroke-width="1.2"/>
-<text x="1054.6" y="272.7" text-anchor="start" class="lb">C402</text>
-<text x="1054.6" y="285.7" text-anchor="start" class="xs">ASIC_VDD_DRIVER</text>
-<polyline points="896.8,269.3 1045.6,303.7 1051.6,303.7" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="896.8" cy="269.3" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="1054.6" y="302.7" text-anchor="start" class="lb">TP27</text>
-<text x="1054.6" y="315.7" text-anchor="start" class="xs">BOARD1_SPI_LATCH</text>
-<polyline points="896.8,281.6 1045.6,333.7 1051.6,333.7" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="896.8" cy="281.6" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="1054.6" y="332.7" text-anchor="start" class="lb">TP28</text>
-<text x="1054.6" y="345.7" text-anchor="start" class="xs">FE_RESET_SHARED</text>
-<polyline points="1013.4,321.3 1045.6,363.7 1051.6,363.7" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="1013.4" cy="321.3" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="1054.6" y="362.7" text-anchor="start" class="lb">TP31</text>
-<text x="1054.6" y="375.7" text-anchor="start" class="xs">AGND</text>
-<polyline points="988.7,326.5 1045.6,393.7 1051.6,393.7" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="988.7" cy="326.5" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="1054.6" y="392.7" text-anchor="start" class="lb">TP8</text>
-<text x="1054.6" y="405.7" text-anchor="start" class="xs">STIM_PRE_POS</text>
-<polyline points="1014.7,383.7 1045.6,423.7 1051.6,423.7" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="1014.7" cy="383.7" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="1054.6" y="422.7" text-anchor="start" class="lb">TP10</text>
-<text x="1054.6" y="435.7" text-anchor="start" class="xs">VIN_5V</text>
-<polyline points="1016.6,541.1 1045.6,541.1 1051.6,541.1" fill="none" stroke="#126a71" stroke-width="1"/>
-<circle cx="1016.6" cy="541.1" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="1054.6" y="540.1" text-anchor="start" class="lb">TP16</text>
-<text x="1054.6" y="553.1" text-anchor="start" class="xs">ASIC_VDD_CGEN</text>
-<text x="16" y="613" class="xs">To scale, board outline 22.64 × 36.76 mm, read from the saved board file. Dashed outlines: connectors and main ICs for orientation.</text>
-<circle cx="22" cy="627" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
-<text x="32" y="631" class="xs">test pad</text>
-<rect x="97.5" y="622.5" width="9" height="9" fill="#9be7ff" stroke="#172a32" stroke-width="1.2"/>
-<text x="112" y="631" class="xs">capacitor to measure on (supply with no test pad)</text>
+<rect x="151.0" y="234" width="339.6" height="551.4" rx="6" fill="#2f5e45" stroke="#1f3f2e" stroke-width="1.5"/>
+<rect x="178.1" y="244.5" width="278.9" height="70.3" fill="#3e7357" stroke="#9fc5b0" stroke-dasharray="3 2"/>
+<text x="317.5" y="283.6" text-anchor="middle" class="xs" style="fill:#d9ebe1">J3</text>
+<rect x="418.9" y="359.5" width="70.3" height="248.8" fill="#3e7357" stroke="#9fc5b0" stroke-dasharray="3 2"/>
+<text x="454.1" y="487.9" text-anchor="middle" class="xs" style="fill:#d9ebe1">J2</text>
+<rect x="156.4" y="359.5" width="70.3" height="248.8" fill="#3e7357" stroke="#9fc5b0" stroke-dasharray="3 2"/>
+<text x="191.6" y="487.9" text-anchor="middle" class="xs" style="fill:#d9ebe1">J1</text>
+<path d="M197.0,779.4 L203.0,785.4 L197.0,791.4 L191.0,785.4 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<text transform="translate(201.0,796.4) rotate(-90)" text-anchor="end" class="l"><tspan class="lb">TP38</tspan> <tspan class="xs">STIM_POS_12V</tspan></text>
+<path d="M428.8,228.0 L434.8,234.0 L428.8,240.0 L422.8,234.0 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<text transform="translate(432.8,223.0) rotate(-90)" text-anchor="start" class="l"><tspan class="lb">TP37</tspan> <tspan class="xs">ASIC_AC_IN</tspan></text>
+<path d="M379.8,228.0 L385.8,234.0 L379.8,240.0 L373.8,234.0 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<text transform="translate(383.8,223.0) rotate(-90)" text-anchor="start" class="l"><tspan class="lb">TP35</tspan> <tspan class="xs">STIM_START_SHARED</tspan></text>
+<path d="M340.8,228.0 L346.8,234.0 L340.8,240.0 L334.8,234.0 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<text transform="translate(344.8,223.0) rotate(-90)" text-anchor="start" class="l"><tspan class="lb">TP33</tspan> <tspan class="xs">STIM_EN_SHARED</tspan></text>
+<path d="M218.0,779.4 L224.0,785.4 L218.0,791.4 L212.0,785.4 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<text transform="translate(222.0,796.4) rotate(-90)" text-anchor="end" class="l"><tspan class="lb">TP39</tspan> <tspan class="xs">GND</tspan></text>
+<path d="M360.3,228.0 L366.3,234.0 L360.3,240.0 L354.3,234.0 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<text transform="translate(364.3,223.0) rotate(-90)" text-anchor="start" class="l"><tspan class="lb">TP34</tspan> <tspan class="xs">STIM_CLK_SHARED</tspan></text>
+<path d="M312.5,779.4 L318.5,785.4 L312.5,791.4 L306.5,785.4 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<text transform="translate(316.5,796.4) rotate(-90)" text-anchor="end" class="l"><tspan class="lb">TP41</tspan> <tspan class="xs">GND</tspan></text>
+<path d="M238.3,779.4 L244.3,785.4 L238.3,791.4 L232.3,785.4 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<text transform="translate(242.3,796.4) rotate(-90)" text-anchor="end" class="l"><tspan class="lb">TP40</tspan> <tspan class="xs">EN_ASIC_RAILS</tspan></text>
+<path d="M321.3,228.0 L327.3,234.0 L321.3,240.0 L315.3,234.0 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<text transform="translate(325.3,223.0) rotate(-90)" text-anchor="start" class="l"><tspan class="lb">TP32</tspan> <tspan class="xs">STIM_CHB_SHARED</tspan></text>
+<path d="M398.8,228.0 L404.8,234.0 L398.8,240.0 L392.8,234.0 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<text transform="translate(402.8,223.0) rotate(-90)" text-anchor="start" class="l"><tspan class="lb">TP36</tspan> <tspan class="xs">GND</tspan></text>
+<path d="M434.8,779.4 L440.8,785.4 L434.8,791.4 L428.8,785.4 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<text transform="translate(438.8,796.4) rotate(-90)" text-anchor="end" class="l"><tspan class="lb">TP42</tspan> <tspan class="xs">STIM_NEG_12V</tspan></text>
+<polyline points="319.3,377.4 145.0,377.4 139.0,377.4" fill="none" stroke="#126a71" stroke-width="1"/>
+<rect x="314.8" y="372.9" width="9" height="9" fill="#9be7ff" stroke="#172a32" stroke-width="1.2"/>
+<text x="136.0" y="376.4" text-anchor="end" class="lb">C402</text>
+<text x="136.0" y="389.4" text-anchor="end" class="xs">ASIC_VDD_DRIVER</text>
+<polyline points="290.0,455.7 145.0,455.7 139.0,455.7" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="290.0" cy="455.7" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="136.0" y="454.7" text-anchor="end" class="lb">TP17</text>
+<text x="136.0" y="467.7" text-anchor="end" class="xs">ASIC_REF_VCM</text>
+<polyline points="151.0,737.4 145.0,657.4 139.0,657.4" fill="none" stroke="#126a71" stroke-width="1"/>
+<path d="M151.0,731.4 L157.0,737.4 L151.0,743.4 L145.0,737.4 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<text x="136.0" y="656.4" text-anchor="end" class="lb">TP46</text>
+<text x="136.0" y="669.4" text-anchor="end" class="xs">ASIC_VDD_CGEN</text>
+<polyline points="208.3,744.9 145.0,687.4 139.0,687.4" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="208.3" cy="744.9" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="136.0" y="686.4" text-anchor="end" class="lb">TP5</text>
+<text x="136.0" y="699.4" text-anchor="end" class="xs">GND</text>
+<polyline points="232.3,744.9 145.0,717.4 139.0,717.4" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="232.3" cy="744.9" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="136.0" y="716.4" text-anchor="end" class="lb">TP1</text>
+<text x="136.0" y="729.4" text-anchor="end" class="xs">VIN_3V3</text>
+<polyline points="232.3,768.9 145.0,747.4 139.0,747.4" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="232.3" cy="768.9" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="136.0" y="746.4" text-anchor="end" class="lb">TP4</text>
+<text x="136.0" y="759.4" text-anchor="end" class="xs">EN_ASIC_RAILS</text>
+<polyline points="208.3,768.9 145.0,777.4 139.0,777.4" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="208.3" cy="768.9" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="136.0" y="776.4" text-anchor="end" class="lb">TP2</text>
+<text x="136.0" y="789.4" text-anchor="end" class="xs">STIM_POS_12V</text>
+<polyline points="473.8,251.4 496.6,251.4 502.6,251.4" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="473.8" cy="251.4" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="505.6" y="250.4" text-anchor="start" class="lb">TP7</text>
+<text x="505.6" y="263.4" text-anchor="start" class="xs">ASIC_AC_IN</text>
+<polyline points="320.8,455.7 496.6,440.7 502.6,440.7" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="320.8" cy="455.7" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="505.6" y="439.7" text-anchor="start" class="lb">TP11</text>
+<text x="505.6" y="452.7" text-anchor="start" class="xs">ASIC_VDD_FE</text>
+<polyline points="351.5,455.7 496.6,470.7 502.6,470.7" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="351.5" cy="455.7" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="505.6" y="469.7" text-anchor="start" class="lb">TP15</text>
+<text x="505.6" y="482.7" text-anchor="start" class="xs">ASIC_REF_VDD</text>
+<polyline points="416.0,616.2 496.6,593.5 502.6,593.5" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="416.0" cy="616.2" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="505.6" y="592.5" text-anchor="start" class="lb">TP25</text>
+<text x="505.6" y="605.5" text-anchor="start" class="xs">STIM_START_SHARED</text>
+<polyline points="490.6,617.4 496.6,623.5 502.6,623.5" fill="none" stroke="#126a71" stroke-width="1"/>
+<path d="M490.6,611.4 L496.6,617.4 L490.6,623.4 L484.6,617.4 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<text x="505.6" y="622.5" text-anchor="start" class="lb">TP44</text>
+<text x="505.6" y="635.5" text-anchor="start" class="xs">STIM_PRE_NEG</text>
+<polyline points="490.6,636.9 496.6,653.5 502.6,653.5" fill="none" stroke="#126a71" stroke-width="1"/>
+<path d="M490.6,630.9 L496.6,636.9 L490.6,642.9 L484.6,636.9 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<text x="505.6" y="652.5" text-anchor="start" class="lb">TP43</text>
+<text x="505.6" y="665.5" text-anchor="start" class="xs">AGND</text>
+<polyline points="478.3,723.1 496.6,687.4 502.6,687.4" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="478.3" cy="723.1" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="505.6" y="686.4" text-anchor="start" class="lb">TP9</text>
+<text x="505.6" y="699.4" text-anchor="start" class="xs">STIM_PRE_NEG</text>
+<polyline points="490.6,739.7 496.6,717.4 502.6,717.4" fill="none" stroke="#126a71" stroke-width="1"/>
+<path d="M490.6,733.7 L496.6,739.7 L490.6,745.7 L484.6,739.7 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<text x="505.6" y="716.4" text-anchor="start" class="lb">TP45</text>
+<text x="505.6" y="729.4" text-anchor="start" class="xs">VIN_3V3</text>
+<polyline points="458.8,753.1 496.6,747.4 502.6,747.4" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="458.8" cy="753.1" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="505.6" y="746.4" text-anchor="start" class="lb">J7</text>
+<text x="505.6" y="759.4" text-anchor="start" class="xs">AGND</text>
+<polyline points="419.8,768.9 496.6,777.4 502.6,777.4" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="419.8" cy="768.9" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="505.6" y="776.4" text-anchor="start" class="lb">TP3</text>
+<text x="505.6" y="789.4" text-anchor="start" class="xs">STIM_NEG_12V</text>
+<text x="790.5999999999998" y="66" class="lb">Back view (seen from the back, mirrored)</text>
+<rect x="790.5999999999998" y="234" width="339.6" height="551.4" rx="6" fill="#2f5e45" stroke="#1f3f2e" stroke-width="1.5"/>
+<rect x="816.3" y="240.6" width="294.8" height="77.3" fill="#3e7357" stroke="#9fc5b0" stroke-dasharray="3 2"/>
+<text x="963.7" y="283.2" text-anchor="middle" class="xs" style="fill:#d9ebe1">J4</text>
+<rect x="825.5" y="608.6" width="70.1" height="53.3" fill="#3e7357" stroke="#9fc5b0" stroke-dasharray="3 2"/>
+<text x="860.6" y="639.2" text-anchor="middle" class="xs" style="fill:#d9ebe1">U10</text>
+<rect x="1029.5" y="608.6" width="70.3" height="53.3" fill="#3e7357" stroke="#9fc5b0" stroke-dasharray="3 2"/>
+<text x="1064.7" y="639.2" text-anchor="middle" class="xs" style="fill:#d9ebe1">U9</text>
+<rect x="922.2" y="685.6" width="70.5" height="64.7" fill="#3e7357" stroke="#9fc5b0" stroke-dasharray="3 2"/>
+<text x="957.5" y="721.9" text-anchor="middle" class="xs" style="fill:#d9ebe1">U1</text>
+<path d="M1130.2,731.4 L1136.2,737.4 L1130.2,743.4 L1124.2,737.4 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<path d="M1084.1,779.4 L1090.1,785.4 L1084.1,791.4 L1078.1,785.4 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<path d="M852.4,228.0 L858.4,234.0 L852.4,240.0 L846.4,234.0 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<path d="M901.4,228.0 L907.4,234.0 L901.4,240.0 L895.4,234.0 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<path d="M940.4,228.0 L946.4,234.0 L940.4,240.0 L934.4,234.0 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<path d="M1063.1,779.4 L1069.1,785.4 L1063.1,791.4 L1057.1,785.4 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<path d="M920.9,228.0 L926.9,234.0 L920.9,240.0 L914.9,234.0 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<path d="M790.6,630.9 L796.6,636.9 L790.6,642.9 L784.6,636.9 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<path d="M968.6,779.4 L974.6,785.4 L968.6,791.4 L962.6,785.4 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<path d="M1042.9,779.4 L1048.9,785.4 L1042.9,791.4 L1036.9,785.4 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<path d="M959.9,228.0 L965.9,234.0 L959.9,240.0 L953.9,234.0 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<path d="M882.4,228.0 L888.4,234.0 L882.4,240.0 L876.4,234.0 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<path d="M790.6,733.7 L796.6,739.7 L790.6,745.7 L784.6,739.7 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<path d="M790.6,611.4 L796.6,617.4 L790.6,623.4 L784.6,617.4 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<path d="M846.4,779.4 L852.4,785.4 L846.4,791.4 L840.4,785.4 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<polyline points="856.4,340.5 784.6,338.7 778.6,338.7" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="856.4" cy="340.5" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="775.6" y="337.7" text-anchor="end" class="lb">TP24</text>
+<text x="775.6" y="350.7" text-anchor="end" class="xs">ASIC3_4_TOP_SPI_CLK</text>
+<polyline points="898.9,366.9 784.6,368.7 778.6,368.7" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="898.9" cy="366.9" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="775.6" y="367.7" text-anchor="end" class="lb">TP12</text>
+<text x="775.6" y="380.7" text-anchor="end" class="xs">ASIC_VDD_ADC</text>
+<polyline points="878.9,498.1 784.6,498.1 778.6,498.1" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="878.9" cy="498.1" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="775.6" y="497.1" text-anchor="end" class="lb">TP27</text>
+<text x="775.6" y="510.1" text-anchor="end" class="xs">BOARD1_SPI_LATCH</text>
+<polyline points="820.9,549.9 784.6,549.9 778.6,549.9" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="820.9" cy="549.9" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="775.6" y="548.9" text-anchor="end" class="lb">TP28</text>
+<text x="775.6" y="561.9" text-anchor="end" class="xs">FE_RESET_SHARED</text>
+<polyline points="914.6,635.2 784.6,635.2 778.6,635.2" fill="none" stroke="#126a71" stroke-width="1"/>
+<rect x="910.1" y="630.8" width="9" height="9" fill="#9be7ff" stroke="#172a32" stroke-width="1.2"/>
+<text x="775.6" y="634.2" text-anchor="end" class="lb">C1002</text>
+<text x="775.6" y="647.2" text-anchor="end" class="xs">ASIC_VSS10</text>
+<polyline points="1024.1,362.4 1136.2,327.5 1142.2,327.5" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="1024.1" cy="362.4" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="1145.2" y="326.5" text-anchor="start" class="lb">TP30</text>
+<text x="1145.2" y="339.5" text-anchor="start" class="xs">AGND</text>
+<polyline points="997.1,366.9 1136.2,357.5 1142.2,357.5" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="997.1" cy="366.9" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="1145.2" y="356.5" text-anchor="start" class="lb">TP14</text>
+<text x="1145.2" y="369.5" text-anchor="start" class="xs">ASIC_DVDD</text>
+<polyline points="1006.5,377.4 1136.2,387.5 1142.2,387.5" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="1006.5" cy="377.4" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="1145.2" y="386.5" text-anchor="start" class="lb">TP16</text>
+<text x="1145.2" y="399.5" text-anchor="start" class="xs">ASIC_VDD_CGEN</text>
+<polyline points="1024.1,383.4 1136.2,417.5 1142.2,417.5" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="1024.1" cy="383.4" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="1145.2" y="416.5" text-anchor="start" class="lb">TP31</text>
+<text x="1145.2" y="429.5" text-anchor="start" class="xs">AGND</text>
+<polyline points="1121.2,518.9 1136.2,498.3 1142.2,498.3" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="1121.2" cy="518.9" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="1145.2" y="497.3" text-anchor="start" class="lb">TP21</text>
+<text x="1145.2" y="510.3" text-anchor="start" class="xs">ASIC4_SPI_DL</text>
+<polyline points="1048.1,532.6 1136.2,528.3 1142.2,528.3" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="1048.1" cy="532.6" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="1145.2" y="527.3" text-anchor="start" class="lb">TP22</text>
+<text x="1145.2" y="540.3" text-anchor="start" class="xs">ASIC4_DATA1</text>
+<polyline points="1121.2,533.4 1136.2,558.3 1142.2,558.3" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="1121.2" cy="533.4" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="1145.2" y="557.3" text-anchor="start" class="lb">TP20</text>
+<text x="1145.2" y="570.3" text-anchor="start" class="xs">ASIC4_SPI_DR</text>
+<polyline points="1080.4,595.6 1136.2,595.6 1142.2,595.6" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="1080.4" cy="595.6" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="1145.2" y="594.6" text-anchor="start" class="lb">TP10</text>
+<text x="1145.2" y="607.6" text-anchor="start" class="xs">VIN_5V</text>
+<polyline points="1010.6,635.2 1136.2,635.2 1142.2,635.2" fill="none" stroke="#126a71" stroke-width="1"/>
+<rect x="1006.1" y="630.8" width="9" height="9" fill="#9be7ff" stroke="#172a32" stroke-width="1.2"/>
+<text x="1145.2" y="634.2" text-anchor="start" class="lb">C902</text>
+<text x="1145.2" y="647.2" text-anchor="start" class="xs">ASIC_VDD10</text>
+<polyline points="1075.1,683.4 1136.2,683.4 1142.2,683.4" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="1075.1" cy="683.4" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="1145.2" y="682.4" text-anchor="start" class="lb">TP8</text>
+<text x="1145.2" y="695.4" text-anchor="start" class="xs">STIM_PRE_POS</text>
+<polyline points="1002.4,762.9 1136.2,717.4 1142.2,717.4" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="1002.4" cy="762.9" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="1145.2" y="716.4" text-anchor="start" class="lb">TP23</text>
+<text x="1145.2" y="729.4" text-anchor="start" class="xs">GND</text>
+<polyline points="1026.4,768.9 1136.2,747.4 1142.2,747.4" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="1026.4" cy="768.9" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="1145.2" y="746.4" text-anchor="start" class="lb">TP29</text>
+<text x="1145.2" y="759.4" text-anchor="start" class="xs">GND</text>
+<polyline points="1104.4,768.9 1136.2,777.4 1142.2,777.4" fill="none" stroke="#126a71" stroke-width="1"/>
+<circle cx="1104.4" cy="768.9" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="1145.2" y="776.4" text-anchor="start" class="lb">TP26</text>
+<text x="1145.2" y="789.4" text-anchor="start" class="xs">GND</text>
+<text x="16" y="970" class="xs">To scale, board outline 22.64 × 36.76 mm, read from the saved board file. Dashed outlines: connectors and main ICs for orientation.</text>
+<circle cx="22" cy="984" r="4.2" fill="#ffd34d" stroke="#172a32" stroke-width="1"/>
+<text x="32" y="988" class="xs">test pad</text>
+<path d="M100.0,978.0 L106.0,984.0 L100.0,990.0 L94.0,984.0 Z" fill="#fff" stroke="#172a32" stroke-width="1.4"/>
+<text x="112" y="988" class="xs">half hole on the board edge (named on the top view; it goes through the board, so the back view shows it too)</text>
+<rect x="713.3" y="979.5" width="9" height="9" fill="#9be7ff" stroke="#172a32" stroke-width="1.2"/>
+<text x="727.8" y="988" class="xs">capacitor to measure on (supply with no test pad)</text>
 </svg>

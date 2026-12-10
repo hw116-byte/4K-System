@@ -137,19 +137,19 @@
 </section>
 
 <!-- 8 · Board review -->
-<section class="slide" data-notes="I went through all the comments Dr. Xie gave me in his fabrication release review and improved every board. HDMI Extension Board: a 12 volt on/off switch, a 5 volt over-voltage cut-off in front of the eight FPGA-board regulators, a series resistor on JTAG, wider ground pads and the USB capacitors moved closer. Frontend: the missing power-good pull-up R66, a part number fix, board name and pin-1 marks, and test-pad Plan A. The 4K carrier: the same 12 volt switch, the clock and data lines on layers 1 and 2 no longer stacked on top of each other, and 25 more ground vias. Option B LDO board: U7 moved so it clears the Frontend. The ASIC boards are cleaned up for PCBWay, and the order files were checked against the boards. Gerald also said the power distribution on the LDO boards was weak, so both LDO boards and the carrier got more power copper and power vias, 8 layers with an analog-ground plane, and an upright pin for the animal ground on the router and the FPGA-LDO board. The next slides show every board, schematic on the left and 3D on the right.">
+<section class="slide" data-notes="I went through all the comments Dr. Xie gave me in his fabrication release review and improved every board. HDMI Extension Board: a 12 volt on/off switch, a 5 volt over-voltage cut-off in front of the eight FPGA-board regulators, a series resistor on JTAG, wider ground pads and the USB capacitors moved closer. Frontend: the missing power-good pull-up R66, a part number fix, board name and pin-1 marks. The 4K carrier: the same 12 volt switch, the clock and data lines on layers 1 and 2 no longer stacked on top of each other, and 25 more ground vias. Option B LDO board: U7 moved so it clears the Frontend. The ASIC boards are cleaned up for PCBWay, and the order files were checked against the boards. Gerald also said the power distribution on the LDO boards was weak, so both LDO boards and the carrier got more power copper and power vias (the two LDO boards now have 10 layers with five clear power lanes), and an upright pin for the animal ground on the router and the FPGA-LDO board. The next slides show every board, schematic on the left and 3D on the right.">
   <h1>Board review · Dr. Xie's comments</h1>
   <table class="status review9">
     <thead><tr><th>Board</th><th>What changed</th></tr></thead>
     <tbody>
       <tr><td>HDMI Extension Board</td><td>12 V on/off switch · 5 V over-voltage cut-off before the 8 regulators · series resistor on JTAG · wider ground pads · USB capacitors closer · thicker 12 V / 5 V copper</td></tr>
-      <tr><td>Frontend FPGA Board</td><td>Power-good pull-up R66 · R60 part fixed · board name and pin-1 marks · test-pad Plan A</td></tr>
+      <tr><td>Frontend FPGA Board</td><td>Power-good pull-up R66 · R60 part fixed · board name and pin-1 marks</td></tr>
       <tr><td>4K Direct LDO Carrier</td><td>12 V on/off switch with soft start · layer 1 / 2 lines no longer stacked (overlap −56 %) · 25 ground vias · thicker power copper</td></tr>
       <tr><td>Option B Router and LDO Board</td><td>U7 clear of the Frontend (0.1 → 0.9 mm) · one analog ground · upright animal-ground pin</td></tr>
       <tr><td>FPGA-LDO Board (Option A)</td><td>3.3 V copper area, 3.3 V vias 7 → 51 · animal-ground pin</td></tr>
       <tr><td>ASIC Top and Bottom</td><td>Loose vias removed · PCBWay notes · 1.0 mm, ENEPIG</td></tr>
       <tr><td>Order files, all boards</td><td>Counts and notes match the boards · switch rotations checked · routing-board link map checked on copper</td></tr>
-      <tr class="g"><td>Gerald · power</td><td>Both LDO boards: 8 layers, analog-ground plane + power layer · more power vias</td></tr>
+      <tr class="g"><td>Gerald · power</td><td>Both LDO boards: 10 layers, data at the two sides, five clear power lanes on layer 7</td></tr>
     </tbody>
   </table>
   <a class="open-link" href="https://hw116-byte.github.io/4K-System/fab-review/" target="_blank" rel="noopener">Every board with schematic, layout, 3D, parts and order files · hw116-byte.github.io/4K-System/fab-review ↗</a>
@@ -166,14 +166,14 @@
 </section>
 
 <!-- 10 · Frontend + Breakout -->
-<section class="slide bslide" data-notes="The Frontend FPGA Board, 14 layers, V22, test-pad Plan A: the power-good pull-up R66 that was missing, the R60 part fixed, and the board name and pin-1 marks on the silkscreen. The second button is the Frontend Breakout Board V3, with a wider 5 volt route.">
+<section class="slide bslide" data-notes="The Frontend FPGA Board, 14 layers, V23, with half-hole test pads: the power-good pull-up R66 that was missing, the R60 part fixed, and the board name and pin-1 marks on the silkscreen. The second button is the Frontend Breakout Board V3, with a wider 5 volt route.">
   <h1>Frontend FPGA Board</h1>
   <div class="switch" role="tablist" aria-label="Board"><button role="tab" aria-selected="true" data-view="fe-main">Frontend FPGA Board</button><button role="tab" aria-selected="false" data-view="fe-brk">Frontend Breakout Board</button></div>
   <div class="panel active" id="fe-main">
-    <p class="vstatus"><b>14 layers V22 · Plan A</b> · edited 5 Dec 2026, 20:01 CST · power-good pull-up R66 · R60 fixed · board name and pin-1 marks</p>
+    <p class="vstatus"><b>14 layers V23</b> · edited 9 Dec 2026, 11:12 CST · half-hole test pads · power-good pull-up R66 · R60 fixed · board name and pin-1 marks</p>
     <div class="bv">
-      <div class="vf"><iframe data-src="assets/sch.html?b=frontend-plan-a-v22" title="Frontend FPGA Board schematic"></iframe></div>
-      <div class="vf"><iframe data-src="assets/view3d.html?b=frontend-plan-a-v22" title="Frontend FPGA Board in 3D"></iframe></div>
+      <div class="vf"><iframe data-src="assets/sch.html?b=frontend-board-v23" title="Frontend FPGA Board schematic"></iframe></div>
+      <div class="vf"><iframe data-src="assets/view3d.html?b=frontend-board-v23" title="Frontend FPGA Board in 3D"></iframe></div>
     </div>
   </div>
   <div class="panel" id="fe-brk">
@@ -186,17 +186,17 @@
 </section>
 
 <!-- 11 · FPGA-LDO A -->
-<section class="slide bslide" data-notes="The FPGA-LDO Board for Option A, layout V33, test-pad Plan A. Gerald said its power distribution was weak, so it has a 3.3 volt copper area and 51 instead of 7 power vias, and the upright pin for the animal ground, J7, at the corner.">
+<section class="slide bslide" data-notes="The FPGA-LDO Board for Option A, layout V37, with half-hole test pads. Gerald said its power distribution was weak, so it now has 10 layers with five clear power lanes on layer 7, and the upright pin for the animal ground, J7, at the corner.">
   <h1>FPGA-LDO Board · Option A</h1>
-  <p class="vstatus"><b>Layout V33 · Plan A</b> · edited 7 Dec 2026, 22:04 CST · 3.3 V copper area · 3.3 V vias 7 → 51 · animal-ground pin J7</p>
+  <p class="vstatus"><b>Layout V37</b> · edited 10 Dec 2026, 07:01 CST · 10 layers · five power lanes on layer 7 · half-hole test pads · animal-ground pin J7</p>
   <div class="bv">
-    <div class="vf"><iframe data-src="assets/sch.html?b=fpga-ldo-a-plan-a-v33" title="FPGA-LDO Board schematic"></iframe></div>
-    <div class="vf"><iframe data-src="assets/view3d.html?b=fpga-ldo-a-plan-a-v33" title="FPGA-LDO Board in 3D"></iframe></div>
+    <div class="vf"><iframe data-src="assets/sch.html?b=fpga-ldo-a-board-v37" title="FPGA-LDO Board schematic"></iframe></div>
+    <div class="vf"><iframe data-src="assets/view3d.html?b=fpga-ldo-a-board-v37" title="FPGA-LDO Board in 3D"></iframe></div>
   </div>
 </section>
 
 <!-- 12 · Option B -->
-<section class="slide bslide" data-notes="Option B. The router, layout V4: one analog ground, and J7, an upright gold pin for the animal ground, so it is easy to connect. The second button is the LDO board, layout V11: 8 layers with an analog-ground plane and a power layer, more power vias, and U7 moved so it clears the Frontend by 0.9 millimetres.">
+<section class="slide bslide" data-notes="Option B. The router, layout V4: one analog ground, and J7, an upright gold pin for the animal ground, so it is easy to connect. The second button is the LDO board, layout V12: 10 layers with five clear power lanes on layer 7, and U7 moved so it clears the Frontend by 0.9 millimetres.">
   <h1>Option B · Router and LDO Board</h1>
   <div class="switch" role="tablist" aria-label="Board"><button role="tab" aria-selected="true" data-view="ob-router">Router</button><button role="tab" aria-selected="false" data-view="ob-ldo">LDO Board</button></div>
   <div class="panel active" id="ob-router">
@@ -207,10 +207,10 @@
     </div>
   </div>
   <div class="panel" id="ob-ldo">
-    <p class="vstatus"><b>LDO Board V3 · layout V11 · Plan A</b> · edited 7 Dec 2026, 19:24 CST · 8 layers · analog-ground plane + power layer · U7 clear of the Frontend</p>
+    <p class="vstatus"><b>LDO Board V3 · layout V12</b> · edited 9 Dec 2026, 23:51 CST · 10 layers · five power lanes on layer 7 · half-hole test pads · U7 clear of the Frontend</p>
     <div class="bv">
-      <div class="vf"><iframe data-src="assets/sch.html?b=option-b-ldo-plan-a-v11&amp;s=1" title="Option B LDO Board schematic"></iframe></div>
-      <div class="vf"><iframe data-src="assets/view3d.html?b=option-b-ldo-plan-a-v11" title="Option B LDO Board in 3D"></iframe></div>
+      <div class="vf"><iframe data-src="assets/sch.html?b=option-b-ldo-board-v12&amp;s=1" title="Option B LDO Board schematic"></iframe></div>
+      <div class="vf"><iframe data-src="assets/view3d.html?b=option-b-ldo-board-v12" title="Option B LDO Board in 3D"></iframe></div>
     </div>
   </div>
 </section>

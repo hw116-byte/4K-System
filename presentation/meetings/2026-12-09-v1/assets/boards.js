@@ -12,17 +12,17 @@ window.BOARDS={
   "glb": "../../../../fab-review/hdmi-v46/3d/models/hdmi-v46.glb",
   "page3d": "../../../fab-review/hdmi-v46/3d/index.html?embed=1"
  },
- "frontend-plan-a-v22": {
-  "name": "Frontend FPGA Board · Test Pad Plan A",
-  "label": "14 layers V22 · edited 5 Dec 2026, 20:01 CST",
+ "frontend-board-v23": {
+  "name": "Frontend FPGA Board",
+  "label": "14 layers V23 · edited 9 Dec 2026, 11:12 CST",
   "sheets": [
    {
     "name": "Top sheet",
-    "src": "../../../../boards/2_Frontend_FPGA_Board_14_Layers_Plan_A_V22_Plan_B_V21/Plan_A_V22_Frame_V12/project/Artix_Frontend_8L_V3.kicad_sch"
+    "src": "../../../../boards/2_Frontend_FPGA_Board_14_Layers_V23/Plan_B_V23_Frame_V13/project/Artix_Frontend_8L_V3.kicad_sch"
    }
   ],
-  "glb": "models/frontend-v22-full.glb",
-  "page3d": "../../../fab-review/frontend-plan-a-v22/3d/index.html?embed=1"
+  "glb": "../../../../fab-review/frontend-v23/3d/models/frontend-v23.glb",
+  "page3d": "../../../fab-review/frontend-v23/3d/index.html?embed=1"
  },
  "frontend-breakout-v3": {
   "name": "Frontend Breakout Board",
@@ -36,17 +36,17 @@ window.BOARDS={
   "glb": "models/breakout-v3-full.glb",
   "page3d": "../../../fab-review/frontend-breakout-v3/3d/index.html?embed=1"
  },
- "fpga-ldo-a-plan-a-v33": {
-  "name": "FPGA-LDO PCB · Option A · Test Pad Plan A",
-  "label": "Layout V33 · edited 7 Dec 2026, 22:04 CST",
+ "fpga-ldo-a-board-v37": {
+  "name": "FPGA-LDO PCB · Option A",
+  "label": "Layout V37 · edited 10 Dec 2026, 07:01 CST",
   "sheets": [
    {
     "name": "Top sheet",
-    "src": "../../../../boards/3_FPGA_LDO_Option_A_Plan_A_V33_Plan_B_V34/Test_Pad_Plan_A_Layout_V33_Test_Frame_V9/project/FPGA_LDO_A_Layout_V33.kicad_sch"
+    "src": "../../../../boards/3_FPGA_LDO_Option_A_V37/Test_Pad_Plan_B_Layout_V37_Frame_V11/project/FPGA_LDO_A_Layout_V37.kicad_sch"
    }
   ],
-  "glb": "../../../../fab-review/fpga-ldo-a-plan-a-v33/3d/models/fpga-ldo-a-v33.glb",
-  "page3d": "../../../fab-review/fpga-ldo-a-plan-a-v33/3d/index.html?embed=1"
+  "glb": "../../../../fab-review/fpga-ldo-a-v37/3d/models/fpga-ldo-a-v37.glb",
+  "page3d": "../../../fab-review/fpga-ldo-a-v37/3d/index.html?embed=1"
  },
  "option-b-router-v3-l4": {
   "name": "Option B Router",
@@ -60,25 +60,25 @@ window.BOARDS={
   "glb": "../../../../fab-review/option-b-router-v3-l4/3d/models/optb-router-v3-l4.glb",
   "page3d": "../../../fab-review/option-b-router-v3-l4/3d/index.html?embed=1"
  },
- "option-b-ldo-plan-a-v11": {
-  "name": "Option B LDO Board · Test Pad Plan A",
-  "label": "V3 · layout V11 · edited 7 Dec 2026, 19:24 CST",
+ "option-b-ldo-board-v12": {
+  "name": "Option B LDO Board",
+  "label": "V3 · layout V12 · edited 9 Dec 2026, 23:51 CST",
   "sheets": [
    {
     "name": "Top sheet",
-    "src": "../../../../boards/6_Option_B_Router_V3_and_LDO_Board_V3/ldo_board_V3_layout_V11/Test_Pad_Plan_A/project/Option_B_LDO_V3.kicad_sch"
+    "src": "../../../../boards/6_Option_B_Router_V3_and_LDO_Board_V3/ldo_board_V3_layout_V12/Test_Pad_Plan_B/project/Option_B_LDO_V3.kicad_sch"
    },
    {
     "name": "Frontend_And_Regulators",
-    "src": "../../../../boards/6_Option_B_Router_V3_and_LDO_Board_V3/ldo_board_V3_layout_V11/Test_Pad_Plan_A/project/Option_B_LDO_V3_Frontend_And_Regulators.kicad_sch"
+    "src": "../../../../boards/6_Option_B_Router_V3_and_LDO_Board_V3/ldo_board_V3_layout_V12/Test_Pad_Plan_B/project/Option_B_LDO_V3_Frontend_And_Regulators.kicad_sch"
    },
    {
     "name": "Router_Interface",
-    "src": "../../../../boards/6_Option_B_Router_V3_and_LDO_Board_V3/ldo_board_V3_layout_V11/Test_Pad_Plan_A/project/Option_B_LDO_V3_Router_Interface.kicad_sch"
+    "src": "../../../../boards/6_Option_B_Router_V3_and_LDO_Board_V3/ldo_board_V3_layout_V12/Test_Pad_Plan_B/project/Option_B_LDO_V3_Router_Interface.kicad_sch"
    }
   ],
-  "glb": "../../../../fab-review/option-b-ldo-plan-a-v11/3d/models/optb-ldo-a-v11.glb",
-  "page3d": "../../../fab-review/option-b-ldo-plan-a-v11/3d/index.html?embed=1"
+  "glb": "../../../../fab-review/option-b-ldo-v12/3d/models/optb-ldo-b-v12.glb",
+  "page3d": "../../../fab-review/option-b-ldo-v12/3d/index.html?embed=1"
  },
  "4k-direct-ldo-v7-l12": {
   "name": "4K Direct LDO Carrier",

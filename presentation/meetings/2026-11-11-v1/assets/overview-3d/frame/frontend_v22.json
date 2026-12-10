@@ -3,7 +3,7 @@
  "title": "Frontend FPGA Board",
  "glb": "frontend-test-frame-v12.glb",
  "render": "frame/frontend-v22-iso.png",
- "detail": "Test frame V12 · board 14 layers V22 / schematic V66 (Plan A) · edited 5 Dec 2026 · R66 10k PG_AUX pull-up + bare silkscreen · 16 header pins",
+ "detail": "Test frame V12 · board 14 layers V22 / schematic V66 (test pads on the face) · edited 5 Dec 2026 · R66 10k PG_AUX pull-up + bare silkscreen · 16 header pins",
  "summary": "<strong>Frontend FPGA Board in its break-off test frame.</strong> The board sits in a routed cut-out held by tabs; short traces cross the tabs to the box header on the frame, whose pin names are printed beside the pins. Power the board and probe it here, then break it out; its own test pads stay usable afterwards. The frame is also the JLC assembly panel.",
  "pins": [
   {

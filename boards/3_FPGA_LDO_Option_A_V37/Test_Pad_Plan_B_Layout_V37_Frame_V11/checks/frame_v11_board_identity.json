@@ -1,0 +1,275 @@
+{
+ "board_outline_mm": [
+  88.68,
+  110.34,
+  111.32,
+  147.1
+ ],
+ "footprints": {
+  "board": 128,
+  "frame": 142,
+  "board_footprints_identical_in_frame": 128,
+  "different": [],
+  "board_pads": 647,
+  "extra_in_frame": [
+   "FID1",
+   "FID2",
+   "FID3",
+   "FID4",
+   "FID5",
+   "FID6",
+   "MB1",
+   "MB2",
+   "MB3",
+   "MB4",
+   "TH1",
+   "TH2",
+   "TH3",
+   "TH4"
+  ]
+ },
+ "pad_nets": {
+  "board_pads": 647,
+  "same_net_in_frame": 647
+ },
+ "tracks": {
+  "board": 1224,
+  "frame": 1224,
+  "board_tracks_missing_or_changed_in_frame": 0,
+  "extra_in_frame": 0
+ },
+ "vias": {
+  "board": 671,
+  "frame": 671,
+  "board_vias_missing_or_changed_in_frame": 0,
+  "extra_in_frame": 0,
+  "extra_list": []
+ },
+ "zones": {
+  "board_zones": 45,
+  "frame_zones": 49,
+  "board_zones_found_in_frame": 45,
+  "settings_different": [],
+  "fill_layers": 42,
+  "fill_layers_same_vertices": 42,
+  "fill_differences": [],
+  "max_abs_area_delta_mm2": 0.0,
+  "max_difference_area_mm2": 0.0,
+  "board_fill_area_mm2": 5631.301507,
+  "frame_fill_area_of_board_zones_mm2": 5631.301507,
+  "extra_zones_in_frame": [
+   {
+    "name": "tab E1: no pour",
+    "net": "",
+    "layers": [
+     "L1_DATA_TOP_A",
+     "L10_DATA_BOT_A",
+     "L2_DATA_TOP_B",
+     "L3_GND",
+     "L4_DPWR",
+     "L5_GND",
+     "L6_AGND",
+     "L7_APWR",
+     "L8_AGND_GND",
+     "L9_DATA_BOT_B"
+    ],
+    "rule_area": true
+   },
+   {
+    "name": "tab N1: no pour",
+    "net": "",
+    "layers": [
+     "L1_DATA_TOP_A",
+     "L10_DATA_BOT_A",
+     "L2_DATA_TOP_B",
+     "L3_GND",
+     "L4_DPWR",
+     "L5_GND",
+     "L6_AGND",
+     "L7_APWR",
+     "L8_AGND_GND",
+     "L9_DATA_BOT_B"
+    ],
+    "rule_area": true
+   },
+   {
+    "name": "tab W1: no pour",
+    "net": "",
+    "layers": [
+     "L1_DATA_TOP_A",
+     "L10_DATA_BOT_A",
+     "L2_DATA_TOP_B",
+     "L3_GND",
+     "L4_DPWR",
+     "L5_GND",
+     "L6_AGND",
+     "L7_APWR",
+     "L8_AGND_GND",
+     "L9_DATA_BOT_B"
+    ],
+    "rule_area": true
+   },
+   {
+    "name": "tab S1: no pour",
+    "net": "",
+    "layers": [
+     "L1_DATA_TOP_A",
+     "L10_DATA_BOT_A",
+     "L2_DATA_TOP_B",
+     "L3_GND",
+     "L4_DPWR",
+     "L5_GND",
+     "L6_AGND",
+     "L7_APWR",
+     "L8_AGND_GND",
+     "L9_DATA_BOT_B"
+    ],
+    "rule_area": true
+   }
+  ]
+ },
+ "drawings_not_outline": {
+  "board": 55,
+  "frame": 61,
+  "board_drawings_missing_or_changed_in_frame": 0,
+  "extra_in_frame": 6
+ },
+ "outline": {
+  "board_outline_items": 4,
+  "frame_outline_items": 8
+ },
+ "groups": {
+  "board": [],
+  "frame": [],
+  "board_groups_missing_or_changed_in_frame": 0
+ },
+ "nets": {
+  "board": 158,
+  "frame": 158,
+  "same_names": true
+ },
+ "layer_names_same": true,
+ "board_thickness_mm": [
+  1.6,
+  1.6
+ ],
+ "file_text_same": {
+  "layers": true,
+  "setup": true
+ },
+ "copper_inside_board_outline_by_layer": {
+  "L1_DATA_TOP_A": {
+   "board_copper_mm2": 445.763308,
+   "frame_copper_inside_board_outline_mm2": 445.763308,
+   "only_in_frame_mm2": 0.0,
+   "only_in_board_mm2": 0.0,
+   "frame_items_copper_inside_outline_mm2": 0.0,
+   "of_that_not_already_board_copper_mm2": 0.0,
+   "differing_pieces": 0,
+   "differing_pieces_reach_inward_from_edge_mm": 0.0,
+   "differing_pieces_at_mm": []
+  },
+  "L2_DATA_TOP_B": {
+   "board_copper_mm2": 480.917406,
+   "frame_copper_inside_board_outline_mm2": 480.917406,
+   "only_in_frame_mm2": 0.0,
+   "only_in_board_mm2": 0.0,
+   "frame_items_copper_inside_outline_mm2": 0.0,
+   "of_that_not_already_board_copper_mm2": 0.0,
+   "differing_pieces": 0,
+   "differing_pieces_reach_inward_from_edge_mm": 0.0,
+   "differing_pieces_at_mm": []
+  },
+  "L3_GND": {
+   "board_copper_mm2": 771.407653,
+   "frame_copper_inside_board_outline_mm2": 771.407653,
+   "only_in_frame_mm2": 0.0,
+   "only_in_board_mm2": 0.0,
+   "frame_items_copper_inside_outline_mm2": 0.0,
+   "of_that_not_already_board_copper_mm2": 0.0,
+   "differing_pieces": 0,
+   "differing_pieces_reach_inward_from_edge_mm": 0.0,
+   "differing_pieces_at_mm": []
+  },
+  "L4_DPWR": {
+   "board_copper_mm2": 758.909979,
+   "frame_copper_inside_board_outline_mm2": 758.909979,
+   "only_in_frame_mm2": 0.0,
+   "only_in_board_mm2": 0.0,
+   "frame_items_copper_inside_outline_mm2": 0.0,
+   "of_that_not_already_board_copper_mm2": 0.0,
+   "differing_pieces": 0,
+   "differing_pieces_reach_inward_from_edge_mm": 0.0,
+   "differing_pieces_at_mm": []
+  },
+  "L5_GND": {
+   "board_copper_mm2": 771.406925,
+   "frame_copper_inside_board_outline_mm2": 771.406925,
+   "only_in_frame_mm2": 0.0,
+   "only_in_board_mm2": 0.0,
+   "frame_items_copper_inside_outline_mm2": 0.0,
+   "of_that_not_already_board_copper_mm2": 0.0,
+   "differing_pieces": 0,
+   "differing_pieces_reach_inward_from_edge_mm": 0.0,
+   "differing_pieces_at_mm": []
+  },
+  "L6_AGND": {
+   "board_copper_mm2": 766.121372,
+   "frame_copper_inside_board_outline_mm2": 766.121372,
+   "only_in_frame_mm2": 0.0,
+   "only_in_board_mm2": 0.0,
+   "frame_items_copper_inside_outline_mm2": 0.0,
+   "of_that_not_already_board_copper_mm2": 0.0,
+   "differing_pieces": 0,
+   "differing_pieces_reach_inward_from_edge_mm": 0.0,
+   "differing_pieces_at_mm": []
+  },
+  "L7_APWR": {
+   "board_copper_mm2": 751.858788,
+   "frame_copper_inside_board_outline_mm2": 751.858788,
+   "only_in_frame_mm2": 0.0,
+   "only_in_board_mm2": 0.0,
+   "frame_items_copper_inside_outline_mm2": 0.0,
+   "of_that_not_already_board_copper_mm2": 0.0,
+   "differing_pieces": 0,
+   "differing_pieces_reach_inward_from_edge_mm": 0.0,
+   "differing_pieces_at_mm": []
+  },
+  "L8_AGND_GND": {
+   "board_copper_mm2": 764.321346,
+   "frame_copper_inside_board_outline_mm2": 764.321346,
+   "only_in_frame_mm2": 0.0,
+   "only_in_board_mm2": 0.0,
+   "frame_items_copper_inside_outline_mm2": 0.0,
+   "of_that_not_already_board_copper_mm2": 0.0,
+   "differing_pieces": 0,
+   "differing_pieces_reach_inward_from_edge_mm": 0.0,
+   "differing_pieces_at_mm": []
+  },
+  "L9_DATA_BOT_B": {
+   "board_copper_mm2": 362.216626,
+   "frame_copper_inside_board_outline_mm2": 362.216626,
+   "only_in_frame_mm2": 0.0,
+   "only_in_board_mm2": 0.0,
+   "frame_items_copper_inside_outline_mm2": 0.0,
+   "of_that_not_already_board_copper_mm2": 0.0,
+   "differing_pieces": 0,
+   "differing_pieces_reach_inward_from_edge_mm": 0.0,
+   "differing_pieces_at_mm": []
+  },
+  "L10_DATA_BOT_A": {
+   "board_copper_mm2": 433.745351,
+   "frame_copper_inside_board_outline_mm2": 433.745351,
+   "only_in_frame_mm2": 0.0,
+   "only_in_board_mm2": 0.0,
+   "frame_items_copper_inside_outline_mm2": 0.0,
+   "of_that_not_already_board_copper_mm2": 0.0,
+   "differing_pieces": 0,
+   "differing_pieces_reach_inward_from_edge_mm": 0.0,
+   "differing_pieces_at_mm": []
+  }
+ },
+ "copper_inside_board_outline_max_difference_mm2": 0.0,
+ "items_identical": true,
+ "fills_identical": true
+}

@@ -1,0 +1,44 @@
+{
+ "R25-R27": {
+  "pad_gap_mm": 0.2,
+  "pads": [
+   "R25.2",
+   "R27.1"
+  ],
+  "side": "top",
+  "nets": [
+   "GND",
+   "/ASIC7_8_TOP_SPI_LATCH"
+  ],
+  "courtyard_overlap_mm2": 0.0837,
+  "sides": [
+   "top",
+   "top"
+  ],
+  "values": [
+   "10k",
+   "10k"
+  ]
+ },
+ "R25-J2": {
+  "pad_gap_mm": 0.31,
+  "pads": [
+   "R25.1",
+   "J2.MP"
+  ],
+  "side": "top",
+  "nets": [
+   "/ASIC7_8_TOP_SPI_CLK",
+   ""
+  ],
+  "courtyard_overlap_mm2": 0.6045,
+  "sides": [
+   "top",
+   "top"
+  ],
+  "values": [
+   "10k",
+   "DF40C-70DP-0.4V(51)"
+  ]
+ }
+}

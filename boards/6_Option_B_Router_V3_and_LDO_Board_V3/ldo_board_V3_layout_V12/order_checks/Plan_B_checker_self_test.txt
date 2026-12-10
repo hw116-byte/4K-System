@@ -1,0 +1,57 @@
+Checker self-test, Option B LDO board V3, layout V12, Test Pad Plan B, order files V5 (2026-12-10 07:09 CST)
+Each deliberate error was put into B/out/order_V5_Plan_B/ alone, verify_order.py was run, and the folder was restored byte for byte from the backup.
+
+NOTICED  placement file: U5 (now on top) angle 270 -> 90
+    file changed: ['Option_B_LDO_V3_Layout_V12_Plan_B_CPL_JLC.csv']; checks failed: 8 of 124
+      FAIL [3 placement file] angle rule: top rows = KiCad angle, bottom rows = 180 minus KiCad's bottom angle, for every part the library solver did not turn; the turned parts are exactly the solver'
+      FAIL [3 placement file] independent fit in JLC's reading (their library footprint turned by the file angle; bottom parts mirrored left-right): for every one of these 18 parts the file angle is t
+      FAIL [3 placement file] at the file angle the library pads land within 0.25 mm of the board pads for every one of these parts
+      FAIL [5 pin-1 table] angle, side and C-number of every row = the placement file and the BOM
+      FAIL [5 pin-1 table] in JLC's reading the library's own pin 1 (the cathode pad for the diodes; pad 70 / 80 of the DF40C plugs, which JLC numbers round the part) lands on the table point, with
+      FAIL [7 notes] the list of parts whose angle carries a library offset in the notes = the parts actually turned
+      ... and 2 more
+NOTICED  placement file: C501 (now on top) said to be on the bottom
+    file changed: ['Option_B_LDO_V3_Layout_V12_Plan_B_CPL_JLC.csv']; checks failed: 6 of 124
+      FAIL [3 placement file] side of every row = side of the footprint on the board
+      FAIL [3 placement file] top / bottom counts = board
+      FAIL [3 placement file] the parts that changed side are the ones the task brief names (C501, C502, U5, bottom in layout V11, top now) and their rows say Top
+      FAIL [7 notes] placements, BOM lines and side counts in the notes (both remark and full list) = the files
+      FAIL [9 order folder] CPL_JLC in the folder is the file build_bom_cpl.py / bottom_angles.py wrote
+      FAIL [9 order folder] BOM, placement file and pin-1 table in the folder are the files build_bom_cpl.py and bottom_angles.py wrote; the bottom-angle step was applied once
+NOTICED  placement file: chip resistor R20 turned a quarter turn (angle +90)
+    file changed: ['Option_B_LDO_V3_Layout_V12_Plan_B_CPL_JLC.csv']; checks failed: 5 of 124
+      FAIL [3 placement file] angle rule: top rows = KiCad angle, bottom rows = 180 minus KiCad's bottom angle, for every part the library solver did not turn; the turned parts are exactly the solver'
+      FAIL [3 placement file] the other 74 placed parts are two-pad chip resistors and capacitors: the line through their two board pads is the axis of the row angle in JLC's reading (top: turned by t
+      FAIL [7 notes] the list of parts whose angle carries a library offset in the notes = the parts actually turned
+      FAIL [9 order folder] CPL_JLC in the folder is the file build_bom_cpl.py / bottom_angles.py wrote
+      FAIL [9 order folder] BOM, placement file and pin-1 table in the folder are the files build_bom_cpl.py and bottom_angles.py wrote; the bottom-angle step was applied once
+NOTICED  BOM: U1 part number C670975 -> C670976 (another number)
+    file changed: ['Option_B_LDO_V3_Layout_V12_Plan_B_BOM_JLC.csv']; checks failed: 7 of 124
+      FAIL [4 BOM] C-number of every designator = the LCSC field of that footprint on the board; footprint column = the board footprint
+      FAIL [4 BOM] BOM = the schematic: same fitted references, same C-number and value in the schematic BOM export
+      FAIL [4 BOM] BOM = the layout V11 Plan B BOM, line for line (same C-numbers, designators, quantities, comments); the two files are byte-identical
+      FAIL [5 pin-1 table] angle, side and C-number of every row = the placement file and the BOM
+      FAIL [8 stock file] one line per BOM line, same C-numbers, same designators, same quantity per board
+      FAIL [9 order folder] BOM_JLC in the folder is the file build_bom_cpl.py / bottom_angles.py wrote
+      ... and 1 more
+NOTICED  Gerber ZIP: one hole removed from the buried drill file
+    file changed: ['Option_B_LDO_V3_Layout_V12_Plan_B_Gerbers.zip']; checks failed: 6 of 123
+      FAIL [1 Gerber ZIP] every ZIP member is byte-identical to the file kicad-cli exported
+      FAIL [1 Gerber ZIP] drill file -in1-in8.drl (span L2-L9): every hit is a board hole of that span at the same place and size, and the reverse
+      FAIL [1 Gerber ZIP] four via spans only (laser L1-L2, laser L9-L10, buried L2-L9, through L1-L10); no via without a drill file
+      FAIL [1 Gerber ZIP] KiCad's own drill report gives the same totals
+      FAIL [2 copper layers] readback.py on the unpacked ZIP: every finding is of a kind that is tested by an explicit check here; no other finding
+      FAIL [7 notes] drill-file line in the notes = the hit counts read from the four drill files in the ZIP
+NOTICED  notes: "JLC has NOT reviewed" taken out of the stack-up line
+    file changed: ['JLC_ORDER_NOTES.txt']; checks failed: 1 of 123
+      FAIL [7 notes] stack-up block says plainly: 10 layers, provisional stack-up that JLC has NOT reviewed and no JLC template (order form block, PCB remark and full list), no impedance cont
+NOTICED  pin-1 table: U5 pin 1 moved 0.5 mm in X
+    file changed: ['Option_B_LDO_V3_Layout_V12_Plan_B_Pin1_Table.csv']; checks failed: 5 of 124
+      FAIL [5 pin-1 table] pin 1 position of every row = pad 1 of that footprint on the board, within 0.001 mm
+      FAIL [5 pin-1 table] in JLC's reading the library's own pin 1 (the cathode pad for the diodes; pad 70 / 80 of the DF40C plugs, which JLC numbers round the part) lands on the table point, with
+      FAIL [7 notes] pin-1 list in the notes = the pin-1 table, row for row
+      FAIL [9 order folder] Pin1_Table in the folder is the file build_bom_cpl.py / bottom_angles.py wrote
+      FAIL [9 order folder] BOM, placement file and pin-1 table in the folder are the files build_bom_cpl.py and bottom_angles.py wrote; the bottom-angle step was applied once
+
+order folder after the test: every file has the sha256 it had before the test (10 files).
+result: every deliberate error was noticed

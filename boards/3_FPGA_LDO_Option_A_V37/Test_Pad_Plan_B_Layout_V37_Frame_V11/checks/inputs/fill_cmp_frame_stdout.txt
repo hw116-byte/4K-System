@@ -1,0 +1,448 @@
+./src/common/stdpbase.cpp(59): assert ""traits"" failed in Get(): create wxApp before calling this
+07:12:24 AM: Debug: Adding duplicate image handler for 'PNG file'
+07:12:24 AM: Debug: Adding duplicate image handler for 'JPEG file'
+07:12:24 AM: Debug: Adding duplicate image handler for 'TIFF file'
+07:12:24 AM: Debug: Adding duplicate image handler for 'GIF file'
+07:12:24 AM: Debug: Adding duplicate image handler for 'PNM file'
+07:12:24 AM: Debug: Adding duplicate image handler for 'PCX file'
+07:12:24 AM: Debug: Adding duplicate image handler for 'IFF file'
+07:12:24 AM: Debug: Adding duplicate image handler for 'Windows icon file'
+07:12:24 AM: Debug: Adding duplicate image handler for 'Windows cursor file'
+07:12:24 AM: Debug: Adding duplicate image handler for 'Windows animated cursor file'
+07:12:24 AM: Debug: Adding duplicate image handler for 'TGA file'
+07:12:24 AM: Debug: Adding duplicate image handler for 'XPM file'
+{
+ "board_outline_mm": [
+  0.0,
+  0.0,
+  135.0,
+  163.72
+ ],
+ "footprints": {
+  "board": 142,
+  "frame": 142,
+  "board_footprints_identical_in_frame": 142,
+  "different": [],
+  "board_pads": 677,
+  "extra_in_frame": []
+ },
+ "pad_nets": {
+  "board_pads": 677,
+  "same_net_in_frame": 677
+ },
+ "tracks": {
+  "board": 1224,
+  "frame": 1224,
+  "board_tracks_missing_or_changed_in_frame": 0,
+  "extra_in_frame": 0
+ },
+ "vias": {
+  "board": 671,
+  "frame": 671,
+  "board_vias_missing_or_changed_in_frame": 0,
+  "extra_in_frame": 0,
+  "extra_list": []
+ },
+ "zones": {
+  "board_zones": 49,
+  "frame_zones": 49,
+  "board_zones_found_in_frame": 49,
+  "settings_different": [],
+  "fill_layers": 42,
+  "fill_layers_same_vertices": 27,
+  "max_abs_area_delta_mm2": 0.009824,
+  "max_difference_area_mm2": 0.009824,
+  "board_fill_area_mm2": 5631.301507,
+  "frame_fill_area_of_board_zones_mm2": 5631.366557,
+  "extra_zones_in_frame": [],
+  "fill_differences_count": 15
+ },
+ "drawings_not_outline": {
+  "board": 61,
+  "frame": 61,
+  "board_drawings_missing_or_changed_in_frame": 0,
+  "extra_in_frame": 0
+ },
+ "outline": {
+  "board_outline_items": 8,
+  "frame_outline_items": 8
+ },
+ "groups": {
+  "board": [],
+  "frame": [],
+  "board_groups_missing_or_changed_in_frame": 0
+ },
+ "nets": {
+  "board": 158,
+  "frame": 158,
+  "same_names": true
+ },
+ "layer_names_same": true,
+ "board_thickness_mm": [
+  1.6,
+  1.6
+ ],
+ "file_text_same": {
+  "layers": true,
+  "setup": true
+ },
+ "copper_inside_board_outline_by_layer": {
+  "L1_DATA_TOP_A": {
+   "board_copper_mm2": 455.236675,
+   "frame_copper_inside_board_outline_mm2": 455.239075,
+   "only_in_frame_mm2": 0.0024,
+   "only_in_board_mm2": 0.0,
+   "frame_items_copper_inside_outline_mm2": 0.0,
+   "of_that_not_already_board_copper_mm2": 0.0,
+   "differing_pieces": 2,
+   "differing_pieces_reach_inward_from_edge_mm": 16.9792,
+   "differing_pieces_at_mm": [
+    [
+     101.34,
+     146.746,
+     104.945,
+     146.8
+    ],
+    [
+     105.05,
+     146.741,
+     106.26,
+     146.8
+    ]
+   ]
+  },
+  "L2_DATA_TOP_B": {
+   "board_copper_mm2": 488.037569,
+   "frame_copper_inside_board_outline_mm2": 488.04057,
+   "only_in_frame_mm2": 0.003001,
+   "only_in_board_mm2": 0.0,
+   "frame_items_copper_inside_outline_mm2": 0.0,
+   "of_that_not_already_board_copper_mm2": 0.0,
+   "differing_pieces": 2,
+   "differing_pieces_reach_inward_from_edge_mm": 29.17,
+   "differing_pieces_at_mm": [
+    [
+     101.34,
+     146.799,
+     106.26,
+     146.8
+    ],
+    [
+     88.98,
+     134.55,
+     89.029,
+     135.65
+    ]
+   ]
+  },
+  "L3_GND": {
+   "board_copper_mm2": 778.527815,
+   "frame_copper_inside_board_outline_mm2": 778.537639,
+   "only_in_frame_mm2": 0.009824,
+   "only_in_board_mm2": 0.0,
+   "frame_items_copper_inside_outline_mm2": 0.0,
+   "of_that_not_already_board_copper_mm2": 0.0,
+   "differing_pieces": 4,
+   "differing_pieces_reach_inward_from_edge_mm": 41.4304,
+   "differing_pieces_at_mm": [
+    [
+     101.34,
+     146.799,
+     106.26,
+     146.8
+    ],
+    [
+     88.98,
+     130.73,
+     88.981,
+     135.65
+    ],
+    [
+     111.019,
+     125.08,
+     111.02,
+     130.0
+    ],
+    [
+     93.57,
+     110.64,
+     98.49,
+     110.641
+    ]
+   ]
+  },
+  "L4_DPWR": {
+   "board_copper_mm2": 766.030141,
+   "frame_copper_inside_board_outline_mm2": 766.039743,
+   "only_in_frame_mm2": 0.009604,
+   "only_in_board_mm2": 2e-06,
+   "frame_items_copper_inside_outline_mm2": 0.0,
+   "of_that_not_already_board_copper_mm2": 0.0,
+   "differing_pieces": 5,
+   "differing_pieces_reach_inward_from_edge_mm": 41.4304,
+   "differing_pieces_at_mm": [
+    [
+     101.34,
+     146.799,
+     106.26,
+     146.8
+    ],
+    [
+     88.98,
+     130.73,
+     89.049,
+     135.197
+    ],
+    [
+     111.019,
+     125.08,
+     111.02,
+     130.0
+    ],
+    [
+     93.57,
+     110.64,
+     98.49,
+     110.641
+    ],
+    [
+     109.945,
+     124.928,
+     109.948,
+     124.942
+    ]
+   ]
+  },
+  "L5_GND": {
+   "board_copper_mm2": 778.527087,
+   "frame_copper_inside_board_outline_mm2": 778.536911,
+   "only_in_frame_mm2": 0.009824,
+   "only_in_board_mm2": 0.0,
+   "frame_items_copper_inside_outline_mm2": 0.0,
+   "of_that_not_already_board_copper_mm2": 0.0,
+   "differing_pieces": 4,
+   "differing_pieces_reach_inward_from_edge_mm": 41.4304,
+   "differing_pieces_at_mm": [
+    [
+     101.34,
+     146.799,
+     106.26,
+     146.8
+    ],
+    [
+     88.98,
+     130.73,
+     88.981,
+     135.65
+    ],
+    [
+     111.019,
+     125.08,
+     111.02,
+     130.0
+    ],
+    [
+     93.57,
+     110.64,
+     98.49,
+     110.641
+    ]
+   ]
+  },
+  "L6_AGND": {
+   "board_copper_mm2": 773.241534,
+   "frame_copper_inside_board_outline_mm2": 773.251303,
+   "only_in_frame_mm2": 0.009771,
+   "only_in_board_mm2": 2e-06,
+   "frame_items_copper_inside_outline_mm2": 0.0,
+   "of_that_not_already_board_copper_mm2": 0.0,
+   "differing_pieces": 6,
+   "differing_pieces_reach_inward_from_edge_mm": 41.4304,
+   "differing_pieces_at_mm": [
+    [
+     101.34,
+     146.799,
+     106.26,
+     146.8
+    ],
+    [
+     88.98,
+     134.55,
+     89.029,
+     135.65
+    ],
+    [
+     88.98,
+     130.73,
+     89.029,
+     134.445
+    ],
+    [
+     111.019,
+     125.08,
+     111.02,
+     130.0
+    ],
+    [
+     93.57,
+     110.64,
+     98.49,
+     110.641
+    ],
+    [
+     109.945,
+     124.928,
+     109.948,
+     124.942
+    ]
+   ]
+  },
+  "L7_APWR": {
+   "board_copper_mm2": 758.97895,
+   "frame_copper_inside_board_outline_mm2": 758.988718,
+   "only_in_frame_mm2": 0.009771,
+   "only_in_board_mm2": 2e-06,
+   "frame_items_copper_inside_outline_mm2": 0.0,
+   "of_that_not_already_board_copper_mm2": 0.0,
+   "differing_pieces": 6,
+   "differing_pieces_reach_inward_from_edge_mm": 41.4304,
+   "differing_pieces_at_mm": [
+    [
+     101.34,
+     146.799,
+     106.26,
+     146.8
+    ],
+    [
+     88.98,
+     134.55,
+     89.039,
+     135.65
+    ],
+    [
+     88.98,
+     130.73,
+     89.034,
+     134.445
+    ],
+    [
+     111.019,
+     125.08,
+     111.02,
+     130.0
+    ],
+    [
+     93.57,
+     110.64,
+     98.49,
+     110.641
+    ],
+    [
+     109.945,
+     124.928,
+     109.948,
+     124.942
+    ]
+   ]
+  },
+  "L8_AGND_GND": {
+   "board_copper_mm2": 771.441509,
+   "frame_copper_inside_board_outline_mm2": 771.451277,
+   "only_in_frame_mm2": 0.009771,
+   "only_in_board_mm2": 2e-06,
+   "frame_items_copper_inside_outline_mm2": 0.0,
+   "of_that_not_already_board_copper_mm2": 0.0,
+   "differing_pieces": 6,
+   "differing_pieces_reach_inward_from_edge_mm": 41.4304,
+   "differing_pieces_at_mm": [
+    [
+     101.34,
+     146.799,
+     106.26,
+     146.8
+    ],
+    [
+     88.98,
+     134.55,
+     89.029,
+     135.65
+    ],
+    [
+     88.98,
+     130.73,
+     89.029,
+     134.445
+    ],
+    [
+     111.019,
+     125.08,
+     111.02,
+     130.0
+    ],
+    [
+     93.57,
+     110.64,
+     98.49,
+     110.641
+    ],
+    [
+     109.945,
+     124.928,
+     109.948,
+     124.942
+    ]
+   ]
+  },
+  "L9_DATA_BOT_B": {
+   "board_copper_mm2": 369.336789,
+   "frame_copper_inside_board_outline_mm2": 369.337337,
+   "only_in_frame_mm2": 0.000548,
+   "only_in_board_mm2": 0.0,
+   "frame_items_copper_inside_outline_mm2": 0.0,
+   "of_that_not_already_board_copper_mm2": 0.0,
+   "differing_pieces": 1,
+   "differing_pieces_reach_inward_from_edge_mm": 29.17,
+   "differing_pieces_at_mm": [
+    [
+     88.98,
+     134.55,
+     89.039,
+     135.65
+    ]
+   ]
+  },
+  "L10_DATA_BOT_A": {
+   "board_copper_mm2": 443.218718,
+   "frame_copper_inside_board_outline_mm2": 443.219265,
+   "only_in_frame_mm2": 0.000549,
+   "only_in_board_mm2": 2e-06,
+   "frame_items_copper_inside_outline_mm2": 0.0,
+   "of_that_not_already_board_copper_mm2": 0.0,
+   "differing_pieces": 1,
+   "differing_pieces_reach_inward_from_edge_mm": 29.17,
+   "differing_pieces_at_mm": [
+    [
+     88.98,
+     134.55,
+     89.039,
+     135.65
+    ]
+   ]
+  }
+ },
+ "copper_inside_board_outline_max_difference_mm2": 0.009824,
+ "items_identical": true,
+ "fills_identical": false
+}
+{'zone': 'L3_GND_PLANE', 'net': 'GND', 'layer': 'L3_GND', 'board_mm2': 742.738097, 'frame_mm2': 742.747921, 'delta_mm2': 0.009824, 'only_in_frame_mm2': 0.009824, 'only_in_board_mm2': 0.0, 'pieces': 4, 'where_mm': [88.98, 110.64, 111.02, 146.799999], 'deepest_piece_bbox_from_board_edge_mm': 36.5096}
+{'zone': 'L5_GND_PLANE', 'net': 'GND', 'layer': 'L5_GND', 'board_mm2': 742.737369, 'frame_mm2': 742.747193, 'delta_mm2': 0.009824, 'only_in_frame_mm2': 0.009824, 'only_in_board_mm2': 0.0, 'pieces': 4, 'where_mm': [88.98, 110.64, 111.02, 146.799999], 'deepest_piece_bbox_from_board_edge_mm': 36.5096}
+{'zone': 'L7_GND_OUTSIDE_THE_ANALOG_AREA', 'net': 'GND', 'layer': 'L7_APWR', 'board_mm2': 479.41095, 'frame_mm2': 479.420169, 'delta_mm2': 0.00922, 'only_in_frame_mm2': 0.009222, 'only_in_board_mm2': 2e-06, 'pieces': 5, 'where_mm': [88.98, 110.64, 111.02, 146.799999], 'deepest_piece_bbox_from_board_edge_mm': 36.5096}
+{'zone': 'L8_GND_OUTSIDE_THE_ANALOG_AREA', 'net': 'GND', 'layer': 'L8_AGND_GND', 'board_mm2': 464.192995, 'frame_mm2': 464.202215, 'delta_mm2': 0.00922, 'only_in_frame_mm2': 0.009222, 'only_in_board_mm2': 2e-06, 'pieces': 5, 'where_mm': [88.98, 110.64, 111.02, 146.799999], 'deepest_piece_bbox_from_board_edge_mm': 36.5096}
+{'zone': 'L4_GND_OUTSIDE_THE_ANALOG_AREA', 'net': 'GND', 'layer': 'L4_DPWR', 'board_mm2': 325.131875, 'frame_mm2': 325.139025, 'delta_mm2': 0.00715, 'only_in_frame_mm2': 0.007152, 'only_in_board_mm2': 2e-06, 'pieces': 4, 'where_mm': [88.98, 110.64, 111.02, 135.196577], 'deepest_piece_bbox_from_board_edge_mm': 36.5096}
+{'zone': 'L6_GND_OUTSIDE_THE_ANALOG_AREA', 'net': 'GND', 'layer': 'L6_AGND', 'board_mm2': 317.313877, 'frame_mm2': 317.320645, 'delta_mm2': 0.006768, 'only_in_frame_mm2': 0.00677, 'only_in_board_mm2': 2e-06, 'pieces': 4, 'where_mm': [88.98, 110.64, 111.02, 134.4445], 'deepest_piece_bbox_from_board_edge_mm': 36.5096}
+{'zone': 'L2_AGND_LOCAL', 'net': 'AGND', 'layer': 'L2_DATA_TOP_B', 'board_mm2': 375.772071, 'frame_mm2': 375.775072, 'delta_mm2': 0.003001, 'only_in_frame_mm2': 0.003001, 'only_in_board_mm2': 0.0, 'pieces': 2, 'where_mm': [88.98, 134.55, 106.260438, 146.799999], 'deepest_piece_bbox_from_board_edge_mm': 28.0696}
+{'zone': 'L6_AGND_PLANE', 'net': 'AGND', 'layer': 'L6_AGND', 'board_mm2': 423.542234, 'frame_mm2': 423.545235, 'delta_mm2': 0.003001, 'only_in_frame_mm2': 0.003001, 'only_in_board_mm2': 0.0, 'pieces': 2, 'where_mm': [88.98, 134.55, 106.260438, 146.799999], 'deepest_piece_bbox_from_board_edge_mm': 28.0696}
+{'zone': 'L4_VIN_3V3_PLANE', 'net': '/VIN_3V3', 'layer': 'L4_DPWR', 'board_mm2': 339.633263, 'frame_mm2': 339.635715, 'delta_mm2': 0.002452, 'only_in_frame_mm2': 0.002452, 'only_in_board_mm2': 0.0, 'pieces': 1, 'where_mm': [101.339563, 146.7995, 106.260436, 146.799999], 'deepest_piece_bbox_from_board_edge_mm': 16.92}
+{'zone': 'L1_VIN_3V3_V34', 'net': '/VIN_3V3', 'layer': 'L1_DATA_TOP_A', 'board_mm2': 86.85934, 'frame_mm2': 86.861137, 'delta_mm2': 0.001797, 'only_in_frame_mm2': 0.001797, 'only_in_board_mm2': 0.0, 'pieces': 1, 'where_mm': [101.339563, 146.74582, 104.944987, 146.799999], 'deepest_piece_bbox_from_board_edge_mm': 16.92}
+{'zone': 'L1_STIM_NEG_12V_V34', 'net': '/STIM_NEG_12V', 'layer': 'L1_DATA_TOP_A', 'board_mm2': 16.10222, 'frame_mm2': 16.102823, 'delta_mm2': 0.000602, 'only_in_frame_mm2': 0.000602, 'only_in_board_mm2': 0.0, 'pieces': 1, 'where_mm': [105.05, 146.740752, 106.260436, 146.799999], 'deepest_piece_bbox_from_board_edge_mm': 16.92}
+{'zone': 'L10_AGND_LOCAL', 'net': 'AGND', 'layer': 'L10_DATA_BOT_A', 'board_mm2': 207.244923, 'frame_mm2': 207.24547, 'delta_mm2': 0.000547, 'only_in_frame_mm2': 0.000549, 'only_in_board_mm2': 2e-06, 'pieces': 1, 'where_mm': [88.98, 134.55, 89.039247, 135.650434], 'deepest_piece_bbox_from_board_edge_mm': 28.0696}

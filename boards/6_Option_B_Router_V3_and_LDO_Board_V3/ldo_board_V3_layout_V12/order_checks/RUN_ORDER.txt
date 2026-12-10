@@ -1,0 +1,114 @@
+Option B LDO board V3, layout V12 (10 copper layers), Test Pad Plan B, order files V5: what was run, in order (10 Dec 2026, America/Chicago)
+Work folder: ~/kicad_work/OPTB_LDO_V12_ORDER/   (W below).  PY = /Applications/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/Current/bin/python3
+kicad-cli = /Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli (KiCad 10.0.6). No KiCad window was opened. No board was saved. No desktop control.
+Nothing was uploaded, ordered or sent to JLC. Nothing was written outside W. Layout V12 has only Test Pad Plan B, so every script takes the argument B.
+Model pipeline (read only, never run here): ~/kicad_work/OPTB_LDO_V11_ORDER/ (order files V4 of layout V11, 8 layers). Its scripts are kept as text in
+W/model_scripts_text/*.txt; the diff of every adapted script against that text is in W/records/adaptation/ (SCRIPT_CHANGES.txt lists them).
+
+ 0  Source, read only:  ~/kicad_work/OPTB_LDO_V12_LANES/power/project/  (board Option_B_LDO_V3.kicad_pcb, file time 9 Dec 2026 23:51 CST,
+    sha256 45d98ac371a9104eb875f59bd025cea11ac8a0217a07da39afaa29a153a5c35f).
+    Its 40 files were compared by sha256 with the Desktop workspace copy
+    (.../FPGA PCB/2026-12-09_FPGA_Work/20_Option_B_LDO_V3_Layout_V12_Clear_Power_Lanes_V1/project/): identical, 40 of 40 (B/src_desktop_copy_hashes.txt).
+ 1  Source copied byte for byte -> W/B/src/  (sha256 lists W/B/src_source_hashes.txt and src_copy_hashes_start.txt, identical; 06:57 CST).
+    Model files copied into W/model/: order_V4_Plan_B/ (the layout V11 Plan B order folder), gerbers_V11_B/ (its exported Gerber folder),
+    V11_B/ (the layout V11 Plan B board and schematic files, from OPTB_LDO_V11_ORDER/B/src; board sha256 d435866a42dd825f...).
+ 2  PY scripts/board_dump.py   B/src/Option_B_LDO_V3.kicad_pcb B/aux/board.json           (pcbnew, read only; run before step 3)
+    PY scripts/fields.py       B/src/Option_B_LDO_V3.kicad_pcb B/aux/fields.json
+    PY scripts/body_centres.py B/src/Option_B_LDO_V3.kicad_pcb B/aux/body_centres.json
+    the same board_dump.py and fields.py on model/V11_B/Option_B_LDO_V3.kicad_pcb -> model/V11_B/board.json, fields.json
+    (board.json came out byte-identical to the one of the layout V11 run).
+ 3  ./scripts/export.sh B                                      kicad-cli: Gerbers (10 copper layers), 5 drill files, drill maps and report, position file,
+                                                               assembly and layers PDFs, schematic PDF, schematic BOM   (06:58:03 CST)
+ 4  PY scripts/facts.py         B/src/Option_B_LDO_V3.kicad_pcb B/aux/facts.json           (pcbnew, read only)
+    PY scripts/measure_board.py B/src/Option_B_LDO_V3.kicad_pcb B/aux/measure.json         (pcbnew, read only)
+ 5  DRC: B/src copied to B/drc_scratch/, then
+    kicad-cli pcb drc --severity-all --schematic-parity --format json -o B/aux/drc.json B/drc_scratch/Option_B_LDO_V3.kicad_pcb     (06:58:53 CST)
+    Result: 0 errors, 199 warnings (all holes_co_located), 0 unconnected, 0 schematic parity issues. The scratch copy was not changed by it (sha256).
+ 6  PY scripts/build_bom_cpl.py B      BOM, placement file, pin-1 table (runs libangle.py twice; reads lib/lib_easyeda_optb_ldo.json, no network)
+    PY scripts/bottom_angles.py B      bottom rows -> 180 minus KiCad's bottom angle (once; marker B/aux/.bottom_angles_jlc_reading)
+ 7  python3 scripts/stock.py B/aux/Option_B_LDO_V3_Layout_V12_Plan_B_BOM_JLC.csv 5 stock/            (06:59:55 to 07:00:16 CST)
+    -> one call per BOM line:  python3 -I ~/.claude/skills/jlc-parts/jlc_stock.py --need <qty x 5> --json <C-number>
+    (the only network use of this run; only the 22 C-numbers were sent. No JLC / EasyEDA library read was needed: every part the library solver
+    places is in lib_easyeda_optb_ldo.json.)
+ 8  PY scripts/readback.py B/gerber B/aux/board.json B/aux/readback_gerber_dir.json    first read-back, on the export folder
+ 9  PY scripts/build_order.py B        order folder B/out/order_V5_Plan_B/ : ZIP, CSV copies, PDFs, parts_status.csv, JLC_ORDER_NOTES.txt   (last run 07:03 CST)
+10  PY scripts/compare_model.py B      layout V11 Plan B files and board against layout V12
+11  PY scripts/pinfunc.py B            pad pin functions of the board (pcbnew, read only). Result, as in the layout V11 run: the board carries none, so the
+                                       output is not used; the diode pin names are read from the schematic symbol by verify_order.py instead.
+12  PY scripts/verify_order.py B       the checks (runs readback.py on the unpacked ZIP)
+13  PY scripts/self_test.py B          seven deliberate errors, one at a time, in the order folder; each was noticed; folder restored byte for byte
+    PY scripts/verify_order.py B       run again on the restored folder: this is the result in stage/  (07:09 CST)
+14  PY scripts/stage.py                stage/  (re-reads the source folder and the Desktop copy of the board for the end hashes)
+
+Helper modules loaded by the above: gbr.py (Gerber / Excellon reader), libfit.py (library footprint fit), libangle.py.
+Data file read: lib_easyeda_optb_ldo.json (JLC / EasyEDA library footprints, read 12 and 26 Nov 2026; not read again in this run).
+
+Scripts unchanged from the layout V11 run (byte-identical): board_dump.py, fields.py, body_centres.py, gbr.py, libangle.py, libfit.py, readback.py.
+Header text only: facts.py, measure_board.py (their code already follows the layer count).
+Folder name, file names, plan argument only: build_bom_cpl.py, bottom_angles.py, stock.py, pinfunc.py. export.sh: the same, plus the 10-layer copper list.
+Every script that writes takes the work folder from its own location and stops if that folder is not OPTB_LDO_V12_ORDER (export.sh checks before its first command).
+Rewritten in part: build_order.py (notes), compare_model.py (layout V12 moved parts), verify_order.py (below). New: self_test.py, stage.py (new stage layout).
+
+Notes
+ - build_order.py and verify_order.py were run several times while they were being adapted; the results in stage/ are from the last runs.
+   build_order.py stopped once on its own assert (the PCB remark was 210 characters); the remark was shortened to 197.
+ - verify_order.py was first written with two lines wrongly indented and one drill-header pattern that did not cover the bottom laser span;
+   both were corrected before its first complete run. No check failed in any complete run on the unchanged order folder.
+
+What changed in the notes file against the layout V11 notes
+ - First line: what layout V12 is against layout V11 Plan B (counted from the two board dumps), instead of layout V11 against layout V8.
+ - Stack-up block: the JLC template name (JLCH081611Y1-1078) and the comparison with its 0.186 mm prepreg are gone. The block now says the stack-up
+   is provisional, that JLC has NOT reviewed it and that no JLC template has been matched, lists the stack-up as written in the board file, and gives
+   the HDI structure in one line (laser L1-L2 and L9-L10, buried L2-L9 in two drill sizes, stacked and in-pad laser via counts, through vias).
+ - PCB remark (200 characters) and the first two lines of the full list: the same change.
+ - New line "Measured least values ...": the four measured minima to 4 decimals. The rounded-down figures of the model's line are kept
+   (rule of the model: a quoted minimum is never larger than the measured one); on this board that rule turns 0.0998 into 0.09 and 0.1998 into 0.19.
+ - "inner-layer rings only where a track connects" now reads "only where copper of the same net connects" (the GND half holes join GND pours).
+ - Everything else is the model's wording with this board's numbers.
+
+Checks changed against the layout V11 checker (verify_order.py); no threshold was relaxed and no check that applies to this board was taken out
+ Changed because the model compared with layout V8 / named 8 layers:
+  - "same file kinds as the model ZIP": model is now the layout V11 Plan B ZIP; the two extra copper files are .g7 and .g8.
+  - "same kicad-cli options as the model export script": against the layout V11 export.sh text; copper list 10 layers here, 8 there (both tested).
+  - "file headers have the form of the model files": the copper file names differ between the layouts (new layer names), so copper files are compared
+    by extension; .g7, .g8 and .gbl against the model's .g6 / .gbl with only the layer number in FileFunction set equal. All 17 Gerbers are compared
+    (the model run compared only files with the same name). The 4 drill headers are compared (the model run compared the PTH header only).
+  - "N copper layers, in order": N must be 10.
+  - "layers PDF": 10 pages here, 8 in the model.
+  - "no text left over": the list of stale words is the layout V11 one now (template name, 8-layer wording, old spans and file names).
+  - "first line says what layout V12 is": each claim of the new first line against compare_model.py and against counts made in the checker.
+  - "title line": order files V5; the schematic version is read from the schematic sheets' title blocks (the layout V12 board title does not name it).
+  - "the folder holds the same set of files as the model order folder": names with Layout_V12.
+ Changed because the expected value was written in from a task brief or from the model board:
+  - "outline size 22.69 x 41.10 mm" -> Gerber outline = outline measured with pcbnew = outline of layout V11 Plan B.
+  - "via sizes on the board ... through 0.15/0.35 only" -> the kinds the task brief names (it also allows through 0.20/0.40; the board has none),
+    and a new check that three separate pcbnew reads give the same count per span and size.
+  - half holes: "13" and "TP21-TP31, TP33, TP34" are no longer written in; the count and the references are the pads with the pad property
+    "castellated" on the board (facts.py), tested against the drilled pads (board_dump.py), the drill file, the copper and mask files and the notes.
+  - "board file sha256 = the hash named in the task": the brief names no hash; the check is working copy = source now = hash recorded before the
+    first export = hash of the Desktop workspace copy read at the start.
+  - "footprint and via counts = the task brief": the brief gives 127 footprints and 10 layers and no via count; those two are tested, together with
+    "same footprints, values and pad nets as layout V11 Plan B".
+ Changed because the fact is different on this board:
+  - stack-up block: was "template JLCH081611Y1-1078, file 0.201 mm, template 0.186 mm, template applies"; is "provisional, JLC has NOT reviewed it,
+    no JLC template, HDI structure with counts, three confirmation requests; the board file marks all 9 dielectrics provisional".
+  - stack-up line: 9 dielectrics, kind and thickness in order, total; the model's extra condition "middle prepreg = 0.201 mm" belonged to the 8-layer
+    stack and is replaced by "dielectric kinds in order as in the board file" and "total agrees with measure_board.py".
+  - inner-layer rings of the half holes: the wording change above; the check also compares with the layers pcbnew flashes the pads on.
+  - narrowest Gerber track: the model picked the copper layers by a two-character name (L1..L9); with 10 layers that would have skipped L10. It now
+    takes every layer and asserts there are 10.
+ Taken out: the Plan A branches (three checks that only ran for Plan A). Layout V12 has no Plan A.
+ Added: placement rows against layout V11 Plan B (rows that differ = footprints that moved); parts that changed side = C501, C502, U5 and say Top;
+  pad axis of the 74 two-pad chips against the row angle; BOM byte-identical to the layout V11 Plan B BOM; pin-1 rows against layout V11 Plan B;
+  half holes moved = TP29, TP30, TP31, still on the east edge; Desktop copy = source (40 files); KiCad DRC result = the task brief;
+  every DRC warning sits on a stack the board has; the measured-values line; the count of half holes per edge in the notes.
+
+Not done / limits of this run
+ - JLC has not been asked about anything of layout V12 (stack-up, 1-step HDI with stacked vias, half-hole pitch, panel). The notes say so for the stack-up.
+ - JLC's library footprints of the 74 two-pad chip resistors and capacitors were not read (as in the layout V11 run); their rows follow the angle rule
+   and the added axis check, which takes JLC's chip footprints to lie along X at 0 degrees.
+ - The source folder itself (the directory entry, not a file in it) carries the time 10 Dec 07:08:04 CST. Nothing in this run writes there: the scripts
+   here only read its files for sha256. At that second another session's script, ~/kicad_work/SITE_2026-12-10/build_root_assets_10dec.py, exported
+   schematic SVGs from that project (its three output files carry 07:08:04); kicad-cli puts a lock file beside the file it opens and removes it again.
+   The folder holds the same 40 files with the same sha256 before and after (stage/order_checks/Plan_B_source_unchanged.txt, read at the end).
+ - The Desktop workspace copy was read (sha256 only) at the start and its board file again at the end; nothing was copied into the Desktop workspace.

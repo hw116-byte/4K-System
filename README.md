@@ -10,10 +10,11 @@ This repository holds only the latest version of each board. The earlier site
 - **Direct LDO carrier datasheet and programming guide** (XEM8305 pin map, XDC, power-up): [direct-ldo/datasheet/](https://hw116-byte.github.io/4K-System/direct-ldo/datasheet/) · [XDC](direct-ldo/datasheet/Direct_LDO_Carrier_V6_XEM8305.xdc)
 - **Boards for fab review (schematic + PCB in the browser):** [fab-review/](https://hw116-byte.github.io/4K-System/fab-review/)
 - **KiCad projects and fab files:** [boards/](boards/)
-- **5 Dec 2026 final fabrication release:** HDMI Extension Board **V45** (`order_V7`: 5 V OVP disconnect `U709 LTC4365` + `Q3 AO4402` + `D709`, `R510`, `C762`, wider ESD ground pads, closer `FT232H` caps, common-origin order files), Frontend **Plan A V22 / Test Frame V12** (primary release: `R66` 10 kΩ `PG_AUX_1V8` pull-up, `R60` BOM fix, bare-board silkscreen, ball `T18` kept; Plan B V21 reference only), ASIC boards **V16** (archived Gerbers unchanged, order note corrected to 400 through vias & drill-edge spacing), Option B LDO board V3 layout V8 (notes fixed), 4K Direct LDO Carrier V7 layout V11 & 4K Simulator Carrier V2 (reconciled notes + EasyEDA-verified `SW1`/`Q1` CPL), Frontend Breakout Board V3 (2× 0.40 mm vias noted), and Simulator Routing Board V1 (all 256 XEM8305 ball entries rebuilt and copper-verified against Carrier V7). Overview cards, board pages, 3D views and fab review pages now show these revisions.
+- **10 Dec 2026: half-hole test pads only.** One version of each head-stage board, with plated half holes on the board edge for test access: Frontend **14 layers V23**, FPGA-LDO A **layout V37** (10 layers, clear power lanes, frame V11), Option B LDO board V3 **layout V12** (10 layers). The face-pad versions and their pages were removed; old page addresses lead to the current board. Order files are made for all three; none is uploaded.
+- **5 Dec 2026 final fabrication release:** HDMI Extension Board **V45** (`order_V7`: 5 V OVP disconnect `U709 LTC4365` + `Q3 AO4402` + `D709`, `R510`, `C762`, wider ESD ground pads, closer `FT232H` caps, common-origin order files), Frontend **V22 / Test Frame V12** (since replaced by V23; `R66` 10 kΩ `PG_AUX_1V8` pull-up, `R60` BOM fix, bare-board silkscreen, ball `T18` kept), ASIC boards **V16** (archived Gerbers unchanged, order note corrected to 400 through vias & drill-edge spacing), Option B LDO board V3 layout V8 (notes fixed), 4K Direct LDO Carrier V7 layout V11 & 4K Simulator Carrier V2 (reconciled notes + EasyEDA-verified `SW1`/`Q1` CPL), Frontend Breakout Board V3 (2× 0.40 mm vias noted), and Simulator Routing Board V1 (all 256 XEM8305 ball entries rebuilt and copper-verified against Carrier V7). Overview cards, board pages, 3D views and fab review pages now show these revisions.
 - **3 Dec 2026, wireless approach (new):** a Wireless Backpack Board V1 plugs into the head's Micro-HDMI socket in place of the cable and sends the data by Wi-Fi from one rechargeable cell; the head is unchanged and the cable still works. Placed and routed, not ordered, no firmware yet. [Overview](https://hw116-byte.github.io/4K-System/?approach=wireless) · [board page](https://hw116-byte.github.io/4K-System/wireless/) · [files](wireless/)
 - **24 Nov 2026 overview update:** HDMI Extension Board V41 (male test pins, 12 V fan header), Option B router V3 + LDO board V3 (placement, routing in progress) on 4 of the 8 head stages, G-chip Direct LDO Carrier V6 and the new 4K Direct LDO Carrier V7 (layout placement), printable models set V5, weekly deck [2026-11-25-v9](presentation/meetings/2026-11-25-v9/)
-- **25 Nov 2026 weekly deck V11:** adds test-pad slides: Frontend Plan A (V17, frame header) vs Plan B (V18, edge half holes), both with the new 4 × 3 mm flash; FPGA-LDO Plan A (V24) vs Plan B (V26). [Deck](presentation/meetings/2026-11-25-v11/).
+- **25 Nov 2026 weekly deck V11:** adds test-pad slides: Frontend with face pads and a frame header (V17) vs edge half holes (V18), both with the new 4 × 3 mm flash; FPGA-LDO the same two ways (V24, V26). [Deck](presentation/meetings/2026-11-25-v11/).
 - **25 Nov 2026 weekly deck V10:** Option B router V3 routed (layout V1, 6 layers, DRC 0), new schematics for router V3, LDO board V3 and 4K Direct LDO Carrier V7 (schematic V4); LDO board V3 and Carrier V7 routing in progress. [Deck](presentation/meetings/2026-11-25-v10/).
 
 ## Boards
@@ -21,17 +22,17 @@ This repository holds only the latest version of each board. The earlier site
 **Review page: [Boards for fab review](https://hw116-byte.github.io/4K-System/fab-review/)** opens every board's native KiCad schematic
 (all sheets) and PCB in the browser, with the parts list and every file.
 
-`boards/` holds the latest version of every board with its order files (5 Dec 2026 revisions).
+`boards/` holds the latest version of every board with its order files.
 Its [START_HERE.md](boards/START_HERE.md) lists versions, order files and open points per board.
 
 | Folder | Board | Version |
 |---|---|---|
 | [1_HDMI_Extension_Board_V46](boards/1_HDMI_Extension_Board_V46) | HDMI Extension Board | V46 · order_V8 |
-| [2_Frontend_FPGA_Board_14_Layers_Plan_A_V22_Plan_B_V21](boards/2_Frontend_FPGA_Board_14_Layers_Plan_A_V22_Plan_B_V21) | Frontend FPGA Board (Plan A primary; Plan B reference) | 14 layers V22 + test frame V12 / V21 + frame V11 |
-| [3_FPGA_LDO_Option_A_Plan_A_V33_Plan_B_V34](boards/3_FPGA_LDO_Option_A_Plan_A_V33_Plan_B_V34) | FPGA-LDO PCB Option A, Plan A and Plan B | layout V33 + test frame V9 / V34 + frame V10 (8 layers) |
+| [2_Frontend_FPGA_Board_14_Layers_V23](boards/2_Frontend_FPGA_Board_14_Layers_V23) | Frontend FPGA Board (half-hole test pads) | 14 layers V23 + frame V13 |
+| [3_FPGA_LDO_Option_A_V37](boards/3_FPGA_LDO_Option_A_V37) | FPGA-LDO PCB Option A (half-hole test pads) | layout V37 + frame V11 (10 layers) |
 | [4_ASIC_Boards_V16](boards/4_ASIC_Boards_V16) | ASIC top and bottom boards (PCBWay) | V16 |
 | [5_Direct_LDO_Carrier_V6](boards/5_Direct_LDO_Carrier_V6) | G-chip Direct LDO Carrier (built) | V6 |
-| [6_Option_B_Router_V3_and_LDO_Board_V3](boards/6_Option_B_Router_V3_and_LDO_Board_V3) | Option B router and LDO board (Plan A and Plan B) | router V3 layout V4 · LDO board V3 layout V11 |
+| [6_Option_B_Router_V3_and_LDO_Board_V3](boards/6_Option_B_Router_V3_and_LDO_Board_V3) | Option B router and LDO board (half-hole test pads) | router V3 layout V4 · LDO board V3 layout V12 (10 layers) |
 | [7_4K_Direct_LDO_Carrier_V7_Layout_V11](boards/7_4K_Direct_LDO_Carrier_V7_Layout_V11) | 4K Direct LDO Carrier | V7 · layout V12 (layout V11 kept beside it) |
 | [8_Frontend_Breakout_Board_V3](boards/8_Frontend_Breakout_Board_V3) | Frontend Breakout Board | V3 · order_V4 |
 | [9_4K_Simulator_Carrier_V2](boards/9_4K_Simulator_Carrier_V2) | 4K Simulator Carrier | V2 · layout V2 · order_V1 |

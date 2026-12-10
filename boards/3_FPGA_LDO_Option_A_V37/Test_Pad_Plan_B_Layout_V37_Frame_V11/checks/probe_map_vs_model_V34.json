@@ -1,0 +1,1942 @@
+{
+ "rows": 59,
+ "model_rows": 59,
+ "columns": [
+  "ref",
+  "kind",
+  "net",
+  "function",
+  "side",
+  "x_mm",
+  "y_mm",
+  "pad_mm",
+  "nearest_gnd_pad",
+  "reachable_assembled",
+  "note"
+ ],
+ "cells_different_from_v34": [
+  {
+   "ref": "TP20",
+   "column": "x_mm",
+   "v34": "92.43",
+   "v37": "89.28"
+  },
+  {
+   "ref": "TP20",
+   "column": "y_mm",
+   "v34": "119.4",
+   "v37": "130.3"
+  },
+  {
+   "ref": "TP20",
+   "column": "nearest_gnd_pad",
+   "v34": "TP23 GND, 3.2 mm",
+   "v37": "TP26 GND, 15.7 mm"
+  },
+  {
+   "ref": "TP20",
+   "column": "reachable_assembled",
+   "v34": "yes",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: yes)"
+  },
+  {
+   "ref": "TP21",
+   "column": "x_mm",
+   "v34": "93.048",
+   "v37": "89.28"
+  },
+  {
+   "ref": "TP21",
+   "column": "y_mm",
+   "v34": "118.718",
+   "v37": "129.33"
+  },
+  {
+   "ref": "TP21",
+   "column": "nearest_gnd_pad",
+   "v34": "TP23 GND, 4.1 mm",
+   "v37": "TP26 GND, 16.7 mm"
+  },
+  {
+   "ref": "TP21",
+   "column": "reachable_assembled",
+   "v34": "yes",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: yes)"
+  },
+  {
+   "ref": "TP22",
+   "column": "x_mm",
+   "v34": "94.406",
+   "v37": "94.15"
+  },
+  {
+   "ref": "TP22",
+   "column": "y_mm",
+   "v34": "118.534",
+   "v37": "130.25"
+  },
+  {
+   "ref": "TP22",
+   "column": "nearest_gnd_pad",
+   "v34": "TP23 GND, 4.9 mm",
+   "v37": "TP23 GND, 15.7 mm"
+  },
+  {
+   "ref": "TP22",
+   "column": "reachable_assembled",
+   "v34": "yes",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: yes)"
+  },
+  {
+   "ref": "TP23",
+   "column": "x_mm",
+   "v34": "91.59",
+   "v37": "97.2"
+  },
+  {
+   "ref": "TP23",
+   "column": "y_mm",
+   "v34": "122.5",
+   "v37": "145.6"
+  },
+  {
+   "ref": "TP23",
+   "column": "reachable_assembled",
+   "v34": "yes",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: yes)"
+  },
+  {
+   "ref": "TP24",
+   "column": "x_mm",
+   "v34": "106.778",
+   "v37": "106.933"
+  },
+  {
+   "ref": "TP24",
+   "column": "y_mm",
+   "v34": "119.294",
+   "v37": "117.44"
+  },
+  {
+   "ref": "TP24",
+   "column": "nearest_gnd_pad",
+   "v34": "TP26 GND, 2.7 mm",
+   "v37": "TP36 GND, 7.3 mm"
+  },
+  {
+   "ref": "TP24",
+   "column": "reachable_assembled",
+   "v34": "yes",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: yes)"
+  },
+  {
+   "ref": "TP25",
+   "column": "side",
+   "v34": "bottom",
+   "v37": "top"
+  },
+  {
+   "ref": "TP25",
+   "column": "x_mm",
+   "v34": "110.46",
+   "v37": "106.35"
+  },
+  {
+   "ref": "TP25",
+   "column": "y_mm",
+   "v34": "119.3",
+   "v37": "135.82"
+  },
+  {
+   "ref": "TP25",
+   "column": "nearest_gnd_pad",
+   "v34": "TP26 GND, 1.0 mm",
+   "v37": "TP41 GND, 13.2 mm"
+  },
+  {
+   "ref": "TP25",
+   "column": "reachable_assembled",
+   "v34": "yes",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: yes)"
+  },
+  {
+   "ref": "TP26",
+   "column": "x_mm",
+   "v34": "109.43",
+   "v37": "90.4"
+  },
+  {
+   "ref": "TP26",
+   "column": "y_mm",
+   "v34": "119.29",
+   "v37": "146.0"
+  },
+  {
+   "ref": "TP26",
+   "column": "reachable_assembled",
+   "v34": "yes",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: yes)"
+  },
+  {
+   "ref": "TP27",
+   "column": "x_mm",
+   "v34": "99.67",
+   "v37": "105.43"
+  },
+  {
+   "ref": "TP27",
+   "column": "y_mm",
+   "v34": "124.9",
+   "v37": "127.95"
+  },
+  {
+   "ref": "TP27",
+   "column": "nearest_gnd_pad",
+   "v34": "TP29 GND, 3.0 mm",
+   "v37": "TP36 GND, 17.6 mm"
+  },
+  {
+   "ref": "TP27",
+   "column": "reachable_assembled",
+   "v34": "yes",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: yes)"
+  },
+  {
+   "ref": "TP28",
+   "column": "x_mm",
+   "v34": "99.67",
+   "v37": "109.3"
+  },
+  {
+   "ref": "TP28",
+   "column": "y_mm",
+   "v34": "125.85",
+   "v37": "131.4"
+  },
+  {
+   "ref": "TP28",
+   "column": "nearest_gnd_pad",
+   "v34": "TP29 GND, 2.9 mm",
+   "v37": "TP41 GND, 18.5 mm"
+  },
+  {
+   "ref": "TP28",
+   "column": "reachable_assembled",
+   "v34": "yes",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: yes)"
+  },
+  {
+   "ref": "TP29",
+   "column": "x_mm",
+   "v34": "102.555",
+   "v37": "95.6"
+  },
+  {
+   "ref": "TP29",
+   "column": "y_mm",
+   "v34": "125.765",
+   "v37": "146.0"
+  },
+  {
+   "ref": "TP29",
+   "column": "reachable_assembled",
+   "v34": "yes",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: yes)"
+  },
+  {
+   "ref": "TP30",
+   "column": "x_mm",
+   "v34": "100.305",
+   "v37": "95.75"
+  },
+  {
+   "ref": "TP30",
+   "column": "y_mm",
+   "v34": "121.015",
+   "v37": "118.9"
+  },
+  {
+   "ref": "TP30",
+   "column": "reachable_assembled",
+   "v34": "yes",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: yes)"
+  },
+  {
+   "ref": "TP31",
+   "column": "x_mm",
+   "v34": "90.7",
+   "v37": "95.75"
+  },
+  {
+   "ref": "TP31",
+   "column": "y_mm",
+   "v34": "128.9",
+   "v37": "120.3"
+  },
+  {
+   "ref": "TP31",
+   "column": "reachable_assembled",
+   "v34": "yes",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: yes)"
+  },
+  {
+   "ref": "TP2",
+   "column": "nearest_gnd_pad",
+   "v34": "TP5 GND, 1.6 mm",
+   "v37": "TP39 GND, 1.3 mm"
+  },
+  {
+   "ref": "TP3",
+   "column": "nearest_gnd_pad",
+   "v34": "TP5 GND, 14.2 mm",
+   "v37": "TP41 GND, 7.2 mm"
+  },
+  {
+   "ref": "TP4",
+   "column": "nearest_gnd_pad",
+   "v34": "TP5 GND, 2.3 mm",
+   "v37": "TP39 GND, 1.5 mm"
+  },
+  {
+   "ref": "TP7",
+   "column": "nearest_gnd_pad",
+   "v34": "J7 AGND, 33.5 mm",
+   "v37": "TP43 AGND, 25.7 mm"
+  },
+  {
+   "ref": "TP8",
+   "column": "x_mm",
+   "v34": "92.6",
+   "v37": "92.35"
+  },
+  {
+   "ref": "TP8",
+   "column": "y_mm",
+   "v34": "129.3",
+   "v37": "140.3"
+  },
+  {
+   "ref": "TP8",
+   "column": "nearest_gnd_pad",
+   "v34": "TP31 AGND, 1.9 mm",
+   "v37": "TP43 AGND, 19.2 mm"
+  },
+  {
+   "ref": "TP8",
+   "column": "reachable_assembled",
+   "v34": "yes",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: yes)"
+  },
+  {
+   "ref": "TP10",
+   "column": "x_mm",
+   "v34": "90.6",
+   "v37": "92.0"
+  },
+  {
+   "ref": "TP10",
+   "column": "y_mm",
+   "v34": "133.7",
+   "v37": "134.45"
+  },
+  {
+   "ref": "TP10",
+   "column": "nearest_gnd_pad",
+   "v34": "TP23 GND, 11.2 mm",
+   "v37": "TP26 GND, 11.7 mm"
+  },
+  {
+   "ref": "TP10",
+   "column": "reachable_assembled",
+   "v34": "yes",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: yes)"
+  },
+  {
+   "ref": "TP11",
+   "column": "x_mm",
+   "v34": "99.95",
+   "v37": "100.0"
+  },
+  {
+   "ref": "TP11",
+   "column": "y_mm",
+   "v34": "137.31",
+   "v37": "125.12"
+  },
+  {
+   "ref": "TP11",
+   "column": "nearest_gnd_pad",
+   "v34": "J7 AGND, 12.0 mm",
+   "v37": "TP43 AGND, 16.6 mm"
+  },
+  {
+   "ref": "TP11",
+   "column": "reachable_assembled",
+   "v34": "standalone only",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: standalone only)"
+  },
+  {
+   "ref": "TP12",
+   "column": "x_mm",
+   "v34": "109.95",
+   "v37": "104.1"
+  },
+  {
+   "ref": "TP12",
+   "column": "y_mm",
+   "v34": "120.61",
+   "v37": "119.2"
+  },
+  {
+   "ref": "TP12",
+   "column": "nearest_gnd_pad",
+   "v34": "TP30 AGND, 9.7 mm",
+   "v37": "TP30 AGND, 8.4 mm"
+  },
+  {
+   "ref": "TP12",
+   "column": "reachable_assembled",
+   "v34": "yes",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: yes)"
+  },
+  {
+   "ref": "TP14",
+   "column": "x_mm",
+   "v34": "91.95",
+   "v37": "97.55"
+  },
+  {
+   "ref": "TP14",
+   "column": "y_mm",
+   "v34": "120.91",
+   "v37": "119.2"
+  },
+  {
+   "ref": "TP14",
+   "column": "nearest_gnd_pad",
+   "v34": "TP23 GND, 1.6 mm",
+   "v37": "TP36 GND, 11.7 mm"
+  },
+  {
+   "ref": "TP14",
+   "column": "reachable_assembled",
+   "v34": "yes",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: yes)"
+  },
+  {
+   "ref": "TP15",
+   "column": "x_mm",
+   "v34": "102.95",
+   "v37": "102.05"
+  },
+  {
+   "ref": "TP15",
+   "column": "y_mm",
+   "v34": "136.72",
+   "v37": "125.12"
+  },
+  {
+   "ref": "TP15",
+   "column": "nearest_gnd_pad",
+   "v34": "J7 AGND, 10.3 mm",
+   "v37": "TP43 AGND, 15.2 mm"
+  },
+  {
+   "ref": "TP15",
+   "column": "reachable_assembled",
+   "v34": "standalone only",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: standalone only)"
+  },
+  {
+   "ref": "TP16",
+   "column": "x_mm",
+   "v34": "90.45",
+   "v37": "96.925"
+  },
+  {
+   "ref": "TP16",
+   "column": "y_mm",
+   "v34": "145.81",
+   "v37": "119.9"
+  },
+  {
+   "ref": "TP16",
+   "column": "nearest_gnd_pad",
+   "v34": "TP31 AGND, 16.9 mm",
+   "v37": "TP31 AGND, 1.2 mm"
+  },
+  {
+   "ref": "TP16",
+   "column": "reachable_assembled",
+   "v34": "yes",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: yes)"
+  },
+  {
+   "ref": "TP17",
+   "column": "x_mm",
+   "v34": "94.95",
+   "v37": "97.95"
+  },
+  {
+   "ref": "TP17",
+   "column": "y_mm",
+   "v34": "135.81",
+   "v37": "125.12"
+  },
+  {
+   "ref": "TP17",
+   "column": "nearest_gnd_pad",
+   "v34": "J7 AGND, 16.9 mm",
+   "v37": "TP43 AGND, 18.0 mm"
+  },
+  {
+   "ref": "TP17",
+   "column": "reachable_assembled",
+   "v34": "standalone only",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: standalone only)"
+  },
+  {
+   "ref": "R21.1",
+   "column": "side",
+   "v34": "bottom",
+   "v37": "top"
+  },
+  {
+   "ref": "R21.1",
+   "column": "x_mm",
+   "v34": "89.55",
+   "v37": "92.2"
+  },
+  {
+   "ref": "R21.1",
+   "column": "y_mm",
+   "v34": "119.43",
+   "v37": "116.7"
+  },
+  {
+   "ref": "R21.1",
+   "column": "nearest_gnd_pad",
+   "v34": "TP23 GND, 3.7 mm",
+   "v37": "TP36 GND, 14.5 mm"
+  },
+  {
+   "ref": "R21.1",
+   "column": "reachable_assembled",
+   "v34": "yes",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: yes)"
+  },
+  {
+   "ref": "R21.1",
+   "column": "note",
+   "v34": "no room for a test pad",
+   "v37": "(layout V34 text, pad moved since) no room for a test pad"
+  },
+  {
+   "ref": "R20.1",
+   "column": "x_mm",
+   "v34": "89.55",
+   "v37": "89.32"
+  },
+  {
+   "ref": "R20.1",
+   "column": "y_mm",
+   "v34": "116.44",
+   "v37": "128.2"
+  },
+  {
+   "ref": "R20.1",
+   "column": "nearest_gnd_pad",
+   "v34": "TP23 GND, 6.4 mm",
+   "v37": "TP26 GND, 17.8 mm"
+  },
+  {
+   "ref": "R20.1",
+   "column": "reachable_assembled",
+   "v34": "standalone only",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: standalone only)"
+  },
+  {
+   "ref": "R20.1",
+   "column": "note",
+   "v34": "no room for a test pad",
+   "v37": "(layout V34 text, pad moved since) no room for a test pad"
+  },
+  {
+   "ref": "R22.1",
+   "column": "x_mm",
+   "v34": "100.05",
+   "v37": "110.4"
+  },
+  {
+   "ref": "R22.1",
+   "column": "y_mm",
+   "v34": "130.36",
+   "v37": "130.4"
+  },
+  {
+   "ref": "R22.1",
+   "column": "nearest_gnd_pad",
+   "v34": "TP29 GND, 5.2 mm",
+   "v37": "TP41 GND, 20.0 mm"
+  },
+  {
+   "ref": "R22.1",
+   "column": "reachable_assembled",
+   "v34": "yes",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: yes)"
+  },
+  {
+   "ref": "R22.1",
+   "column": "note",
+   "v34": "no room for a test pad",
+   "v37": "(layout V34 text, pad moved since) no room for a test pad"
+  },
+  {
+   "ref": "R23.1",
+   "column": "x_mm",
+   "v34": "110.42",
+   "v37": "110.47"
+  },
+  {
+   "ref": "R23.1",
+   "column": "nearest_gnd_pad",
+   "v34": "TP5 GND, 31.8 mm",
+   "v37": "TP36 GND, 9.4 mm"
+  },
+  {
+   "ref": "R23.1",
+   "column": "reachable_assembled",
+   "v34": "standalone only",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: standalone only)"
+  },
+  {
+   "ref": "R23.1",
+   "column": "note",
+   "v34": "no room for a test pad",
+   "v37": "(layout V34 text, pad moved since) no room for a test pad"
+  },
+  {
+   "ref": "R26.1",
+   "column": "x_mm",
+   "v34": "103.45",
+   "v37": "104.75"
+  },
+  {
+   "ref": "R26.1",
+   "column": "y_mm",
+   "v34": "130.36",
+   "v37": "116.49"
+  },
+  {
+   "ref": "R26.1",
+   "column": "nearest_gnd_pad",
+   "v34": "TP29 GND, 4.7 mm",
+   "v37": "TP36 GND, 6.2 mm"
+  },
+  {
+   "ref": "R26.1",
+   "column": "reachable_assembled",
+   "v34": "yes",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: yes)"
+  },
+  {
+   "ref": "R26.1",
+   "column": "note",
+   "v34": "no room for a test pad",
+   "v37": "(layout V34 text, pad moved since) no room for a test pad"
+  },
+  {
+   "ref": "R25.1",
+   "column": "side",
+   "v34": "bottom",
+   "v37": "top"
+  },
+  {
+   "ref": "R25.1",
+   "column": "x_mm",
+   "v34": "108.5",
+   "v37": "107.85"
+  },
+  {
+   "ref": "R25.1",
+   "column": "y_mm",
+   "v34": "116.44",
+   "v37": "118.97"
+  },
+  {
+   "ref": "R25.1",
+   "column": "nearest_gnd_pad",
+   "v34": "TP26 GND, 3.0 mm",
+   "v37": "TP36 GND, 9.0 mm"
+  },
+  {
+   "ref": "R25.1",
+   "column": "reachable_assembled",
+   "v34": "standalone only",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: standalone only)"
+  },
+  {
+   "ref": "R25.1",
+   "column": "note",
+   "v34": "no room for a test pad",
+   "v37": "(layout V34 text, pad moved since) no room for a test pad"
+  },
+  {
+   "ref": "R27.1",
+   "column": "side",
+   "v34": "bottom",
+   "v37": "top"
+  },
+  {
+   "ref": "R27.1",
+   "column": "x_mm",
+   "v34": "108.5",
+   "v37": "107.85"
+  },
+  {
+   "ref": "R27.1",
+   "column": "y_mm",
+   "v34": "118.41",
+   "v37": "117.21"
+  },
+  {
+   "ref": "R27.1",
+   "column": "nearest_gnd_pad",
+   "v34": "TP26 GND, 1.3 mm",
+   "v37": "TP36 GND, 7.4 mm"
+  },
+  {
+   "ref": "R27.1",
+   "column": "reachable_assembled",
+   "v34": "yes",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: yes)"
+  },
+  {
+   "ref": "R27.1",
+   "column": "note",
+   "v34": "no room for a test pad",
+   "v37": "(layout V34 text, pad moved since) no room for a test pad"
+  },
+  {
+   "ref": "R28.1",
+   "column": "side",
+   "v34": "bottom",
+   "v37": "top"
+  },
+  {
+   "ref": "R28.1",
+   "column": "x_mm",
+   "v34": "89.45",
+   "v37": "89.9"
+  },
+  {
+   "ref": "R28.1",
+   "column": "y_mm",
+   "v34": "111.04",
+   "v37": "112.64"
+  },
+  {
+   "ref": "R28.1",
+   "column": "reachable_assembled",
+   "v34": "standalone only",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: standalone only)"
+  },
+  {
+   "ref": "R28.1",
+   "column": "note",
+   "v34": "under the ASIC board when the stack is mated; no room for a test pad",
+   "v37": "(layout V34 text, pad moved since) under the ASIC board when the stack is mated; no room for a test pad"
+  },
+  {
+   "ref": "R19.1",
+   "column": "x_mm",
+   "v34": "101.59",
+   "v37": "106.0"
+  },
+  {
+   "ref": "R19.1",
+   "column": "y_mm",
+   "v34": "127.75",
+   "v37": "131.6"
+  },
+  {
+   "ref": "R19.1",
+   "column": "nearest_gnd_pad",
+   "v34": "TP29 GND, 2.2 mm",
+   "v37": "TP23 GND, 16.5 mm"
+  },
+  {
+   "ref": "R19.1",
+   "column": "reachable_assembled",
+   "v34": "yes",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: yes)"
+  },
+  {
+   "ref": "R19.1",
+   "column": "note",
+   "v34": "no room for a test pad",
+   "v37": "(layout V34 text, pad moved since) no room for a test pad"
+  },
+  {
+   "ref": "R2.1",
+   "column": "side",
+   "v34": "bottom",
+   "v37": "top"
+  },
+  {
+   "ref": "R2.1",
+   "column": "x_mm",
+   "v34": "110.46",
+   "v37": "109.6"
+  },
+  {
+   "ref": "R2.1",
+   "column": "y_mm",
+   "v34": "116.45",
+   "v37": "135.82"
+  },
+  {
+   "ref": "R2.1",
+   "column": "nearest_gnd_pad",
+   "v34": "TP26 GND, 3.0 mm",
+   "v37": "TP41 GND, 15.2 mm"
+  },
+  {
+   "ref": "R2.1",
+   "column": "reachable_assembled",
+   "v34": "standalone only",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: standalone only)"
+  },
+  {
+   "ref": "R2.1",
+   "column": "note",
+   "v34": "no room for a test pad",
+   "v37": "(layout V34 text, pad moved since) no room for a test pad"
+  },
+  {
+   "ref": "R5.1",
+   "column": "side",
+   "v34": "bottom",
+   "v37": "top"
+  },
+  {
+   "ref": "R5.1",
+   "column": "x_mm",
+   "v34": "110.46",
+   "v37": "108.5"
+  },
+  {
+   "ref": "R5.1",
+   "column": "y_mm",
+   "v34": "117.4",
+   "v37": "135.82"
+  },
+  {
+   "ref": "R5.1",
+   "column": "nearest_gnd_pad",
+   "v34": "TP26 GND, 2.2 mm",
+   "v37": "TP41 GND, 14.5 mm"
+  },
+  {
+   "ref": "R5.1",
+   "column": "reachable_assembled",
+   "v34": "yes",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: yes)"
+  },
+  {
+   "ref": "R5.1",
+   "column": "note",
+   "v34": "no room for a test pad",
+   "v37": "(layout V34 text, pad moved since) no room for a test pad"
+  },
+  {
+   "ref": "R4.1",
+   "column": "x_mm",
+   "v34": "110.5",
+   "v37": "110.25"
+  },
+  {
+   "ref": "R4.1",
+   "column": "y_mm",
+   "v34": "115.14",
+   "v37": "115.2"
+  },
+  {
+   "ref": "R4.1",
+   "column": "nearest_gnd_pad",
+   "v34": "TP5 GND, 34.4 mm",
+   "v37": "TP36 GND, 7.0 mm"
+  },
+  {
+   "ref": "R4.1",
+   "column": "reachable_assembled",
+   "v34": "standalone only",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: standalone only)"
+  },
+  {
+   "ref": "R4.1",
+   "column": "note",
+   "v34": "no room for a test pad",
+   "v37": "(layout V34 text, pad moved since) no room for a test pad"
+  },
+  {
+   "ref": "R17.1",
+   "column": "x_mm",
+   "v34": "100.57",
+   "v37": "107.05"
+  },
+  {
+   "ref": "R17.1",
+   "column": "y_mm",
+   "v34": "126.8",
+   "v37": "131.2"
+  },
+  {
+   "ref": "R17.1",
+   "column": "nearest_gnd_pad",
+   "v34": "TP29 GND, 2.2 mm",
+   "v37": "TP23 GND, 17.4 mm"
+  },
+  {
+   "ref": "R17.1",
+   "column": "reachable_assembled",
+   "v34": "yes",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: yes)"
+  },
+  {
+   "ref": "R17.1",
+   "column": "note",
+   "v34": "no room for a test pad",
+   "v37": "(layout V34 text, pad moved since) no room for a test pad"
+  },
+  {
+   "ref": "C53.1",
+   "column": "side",
+   "v34": "bottom",
+   "v37": "top"
+  },
+  {
+   "ref": "C53.1",
+   "column": "x_mm",
+   "v34": "97.67",
+   "v37": "100.38"
+  },
+  {
+   "ref": "C53.1",
+   "column": "y_mm",
+   "v34": "122.2",
+   "v37": "118.85"
+  },
+  {
+   "ref": "C53.1",
+   "column": "nearest_gnd_pad",
+   "v34": "TP30 AGND, 2.9 mm",
+   "v37": "TP43 AGND, 21.4 mm"
+  },
+  {
+   "ref": "C53.1",
+   "column": "reachable_assembled",
+   "v34": "yes",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: yes)"
+  },
+  {
+   "ref": "C53.1",
+   "column": "note",
+   "v34": "VDD_DRIVER: no room for a test pad (as in V18); also C402.1",
+   "v37": "(layout V34 text, pad moved since) VDD_DRIVER: no room for a test pad (as in V18); also C402.1"
+  },
+  {
+   "ref": "C902.1",
+   "column": "x_mm",
+   "v34": "96.4",
+   "v37": "96.655"
+  },
+  {
+   "ref": "C902.1",
+   "column": "y_mm",
+   "v34": "122.95",
+   "v37": "138.565"
+  },
+  {
+   "ref": "C902.1",
+   "column": "nearest_gnd_pad",
+   "v34": "TP30 AGND, 4.4 mm",
+   "v37": "TP43 AGND, 14.7 mm"
+  },
+  {
+   "ref": "C902.1",
+   "column": "reachable_assembled",
+   "v34": "yes",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: yes)"
+  },
+  {
+   "ref": "C902.1",
+   "column": "note",
+   "v34": "VDD10: no room for a test pad (as in V18)",
+   "v37": "(layout V34 text, pad moved since) VDD10: no room for a test pad (as in V18)"
+  },
+  {
+   "ref": "C1004.1",
+   "column": "x_mm",
+   "v34": "103.45",
+   "v37": "104.05"
+  },
+  {
+   "ref": "C1004.1",
+   "column": "y_mm",
+   "v34": "121.9",
+   "v37": "133.55"
+  },
+  {
+   "ref": "C1004.1",
+   "column": "nearest_gnd_pad",
+   "v34": "TP30 AGND, 3.3 mm",
+   "v37": "TP43 AGND, 8.1 mm"
+  },
+  {
+   "ref": "C1004.1",
+   "column": "reachable_assembled",
+   "v34": "yes",
+   "v37": "not checked for layout V37 (pad moved since layout V34; V34 table: yes)"
+  },
+  {
+   "ref": "C1004.1",
+   "column": "note",
+   "v34": "VSS10: no room for a test pad (as in V18); also C1002.1",
+   "v37": "(layout V34 text, pad moved since) VSS10: no room for a test pad (as in V18); also C1002.1"
+  },
+  {
+   "ref": "TP32",
+   "column": "note",
+   "v34": "plated half hole on the north edge; bottom: 0.10 mm track",
+   "v37": "plated half hole on the north edge; top: 0.10 mm track and the land of a L1-L2 laser via; bottom: 0.10 mm track; ring on L2: the land of a L1-L2 laser via"
+  },
+  {
+   "ref": "TP33",
+   "column": "note",
+   "v34": "plated half hole on the north edge; bottom: 0.10 mm track",
+   "v37": "plated half hole on the north edge; top: 0.10 mm track and the land of a L1-L2 laser via; bottom: 0.10 mm track; ring on L2: the land of a L1-L2 laser via"
+  },
+  {
+   "ref": "TP34",
+   "column": "note",
+   "v34": "plated half hole on the north edge; bottom: 0.10 mm track",
+   "v37": "plated half hole on the north edge; top: 0.10 mm track and the land of a L1-L2 laser via; bottom: 0.10 mm track; ring on L2: the land of a L1-L2 laser via"
+  },
+  {
+   "ref": "TP35",
+   "column": "note",
+   "v34": "plated half hole on the north edge; bottom: 0.10 mm track",
+   "v37": "plated half hole on the north edge; top: 0.10 mm track and the land of a L1-L2 laser via; bottom: 0.10 mm track; ring on L2: the land of a L1-L2 laser via"
+  },
+  {
+   "ref": "TP36",
+   "column": "note",
+   "v34": "plated half hole on the north edge; ring on L3: 0.40 mm track from the hole centre",
+   "v37": "plated half hole on the north edge; ring on L3: the GND pour; ring on L4: the GND pour; ring on L5: the GND pour; ring on L6: the GND pour; ring on L7: the GND pour; ring on L8: the GND pour"
+  },
+  {
+   "ref": "TP37",
+   "column": "nearest_gnd_pad",
+   "v34": "TP30 AGND, 12.7 mm",
+   "v37": "TP30 AGND, 14.3 mm"
+  },
+  {
+   "ref": "TP37",
+   "column": "note",
+   "v34": "plated half hole on the north edge; bottom: 0.15 mm track",
+   "v37": "plated half hole on the north edge; top: 0.10 mm track and 0.10 mm track; bottom: 0.10 mm track and 0.10 mm track"
+  },
+  {
+   "ref": "TP38",
+   "column": "note",
+   "v34": "plated half hole on the south edge; top: 0.25 mm track and the STIM_POS_12V pour",
+   "v37": "plated half hole on the south edge; top: 0.30 mm track and 0.30 mm track and 0.30 mm track and the STIM_POS_12V pour; bottom: 0.30 mm track and 0.30 mm track"
+  },
+  {
+   "ref": "TP39",
+   "column": "note",
+   "v34": "plated half hole on the south edge; ring on L3: the GND pour; ring on L6: 0.40 mm track from the hole centre and the GND pour",
+   "v37": "plated half hole on the south edge; ring on L3: the GND pour; ring on L4: the GND pour; ring on L5: 0.40 mm track from the hole centre and the GND pour; ring on L6: the GND pour; ring on L7: the GND pour; ring on L8: the GND pour"
+  },
+  {
+   "ref": "TP41",
+   "column": "note",
+   "v34": "plated half hole on the south edge; ring on L3: the GND pour; ring on L6: 0.40 mm track from the hole centre and the GND pour",
+   "v37": "plated half hole on the south edge; ring on L3: the GND pour; ring on L4: the GND pour; ring on L5: 0.40 mm track from the hole centre and the GND pour; ring on L6: the GND pour; ring on L7: the GND pour; ring on L8: the GND pour"
+  },
+  {
+   "ref": "TP43",
+   "column": "y_mm",
+   "v34": "129",
+   "v37": "137.2"
+  },
+  {
+   "ref": "TP43",
+   "column": "note",
+   "v34": "plated half hole on the east edge; bottom: 0.20 mm track",
+   "v37": "plated half hole on the east edge; bottom: the AGND pour"
+  },
+  {
+   "ref": "TP44",
+   "column": "nearest_gnd_pad",
+   "v34": "TP43 AGND, 6.9 mm",
+   "v37": "TP43 AGND, 1.3 mm"
+  },
+  {
+   "ref": "TP44",
+   "column": "note",
+   "v34": "plated half hole on the east edge; ring on L7: 0.25 mm track from the hole centre",
+   "v37": "plated half hole on the east edge; bottom: 0.30 mm track and 0.30 mm track"
+  },
+  {
+   "ref": "TP46",
+   "column": "nearest_gnd_pad",
+   "v34": "TP31 AGND, 15.1 mm",
+   "v37": "J7 AGND, 20.5 mm"
+  },
+  {
+   "ref": "TP46",
+   "column": "note",
+   "v34": "plated half hole on the west edge; top: 0.20 mm track and the ASIC_VDD_CGEN pour",
+   "v37": "plated half hole on the west edge; top: 0.15 mm track"
+  }
+ ],
+ "nets_different_from_v34": [],
+ "measured_again": [
+  "net",
+  "side",
+  "x_mm",
+  "y_mm",
+  "pad_mm (test pads, half holes)",
+  "which ground point is nearest and its distance (all rows)",
+  "half-hole rows: note text after the edge name"
+ ],
+ "carried_over_text_not_measured": [
+  "kind",
+  "function",
+  "the ground net (GND / AGND) each of the 44 other rows uses",
+  "reachable_assembled and note of the rows whose pad did not move since layout V34"
+ ],
+ "rows_whose_pad_moved_since_v34": [
+  {
+   "ref": "TP20",
+   "v34": [
+    "bottom",
+    92.43,
+    119.4
+   ],
+   "v37": [
+    "bottom",
+    89.28,
+    130.3
+   ]
+  },
+  {
+   "ref": "TP21",
+   "v34": [
+    "bottom",
+    93.048,
+    118.718
+   ],
+   "v37": [
+    "bottom",
+    89.28,
+    129.33
+   ]
+  },
+  {
+   "ref": "TP22",
+   "v34": [
+    "bottom",
+    94.406,
+    118.534
+   ],
+   "v37": [
+    "bottom",
+    94.15,
+    130.25
+   ]
+  },
+  {
+   "ref": "TP23",
+   "v34": [
+    "bottom",
+    91.59,
+    122.5
+   ],
+   "v37": [
+    "bottom",
+    97.2,
+    145.6
+   ]
+  },
+  {
+   "ref": "TP24",
+   "v34": [
+    "bottom",
+    106.778,
+    119.294
+   ],
+   "v37": [
+    "bottom",
+    106.933,
+    117.44
+   ]
+  },
+  {
+   "ref": "TP25",
+   "v34": [
+    "bottom",
+    110.46,
+    119.3
+   ],
+   "v37": [
+    "top",
+    106.35,
+    135.82
+   ]
+  },
+  {
+   "ref": "TP26",
+   "v34": [
+    "bottom",
+    109.43,
+    119.29
+   ],
+   "v37": [
+    "bottom",
+    90.4,
+    146.0
+   ]
+  },
+  {
+   "ref": "TP27",
+   "v34": [
+    "bottom",
+    99.67,
+    124.9
+   ],
+   "v37": [
+    "bottom",
+    105.43,
+    127.95
+   ]
+  },
+  {
+   "ref": "TP28",
+   "v34": [
+    "bottom",
+    99.67,
+    125.85
+   ],
+   "v37": [
+    "bottom",
+    109.3,
+    131.4
+   ]
+  },
+  {
+   "ref": "TP29",
+   "v34": [
+    "bottom",
+    102.555,
+    125.765
+   ],
+   "v37": [
+    "bottom",
+    95.6,
+    146.0
+   ]
+  },
+  {
+   "ref": "TP30",
+   "v34": [
+    "bottom",
+    100.305,
+    121.015
+   ],
+   "v37": [
+    "bottom",
+    95.75,
+    118.9
+   ]
+  },
+  {
+   "ref": "TP31",
+   "v34": [
+    "bottom",
+    90.7,
+    128.9
+   ],
+   "v37": [
+    "bottom",
+    95.75,
+    120.3
+   ]
+  },
+  {
+   "ref": "TP8",
+   "v34": [
+    "bottom",
+    92.6,
+    129.3
+   ],
+   "v37": [
+    "bottom",
+    92.35,
+    140.3
+   ]
+  },
+  {
+   "ref": "TP10",
+   "v34": [
+    "bottom",
+    90.6,
+    133.7
+   ],
+   "v37": [
+    "bottom",
+    92.0,
+    134.45
+   ]
+  },
+  {
+   "ref": "TP11",
+   "v34": [
+    "top",
+    99.95,
+    137.31
+   ],
+   "v37": [
+    "top",
+    100.0,
+    125.12
+   ]
+  },
+  {
+   "ref": "TP12",
+   "v34": [
+    "bottom",
+    109.95,
+    120.61
+   ],
+   "v37": [
+    "bottom",
+    104.1,
+    119.2
+   ]
+  },
+  {
+   "ref": "TP14",
+   "v34": [
+    "bottom",
+    91.95,
+    120.91
+   ],
+   "v37": [
+    "bottom",
+    97.55,
+    119.2
+   ]
+  },
+  {
+   "ref": "TP15",
+   "v34": [
+    "top",
+    102.95,
+    136.72
+   ],
+   "v37": [
+    "top",
+    102.05,
+    125.12
+   ]
+  },
+  {
+   "ref": "TP16",
+   "v34": [
+    "bottom",
+    90.45,
+    145.81
+   ],
+   "v37": [
+    "bottom",
+    96.925,
+    119.9
+   ]
+  },
+  {
+   "ref": "TP17",
+   "v34": [
+    "top",
+    94.95,
+    135.81
+   ],
+   "v37": [
+    "top",
+    97.95,
+    125.12
+   ]
+  },
+  {
+   "ref": "R21.1",
+   "v34": [
+    "bottom",
+    89.55,
+    119.43
+   ],
+   "v37": [
+    "top",
+    92.2,
+    116.7
+   ]
+  },
+  {
+   "ref": "R20.1",
+   "v34": [
+    "bottom",
+    89.55,
+    116.44
+   ],
+   "v37": [
+    "bottom",
+    89.32,
+    128.2
+   ]
+  },
+  {
+   "ref": "R22.1",
+   "v34": [
+    "bottom",
+    100.05,
+    130.36
+   ],
+   "v37": [
+    "bottom",
+    110.4,
+    130.4
+   ]
+  },
+  {
+   "ref": "R23.1",
+   "v34": [
+    "top",
+    110.42,
+    118.16
+   ],
+   "v37": [
+    "top",
+    110.47,
+    118.16
+   ]
+  },
+  {
+   "ref": "R26.1",
+   "v34": [
+    "bottom",
+    103.45,
+    130.36
+   ],
+   "v37": [
+    "bottom",
+    104.75,
+    116.49
+   ]
+  },
+  {
+   "ref": "R25.1",
+   "v34": [
+    "bottom",
+    108.5,
+    116.44
+   ],
+   "v37": [
+    "top",
+    107.85,
+    118.97
+   ]
+  },
+  {
+   "ref": "R27.1",
+   "v34": [
+    "bottom",
+    108.5,
+    118.41
+   ],
+   "v37": [
+    "top",
+    107.85,
+    117.21
+   ]
+  },
+  {
+   "ref": "R28.1",
+   "v34": [
+    "bottom",
+    89.45,
+    111.04
+   ],
+   "v37": [
+    "top",
+    89.9,
+    112.64
+   ]
+  },
+  {
+   "ref": "R19.1",
+   "v34": [
+    "bottom",
+    101.59,
+    127.75
+   ],
+   "v37": [
+    "bottom",
+    106.0,
+    131.6
+   ]
+  },
+  {
+   "ref": "R2.1",
+   "v34": [
+    "bottom",
+    110.46,
+    116.45
+   ],
+   "v37": [
+    "top",
+    109.6,
+    135.82
+   ]
+  },
+  {
+   "ref": "R5.1",
+   "v34": [
+    "bottom",
+    110.46,
+    117.4
+   ],
+   "v37": [
+    "top",
+    108.5,
+    135.82
+   ]
+  },
+  {
+   "ref": "R4.1",
+   "v34": [
+    "top",
+    110.5,
+    115.14
+   ],
+   "v37": [
+    "top",
+    110.25,
+    115.2
+   ]
+  },
+  {
+   "ref": "R17.1",
+   "v34": [
+    "bottom",
+    100.57,
+    126.8
+   ],
+   "v37": [
+    "bottom",
+    107.05,
+    131.2
+   ]
+  },
+  {
+   "ref": "C53.1",
+   "v34": [
+    "bottom",
+    97.67,
+    122.2
+   ],
+   "v37": [
+    "top",
+    100.38,
+    118.85
+   ]
+  },
+  {
+   "ref": "C902.1",
+   "v34": [
+    "bottom",
+    96.4,
+    122.95
+   ],
+   "v37": [
+    "bottom",
+    96.655,
+    138.565
+   ]
+  },
+  {
+   "ref": "C1004.1",
+   "v34": [
+    "bottom",
+    103.45,
+    121.9
+   ],
+   "v37": [
+    "bottom",
+    104.05,
+    133.55
+   ]
+  }
+ ],
+ "rows_marked_not_checked": [
+  "TP20",
+  "TP21",
+  "TP22",
+  "TP23",
+  "TP24",
+  "TP25",
+  "TP26",
+  "TP27",
+  "TP28",
+  "TP29",
+  "TP30",
+  "TP31",
+  "TP8",
+  "TP10",
+  "TP11",
+  "TP12",
+  "TP14",
+  "TP15",
+  "TP16",
+  "TP17",
+  "R21.1",
+  "R20.1",
+  "R22.1",
+  "R23.1",
+  "R26.1",
+  "R25.1",
+  "R27.1",
+  "R28.1",
+  "R19.1",
+  "R2.1",
+  "R5.1",
+  "R4.1",
+  "R17.1",
+  "C53.1",
+  "C902.1",
+  "C1004.1"
+ ],
+ "rows_whose_named_ground_point_changed": [
+  {
+   "ref": "TP20",
+   "side": "bottom",
+   "v34": "TP23 GND, 3.2 mm",
+   "v37": "TP26 GND, 15.7 mm",
+   "named_point_is_on": "bottom"
+  },
+  {
+   "ref": "TP21",
+   "side": "bottom",
+   "v34": "TP23 GND, 4.1 mm",
+   "v37": "TP26 GND, 16.7 mm",
+   "named_point_is_on": "bottom"
+  },
+  {
+   "ref": "TP24",
+   "side": "bottom",
+   "v34": "TP26 GND, 2.7 mm",
+   "v37": "TP36 GND, 7.3 mm",
+   "named_point_is_on": "edge"
+  },
+  {
+   "ref": "TP25",
+   "side": "top",
+   "v34": "TP26 GND, 1.0 mm",
+   "v37": "TP41 GND, 13.2 mm",
+   "named_point_is_on": "edge"
+  },
+  {
+   "ref": "TP27",
+   "side": "bottom",
+   "v34": "TP29 GND, 3.0 mm",
+   "v37": "TP36 GND, 17.6 mm",
+   "named_point_is_on": "edge"
+  },
+  {
+   "ref": "TP28",
+   "side": "bottom",
+   "v34": "TP29 GND, 2.9 mm",
+   "v37": "TP41 GND, 18.5 mm",
+   "named_point_is_on": "edge"
+  },
+  {
+   "ref": "TP2",
+   "side": "top",
+   "v34": "TP5 GND, 1.6 mm",
+   "v37": "TP39 GND, 1.3 mm",
+   "named_point_is_on": "edge"
+  },
+  {
+   "ref": "TP3",
+   "side": "top",
+   "v34": "TP5 GND, 14.2 mm",
+   "v37": "TP41 GND, 7.2 mm",
+   "named_point_is_on": "edge"
+  },
+  {
+   "ref": "TP4",
+   "side": "top",
+   "v34": "TP5 GND, 2.3 mm",
+   "v37": "TP39 GND, 1.5 mm",
+   "named_point_is_on": "edge"
+  },
+  {
+   "ref": "TP7",
+   "side": "top",
+   "v34": "J7 AGND, 33.5 mm",
+   "v37": "TP43 AGND, 25.7 mm",
+   "named_point_is_on": "edge"
+  },
+  {
+   "ref": "TP8",
+   "side": "bottom",
+   "v34": "TP31 AGND, 1.9 mm",
+   "v37": "TP43 AGND, 19.2 mm",
+   "named_point_is_on": "edge"
+  },
+  {
+   "ref": "TP10",
+   "side": "bottom",
+   "v34": "TP23 GND, 11.2 mm",
+   "v37": "TP26 GND, 11.7 mm",
+   "named_point_is_on": "bottom"
+  },
+  {
+   "ref": "TP11",
+   "side": "top",
+   "v34": "J7 AGND, 12.0 mm",
+   "v37": "TP43 AGND, 16.6 mm",
+   "named_point_is_on": "edge"
+  },
+  {
+   "ref": "TP14",
+   "side": "bottom",
+   "v34": "TP23 GND, 1.6 mm",
+   "v37": "TP36 GND, 11.7 mm",
+   "named_point_is_on": "edge"
+  },
+  {
+   "ref": "TP15",
+   "side": "top",
+   "v34": "J7 AGND, 10.3 mm",
+   "v37": "TP43 AGND, 15.2 mm",
+   "named_point_is_on": "edge"
+  },
+  {
+   "ref": "TP17",
+   "side": "top",
+   "v34": "J7 AGND, 16.9 mm",
+   "v37": "TP43 AGND, 18.0 mm",
+   "named_point_is_on": "edge"
+  },
+  {
+   "ref": "R21.1",
+   "side": "top",
+   "v34": "TP23 GND, 3.7 mm",
+   "v37": "TP36 GND, 14.5 mm",
+   "named_point_is_on": "edge"
+  },
+  {
+   "ref": "R20.1",
+   "side": "bottom",
+   "v34": "TP23 GND, 6.4 mm",
+   "v37": "TP26 GND, 17.8 mm",
+   "named_point_is_on": "bottom"
+  },
+  {
+   "ref": "R22.1",
+   "side": "bottom",
+   "v34": "TP29 GND, 5.2 mm",
+   "v37": "TP41 GND, 20.0 mm",
+   "named_point_is_on": "edge"
+  },
+  {
+   "ref": "R23.1",
+   "side": "top",
+   "v34": "TP5 GND, 31.8 mm",
+   "v37": "TP36 GND, 9.4 mm",
+   "named_point_is_on": "edge"
+  },
+  {
+   "ref": "R26.1",
+   "side": "bottom",
+   "v34": "TP29 GND, 4.7 mm",
+   "v37": "TP36 GND, 6.2 mm",
+   "named_point_is_on": "edge"
+  },
+  {
+   "ref": "R25.1",
+   "side": "top",
+   "v34": "TP26 GND, 3.0 mm",
+   "v37": "TP36 GND, 9.0 mm",
+   "named_point_is_on": "edge"
+  },
+  {
+   "ref": "R27.1",
+   "side": "top",
+   "v34": "TP26 GND, 1.3 mm",
+   "v37": "TP36 GND, 7.4 mm",
+   "named_point_is_on": "edge"
+  },
+  {
+   "ref": "R19.1",
+   "side": "bottom",
+   "v34": "TP29 GND, 2.2 mm",
+   "v37": "TP23 GND, 16.5 mm",
+   "named_point_is_on": "bottom"
+  },
+  {
+   "ref": "R2.1",
+   "side": "top",
+   "v34": "TP26 GND, 3.0 mm",
+   "v37": "TP41 GND, 15.2 mm",
+   "named_point_is_on": "edge"
+  },
+  {
+   "ref": "R5.1",
+   "side": "top",
+   "v34": "TP26 GND, 2.2 mm",
+   "v37": "TP41 GND, 14.5 mm",
+   "named_point_is_on": "edge"
+  },
+  {
+   "ref": "R4.1",
+   "side": "top",
+   "v34": "TP5 GND, 34.4 mm",
+   "v37": "TP36 GND, 7.0 mm",
+   "named_point_is_on": "edge"
+  },
+  {
+   "ref": "R17.1",
+   "side": "bottom",
+   "v34": "TP29 GND, 2.2 mm",
+   "v37": "TP23 GND, 17.4 mm",
+   "named_point_is_on": "bottom"
+  },
+  {
+   "ref": "C53.1",
+   "side": "top",
+   "v34": "TP30 AGND, 2.9 mm",
+   "v37": "TP43 AGND, 21.4 mm",
+   "named_point_is_on": "edge"
+  },
+  {
+   "ref": "C902.1",
+   "side": "bottom",
+   "v34": "TP30 AGND, 4.4 mm",
+   "v37": "TP43 AGND, 14.7 mm",
+   "named_point_is_on": "edge"
+  },
+  {
+   "ref": "C1004.1",
+   "side": "bottom",
+   "v34": "TP30 AGND, 3.3 mm",
+   "v37": "TP43 AGND, 8.1 mm",
+   "named_point_is_on": "edge"
+  }
+ ],
+ "rows_without_a_test_pad_of_their_ground_net_on_their_side": [],
+ "test_pads_on_board": [
+  "TP1",
+  "TP2",
+  "TP3",
+  "TP4",
+  "TP5",
+  "TP7",
+  "TP8",
+  "TP9",
+  "TP10",
+  "TP11",
+  "TP12",
+  "TP14",
+  "TP15",
+  "TP16",
+  "TP17",
+  "TP20",
+  "TP21",
+  "TP22",
+  "TP23",
+  "TP24",
+  "TP25",
+  "TP26",
+  "TP27",
+  "TP28",
+  "TP29",
+  "TP30",
+  "TP31",
+  "TP32",
+  "TP33",
+  "TP34",
+  "TP35",
+  "TP36",
+  "TP37",
+  "TP38",
+  "TP39",
+  "TP40",
+  "TP41",
+  "TP42",
+  "TP43",
+  "TP44",
+  "TP45",
+  "TP46",
+  "J7"
+ ],
+ "test_pads_in_table": [
+  "TP20",
+  "TP21",
+  "TP22",
+  "TP23",
+  "TP24",
+  "TP25",
+  "TP26",
+  "TP27",
+  "TP28",
+  "TP29",
+  "TP30",
+  "TP31",
+  "TP1",
+  "TP2",
+  "TP3",
+  "TP4",
+  "TP5",
+  "J7",
+  "TP7",
+  "TP8",
+  "TP9",
+  "TP10",
+  "TP11",
+  "TP12",
+  "TP14",
+  "TP15",
+  "TP16",
+  "TP17",
+  "TP32",
+  "TP33",
+  "TP34",
+  "TP35",
+  "TP36",
+  "TP37",
+  "TP38",
+  "TP39",
+  "TP40",
+  "TP41",
+  "TP42",
+  "TP43",
+  "TP44",
+  "TP45",
+  "TP46"
+ ],
+ "test_pads_missing_from_table": [],
+ "table_rows_not_on_board": [],
+ "not_made": "HALF_HOLE_MAP.png (the V26 picture of the half holes) was not drawn again (as for frames V8 and V10)"
+}
