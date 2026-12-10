@@ -348,30 +348,30 @@
    ]
   },
   {
-   "key": "box_v9",
-   "name": "Backend Box V9 (concept)",
+   "key": "box_v10",
+   "name": "Backend Box V10 (concept)",
    "group": "Enclosure (concept)",
-   "version": "Concept of 10 Dec 2026 · not reviewed, not made · dog bone and plug sizes assumed",
+   "version": "Concept of 10 Dec 2026 · not reviewed, not made · dog bone, plug and cable sizes assumed",
    "where": "around one Option A head stack",
    "size": [
-    41.54,
-    61.945,
-    14.974
+    41.14,
+    59.345,
+    16.12
    ],
-   "zip": "../../../../../enclosure/downloads/Backend_Box_V9_3D.zip",
-   "zip_mb": 1.0,
-   "note": "Titanium tub and bottom lid around the head stack, filled with epoxy. Four dog bone plates stick out sideways; one screw at each corner goes through the lid and the dog bone into the tub, so the same four screws close the box. The ZIP holds the box as STEP and the tub and lid ready to print (titanium and a plastic trial). The Backend Box V9 page of the site has the take-apart view and every file.",
+   "zip": "../../../../../enclosure/downloads/Backend_Box_V10_3D.zip",
+   "zip_mb": 5.6,
+   "note": "Box around the head stack, filled with epoxy: a flat slab with a 3.7 mm hump under the ASIC boards. Shown: hump in a pocket drilled in the skull, cable out of the end. Four bought dog bone plates pass through slots in the side walls; their inner ends are locked in the epoxy. The ZIP holds all three versions as STEP and STL, for a resin test print (1.0 mm walls) and for titanium (0.5 mm walls). The Backend Box V10 page of the site has the three versions in 3D and every file.",
    "parts": [
     {
-     "glb": "models/Backend_Box_V9.glb",
+     "glb": "models/Backend_Box_V10.glb",
      "ry": 0,
      "pos": [
       0,
       0,
       0
      ],
-     "name": "Backend Box V9",
-     "sub": "tub, lid, 4 dog bones"
+     "name": "Backend Box V10",
+     "sub": "box, lid, 4 dog bones, bone screws"
     }
    ]
   },
