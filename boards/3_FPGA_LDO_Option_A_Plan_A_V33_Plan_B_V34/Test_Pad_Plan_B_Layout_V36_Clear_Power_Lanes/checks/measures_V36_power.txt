@@ -1,0 +1,71 @@
+FPGA-LDO A V36, power stage: measures
+
+1. Rule check (KiCad, all severities, with schematic parity)
+   violations by type: {'courtyards_overlap': 2, 'holes_co_located': 139, 'silk_overlap': 26, 'silk_over_copper': 58}
+   open connections: 0   schematic parity items: 0
+   courtyard overlap: Footprint J2 / Footprint R25
+   courtyard overlap: Footprint R25 / Footprint R27
+
+2. Vias
+   data nets : {'laser L1-L2': 125, 'buried L2-L9': 60, 'laser L9-L10': 66} total 251
+   power nets: {'laser L1-L2': 59, 'through': 85, 'buried L2-L9': 120, 'laser L9-L10': 156} total 420
+   data vias of any kind in the middle strip (x 95..105, y > 118): 0
+   data track segments in the middle strip: 0
+   drilled data vias (buried / through) with 95 <= x <= 105, any y: 0
+   drilled power vias in the strip, by net: {'EN_ASIC_RAILS': 4, 'ASIC_VDD_CGEN': 1, 'AGND': 17, 'VIN_3V3': 24, 'GND': 9, 'ASIC_VDD10': 4, 'ASIC_REF_VCM': 6, 'ASIC_VDD_FE': 6, 'ASIC_REF_VDD': 6, 'ASIC_VSS10': 6}
+   through vias on the board: {'EN_ASIC_RAILS': 1, 'ASIC_VDD_CGEN': 2, 'AGND': 9, 'VIN_3V3': 14, 'GND': 25, 'ASIC_DVDD': 4, 'ASIC_VDD10': 4, 'ASIC_VDD_DRIVER': 4, 'ASIC_REF_VCM': 4, 'ASIC_VDD_FE': 4, 'ASIC_REF_VDD': 4, 'ASIC_VSS10': 4, 'ASIC_VDD_ADC': 4, 'STIM_NEG_12V': 1, 'STIM_PRE_NEG': 1}
+
+3. The five lanes on L7 (designed 1.5 mm wide, 0.55 mm apart)
+   ASIC_VDD10       length 21.0 mm (to y 139.2)  copper 34.4 mm2 of 34.4 designed  smallest width in the lane 1.45 mm, in the neck at the port pin 0.25 mm  pieces 1  holes 0  vias of other nets inside 0  own vias 8
+   ASIC_REF_VCM     length 9.1 mm (to y 127.3)  copper 13.7 mm2 of 13.7 designed  smallest width in the lane 1.45 mm, in the neck at the port pin 0.25 mm  pieces 1  holes 0  vias of other nets inside 0  own vias 10
+   ASIC_VDD_FE      length 7.3 mm (to y 125.5)  copper 10.8 mm2 of 10.8 designed  smallest width in the lane 1.45 mm, in the neck at the port pin 0.25 mm  pieces 1  holes 0  vias of other nets inside 0  own vias 10
+   ASIC_REF_VDD     length 14.0 mm (to y 132.2)  copper 19.1 mm2 of 19.1 designed  smallest width in the lane 1.45 mm, in the neck at the port pin 0.25 mm  pieces 1  holes 0  vias of other nets inside 0  own vias 10
+   ASIC_VSS10       length 18.8 mm (to y 136.9)  copper 29.8 mm2 of 29.8 designed  smallest width in the lane 1.45 mm, in the neck at the port pin 0.25 mm  pieces 1  holes 0  vias of other nets inside 0  own vias 10
+
+4. Planes: filled copper area (mm2) and pieces
+   L1  L1_AGND_LOCAL                      AGND       192.4 mm2  1 piece(s)
+   L2  L2_AGND_LOCAL                      AGND       375.8 mm2  3 piece(s)
+   L3  L3_GND_PLANE                       GND        742.7 mm2  1 piece(s)
+   L4  L4_GND_OUTSIDE_THE_ANALOG_AREA     GND        325.1 mm2  23 piece(s)
+   L4  L4_VIN_3V3_PLANE                   VIN_3V3    339.6 mm2  5 piece(s)
+   L5  L5_GND_PLANE                       GND        742.7 mm2  1 piece(s)
+   L6  L6_AGND_PLANE                      AGND       423.5 mm2  1 piece(s)
+   L6  L6_GND_OUTSIDE_THE_ANALOG_AREA     GND        317.3 mm2  21 piece(s)
+   L7  L7_AGND_BETWEEN_LANES              AGND       141.3 mm2  2 piece(s)
+   L7  L7_GND_OUTSIDE_THE_ANALOG_AREA     GND        479.4 mm2  4 piece(s)
+   L8  L8_AGND_PLANE                      AGND       273.5 mm2  1 piece(s)
+   L8  L8_GND_OUTSIDE_THE_ANALOG_AREA     GND        464.2 mm2  5 piece(s)
+   L9  L9_AGND_LOCAL                      AGND       206.6 mm2  1 piece(s)
+   L10 L10_AGND_LOCAL                     AGND       207.2 mm2  1 piece(s)
+
+5. Power tracks: smallest and largest width, length, by net
+   AGND                    29 segments  width 0.12..0.30 mm  length  45.8 mm  layers [1, 9, 10]
+   ASIC_DVDD               18 segments  width 0.12..0.30 mm  length  33.5 mm  layers [1, 9, 10]
+   ASIC_REF_VCM             3 segments  width 0.20..0.20 mm  length   6.3 mm  layers [1, 10]
+   ASIC_REF_VDD             2 segments  width 0.20..0.20 mm  length   5.3 mm  layers [1, 10]
+   ASIC_VDD10               2 segments  width 0.20..0.20 mm  length   5.3 mm  layers [1, 10]
+   ASIC_VDD_ADC            11 segments  width 0.20..0.30 mm  length  11.4 mm  layers [1, 10]
+   ASIC_VDD_CGEN           24 segments  width 0.12..0.30 mm  length  46.8 mm  layers [1, 2, 4, 10]
+   ASIC_VDD_DRIVER         10 segments  width 0.20..0.30 mm  length   9.3 mm  layers [1, 10]
+   ASIC_VDD_FE              2 segments  width 0.20..0.20 mm  length   4.8 mm  layers [1, 10]
+   ASIC_VSS10               2 segments  width 0.20..0.20 mm  length   4.8 mm  layers [1, 10]
+   CAPP                     3 segments  width 0.35..0.35 mm  length   3.6 mm  layers [10]
+   EN_ASIC_RAILS           31 segments  width 0.15..0.25 mm  length  78.3 mm  layers [1, 2, 9, 10]
+   GND                     78 segments  width 0.10..0.40 mm  length  66.9 mm  layers [1, 2, 5, 10]
+   Net-(U10-SET)            5 segments  width 0.15..0.15 mm  length   7.6 mm  layers [10]
+   Net-(U2-SET)             8 segments  width 0.15..0.15 mm  length   3.9 mm  layers [10]
+   Net-(U6-SET)             8 segments  width 0.15..0.15 mm  length   3.9 mm  layers [10]
+   Net-(U8-SET)             8 segments  width 0.15..0.15 mm  length   3.9 mm  layers [10]
+   Net-(U9-SET)             5 segments  width 0.15..0.15 mm  length   7.6 mm  layers [10]
+   RAMPN                    1 segments  width 0.15..0.15 mm  length   1.5 mm  layers [10]
+   RAMPP                    3 segments  width 0.15..0.15 mm  length   1.8 mm  layers [10]
+   STIM_NEG_12V            10 segments  width 0.25..0.30 mm  length  18.8 mm  layers [1, 10]
+   STIM_POS_12V            16 segments  width 0.25..0.40 mm  length  16.4 mm  layers [1, 9, 10]
+   STIM_PRE_NEG             7 segments  width 0.20..0.30 mm  length   3.8 mm  layers [1, 9, 10]
+   STIM_PRE_POS             6 segments  width 0.20..0.40 mm  length   5.2 mm  layers [9, 10]
+   SW_N                     5 segments  width 0.35..0.35 mm  length   5.3 mm  layers [10]
+   SW_P                     4 segments  width 0.35..0.40 mm  length   3.6 mm  layers [10]
+   VIN_3V3                 45 segments  width 0.20..0.60 mm  length  44.8 mm  layers [1, 2, 9, 10]
+   VIN_5V                   3 segments  width 0.20..0.20 mm  length   9.3 mm  layers [7]
+
+6. Totals: 647 pads, 128 footprints, 1224 track segments, 671 vias; data track length 2421.7 mm
