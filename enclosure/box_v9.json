@@ -1,0 +1,236 @@
+{
+ "params": {
+  "label": "V9",
+  "stack": {
+   "x": 11.32,
+   "y0": -23.525,
+   "y1": 23.525,
+   "z0": 0.75,
+   "z1": 13.724
+  },
+  "clr": 0.75,
+  "clr_z": 0.5,
+  "wall": 0.5,
+  "roof": 0.5,
+  "lid": 0.5,
+  "gather": 6.3,
+  "r_out": 1.0,
+  "r_in": 0.5,
+  "cham_top": 0.8,
+  "cham_top_in": 0.5,
+  "plug": {
+   "x": 1.005,
+   "y_face": -20.12,
+   "z": 12.259,
+   "face_gap": 0.2,
+   "W": 8.0,
+   "T": 3.2,
+   "L": 9.0,
+   "od": 3.6,
+   "end_gap": 0.3,
+   "collar": 1.5,
+   "collar_wall": 0.8
+  },
+  "lead": {
+   "x": 1.0,
+   "w": 3.4,
+   "h": 1.8
+  },
+  "bone": {
+   "t": 0.4,
+   "ring_od": 4.0,
+   "inset": 2.5,
+   "gap": 0.1,
+   "pad_h": 0.5,
+   "pad_gap": 0.1,
+   "crush": 0.0,
+   "screw_d": 1.6,
+   "clear_d": 1.7,
+   "tap_d": 1.25,
+   "thread": 1.8,
+   "floor": 0.3,
+   "csk_d": 3.2,
+   "head_d": 3.0,
+   "head_h": 0.7,
+   "screw_len": 3.0,
+   "wall_in": 0.6,
+   "wall_end": 1.2,
+   "r_block": 1.0
+  },
+  "plate": {
+   "t": 0.4,
+   "ring_od": 3.4,
+   "pitch": 9.0,
+   "hole": 1.8,
+   "bar": 1.6
+  },
+  "lip": {
+   "h": 0.5,
+   "t": 0.4,
+   "gap": 0.1
+  },
+  "ports": {
+   "fill": 2.0,
+   "vent": 1.2,
+   "fill_xy": [
+    0.0,
+    -12.0
+   ],
+   "vent_xy": [
+    -4.0,
+    27.3
+   ]
+  }
+ },
+ "tub": {
+  "solids": 1,
+  "volume_mm3": 2421.2,
+  "valid": true,
+  "bbox": [
+   -12.57,
+   -31.62,
+   0.25,
+   12.57,
+   30.325,
+   14.724
+  ]
+ },
+ "lid": {
+  "solids": 1,
+  "volume_mm3": 896.1,
+  "valid": true,
+  "bbox": [
+   -12.57,
+   -31.62,
+   -0.25,
+   12.57,
+   30.325,
+   12.259
+  ]
+ },
+ "box": {
+  "height_mm": 14.974,
+  "width_mm": 25.14,
+  "length_mm": 61.945,
+  "width_over_dog_bones_mm": 41.54,
+  "dog_bone_reach_past_wall_mm": 8.2,
+  "titanium_mm3": 3317.3,
+  "titanium_g": 14.7,
+  "opening_mm": [
+   24.14,
+   60.945
+  ],
+  "z": {
+   "bottom": -0.25,
+   "rim": 0.25,
+   "pad_top": 0.75,
+   "lip_top": 0.75,
+   "pocket_top": 1.15,
+   "block_top": 3.25,
+   "wedge_top": 7.95,
+   "roof_inner": 14.224,
+   "top": 14.724
+  },
+  "y": {
+   "cable_end": -31.62,
+   "cable_end_inner": -31.12,
+   "collar_end": -29.62,
+   "tip_inner": 29.825,
+   "tip_end": 30.325
+  },
+  "block_mm": [
+   5.2,
+   6.0,
+   3.0
+  ],
+  "pocket_mm": {
+   "radius": 2.1,
+   "slot_width": 4.2,
+   "depth_in_block": 0.9,
+   "accepts_ring_up_to": 4.0,
+   "plate_thickness": 0.4
+  },
+  "screw": {
+   "type": "M1.6 x 0.35, 90 degree countersunk flat head, 3 mm long (ISO 10642 / DIN 965 sizes assumed: head 3.0 mm)",
+   "thread_in_block_mm": 1.6,
+   "tip_to_hole_end_mm": 0.2
+  },
+  "plate_drawn": {
+   "t": 0.4,
+   "ring_od": 3.4,
+   "pitch": 9.0,
+   "hole": 1.8,
+   "bar": 1.6
+  },
+  "bones": [
+   {
+    "side": "left",
+    "end": "cable",
+    "block_y": [
+     -31.62,
+     -25.62
+    ],
+    "block_x_inner": 7.37,
+    "box_hole_xy": [
+     -10.07,
+     -28.32
+    ],
+    "skull_hole_xy": [
+     -19.07,
+     -28.32
+    ]
+   },
+   {
+    "side": "right",
+    "end": "cable",
+    "block_y": [
+     -31.62,
+     -25.62
+    ],
+    "block_x_inner": 7.37,
+    "box_hole_xy": [
+     10.07,
+     -28.32
+    ],
+    "skull_hole_xy": [
+     19.07,
+     -28.32
+    ]
+   },
+   {
+    "side": "left",
+    "end": "probe",
+    "block_y": [
+     24.325,
+     30.325
+    ],
+    "block_x_inner": 7.37,
+    "box_hole_xy": [
+     -10.07,
+     27.025
+    ],
+    "skull_hole_xy": [
+     -19.07,
+     27.025
+    ]
+   },
+   {
+    "side": "right",
+    "end": "probe",
+    "block_y": [
+     24.325,
+     30.325
+    ],
+    "block_x_inner": 7.37,
+    "box_hole_xy": [
+     10.07,
+     27.025
+    ],
+    "skull_hole_xy": [
+     19.07,
+     27.025
+    ]
+   }
+  ]
+ }
+}

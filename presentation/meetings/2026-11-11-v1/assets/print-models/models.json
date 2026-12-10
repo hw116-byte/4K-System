@@ -348,30 +348,30 @@
    ]
   },
   {
-   "key": "box_v4",
-   "name": "Backend Box V4 (concept)",
+   "key": "box_v9",
+   "name": "Backend Box V9 (concept)",
    "group": "Enclosure (concept)",
-   "version": "Concept of 9 Dec 2026 · not reviewed, not made · adapter sizes assumed",
+   "version": "Concept of 10 Dec 2026 · not reviewed, not made · dog bone and plug sizes assumed",
    "where": "around one Option A head stack",
    "size": [
-    26.65,
-    72.55,
-    23.76
+    41.54,
+    61.945,
+    14.974
    ],
-   "zip": "downloads/Backend_Box_V4_3D.zip",
-   "zip_mb": 4.4,
-   "note": "Two halves that click together with four hidden snap fingers (no screws). HDMI cable plugs into the roof. The ZIP holds the box STEP, the box with the Option A head stack V6 as STEP, and the two halves as STL. Print in tough resin or nylon so the fingers can flex.",
+   "zip": "../../../../../enclosure/downloads/Backend_Box_V9_3D.zip",
+   "zip_mb": 1.0,
+   "note": "Titanium tub and bottom lid around the head stack, filled with epoxy. Four dog bone plates stick out sideways; one screw at each corner goes through the lid and the dog bone into the tub, so the same four screws close the box. The ZIP holds the box as STEP and the tub and lid ready to print (titanium and a plastic trial). The Backend Box V9 page of the site has the take-apart view and every file.",
    "parts": [
     {
-     "glb": "models/Backend_Box_V4.glb",
+     "glb": "models/Backend_Box_V9.glb",
      "ry": 0,
      "pos": [
       0,
       0,
       0
      ],
-     "name": "Backend Box V4",
-     "sub": "two halves"
+     "name": "Backend Box V9",
+     "sub": "tub, lid, 4 dog bones"
     }
    ]
   },

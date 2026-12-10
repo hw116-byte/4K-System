@@ -1,0 +1,74 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Backend Box V9 · 4K enclosure</title><link rel="icon" href="data:,">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+<style>
+:root{--ink:#172a32;--mute:#53656b;--teal:#126a71;--line:#e0e6e7;--edge:#c8d3d6;--stage:#eef2f2}
+*{box-sizing:border-box}html,body{margin:0;height:100%;font:14px/1.45 Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+a{color:var(--teal)}
+.layout{display:grid;grid-template-columns:400px 1fr;height:100vh}
+aside{border-right:1px solid var(--line);padding:18px 22px 34px;overflow:auto}
+.back{font-size:12px;text-decoration:none;font-weight:600}
+.kick{display:block;color:var(--teal);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;margin:14px 0 3px}
+h1{font-size:22px;margin:0 0 4px}.sub{color:var(--mute);margin:0 0 14px}
+h2{font-size:13px;color:var(--ink);margin:22px 0 8px;padding-top:12px;border-top:1px solid var(--line)}
+h3{font-size:12px;color:var(--mute);margin:12px 0 4px;font-weight:600}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td{padding:4px 0;border-bottom:1px solid var(--line);vertical-align:top}td:last-child{text-align:right;white-space:nowrap;padding-left:10px;font-weight:600}
+ul,ol{margin:0;padding-left:18px}li{margin:4px 0}
+ul.dl{list-style:none;padding:0}ul.dl li{margin:0;padding:5px 0;border-bottom:1px solid var(--line)}ul.dl a{font-weight:600;text-decoration:none;border-bottom:1px solid #126a7166;word-break:break-all}ul.dl a:hover{border-bottom-color:var(--teal)}ul.dl span{display:block;color:var(--mute);font-size:12px;margin-top:1px}
+.view{display:flex;flex-direction:column;min-width:0}
+.bar{display:flex;gap:5px;flex-wrap:wrap;padding:7px;border-bottom:1px solid var(--line)}
+button{font:13px Arial,Helvetica,sans-serif;cursor:pointer;background:#fff;color:var(--ink);border:1px solid var(--edge);border-radius:3px;padding:6px 10px}button[aria-pressed=true],button:hover{border-color:var(--teal);color:var(--teal)}
+#stage{flex:1;position:relative;min-height:0;background:var(--stage)}canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+#loading{position:absolute;top:12px;left:12px;background:#fffe;padding:8px 10px;pointer-events:none}
+.cap{padding:7px 10px;color:var(--mute);font-size:12px;border-top:1px solid var(--line)}
+.key{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 4px 0 10px;vertical-align:-1px}
+@media(max-width:820px){.layout{grid-template-columns:1fr;height:auto}.view{height:70vh;order:-1}aside{border-right:0}}
+</style>
+<script type="module" src="viewer.js?v=20261210-e1"></script></head><body>
+<div class="layout">
+<aside>
+<a class="back" href="../index.html">← 4K System</a>
+<span class="kick">Concept · 10 Dec 2026 · not reviewed, not made</span>
+<h1>Backend Box V9</h1><p class="sub">The 4K enclosure: a titanium box around one head stack (FPGA-LDO board, Frontend board and four ASIC boards), fixed to the skull with four dog bone plates and filled with epoxy.</p>
+<table id="size"></table>
+
+<h2>Parts</h2>
+<ul><li><b>Tub</b>: one piece of titanium, a plain rounded box with 0.5 mm walls and roof, open on the skull side. Four identical corner blocks carry the dog bones.</li>
+<li><b>Lid</b>: flat 0.5 mm sheet over the whole bottom. A low lip all round plugs 0.5 mm up inside the walls, and a tongue closes the slot under the cable.</li>
+<li><b>4 dog bones</b>: bought two-hole cranial plates, parallel, straight out sideways. Drawn: 12.4 × 3.4 × 0.4 mm.</li>
+<li><b>4 screws</b>: M1.6 × 3 countersunk, flush in the lid.</li>
+<li><b>Cable</b>: Micro-HDMI with the plug moulding cut off, out of the end wall.</li></ul>
+
+<h2>How it closes</h2>
+<p style="margin:0 0 6px">No clips and no side split. At each corner, from the skull side up:</p>
+<ol><li>Screw head, flush in the lid.</li><li>Lid, with a small raised pad under the dog bone.</li><li>Dog bone, in a pocket, its bar out through a slot in the side wall.</li><li>Blind thread in the tub's corner block.</li></ol>
+<p style="margin:6px 0 0">The same four screws hold the dog bones and the lid. The screws hold; the epoxy makes the seal.</p>
+
+<h2>How it goes together</h2>
+<ol><li>Turn the tub upside down. The whole bottom is open: lower the boards straight in with the cable plugged in. The cable slides down its slot.</li>
+<li>Lay the probe lead in its notch and the four dog bones in their pockets.</li>
+<li>Put the lid on and put in the four screws.</li>
+<li>Fill with epoxy through the 2.0 mm hole in the lid until it shows at the 1.2 mm hole.</li></ol>
+
+<h2>Clearance</h2>
+<ul><li>0.75 mm between the boards and the walls, all round.</li><li>0.5 mm above and below the boards.</li><li>About 6 mm free at each end for the plug, the corner blocks and the probe lead.</li></ul>
+
+<h2>3D printing</h2>
+<ul><li>Tub prints roof down, lid prints flat with the tongue up. Neither needs supports.</li>
+<li>The threads are cut after printing.</li>
+<li>Plastic trial version: 0.8 mm walls, same inside, 25.7 × 62.5 × 15.4 mm outside.</li></ul>
+
+<h2>Still open</h2>
+<ul><li>The dog bone and screw are not chosen. Makers do not publish hole size or bar width, so one real plate must be measured. The pocket depth is set for a 0.4 mm plate.</li>
+<li>Assumed sizes: bare plug 8 × 3.2 × 9 mm, cable 3.6 mm, probe lead 3 × 1.6 mm.</li>
+<li>The lowest board-to-board connector of the stack (nothing plugs into it) must be left off.</li>
+<li>Not looked at yet: heat, sealing where the cable leaves, which epoxy, weld or epoxy only for the lid seam.</li></ul>
+
+<h2>Downloads</h2>
+<h3>Everything in one file</h3><ul class="dl"><li><a href="downloads/Backend_Box_V9_3D.zip" download>Backend_Box_V9_3D.zip</a><span>All files below except the two with the boards · 1.0 MB</span></li></ul><h3>Box as assembled (STEP)</h3><ul class="dl"><li><a href="downloads/Backend_Box_V9_assembled.step" download>Backend_Box_V9_assembled.step</a><span>Tub, lid, 4 dog bones, 4 screws, plug and cable, named parts · 0.8 MB</span></li><li><a href="downloads/Backend_Box_V9_with_boards.step" download>Backend_Box_V9_with_boards.step</a><span>The same with the board stack inside · 20.9 MB</span></li><li><a href="downloads/Backend_Box_V9_tub.step" download>Backend_Box_V9_tub.step</a><span>Tub alone · 0.7 MB</span></li><li><a href="downloads/Backend_Box_V9_lid.step" download>Backend_Box_V9_lid.step</a><span>Lid alone · 0.3 MB</span></li><li><a href="downloads/Board_Stack_Option_A_V7.step" download>Board_Stack_Option_A_V7.step</a><span>Board stack alone, same position as the box · 20.1 MB</span></li></ul><h3>Titanium, ready to print (0.5 mm walls)</h3><ul class="dl"><li><a href="downloads/Backend_Box_V9_tub_print_roof_down.stl" download>Backend_Box_V9_tub_print_roof_down.stl</a><span>Tub, roof on the bed · 0.3 MB</span></li><li><a href="downloads/Backend_Box_V9_tub_print_roof_down.step" download>Backend_Box_V9_tub_print_roof_down.step</a><span>Same as STEP · 0.7 MB</span></li><li><a href="downloads/Backend_Box_V9_lid_print_flat.stl" download>Backend_Box_V9_lid_print_flat.stl</a><span>Lid, flat on the bed, tongue up · 0.4 MB</span></li><li><a href="downloads/Backend_Box_V9_lid_print_flat.step" download>Backend_Box_V9_lid_print_flat.step</a><span>Same as STEP · 0.2 MB</span></li></ul><h3>Plastic trial, ready to print (0.8 mm walls, same inside)</h3><ul class="dl"><li><a href="downloads/Backend_Box_V9_plastic_trial_tub_print_roof_down.stl" download>Backend_Box_V9_plastic_trial_tub_print_roof_down.stl</a><span>Tub, roof on the bed · 0.3 MB</span></li><li><a href="downloads/Backend_Box_V9_plastic_trial_tub_print_roof_down.step" download>Backend_Box_V9_plastic_trial_tub_print_roof_down.step</a><span>Same as STEP · 0.7 MB</span></li><li><a href="downloads/Backend_Box_V9_plastic_trial_lid_print_flat.stl" download>Backend_Box_V9_plastic_trial_lid_print_flat.stl</a><span>Lid, flat on the bed, tongue up · 0.4 MB</span></li><li><a href="downloads/Backend_Box_V9_plastic_trial_lid_print_flat.step" download>Backend_Box_V9_plastic_trial_lid_print_flat.step</a><span>Same as STEP · 0.2 MB</span></li></ul><h3>Numbers</h3><ul class="dl"><li><a href="downloads/Backend_Box_V9_dimensions.json" download>Backend_Box_V9_dimensions.json</a><span>Every dimension and assumption of the model · 4 kB</span></li></ul><ul class="dl"><li><a href="downloads/README.txt" download>README.txt</a><span>What each file is, and what is assumed</span></li></ul>
+</aside>
+<section class="view">
+<div class="bar"><button id="b-glass" aria-pressed="true">See-through</button><button id="b-apart" aria-pressed="false">Take apart</button><button id="b-lid" aria-pressed="false">Lid off</button><button id="b-stack" aria-pressed="true">Boards</button><button id="v-iso">3D</button><button id="v-bottom">From below</button><button id="v-side">Side</button><button id="v-top">Top</button></div>
+<div id="stage"><canvas id="c"></canvas><div id="loading">Loading…</div></div>
+<div class="cap">Drag to rotate · scroll to zoom<span class="key" style="background:#b9c3cc"></span>tub<span class="key" style="background:#5f8f96"></span>lid<span class="key" style="background:#8e8f96"></span>dog bones<span class="key" style="background:#222"></span>plug and cable<span class="key" style="background:#176849"></span>boards</div>
+</section></div></body></html>
