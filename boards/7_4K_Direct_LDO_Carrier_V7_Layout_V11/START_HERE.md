@@ -1,4 +1,6 @@
-# 4K Direct LDO Carrier V7 · layouts V11 and V12 in one project folder
+# 4K Direct LDO Carrier V7 · layouts V11 and V12 in one project folder, layout V13 beside them
+
+**Newest layout: V13 · edited 8 Dec 2026, 12:38 CST**, in [layout_V13/](layout_V13/project/4K_Carrier_Layout_V13.kicad_pro) (added here and pushed to GitHub on 10 Dec 2026; Howard: "push all the most updated boards to GitHub"). V13 is V12 with power jack J3 changed to PJ-102A ([C20518877](https://jlcpcb.com/partdetail/C20518877)). **No order files exist for V13**; the newest order files are still V12's.
 
 Howard asked on 7 Dec 2026 (about 15:12 CST) to keep both layouts in `project/`. The folder name still says V11 so existing links keep working.
 
@@ -8,6 +10,7 @@ Howard asked on 7 Dec 2026 (about 15:12 CST) to keep both layouts in `project/`.
 |---|---|---|---|
 | **V11** · edited 5 Dec 2026, 10:14 CST | [4K_Carrier_Layout_V11.kicad_pro](project/4K_Carrier_Layout_V11.kicad_pro) | `project/4K_Carrier_Layout_V11.kicad_pcb` (was `Carrier_V7.kicad_pcb`) | The released layout. [order_V1](order_V1/) was made from this file. Held, not ordered. |
 | **V12** · edited 7 Dec 2026, 15:16 CST (copper as saved 14:51; version labels set to V12 at 15:16) | [4K_Carrier_Layout_V12.kicad_pro](project/4K_Carrier_Layout_V12.kicad_pro) | `project/4K_Carrier_Layout_V12.kicad_pcb` | V11 plus thicker power and analog-ground copper. Checked study, **not ordered**. Order files made 15:17 and not uploaded: [order_V1 in the record](../../2026-12-07_FPGA_Work/13_4K_Direct_LDO_Carrier_V7_Layout_V12_Power_Copper/order_V1/JLC_ORDER_NOTES.txt). [Record](../../2026-12-07_FPGA_Work/13_4K_Direct_LDO_Carrier_V7_Layout_V12_Power_Copper/START_HERE.md) |
+| **V13** · edited 8 Dec 2026, 12:38 CST | [4K_Carrier_Layout_V13.kicad_pro](layout_V13/project/4K_Carrier_Layout_V13.kicad_pro) | `layout_V13/project/4K_Carrier_Layout_V13.kicad_pcb` | V12 with J3 = PJ-102A (C20518877, 2.5 A; same footprint, position and pins). Own folder, because its power sheet differs from the one V11 and V12 share. DRC with parity 0, ERC 0; copper, mask, paste, edge and drill files identical to V12 ([checks](layout_V13/checks/gerber_compare_V12_V13.txt)). **No order files**; V12's BOM still lists the old jack C3096093. [KiCad ZIP](layout_V13/4K_Carrier_Layout_V13_KiCad.zip) · [Record](../../2026-12-08_FPGA_Work/04_4K_Carrier_Layout_V13_J3_PJ-102A/START_HERE.md) |
 
 - **Same schematic for both.** The three sheet files (`4K_Carrier_ASIC_Rails`, `4K_Carrier_Router_Interface`, `4K_Carrier_XEM_Power_USB`), the libraries and `models/` are shared. Each layout has its own `.kicad_pro`, `.kicad_sch`, `.kicad_dru` and `.kicad_prl`; they differ only in the file names stored inside, so KiCad loads the same rules and schematic for both.
 - **What the rename changed inside files:** the two root schematics point at the renamed sheets (three lines each), the project files store their new names, `JLC_ORDER_NOTES.txt` names the new files, and the Gerber ZIP was repacked with the new names inside (20 files, each byte-identical to the old ZIP's). Boards, sheets, BOM, placement, pin-1 table, PDFs and the pin file were renamed only.

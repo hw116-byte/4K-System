@@ -1,0 +1,56 @@
+72c72
+< 					(value "")
+---
+> 					(value "8 Dec 2026 (layout V13): J3 PJ-102AH C3096093 -> Same Sky PJ-102A C20518877, fields only")
+6728c6728
+< 			(value "PJ-102AH")
+---
+> 			(value "PJ-102A")
+6730c6730
+< 			(datasheet "https://www.sameskydevices.com/product/resource/pj-102ah.pdf")
+---
+> 			(datasheet "https://www.sameskydevices.com/product/resource/pj-102a.pdf")
+6736c6736
+< 					(name "MPN") "PJ-102AH")
+---
+> 					(name "MPN") "PJ-102A")
+6738c6738
+< 					(name "Procurement_route") "JLC/LCSC code available; confirm selectable stock or preorder")
+---
+> 					(name "Procurement_route") "JLC C20518877: 949 in stock, 820 orderable (read 8 Dec 2026 12:04 CST); confirm before ordering")
+6740c6740
+< 					(name "Supplier_source") "https://www.lcsc.com/product-detail/C3096093.html")
+---
+> 					(name "Supplier_source") "https://www.lcsc.com/product-detail/C20518877.html")
+6742c6742
+< 					(name "V2_part_selection") "Same Sky (formerly CUI Devices) PJ-102AH; supplier retains CUI brand label. Exact existing Value;2mmcenter pin24V5A right-angle THT. Separate THT service or fit after SMT.")
+---
+> 					(name "V2_part_selection") "Layout V13 (Claude, 8 Dec 2026): Same Sky PJ-102A (JLC C20518877) replaces PJ-102AH (C3096093, not orderable at JLC). Same body, pins, 1.00x1.60 mm holes and 2.0 mm centre pin per both datasheets (p2); rated 2.5 A 24 V instead of 5 A. Separate THT service or fit after SMT.")
+6744c6744
+< 					(name "LCSC") "C3096093")
+---
+> 					(name "LCSC") "C20518877")
+6748c6748
+< 					(name "Datasheet") "https://www.sameskydevices.com/product/resource/pj-102ah.pdf")
+---
+> 					(name "Datasheet") "https://www.sameskydevices.com/product/resource/pj-102a.pdf")
+6763c6763
+< 				(value "PJ-102AH")
+---
+> 				(value "PJ-102A")
+6767c6767
+< 				(value "JLC/LCSC code available; confirm selectable stock or preorder")
+---
+> 				(value "JLC C20518877: 949 in stock, 820 orderable (read 8 Dec 2026 12:04 CST); confirm before ordering")
+6771c6771
+< 				(value "https://www.lcsc.com/product-detail/C3096093.html")
+---
+> 				(value "https://www.lcsc.com/product-detail/C20518877.html")
+6775c6775
+< 				(value "Same Sky (formerly CUI Devices) PJ-102AH; supplier retains CUI brand label. Exact existing Value;2mmcenter pin24V5A right-angle THT. Separate THT service or fit after SMT.")
+---
+> 				(value "Layout V13 (Claude, 8 Dec 2026): Same Sky PJ-102A (JLC C20518877) replaces PJ-102AH (C3096093, not orderable at JLC). Same body, pins, 1.00x1.60 mm holes and 2.0 mm centre pin per both datasheets (p2); rated 2.5 A 24 V instead of 5 A. Separate THT service or fit after SMT.")
+6779c6779
+< 				(value "C3096093")
+---
+> 				(value "C20518877")
