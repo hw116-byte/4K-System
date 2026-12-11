@@ -1,0 +1,16 @@
+{
+  "title": "Option B LDO Board V3",
+  "revision": "V3 \u00b7 layout V16 \u00b7 schematic V6 \u00b7 10 layers \u00b7 half-hole test pads",
+  "sha256": "c70202010c1afc65a59bd05a4d869c984c4002325f8947da81bc542d4004feeb",
+  "defaults": [
+    "F.Cu",
+    "B.Cu"
+  ],
+  "expected": {
+    "copperLayers": 10
+  },
+  "native": "../../../boards/6_Option_B_Router_V3_and_LDO_Board_V3/ldo_board_V3_layout_V16/project/Option_B_LDO_V3.kicad_pcb",
+  "vendor": "../../../presentation/meetings/2026-11-11-v1/assets/layout-viewer/vendor/kicanvas/",
+  "initialPlanes": false,
+  "source_note": "Unmodified copy of the saved native board in boards/."
+}

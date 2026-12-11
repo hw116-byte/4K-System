@@ -1,0 +1,58 @@
+Drill report for FPGA_LDO_A_V41_Frame_V12.kicad_pcb
+Created on 2026-12-11T08:40:58
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  L1_DATA_TOP_A             front
+    L2 :  L2_DATA_TOP_B             in1
+    L3 :  L3_GND                    in2
+    L4 :  L4_DPWR                   in3
+    L5 :  L5_GND                    in4
+    L6 :  L6_AGND                   in5
+    L7 :  L7_APWR                   in6
+    L8 :  L8_AGND_GND               in7
+    L9 :  L9_DATA_BOT_B             in8
+    L10:  L10_DATA_BOT_A            back
+
+
+Drill file 'FPGA_LDO_A_V41_Frame_V12-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.150mm  0.0059"  (85 holes))
+    T2  0.600mm  0.0236"  (15 holes), castellated)
+
+    Total plated holes count 100
+
+
+Drill file 'FPGA_LDO_A_V41_Frame_V12-front-in1.drl' contains
+    holes connecting layer pair: 'L1_DATA_TOP_A and L2_DATA_TOP_B' (blind vias):
+    =============================================================
+    T1  0.100mm  0.0039"  (181 holes))
+
+    Total plated holes count 181
+
+
+Drill file 'FPGA_LDO_A_V41_Frame_V12-in1-in8.drl' contains
+    holes connecting layer pair: 'L2_DATA_TOP_B and L9_DATA_BOT_B' (buried vias):
+    =============================================================
+    T1  0.150mm  0.0059"  (108 holes))
+    T2  0.200mm  0.0079"  (66 holes))
+
+    Total plated holes count 174
+
+
+Drill file 'FPGA_LDO_A_V41_Frame_V12-in8-back.drl' contains
+    holes connecting layer pair: 'L9_DATA_BOT_B and L10_DATA_BOT_A' (blind vias):
+    =============================================================
+    T1  0.100mm  0.0039"  (217 holes))
+
+    Total plated holes count 217
+
+
+Drill file 'FPGA_LDO_A_V41_Frame_V12-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+    T1  0.600mm  0.0236"  (20 holes))
+    T2  2.000mm  0.0787"  (4 holes))
+
+    Total unplated holes count 24

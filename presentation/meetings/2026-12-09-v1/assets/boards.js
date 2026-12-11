@@ -42,11 +42,11 @@ window.BOARDS={
   "sheets": [
    {
     "name": "Top sheet",
-    "src": "../../../../boards/3_FPGA_LDO_Option_A_V37/Test_Pad_Plan_B_Layout_V37_Frame_V11/project/FPGA_LDO_A_Layout_V37.kicad_sch"
+    "src": "../../../../boards/3_FPGA_LDO_Option_A_V41/Test_Pad_Plan_B_Layout_V41_Frame_V12/project/FPGA_LDO_A_Layout_V41.kicad_sch"
    }
   ],
-  "glb": "../../../../fab-review/fpga-ldo-a-v37/3d/models/fpga-ldo-a-v37.glb",
-  "page3d": "../../../fab-review/fpga-ldo-a-v37/3d/index.html?embed=1"
+  "glb": "../../../../fab-review/fpga-ldo-a-v41/3d/models/fpga-ldo-a-v41.glb",
+  "page3d": "../../../fab-review/fpga-ldo-a-v41/3d/index.html?embed=1"
  },
  "option-b-router-v3-l4": {
   "name": "Option B Router",
@@ -66,19 +66,19 @@ window.BOARDS={
   "sheets": [
    {
     "name": "Top sheet",
-    "src": "../../../../boards/6_Option_B_Router_V3_and_LDO_Board_V3/ldo_board_V3_layout_V12/Test_Pad_Plan_B/project/Option_B_LDO_V3.kicad_sch"
+    "src": "../../../../boards/6_Option_B_Router_V3_and_LDO_Board_V3/ldo_board_V3_layout_V16/project/Option_B_LDO_V3.kicad_sch"
    },
    {
     "name": "Frontend_And_Regulators",
-    "src": "../../../../boards/6_Option_B_Router_V3_and_LDO_Board_V3/ldo_board_V3_layout_V12/Test_Pad_Plan_B/project/Option_B_LDO_V3_Frontend_And_Regulators.kicad_sch"
+    "src": "../../../../boards/6_Option_B_Router_V3_and_LDO_Board_V3/ldo_board_V3_layout_V16/project/Option_B_LDO_V3_Frontend_And_Regulators.kicad_sch"
    },
    {
     "name": "Router_Interface",
-    "src": "../../../../boards/6_Option_B_Router_V3_and_LDO_Board_V3/ldo_board_V3_layout_V12/Test_Pad_Plan_B/project/Option_B_LDO_V3_Router_Interface.kicad_sch"
+    "src": "../../../../boards/6_Option_B_Router_V3_and_LDO_Board_V3/ldo_board_V3_layout_V16/project/Option_B_LDO_V3_Router_Interface.kicad_sch"
    }
   ],
-  "glb": "../../../../fab-review/option-b-ldo-v12/3d/models/optb-ldo-b-v12.glb",
-  "page3d": "../../../fab-review/option-b-ldo-v12/3d/index.html?embed=1"
+  "glb": "../../../../fab-review/option-b-ldo-v16/3d/models/optb-ldo-v16.glb",
+  "page3d": "../../../fab-review/option-b-ldo-v16/3d/index.html?embed=1"
  },
  "4k-direct-ldo-v7-l12": {
   "name": "4K Direct LDO Carrier",

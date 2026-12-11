@@ -1,0 +1,210 @@
+JLC ORDER NOTES · FPGA-LDO A · layout V41 (Test Pad Plan B: plated half holes on the board edge) in frame V12 · order files made 11 Dec 2026, 09:01 CST
+Board layout V41 edited 10 Dec 2026, 14:40 CST; schematic edited 10 Dec 2026, 14:40 CST; framed board (frame V12) saved 11 Dec 2026, 08:40 CST.
+THIS BOARD HAS 10 COPPER LAYERS. It is 1-step HDI (1+8+1): laser vias L1-L2 and L9-L10, mechanical buried vias L2-L9 in two drill sizes,
+through vias L1-L10, and 146 laser vias stacked on buried vias. The stack-up in the board file is our PROVISIONAL trial: JLC HAS NOT REVIEWED THIS STACK-UP,
+its thickness or the buried span L2-L9; please confirm all of them (or name your nearest 10-layer 1.6 mm HDI build) before production.
+CHANGE FROM LAYOUT V37 IN FRAME V11 (our earlier 10-layer file set): the same 10 layers, stack-up as drawn, board outline, panel, slots and tabs.
+  Smaller via lands: laser L1-L2 0.10 mm hole: land 0.25 mm, ring 0.075 mm (layout V37: land 0.26 mm); laser L9-L10 0.10 mm hole: land 0.25 mm, ring 0.075 mm (layout V37: land 0.26 mm); buried L2-L9 0.15 mm hole: land 0.30 mm, ring 0.075 mm (layout V37: land 0.35 mm). Unchanged: buried L2-L9 0.20 / 0.40 mm; through L1-L10 0.15 / 0.35 mm.
+  Vias 657 (layout V37: 671). Same-centre via pairs 148 (layout V37: 139).
+  Fitted parts 82 (layout V37: 83): R1 is not on the board any more. BOM: the same 24 JLC part numbers; one line changed: C25744 (Uniroyal 0402WGF1002TCE 10k 1% 0402): 18 parts (layout V37: 19, with R1).
+  0 of the 82 placements moved or turned; 0 parts moved from the bottom to the top side, 0 from the top to the bottom.
+  Half holes moved: none. Half holes on another net: TP40 (VIN_3V3, layout V37: EN_ASIC_RAILS). Bare copper features that moved (no part): NT1.
+  Frame V12 = frame V11 (same panel, rails, fiducials, tooling holes, tab and hole construction). Tabs moved (Gerber coordinates): none.
+Manufacturing requirements only. JLC reads the order form and the two remark boxes; it does not read text files inside the Gerber ZIP,
+so this file stays outside the ZIP. Not uploaded, not ordered.
+
+=== FILES TO UPLOAD ===
+PCB:        FPGA_LDO_A_V41_Frame_V12_gerbers.zip   (22 files: 17 Gerbers, 5 drill files)
+Assembly:   FPGA_LDO_A_V41_Frame_V12_BOM_JLC.csv   (24 lines, 82 parts)
+            FPGA_LDO_A_V41_Frame_V12_CPL_JLC.csv   (82 placements: 53 bottom, 29 top)
+For the engineer, on request: FPGA_LDO_A_V41_Frame_V12_Pin1_Table.csv, FPGA_LDO_A_V41_Frame_V12_pin1_top.pdf / _pin1_bottom.pdf, FPGA_LDO_A_V41_Frame_V12_assembly_top.pdf / _assembly_bottom.pdf,
+            FPGA_LDO_A_V41_Frame_V12_layers.pdf, FPGA_LDO_A_V41_Frame_V12_schematic.pdf.
+
+=== ORDER FORM CHOICES (cart.jlcpcb.com/quote, upload FPGA_LDO_A_V41_Frame_V12_gerbers.zip) ===
+Base material FR-4, 10 layers, HDI (blind/buried vias): yes, 1 step (1+8+1).
+Size 70 x 70 mm: one 22.64 x 36.76 mm board in a plain frame (panel drawn by us). Thickness 1.6 mm
+  (the stack-up drawn in the board file adds up to 1.580 mm of copper and dielectric, 1.600 mm with both solder masks).
+Outer copper 1 oz, inner copper 1 oz (drawn 0.035 / 0.030 mm). Surface finish ENIG. Solder mask green.
+Stack-up: PROVISIONAL (not a JLC stack-up; JLC has not reviewed it); see PCB NOTES and the PCB remark. Impedance control: no.
+Via covering: epoxy filled and capped (laser vias copper filled). Min via hole 0.15 mm (laser 0.10 mm).
+Castellated holes (plated half holes): YES. 15 half holes, 0.60 mm, on all four edges of the board (6 north, 5 south, 3 east, 1 west; see PCB NOTES below).
+Material and finish: carried over from the frame V6 notes (chosen there for the 6-layer board on 22 Nov 2026), not checked against the 10-layer stack-up: NP-175F TG170, ENIG 1 U".
+Confirm production file: yes.
+Delivery format: Panel by Customer, 1 x 1 (one board per panel). Edge rails: No. The frame is the rail, 14.6 mm or more wide on every side (north 14.62, south 14.62, west 21.68, east 21.68 mm).
+  The board hangs on 4 plain break-off tabs, one on each edge, each 5 mm wide with five 0.60 mm non-plated holes at 0.95 mm pitch
+  (north x 93.53 - 98.53, south x 101.30 - 106.30, west y 130.69 - 135.69, east y 125.04 - 130.04; hole centres 0.22 mm outside the board edge).
+  Everything else of the board outline is a routed slot, 2.0 mm wide. No V-cut anywhere: the router cuts the 15 half holes.
+  Tabs: do not cut them. We break the board out ourselves after assembly (score along the holes, snap, file flush).
+  No copper crosses a tab and the frame carries no tracks, no pour and no vias. Break-off hole edge to copper is 0.22 mm least (on all 10 layers).
+  Copper is 0.30 mm or more from the board edge everywhere except at the 15 half-hole pads (L1 and L10) and the inner-layer rings and link tracks of 7 of them (TP32, TP33, TP34, TP35, TP36, TP39, TP41), which reach the edge on purpose.
+  Order number: "Specify a location"; the text JLCJLCJLCJLC is on the frame, not on the board.
+  Please ship the panels whole, with the frame attached (no depanelling).
+PCB assembly: Standard, both sides. Confirm parts placement: yes.
+
+=== PCB NOTES (full text for the JLC engineer; the form box takes 200 characters, use SHORT PCB REMARK at the end) ===
+10-layer 1-step HDI (1+8+1), 1 oz all layers, ENIG. Stack-up: PROVISIONAL (not a JLC stack-up; JLC has not reviewed it).
+JLC HAS NOT REVIEWED THIS STACK-UP. Before production please confirm (or correct): 1. a 10-layer 1.6 mm HDI stack-up you can build, nearest to the one below;
+2. the finished thickness; 3. that mechanical buried vias may span L2 to L9 (drilled through the L2-L9 sub-stack before the two outer 1078 prepregs are laminated)
+together with laser vias L1-L2 and L9-L10, and that laser vias may be stacked on the plugged and capped buried vias (146 places, see below).
+Stack-up as drawn in the board file, top to bottom (mm):
+  mask 0.010 / L1 0.035 / prepreg 1078 0.071 / L2 0.030 / core 0.2 / L3 0.030 / prepreg 2116 0.1093 / L4 0.030 / core 0.2 / L5 0.030 / prepreg 2116 0.1093 /
+  L6 0.030 / core 0.2 / L7 0.030 / prepreg 2116 0.1094 / L8 0.030 / core 0.2 / L9 0.030 / prepreg 1078 0.071 / L10 0.035 / mask 0.010
+  = 1.600 mm with the two masks, 1.580 mm without. All 9 dielectric layers are marked PROVISIONAL in the board file ("JLC has not seen this stack");
+  these are our trial values, not a JLC stack-up: your values will apply.
+  Laser vias cross one 0.071 mm 1078 prepreg (L1-L2 and L9-L10): 0.10 mm hole, depth to hole 0.71 : 1.
+  Buried vias span L2 to L9 = 1.368 mm as drawn: 0.15 mm hole = 9.1 : 1, 0.20 mm hole = 6.8 : 1. Through vias: 0.15 mm hole in 1.600 mm = 10.7 : 1.
+  Half holes: 0.60 mm hole in 1.600 mm = 2.7 : 1.
+Layers in the ZIP (read from the file headers):
+  .gtl = L1  L1_DATA_TOP_A    5 power pours, 388 tracks
+  .g1  = L2  L2_DATA_TOP_B    no pour, 225 tracks
+  .g2  = L3  L3_GND           GND pour, no tracks
+  .g3  = L4  L4_DPWR          4 power pours, 13 tracks
+  .g4  = L5  L5_GND           GND pour, 2 tracks
+  .g5  = L6  L6_AGND          2 power pours, no tracks
+  .g6  = L7  L7_APWR          7 power pours, 3 tracks
+  .g7  = L8  L8_AGND_GND      2 power pours, no tracks
+  .g8  = L9  L9_DATA_BOT_B    9 power pours, 205 tracks
+  .gbl = L10  L10_DATA_BOT_A   5 power pours, 378 tracks
+Vias, 657 in all, every one on the board (the frame has no vias and no plated holes):
+  laser L1-L2:    181 x 0.10 mm hole / 0.25 mm land, copper filled and planarised      -> FPGA_LDO_A_V41_Frame_V12-front-in1.drl
+  laser L9-L10:   217 x 0.10 mm hole / 0.25 mm land, copper filled and planarised      -> FPGA_LDO_A_V41_Frame_V12-in8-back.drl
+  buried L2-L9:    66 x 0.20 / 0.40 mm and 108 x 0.15 / 0.30 mm, resin plugged and capped         -> FPGA_LDO_A_V41_Frame_V12-in1-in8.drl
+  through L1-L10:  85 x 0.15 mm hole / 0.35 mm land, epoxy filled and capped                    -> FPGA_LDO_A_V41_Frame_V12-PTH.drl
+Drill files (5):
+  FPGA_LDO_A_V41_Frame_V12-PTH.drl = 100 plated hits: 85 x 0.15 mm through vias L1-L10 and the 15 x 0.60 mm half holes, which the file header marks as castellated
+      (TA.AperFunction,Plated,PTH,CastelletedDrill; the vias are TA.AperFunction,Plated,PTH,ViaDrill).
+  FPGA_LDO_A_V41_Frame_V12-front-in1.drl = 181 x 0.10 mm, laser L1-L2.   FPGA_LDO_A_V41_Frame_V12-in8-back.drl = 217 x 0.10 mm, laser L9-L10.
+  FPGA_LDO_A_V41_Frame_V12-in1-in8.drl = 174 hits, buried L2-L9: 66 x 0.20 mm, 108 x 0.15 mm.
+  FPGA_LDO_A_V41_Frame_V12-NPTH.drl = 24 non-plated holes, all on the frame and the tabs: 20 x 0.60 mm (break-off holes), 4 x 2.00 mm (tooling).
+PLATED HALF HOLES (castellated holes), 15: plated through holes 0.60 mm with the centre exactly on the routed board outline (6 north, 5 south, 3 east, 1 west).
+  Pad 1.10 mm round on L1 and L10 (0.25 mm ring, 0.55 mm into the board), solder mask open on both faces, no paste. They are test pads for probes, not solder joints.
+  Hole edge to hole edge 0.667 mm least (north edge; pitches there, west to east: 1.300, 1.300, 1.300, 1.267, 2.000 mm); 3.05 mm least from a board corner;
+  break-off hole edge to half-hole pad edge 1.06 mm least; half-hole pad edge to the nearest tab 0.75 mm least. No via sits in a half-hole pad;
+  the nearest via hole is 0.29 mm (hole edge to hole edge) from a half hole.
+  Other-net copper keeps 0.25 mm from every half-hole wall on all 10 layers (least per layer: L1 0.350, L10 0.350, L2 0.260, L3 0.250, L4 0.250, L5 0.250, L6 0.250, L7 0.250, L8 0.250, L9 0.250 mm).
+  Inner-layer copper reaches 7 of them on purpose: TP32 (STIM_CHB_SHARED): L2 ring joined to the land of a same-net L1-L2 laser via 0.67 mm from the hole centre; TP33 (STIM_EN_SHARED): L2 ring joined to the land of a same-net L1-L2 laser via 0.66 mm from the hole centre; TP34 (STIM_CLK_SHARED): L2 ring joined to the land of a same-net L1-L2 laser via 0.66 mm from the hole centre; TP35 (STIM_START_SHARED): L2 ring joined to the land of a same-net L1-L2 laser via 0.64 mm from the hole centre; TP36 (GND): L3 ring joined to the GND pour, L4 ring joined to the GND pour, L5 ring joined to the GND pour, L6 ring joined to the GND pour, L7 ring joined to the GND pour, L8 ring joined to the GND pour; TP39 (GND): L3 ring joined to the GND pour, L4 ring joined to the GND pour, L5 ring joined to a 0.40 mm track from the hole centre and the GND pour, L6 ring joined to the GND pour, L7 ring joined to the GND pour, L8 ring joined to the GND pour; TP41 (GND): L3 ring joined to the GND pour, L4 ring joined to the GND pour, L5 ring joined to a 0.40 mm track from the hole centre and the GND pour, L6 ring joined to the GND pour, L7 ring joined to the GND pour, L8 ring joined to the GND pour.
+  The other 8 have copper at the hole on L1 and L10 only (inner layers are cleared round them; the pads are set to drop the ring on layers without a connection).
+  TP40 (VIN_3V3): on L1 a 0.25 mm track of its own net starts on the hole centre, inside the pad.
+  Please plate the holes before routing the outline, keep the half barrels whole and free of burrs, and do not move, shrink or delete any of them. ENIG on the half-hole walls.
+  Positions (X, Y in Gerber coordinates):
+  TP32  STIM_CHB_SHARED    north  X  100.033  Y  -110.340   ring on L1, L2, L10
+  TP33  STIM_EN_SHARED     north  X  101.333  Y  -110.340   ring on L1, L2, L10
+  TP34  STIM_CLK_SHARED    north  X  102.633  Y  -110.340   ring on L1, L2, L10
+  TP35  STIM_START_SHARED  north  X  103.933  Y  -110.340   ring on L1, L2, L10
+  TP36  GND                north  X  105.200  Y  -110.340   ring on L1, L3, L4, L5, L6, L7, L8, L10
+  TP37  ASIC_AC_IN         north  X  107.200  Y  -110.340   ring on L1, L10
+  TP38  STIM_POS_12V       south  X   91.750  Y  -147.100   ring on L1, L10
+  TP39  GND                south  X   93.150  Y  -147.100   ring on L1, L3, L4, L5, L6, L7, L8, L10
+  TP40  VIN_3V3            south  X   94.500  Y  -147.100   ring on L1, L10
+  TP41  GND                south  X   99.450  Y  -147.100   ring on L1, L3, L4, L5, L6, L7, L8, L10
+  TP42  STIM_NEG_12V       south  X  107.600  Y  -147.100   ring on L1, L10
+  TP43  AGND               east   X  111.320  Y  -137.200   ring on L1, L10
+  TP44  STIM_PRE_NEG       east   X  111.320  Y  -135.900   ring on L1, L10
+  TP45  VIN_3V3            east   X  111.320  Y  -144.050   ring on L1, L10
+  TP46  ASIC_VDD_CGEN      west   X   88.680  Y  -143.900   ring on L1, L10
+STACKED VIAS: 146 laser vias sit on the axis of a buried L2-L9 via (83 L1-L2 on top of it, 63 L9-L10 below it), at 117 places in all;
+  at 29 of them the stack is three high (L1-L2 laser, L2-L9 buried, L9-L10 laser on one axis). Every stack is one net. The buried vias must be resin plugged
+  and copper capped flat so that the laser vias land on the cap. In addition a 0.15 mm through via at X 106.125 Y -140.400 (GND) shares its centre with a buried L2-L9 via and a laser L9-L10 via (all three one net).
+  In our design check (KiCad) these 148 same-centre pairs show as "holes co-located" warnings; they are intended.
+  At 55 places a L1-L2 laser via and a L9-L10 laser via sit 0.00 - 0.25 mm apart in x/y without a buried via between them
+  (at 40 of them the two holes overlap in plan); they share no copper layer and do not touch.
+Vias in pads: 334 laser via ends (163 top, 171 bottom) and 19 through-via ends (1 top, 18 bottom; 18 through vias, 1 of them in a pad on both sides)
+  sit in SMD pads (0.4 mm pitch connector pads of J1, J2, J3, J4, QFN / DFN and chip pads, test pads, the J7 pin pad). No buried via ends in a pad.
+  At 164 laser and 0 through-via ends the 0.25 / 0.35 mm land is wider than the pad it sits in (J1, J2, J3, J4, U3, U4, U5, U7). These pads must come out flat and solderable.
+Minimum track width 0.10 mm. Least copper-to-copper spacing between different nets, measured on each layer: L1 0.100, L2 0.100, L3 0.100, L4 0.100, L5 0.100, L6 0.100, L7 0.100, L8 0.100, L9 0.100, L10 0.100 mm.
+Least drilled-hole wall to copper of another net: 0.200 mm (vias); 0.250 mm at the half holes. Copper to board edge: 0.30 mm least (0 at the 15 half-hole pads).
+Least via hole edge to board edge: laser 0.39 mm, through 0.40 mm, buried 0.62 mm.
+Least hole edge to hole edge: different nets 0.30 mm (same span) and 0.30 mm (spans that share a layer); same net 0.25 mm (same span) and 0.27 mm (spans that share a layer, vias on different centres;
+  on one centre they overlap by design: the stacked vias above, least -0.18 mm = the through via inside the buried via).
+Frame: three 1.0 mm fiducials on each side (2.0 mm mask opening, 3.85 mm from the panel edge) and four 2.0 mm tooling holes, 5 mm from the corners.
+The frame carries no other copper. The four tabs are kept free of pour on all 10 layers. Balancing copper on the frame is fine; please add none inside the board outline.
+Silkscreen: 43 texts, 1.0 mm high / 0.15 mm stroke or larger; no line thinner than 0.15 mm.
+No part overhangs the board outline; the closest part courtyard is 0.07 mm from the edge (J7). Nearest solder pad to each board edge (half holes not counted): west 0.30 mm (TP20 pad 1, bottom), north 0.33 mm (R6 pad 1, bottom), east 0.32 mm (TP9 pad 1, top), south 0.34 mm (C16 pad 2, bottom).
+Please send the production file for confirmation before fabrication.
+
+=== ASSEMBLY NOTES (full text, attach to the PCBA order; the form box takes 500 characters, use SHORT ASSEMBLY REMARK at the end) ===
+One board per 70 x 70 mm frame. The placement file is in the coordinates of the Gerbers (Mid Y = minus KiCad Y). The frame carries no parts.
+Double-sided Standard PCBA, 82 placements, 24 BOM lines: 53 bottom, 29 top (C53, C54, C56, C301, C302, C401, C402, C501, C502, C701, C702, J1, J2, J3, J7, R2, R3, R4, R5, R21, R23, R25, R27, R28, R802, U3, U4, U5, U7). All parts are surface-mount.
+JP1, JP2, NT1, TP1-TP5, TP7-TP12, TP14-TP17, TP20-TP31 are bare copper (test pads, bridged solder jumpers, net tie): no part, not in the BOM or CPL.
+TP32-TP46 are the 15 plated half holes on the board edge: no part, no paste. Please keep solder and flux residue out of them.
+J1, J2, J3 (top) and J4 (bottom) are 0.4 mm pitch Hirose DF40C connectors with filled vias in their pads.
+U3, U4, U5, U7 are 1 x 1 mm X2SON; U1, U2, U6, U8, U9, U10 are 3 x 3 mm QFN/DFN with exposed pads.
+Top stencil: please use 0.10 mm (or a step-down at U3, U4, U5, U7, which are on the top side in this layout) and tell us the thickness you will use.
+R25 (top, 10k 0402, C25744): our design check reports its courtyard overlapping those of R27 and J2. The copper gaps are 0.20 mm from R25 pad 2 to R27 pad 1
+    and 0.31 mm from R25 pad 1 to the mounting pad of J2 (DF40C-70DP). Please tell us if you cannot place R25 there.
+U1: LT3582EUD-12#PBF (C670975), 0 free to order in your stock on 2026-12-11 08:42 CST, 5 needed: OUT OF STOCK; bought for this board in our paid JLC parts order (Global Sourcing), expected in our JLC parts library about 29 Dec 2026. ONLY the -12 version (LT3582EUD-12#PBF or #TRPBF) is acceptable.
+    Do not substitute the base LT3582 or the -5 version: the board cannot program the part.
+D11, D12: MCC B0540WS-TP (C668860). Your library pad 1 of this part is the ANODE.
+    The cathode (marked end) must be at the positions in the table below.
+L11, L12: TDK VLS201612HBX-6R8M-1 (C501945), 6.8 uH, 2.0 x 1.6 x 1.2 mm; 0 free to order in your stock on 2026-12-11 08:42 CST, 10 needed: OUT OF STOCK; also held in our JLC parts library.
+U3, U4, U5, U7: TI TPS7A2015PDQNR (C2862700); 0 free to order in your stock on 2026-12-11 08:42 CST, 20 needed: OUT OF STOCK; bought for this board in our paid JLC parts order (Global Sourcing), expected in our JLC parts library about 29 Dec 2026.
+J7 (top): XKB X4611WVS-01I-C40D44R2 (C2882892), upright pin for the animal ground: one SMD pad 0.89 x 3.50 mm (paste on it).
+    The solder tail lies on the pad; the 2.0 x 2.0 mm plastic base and the 0.5 mm square pin stand at the SOUTH end of the pad
+    (pad centre X 109.200 Y -144.950 = the CPL point; pin axis X 109.200 Y -145.900). Rotation 0: the pad centre of your library footprint
+    (HDR-SMD_1P-V-M_XKB_R1) is its origin and fits at every angle, so the angle was checked by its pad outline and its body (component shape): at 0 deg both
+    land on ours within 0.001 mm, at the other angles the worst is 1.30 mm or more.
+    The base is 0.20 mm from the south board edge and 0.08 mm from the half-hole pad TP42: please keep solder off TP42.
+    The pad has 2 copper-filled laser vias in it; it must come out flat. Nearest break-off tab item: tab S1, 1.75 mm from J7 (J7 courtyard, box to box).
+Every BOM line must be fitted: please do not leave a part out or substitute one without asking us.
+Please confirm parts placement (polarity and rotation) with us before production.
+Placement file: Mid X / Mid Y is where the origin of your library footprint has to sit, Rotation is the angle at which your library footprint lands on the board pads.
+All 82 rows were checked against your library footprints of the 24 parts (easyeda.com/api/products/<C>/components, read 2026-12-07 19:51 CST (C2882892: read again for this job 2026-12-07 22:11 CST); J7 also by pad outline and body); worst library pad to board pad distance 0.220 mm (J4: longer board pads).
+The angles of D11, D12, U2, U6, U8, U9, U10 include the offset to your library footprints.
+Bottom-side angles follow your own convention: the part is turned counter-clockwise in its own view and then mirrored left-right (angle = 180 minus KiCad's bottom angle), as in the placement file of our Direct LDO Carrier V6 that you assembled.
+Please place every polarised part by pin 1 (table below and in FPGA_LDO_A_V41_Frame_V12_Pin1_Table.csv), not by the angle alone.
+The DF40C connectors J1-J4 land on the same pads when turned half a turn; pin 1 below uses the Hirose numbering.
+Pin 1 positions (X, Y as in the CPL):
+  U1   Bottom   0 deg    101.438   -141.850   pin 1
+  U2   Bottom  90 deg     97.500   -124.300   pin 1
+  U3   Top    270 deg    103.875   -120.950   pin 1
+  U4   Top    270 deg    100.225   -120.950   pin 1
+  U5   Top    270 deg     98.225   -120.950   pin 1
+  U6   Bottom  90 deg     97.500   -131.600   pin 1
+  U7   Top    270 deg     96.275   -120.950   pin 1
+  U8   Bottom 270 deg    102.400   -125.950   pin 1
+  U9   Bottom  90 deg     91.785   -138.090   pin 1
+  U10  Bottom 270 deg    107.920   -135.965   pin 1
+  D11  Bottom 270 deg     96.800   -143.450   cathode
+  D12  Bottom   0 deg    102.850   -145.500   cathode
+  J1   Top    270 deg     92.610   -120.200   pin 1
+  J2   Top    270 deg    110.110   -120.200   pin 1
+  J3   Top      0 deg     91.983   -112.158   pin 1
+  J4   Bottom 180 deg     91.983   -111.978   pin 1
+  J7   Top      0 deg    109.200   -144.950   its one pad (the pin stands south of it)
+
+=== PARTS (live JLC stock read 2026-12-11 08:42 CST, for 5 boards; public search, parts in our own JLC parts library are not counted) ===
+  C602037   CL21A226MAYNNNE          need  15   orderable 347959    stock 449870    Extended             in stock      C1,C14,C21
+  C307331   CL05B104KB54PNC          need   5   orderable 16972429  stock 21913769  Basic                in stock      C2
+  C1705     CL10A475KP8NNNC          need  10   orderable 2103111   stock 2207609   Extended             in stock      C3,C11
+  C5673     CL10A105KA8NNNC          need  15   orderable 6359835   stock 6405275   Extended             in stock      C15,C903,C1003
+  C15195    CL05B103KB5NNNC          need  10   orderable 4060657   stock 5311971   Basic                in stock      C16,C17
+  C14445    CL05A105KP5NNNC          need  85   orderable 6201045   stock 6440692   Extended             in stock      C51 ... C803 (17)
+  C19702    CL10A106KP8NNNC          need  30   orderable 9118782   stock 11537412  Basic                in stock      C201,C202,C601,C602,C801,C802
+  C15850    CL21A106KAYNNNE          need  15   orderable 6508899   stock 8412701   Basic                in stock      C901,C1001,C1004
+  C12891    CL31A226KAHNNNE          need  10   orderable 2373913   stock 2770123   Basic                in stock      C902,C1002
+  C668860   B0540WS-TP               need  10   orderable 11160     stock 11234     Extended             in stock      D11,D12
+  C2692097  DF40C-70DP-0.4V(51)      need  10   orderable 6756      stock 6800      Extended             in stock      J1,J2
+  C294544   DF40C-80DP-0.4V(51)      need   5   orderable 8446      stock 8567      Extended             in stock      J3
+  C312960   DF40C-80DS-0.4V(51)      need   5   orderable 3681      stock 3844      Extended             in stock      J4
+  C2882892  X4611WVS-01I-C40D44R2    need   5   orderable 8229      stock 8245      Extended             in stock      J7
+  C501945   VLS201612HBX-6R8M-1      need  10   orderable -15       stock 2         Extended             out of stock  L11,L12
+  C25744    0402WGF1002TCE           need  90   orderable 28876019  stock 34753800  Basic                in stock      R2 ... R28 (18)
+  C25756    0402WGF1502TCE           need  10   orderable 1325852   stock 1539660   Basic                in stock      R201,R601
+  C25918    0402WGF7501TCE           need   5   orderable 685294    stock 759527    Extended (preferred) in stock      R801
+  C25792    0402WGF4702TCE           need   5   orderable 3829663   stock 4355822   Basic                in stock      R802
+  C25921    0402WGF8062TCE           need  10   orderable 86244     stock 94960     Extended             in stock      R901,R1001
+  C670975   LT3582EUD-12#PBF         need   5   orderable 0         stock 0         Extended             out of stock  U1
+  C580010   LT3042EDD#TRPBF          need  20   orderable 2710      stock 2907      Extended             in stock      U2,U6,U8,U9
+  C2862700  TPS7A2015PDQNR           need  20   orderable -1        stock 0         Extended             out of stock  U3,U4,U5,U7
+  C670492   LT3094EDD#PBF            need   5   orderable 138       stock 213       Extended             in stock      U10
+Not "in stock" (short = free to order under the need; tight = free to order under 2 x need):
+  C501945 VLS201612HBX-6R8M-1 (L11, L12): 0 free to order (JLC shows -15), 2 in stock, 10 needed for 5 boards: out of stock
+  C670975 LT3582EUD-12#PBF (U1): 0 free to order, 0 in stock, 5 needed for 5 boards: out of stock
+  C2862700 TPS7A2015PDQNR (U3, U4, U5, U7): 0 free to order (JLC shows -1), 0 in stock, 20 needed for 5 boards: out of stock
+Of these: C501945 also held in our JLC parts library; C670975 bought for this board in our paid JLC parts order (Global Sourcing), expected in our JLC parts library about 29 Dec 2026; C2862700 bought for this board in our paid JLC parts order (Global Sourcing), expected in our JLC parts library about 29 Dec 2026.
+
+=== SHORT PCB REMARK (199 characters; JLC form limit 200) ===
+10L 1-step HDI 1+8+1, 1.6mm, stack NOT reviewed by JLC, confirm it. Laser L1-L2,L9-L10; buried L2-L9 0.15+0.20; 146 laser on buried; 334 laser in pads, flat. 15 half holes N6 S5 E3 W1. Ship in frame.
+
+=== SHORT ASSEMBLY REMARK (497 characters; JLC form limit 500) ===
+One board per 70x70 mm frame; CPL in Gerber coords. Place polarised parts by the pin-1 table (U1-U10,D11,D12,J1-J4,J7); D11/D12: your library pad 1 is the anode. U1 must be LT3582EUD-12 (C670975), no other LT3582. Fit every BOM line, no substitutes. Top stencil 0.10 mm or stepped down at U3-U5, U7. J7 (top): upright pin, tail on pad, pin at its south end. R25 pads 0.20 mm from R27, 0.31 mm from J2 MP. TP1-TP5,TP7-TP12,TP14-TP17,TP20-TP31,JP1,JP2,NT1 bare; TP32-TP46 edge half holes, no solder.

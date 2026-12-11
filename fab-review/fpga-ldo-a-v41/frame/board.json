@@ -1,0 +1,16 @@
+{
+  "title": "FPGA-LDO PCB \u00b7 Option A \u00b7 test frame",
+  "revision": "Layout V41 \u00b7 schematic V47 \u00b7 10 layers \u00b7 frame V12 \u00b7 half-hole test pads",
+  "sha256": "b015f23e0212a6741e715e832082b82be7f6c21abae6ace635ccbc8abb2514c2",
+  "defaults": [
+    "F.Cu",
+    "B.Cu"
+  ],
+  "expected": {
+    "copperLayers": 10
+  },
+  "native": "../../../boards/3_FPGA_LDO_Option_A_V41/Test_Pad_Plan_B_Layout_V41_Frame_V12/frame_V12/FPGA_LDO_A_V41_Frame_V12.kicad_pcb",
+  "vendor": "../../../presentation/meetings/2026-11-11-v1/assets/layout-viewer/vendor/kicanvas/",
+  "initialPlanes": false,
+  "source_note": "Unmodified copy of the saved native board in boards/."
+}

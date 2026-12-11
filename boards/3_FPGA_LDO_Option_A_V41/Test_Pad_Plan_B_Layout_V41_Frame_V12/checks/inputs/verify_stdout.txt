@@ -1,0 +1,132 @@
+== FPGA-LDO A layout V41 (Test Pad Plan B: plated half holes) in frame V12  (out/order_frame_V12_Plan_B/)
+
+-- 1. inner board identical to layout V41; source
+PASS  layout V41 board copy used for the frame has the SHA-256 given for the source board: 9f4c0185c7325e3431f5d3589acf4c9f31f272cfcd937156e97963fd9df90e3e
+PASS  work copy src_v41 = the hash list of the source folder taken before any work, all 39 files (after every export and check)
+PASS  schematic of the frame project = the layout V41 schematic, byte for byte, SHA-256 61d79d948f9828bf
+PASS  framed board file is the one the order files were built from, SHA-256 b015f23e0212a674 (not saved again since)
+PASS  footprints: all 127 of layout V41 identical in the frame (place, angle, side, pads); pad nets: 645 of 645 the same
+PASS  tracks 1214 and vias 657: none missing, changed or added
+PASS  zones: 44 of 44 with the same settings; 41 of 41 fill layers with the same vertices; copper inside the board outline differs by 0.000000 mm2 on the worst layer
+PASS  the frame adds only: 6 fiducials, 4 break-off hole groups, 4 tooling holes, 4 "no pour" rule areas on the tabs, 6 legend texts, the frame outline
+NOTE  fills: none: the frame adds no pour; the saved fills of layout V41 are kept (no zone fill was run in the frame build; see fill_*.json for what a full refill would do)
+
+-- 2. ERC / DRC (kicad-cli, --severity-all; DRC with --schematic-parity)
+PASS  DRC layout V41 alone (scratch copy of src_v41, as saved; KiCad 10.0.6): 150 violations {'courtyards_overlap': 2, 'holes_co_located': 148}, 0 unconnected, 0 schematic parity, 0 excluded = the state given for layout V41 (inherited, not changed here)
+PASS  DRC frame project, as saved (KiCad 10.0.6): 150 violations {'courtyards_overlap': 2, 'holes_co_located': 148}, 0 unconnected, 0 schematic parity, 0 excluded = exactly the violations of layout V41 alone (same type, severity, items and positions, one by one): the frame adds none
+PASS  DRC frame project, --refill-zones (KiCad 10.0.6): 150 violations {'courtyards_overlap': 2, 'holes_co_located': 148}, 0 unconnected, 0 schematic parity, 0 excluded = exactly the violations of layout V41 alone (same type, severity, items and positions, one by one): the frame adds none
+PASS  DRC unpacked KiCad ZIP, as saved (KiCad 10.0.6): 150 violations {'courtyards_overlap': 2, 'holes_co_located': 148}, 0 unconnected, 0 schematic parity, 0 excluded = exactly the violations of layout V41 alone (same type, severity, items and positions, one by one): the frame adds none
+PASS  DRC unpacked KiCad ZIP, --refill-zones (KiCad 10.0.6): 150 violations {'courtyards_overlap': 2, 'holes_co_located': 148}, 0 unconnected, 0 schematic parity, 0 excluded = exactly the violations of layout V41 alone (same type, severity, items and positions, one by one): the frame adds none
+PASS  ERC frame project (KiCad 10.0.6): 0 violations , 0 excluded
+PASS  ERC unpacked KiCad ZIP (KiCad 10.0.6): 0 violations , 0 excluded
+PASS  no DRC exclusions in the project file ([])
+PASS  project rules after all exports = the layout V41 project: rule file, severities, exclusions, net classes identical (only the project name differs)
+NOTE  DRC check types set to "ignore" in the project (inherited from layout V41, not run): footprint_filters_mismatch, footprint_type_mismatch, lib_footprint_issues, lib_footprint_mismatch, missing_courtyard, track_not_centered_on_via, tuning_profile_track_geometries
+NOTE  ERC check types kicad-cli lists as ignored (the project file sets no ERC severities, so these are KiCad's defaults): footprint_filter, four_way_junction, simulation_model_issue, single_global_label
+PASS  KiCad ZIP: 39 files under FPGA_LDO_A_V41_Frame_V12/, every one byte for byte the file in frame/; kicad-cli added nothing and changed nothing in the unpacked copy
+
+-- 3. Gerber ZIP read-back
+PASS  FPGA_LDO_A_V41_Frame_V12_gerbers.zip: ZIP test passed, 22 files
+PASS  file count 22 (17 Gerbers: 10 copper + 7 others, + 5 drill files): -B_Mask.gbs, -B_Paste.gbp, -B_Silkscreen.gbo, -Edge_Cuts.gm1, -F_Mask.gts, -F_Paste.gtp, -F_Silkscreen.gto, -L10_DATA_BOT_A.gbl, -L1_DATA_TOP_A.gtl, -L2_DATA_TOP_B.g1, -L3_GND.g2, -L4_DPWR.g3, -L5_GND.g4, -L6_AGND.g5, -L7_APWR.g6, -L8_AGND_GND.g7, -L9_DATA_BOT_B.g8, -NPTH.drl, -PTH.drl, -front-in1.drl, -in1-in8.drl, -in8-back.drl
+PASS  no drawing, job or text file inside the upload ZIP
+PASS  ZIP members = the kicad-cli exports in gerber/, byte for byte
+PASS  Gerber and drill read-back of the unpacked ZIP against the framed board: 0 differences. The single line readback2.py lists (['L10 copper area net  board 0.000 gerber 1.100 mm2']) is the etched footprint copper of JP1 [0.3], JP2 [0.3], NT1 [0.5] mm2 (bridged solder jumpers and the net tie; Gerber aperture function EtchedComponent, each region inside the pads of its footprint), which the board database does not hold as a zone
+PASS  read-back of the unpacked ZIP = the read-back of the export folder made before zipping (same numbers in every field)
+PASS  10 copper layers: via pads [266, 440, 259, 259, 259, 259, 259, 259, 476, 302], tracks [388, 225, 0, 13, 2, 0, 3, 0, 205, 378], pad flashes [324, 0, 0, 0, 0, 0, 0, 0, 0, 286] (board = file on every layer)
+PASS  layer-to-file mapping, from each file's own X2 header (TF.FileFunction): .gtl = Copper,L1,Top (L1_DATA_TOP_A); .g1 = Copper,L2,Inr (L2_DATA_TOP_B); .g2 = Copper,L3,Inr (L3_GND); .g3 = Copper,L4,Inr (L4_DPWR); .g4 = Copper,L5,Inr (L5_GND); .g5 = Copper,L6,Inr (L6_AGND); .g6 = Copper,L7,Inr (L7_APWR); .g7 = Copper,L8,Inr (L8_AGND_GND); .g8 = Copper,L9,Inr (L9_DATA_BOT_B); .gbl = Copper,L10,Bot (L10_DATA_BOT_A)
+PASS  pads not flashed on L1 / L10: 24 each = the 24 non-plated holes (break-off and tooling holes carry no copper); inner layers 0
+PASS  filled copper area per layer and net, board against Gerber: 36 layer/net pairs agree (largest: L3 GND 744.6 mm2)
+PASS  outline file: 5 closed loops (panel edge 70 x 70 mm + 4 routed slots), 28 segments, every end point shared by exactly two segments, no arcs
+PASS  drill front-in1.drl: 181 hits = 181 board vias L1-L2, same positions; by size {0.1: 181} = vias per size on the board {0.1: 181}; header TF.FileFunction,Plated,1,2,Blind
+PASS  drill in1-in8.drl: 174 hits = 174 board vias L2-L9, same positions; by size {0.15: 108, 0.2: 66} = vias per size on the board {0.15: 108, 0.2: 66}; header TF.FileFunction,Plated,2,9,Buried
+PASS  drill in8-back.drl: 217 hits = 217 board vias L9-L10, same positions; by size {0.1: 217} = vias per size on the board {0.1: 217}; header TF.FileFunction,Plated,9,10,Blind
+PASS  drill PTH: 100 round holes = 85 through vias L1-L10 (0.15 mm) + 15 plated pad holes (the half holes, 0.60 mm), same positions; no slots; header ['TF.FileFunction,Plated,1,10,PTH', 'TA.AperFunction,Plated,PTH,ViaDrill', 'TA.AperFunction,Plated,PTH,CastelletedDrill']
+PASS  drill NPTH: 24 holes = 20 break-off holes 0.60 mm + 4 tooling holes 2.00 mm on the framed board, same positions; nothing else is non-plated
+PASS  via spans on the framed board: L1-L2 181, L1-L10 85, L2-L9 174, L9-L10 217; one drill file per span plus the non-plated file (5)
+PASS  drill files together: 672 plated hits = 657 vias + 15 plated half holes (657 vias = the layout V41 board read with pcbnew, identity check)
+PASS  kicad-cli drill report gives the same counts per file: {'PTH.drl': 100, 'front-in1.drl': 181, 'in1-in8.drl': 174, 'in8-back.drl': 217, 'NPTH.drl': 24}
+PASS  mask top: 348 openings = 348 pads, none elsewhere (vias outside pads are covered); 0 mask regions
+PASS  paste top: 295 openings = 295 pads with paste
+PASS  legend top: line widths {'0.15': 2151, '0.2': 198}; thinner than 0.15 mm: 0
+PASS  mask bottom: 308 openings = 308 pads, none elsewhere (vias outside pads are covered); 2 mask regions
+PASS  paste bottom: 264 openings = 264 pads with paste
+PASS  legend bottom: line widths {'0.15': 461}; thinner than 0.15 mm: 0
+PASS  mask, the things that are not plain pad openings, all on board footprints that the frame does not touch: top 16 pads carry no mask layer of their own (U3 4, U4 4, U5 4, U7 4): the 16 X2SON pads (on the top side in layout V41) are opened by the footprint's separate mask shapes (16 open in the file); bottom 2 (NT1 2): the 2 net-tie pads of NT1 stay covered; 2 bottom mask regions (0.9 mm2) are the openings between the pads of the bridged jumpers JP1 and JP2
+
+-- 4. placement file (CPL) against the board
+PASS  CPL: 82 rows, each designator once = the BOM designators = the 82 fitted footprints of the framed board
+PASS  CPL: layer of every row = the board side ({'Bottom': 53, 'Top': 29})
+PASS  JLC library footprint on file for every one of the 24 distinct parts (easyeda API, read 2026-12-07 19:51 CST (C2882892: read again for this job 2026-12-07 22:11 CST); copied from the layout V37 job, not read again for layout V41: the 24 parts are the same); not used here: ['C3405']
+PASS  CPL: rotation of all 82 rows = the angle at which the JLC library footprint lands on the board pads (libangle_ldo.py, own run); rows not checked against the library: none
+PASS  at the CPL angle every library pad of every part lies on the board pad with the matching pin (connector columns, diode anode/cathode mapped; two-pad chip parts either way)
+PASS  CPL: X, Y of every row = where the library origin has to sit = the KiCad anchor for all 82 rows (largest library-origin offset 0.0041 mm, J2; 0.05 mm or less is not applied) 
+PASS  CPL X / Y against the footprint positions in the board file and against kicad-cli's position export: all 82 rows within 0.001 mm (largest difference 0.000000 mm); Mid Y = minus KiCad Y, X not mirrored on the bottom
+PASS  KiCad angle of every fitted footprint in the board file = the angle in kicad-cli's position export 
+PASS  worst library pad to board pad distance at the CPL angle: 0.220 mm (J4; board pads longer than the library pads)
+PASS  the CPL angle is the only one that fits for all 17 keyed parts: next best angle misses by 0.76 mm or more (U3); for J7 (one pad) the miss is that of the pad box and body box, see the J7 check
+PASS  J7 (C2882892, one pad): CPL 109.2000mm -144.9500mm Top 0.0; JLC pad box (0.89 x 3.50) and JLC body box (2.0 x 2.0 base, centre 0.95 mm from the pad centre) against the board pad and the base drawn on F.Fab: worst 0.0001 mm at 0, 1.305 / 1.900 / 1.305 at 90 / 180 / 270; JLC lead shape inside the board pad; pin at the south end
+PASS  CPL rotation = KiCad angle (top) or 180 - KiCad bottom angle (bottom) + one fixed library offset per JLC part number: the offset is the same for every placement of the same part (24 part numbers)
+PASS  library offsets that are not 0: C580010 270 deg (U2,U6,U8,U9), C668860 180 deg (D11,D12), C670492 270 deg (U10); all other 21 part numbers 0
+PASS  bottom rows 53, top rows 29 (C53, C54, C56, C301, C302, C401, C402, C501, C502, C701, C702, J1, J2, J3, J7, R2, R3, R4, R5, R21, R23, R25, R27, R28, R802, U3, U4, U5, U7)
+
+-- 5. BOM
+PASS  BOM: 24 lines, 82 parts = the 82 fitted footprints of the framed board, each designator once
+PASS  BOM: every line has a JLC C-number, and it is the LCSC field of every footprint on that line
+PASS  BOM: quantities = designator counts; one line per JLC part number
+PASS  schematic BOM export (kicad-cli sch export bom) names the same 82 parts with the same C-numbers; it also lists JP1, JP2 (bridged solder jumpers, no C-number, not placed)
+PASS  bare-copper items are in neither the BOM nor the CPL: 45 on the board (test pads, half holes, jumpers, net tie: JP1, JP2, NT1, TP1, TP2, TP3, TP4, TP5, TP7, TP8, TP9, TP10, TP11, TP12, TP14, TP15, TP16, TP17, TP20, TP21, TP22, TP23, TP24, TP25, TP26, TP27, TP28, TP29, TP30, TP31, TP32, TP33, TP34, TP35, TP36, TP37, TP38, TP39, TP40, TP41, TP42, TP43, TP44, TP45, TP46) and 14 on the frame (FID1, FID2, FID3, FID4, FID5, FID6, MB1, MB2, MB3, MB4, TH1, TH2, TH3, TH4)
+
+-- 6. pin-1 table against board pad 1
+PASS  pin-1 table: 17 rows, each at the board pad 1 of that part (within 0.001 mm), with that pad's net
+PASS  pin-1 table covers every polarised or keyed part (U1, U2, U3, U4, U5, U6, U7, U8, U9, U10, D11, D12, J1, J2, J3, J4, J7)
+PASS  pin-1 table: rotation, layer and JLC part of every row = the CPL and the BOM
+PASS  pin-1 table, column "JLC library pad that lands there", placed again here from the library data at the CPL X, Y and rotation: the library pad nearest to board pad 1 is the one the table names, at the distance the table gives (U1 pad 1 0.062, U2 pad 1 0.043, U3 pad 1 0.000, U4 pad 1 0.000, U5 pad 1 0.000, U6 pad 1 0.043, U7 pad 1 0.000, U8 pad 1 0.043, U9 pad 1 0.043, U10 pad 1 0.043, D11 pad 2 0.150, D12 pad 2 0.150, J1 pad 70 0.006, J2 pad 70 0.006, J3 pad 80 0.000, J4 pad 1 0.220, J7 pad 1 0.000); the next library pad is at least 0.24 mm further away (J7 has one pad only)
+PASS  pin-1 table against libangle_ldo.py's own run (where JLC library pad 1 lands at the CPL angle): on board pad 1 for U1-U10, J4 and J7 (the table point); on board pad 2, the anode, for D11 / D12; on board pad 2, same column, for J1, J2, J3 (JLC numbers the DF40 pads round the part, so the table names library pad 70 / 80 for board pad 1)
+PASS  D11, D12: the table point is the cathode (board pad 1); JLC library pad 2 (K) lands there, library pad 1 is the anode (A)
+
+-- 7. half holes (from the plotted files and the framed board)
+PASS  count: 15 hits of 0.60 mm in the PTH drill file, each at one of the 15 castellated pads of the board (TP32-TP46): east 3, north 6, south 5, west 1
+PASS  how they appear: plated through-hole pads with KiCad's pad property "castellated", 0.60 mm drill, 1.10 mm round pad, rings on unconnected inner layers removed (top and bottom kept); in the PTH drill file under their own tool (0.600 mm) marked TA.AperFunction,Plated,PTH,CastelletedDrill (KiCad's spelling); in the copper Gerbers as flashes with aperture function CastellatedPad
+PASS  every half-hole centre lies on the board outline in the outline Gerber (largest distance 0.0000 mm) and on a routed slot edge, none on a tab
+PASS  copper: a 1.10 mm ring is flashed on L1 and L10 at all 15, and on inner layers only where the board joins copper there: TP32 L2; TP33 L2; TP34 L2; TP35 L2; TP36 L3,L4,L5,L6,L7,L8; TP39 L3,L4,L5,L6,L7,L8; TP41 L3,L4,L5,L6,L7,L8; nowhere else
+PASS  on the board every inner-layer ring has copper of its own net on that layer (track from the hole centre and / or pour), and no own-net copper meets a hole without a ring
+PASS  solder mask open (1.10 mm) on both faces at all 15; no paste opening at any of them
+PASS  hole wall to copper of another net, measured on the framed board on each layer: L1 0.3505, L10 0.3505, L2 0.2600, L3 0.2505, L4 0.2505, L5 0.2505, L6 0.2505, L7 0.2505, L8 0.2505, L9 0.2505 mm; least 0.2505 mm (project rule "V26 half-hole wall to other-net copper 0.25": 0.25 mm)
+PASS  against the limits used in the layout V26 check: corner 3.050 mm (3.0), hole edge to hole edge 0.667 mm (0.6), break-off hole edge to half-hole pad edge 1.063 mm (1.0), pad 0.55 mm into the board (0.5), hole 0.60 mm (0.6)
+PASS  against the model (layout V37 in frame V11, its own Gerber read-back): the same 15 half holes on the same edges, all 15 at the same places, the same distance to the outline (0), to the next half hole and to the nearest break-off hole; the same nets except TP40 (EN_ASIC_RAILS -> VIN_3V3), in the two board files and in the two read-backs alike
+PASS  how the frame slot treats them, against the model's Gerber ZIP: the outline file (28 segments: panel edge and the four 2.0 mm slots whose inner edge runs through the 15 hole centres) and the 24 non-plated holes are exactly the frame build logs (here and in the model) and are identical to the model's files, segment by segment and hole by hole (no tab moved); the 15 half-hole hits are the model's, with the same drill attribute: the router path at the half holes is the model's
+PASS  frame construction against the model's build log (frame V11): same board rectangle, panel, 6 fiducials, 4 tooling holes; all four tabs (N1, S1, W1, E1) and their 20 break-off holes identical: frame V12 moves no tab
+PASS  tab rules of the model at all 4 tabs (build log): break-off hole to half-hole pad >= 1.0 mm (least 1.063, TP42), no half hole in a tab stretch, to a fitted part pad >= 0.73 mm (least 0.730, C17.2), to a bare pad >= 0.641 mm (least 0.686, TP20.1), to a courtyard > 0 (least 0.300, J2), nothing touches a tab
+PASS  copper rings against the model's own read-back: the same ring layers at all 15 half holes (L1 and L10 at every one; inner-layer rings: TP32 L2; TP33 L2; TP34 L2; TP35 L2; TP36 L3,L4,L5,L6,L7,L8; TP39 L3,L4,L5,L6,L7,L8; TP41 L3,L4,L5,L6,L7,L8), each checked above against this board's own copper
+NOTE  break-off hole edge to copper (all 10 layers): 0.220 mm least (MB1 0.220 on L3, MB2 0.220 on L1, MB3 0.220 on L3, MB4 0.220 on L2); project rule hole to copper 0.2 mm
+
+-- notes, remarks, stock, drawings, folder
+PASS  remarks: PCB 199 of 200 characters, assembly 497 of 500, one line each
+PASS  the notes print both lengths as counted here
+PASS  remarks are plain ASCII
+PASS  notes: no review-only, missing-parts or payment wording
+PASS  the two form remarks: no wording about stock, missing or short parts, payment, review-only or deferred assembly; the PCB remark still asks JLC to confirm the stack-up
+PASS  notes name 10 layers, 1-step HDI 1+8+1, laser L1-L2 and L9-L10, buried L2-L9 in two drill sizes, the provisional stack-up as drawn, that JLC has NOT reviewed it, ask JLC to confirm stack-up, thickness and the buried span, name the 146 laser vias stacked on buried vias (= the Buried + Micro via pairs among the DRC holes_co_located warnings), the 334 laser vias in pads and the 15 castellated holes; the PCB remark says all of these (10L 1-step HDI 1+8+1, NOT reviewed by JLC, Laser L1-L2,L9-L10, buried L2-L9 0.15+0.20, 146 laser on buried, 334 laser in pads, 15 half holes N6 S5 E3 W1); the R25 pad gaps (0.20 / 0.31 mm) are in the notes and the assembly remark
+PASS  via, drill, half-hole and placement counts printed in the notes = the counts read back from the files = the board (181 / 217 / 174 / 85 vias, 100 PTH hits, 24 NPTH, 82 placements, 24 BOM lines)
+PASS  pin-1 list in the notes = the pin-1 table, row by row (17 rows)
+PASS  parts_status.csv: one row per BOM line (24), in BOM order, read 2026-12-11 08:42 CST
+PASS  parts_status.csv: need = 5 x per board; Flag = short when orderable is under the need, tight when under 2 x need; Status adds "out of stock" for 0 or fewer orderable
+PASS  parts_status.csv numbers = the saved jlc_stock.py answers (aux/stock/jlc_stock_raw.json), read time 2026-12-11 08:42 CST (America/Chicago) on every row
+STOCK C501945 VLS201612HBX-6R8M-1 (L11,L12): OUT OF STOCK, flag short (need 10, free to order -15, stock 2)
+STOCK C670975 LT3582EUD-12#PBF (U1): OUT OF STOCK, flag short (need 5, free to order 0, stock 0)
+STOCK C2862700 TPS7A2015PDQNR (U3,U4,U5,U7): OUT OF STOCK, flag short (need 20, free to order -1, stock 0)
+PASS  drawings: layers.pdf has 10 pages (one per copper layer), the other 5 PDFs one page each
+PASS  assembly, layer and schematic drawings = the kicad-cli exports from the frame project, byte for byte
+PASS  order folder holds exactly the 13 files of the set
+PASS  no file name and no remark carries another revision
+PASS  file set: the 13 files of the model order folder, here under the new name; added here: none
+PASS  PROBE_MAP.csv: 59 rows, the rows of the model table (layout V37) in the same order; every row's net = the model row's net except TP4 and TP40 (EN_ASIC_RAILS in the model, VIN_3V3 here, as on the layout V41 board); every test pad of the board (42: TP1 ... TP46) is in the table; every row has a test pad of its ground net on its side
+NOTE  PROBE_MAP.csv: measured again: net; side; x_mm; y_mm; pad_mm (test pads, half holes); which ground point is nearest and its distance (all rows); half-hole rows: note text after the edge name. Carried over as text, not measured: kind; function; the ground net (GND / AGND) each of the 44 other rows uses; reachable_assembled and note of the rows whose pad did not move since layout V37. Cells that differ from the layout V37 table: 5 (function 2, net 2, note 1), listed in checks/probe_map_vs_model_V37.json. Rows whose pad moved since layout V37: 0; their reachable_assembled reads "not checked for layout V41": 
+
+-- against the model order files (layout V37 in frame V11), row by row -> checks/model_comparison_V37.txt
+PASS  CPL against the model: the model's 83 designators less R1 (a part of the layout V37 board that the layout V41 board does not have), nothing new, in the same order; 82 rows identical in all columns; the 0 rows that differ are exactly the 0 fitted parts whose footprint moved, turned or changed side between the layout V37 and V41 board files
+PASS  BOM against the model: the same 24 lines in the same order; Comment, Footprint and JLCPCB Part # identical on every line; Designator and Qty identical on every line but one: C25744 holds the model's designators less R1 (Qty 19 -> 18); Note differs on 3 lines (C501945, C670975, C2862700), only in the dated stock-read text
+PASS  pin-1 table against the model: same header and the same 17 rows in the same order, the same JLC part, "What" and pad-1 net on every row; the 0 rows that differ (place, layer, rotation, library pad, miss) are all parts that moved on the board ()
+PASS  Gerber ZIP against the model: the same 22 file names (project name apart): the 10 copper files with the layer names of the board, 7 other Gerbers and 5 drill files (PTH, NPTH, front-in1, in1-in8, in8-back)
+
+RESULT: all 103 checks passed, 0 failed

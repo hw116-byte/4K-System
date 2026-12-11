@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4K Direct LDO Carrier in 3D</title><link rel="icon" href="data:,">
+<style>
+/* look copied from the 4K-System site (overview-3d viewer, Simulator Carrier 3D page) */
+*{box-sizing:border-box}html,body{min-height:100%}body{margin:0;color:#172a32;background:#fff;font:13px Arial,Helvetica,sans-serif}button{font:inherit;cursor:pointer;background:#fff;color:#172a32;border:1px solid #c8d3d6;border-radius:3px;padding:6px 10px}button.active,button[aria-pressed=true],button:hover{border-color:#126a71;color:#126a71}
+.bar{min-height:54px;background:#fff;border-bottom:1px solid #e0e6e7;display:flex;align-items:center;justify-content:space-between;gap:6px 12px;flex-wrap:wrap;padding:9px 22px;font-size:13px}.brand{font-weight:600;color:#126a71;text-decoration:none}.bar span{color:#53656b}
+.controls{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:7px;border-bottom:1px solid #e0e6e7}.approach,.tools{display:flex;gap:5px;flex-wrap:wrap}
+#stage{height:calc(100vh - 160px);min-height:380px;position:relative;background:#eef2f2;overflow:hidden}canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+#loading{position:absolute;top:12px;left:12px;background:#fffe;padding:8px 10px;pointer-events:none}
+#card{position:absolute;left:12px;bottom:12px;max-width:min(420px,calc(100% - 24px));background:#fff;border:1px solid #c8d3d6;border-top:3px solid #126a71;padding:11px 32px 11px 13px;box-shadow:0 4px 16px #172a3218}#card span{display:block;color:#126a71;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.04em}#card strong{display:block;font-size:19px;margin:4px 0 5px}#card p{margin:3px 0 0;color:#53656b;line-height:1.4}#card p b{color:#172a32;font-weight:600}#card-close{position:absolute;top:5px;right:5px;border:0;padding:2px 7px;font-size:16px;color:#53656b}
+.caption{color:#53656b;font-size:12px;padding:7px 10px;border-top:1px solid #e0e6e7;line-height:1.5}
+@media(max-width:700px){.bar{padding:9px 12px}}
+</style>
+<script>if(new URLSearchParams(location.search).get('embed'))document.documentElement.classList.add('embed')</script>
+<style>.embed .bar{display:none}.embed body{display:flex;flex-direction:column;height:100vh}.embed #stage{flex:1;height:auto;min-height:0}</style>
+<script type="importmap">{"imports":{"three":"../../../wireless/vendor/three.module.js"}}</script></head><body>
+<header class="bar"><a class="brand" href="../">4K neural recording · 4K Direct LDO Carrier in 3D</a><span>V7 · layout V13 · edited 8 Dec 2026, 12:38 CST</span></header>
+<div class="controls"><div class="approach" role="group" aria-label="View"><button data-view="iso" aria-pressed="true">Angled</button><button data-view="top" aria-pressed="false">Top</button><button data-view="bottom" aria-pressed="false">Bottom</button><button data-view="edge" aria-pressed="false">Edge</button></div><div class="tools"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="fit">Fit view</button></div></div>
+<div id="stage"><canvas id="canvas" aria-label="Interactive 3D view of the 4K Direct LDO Carrier. Drag to rotate, scroll to zoom."></canvas><div id="loading">Loading board (10 MB)…</div>
+<aside id="card"><button id="card-close" aria-label="Close">×</button><span id="card-kicker"></span><strong id="card-name"></strong><p id="card-role"></p></aside></div>
+<div class="caption">Real KiCad model of the 4K Direct LDO Carrier V7 · layout V13 (edited 8 Dec 2026, 12:38 CST), exported from the board file with its parts. Drag to rotate · scroll to zoom · double-click to zoom to a point.</div>
+<script type="module">
+import * as THREE from 'three';
+import {GLTFLoader} from '../../../wireless/vendor/GLTFLoader.js';
+import {OrbitControls} from '../../../wireless/vendor/OrbitControls.js';
+import {mergeGeometries} from '../../../wireless/vendor/BufferGeometryUtils.js';
+const INFO={"name": "4K Direct LDO Carrier", "kicker": "V7 \u00b7 layout V13 \u00b7 edited 8 Dec 2026, 12:38 CST", "role": "XEM8305 carrier that drives all eight chips through the Option B router. Layout V13: layout V12 with the 12 V jack J3 changed to PJ-102A (JLC C20518877); copper unchanged. The XEM8305 module is not drawn.<br><b>73.8 \u00d7 83.0 mm</b>, 8 copper layers."};
+const $=id=>document.getElementById(id),stage=$('stage'),canvas=$('canvas');
+const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(35,1,.1,4000);
+const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.5));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=.95;
+scene.add(new THREE.HemisphereLight(0xffffff,0x8c9b97,1.6));const sun=new THREE.DirectionalLight(0xffffff,1.6);sun.position.set(80,180,100);scene.add(sun);const fill=new THREE.DirectionalLight(0xffffff,.9);fill.position.set(-120,-160,-80);scene.add(fill);
+const controls=new OrbitControls(camera,canvas);controls.addEventListener('change',render);controls.minDistance=1;controls.maxDistance=2500;controls.zoomToCursor=true;controls.zoomSpeed=2.2;
+const root=new THREE.Group();scene.add(root);let board=null,flight=null,view='iso';
+function render(){renderer.render(scene,camera)}
+function resize(){const w=stage.clientWidth,h=stage.clientHeight;if(!w||!h)return;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();render()}
+new ResizeObserver(resize).observe(stage);
+// one mesh per material (the model is already compacted); board body in the site's board green, mask before silkscreen
+function compact(src){src.updateMatrixWorld(true);const out=new THREE.Group(),batches=new Map();src.traverse(o=>{if(!o.isMesh)return;const mats=Array.isArray(o.material)?o.material:[o.material];if(mats.length!==1)return;let m=mats[0].clone();if(m.opacity>=.97){m.transparent=false;m.opacity=1;m.depthWrite=true}if(m.color&&Math.abs(m.color.r-.42)<.04&&Math.abs(m.color.g-.45)<.04&&Math.abs(m.color.b-.29)<.04){m.color.setHex(0x176849);m.roughness=.65}if(m.transparent&&m.color){if(m.color.g>m.color.r*1.5&&m.opacity<.9){m.depthWrite=false;m.userData.ro=1}else if(m.color.r>.95&&m.color.g>.95&&m.color.b>.95)m.userData.ro=2}const g=o.geometry.clone();for(const k in g.attributes){const a=g.attributes[k];if(a.isInterleavedBufferAttribute)g.setAttribute(k,new THREE.BufferAttribute(Float32Array.from({length:a.count*a.itemSize},(_,i)=>a.getComponent?a.getComponent(Math.floor(i/a.itemSize),i%a.itemSize):[a.getX,a.getY,a.getZ,a.getW][i%a.itemSize].call(a,Math.floor(i/a.itemSize))),a.itemSize))}g.applyMatrix4(o.matrixWorld);const key=[m.type,m.color?.getHex(),m.metalness,m.roughness,m.opacity,m.transparent,m.side,Object.keys(g.attributes).sort().join(','),!!g.index].join('|');if(!batches.has(key))batches.set(key,{m,geoms:[]});batches.get(key).geoms.push(g)});for(const {m,geoms} of batches.values()){const g=geoms.length===1?geoms[0]:mergeGeometries(geoms,false);const put=x=>{const me=new THREE.Mesh(x,m);me.renderOrder=m.userData.ro||0;out.add(me)};if(g)put(g);else geoms.forEach(put)}return out}
+const ray=new THREE.Raycaster(),ndc=new THREE.Vector2();
+function zoomBy(f){flight=null;const v=camera.position.clone().sub(controls.target);const d=Math.max(controls.minDistance,Math.min(controls.maxDistance,v.length()*f));camera.position.copy(controls.target).add(v.setLength(d));controls.update();render()}
+function zoomToPoint(x,y){const r=canvas.getBoundingClientRect();ndc.set((x-r.left)/r.width*2-1,-(y-r.top)/r.height*2+1);ray.setFromCamera(ndc,camera);const hit=ray.intersectObject(root,true)[0];if(!hit)return;const dir=camera.position.clone().sub(hit.point),d=Math.max(4,dir.length()*.35);flight={t0:performance.now(),fromPos:camera.position.clone(),fromT:controls.target.clone(),toPos:hit.point.clone().add(dir.setLength(d)),toT:hit.point.clone()};requestAnimationFrame(fly)}
+function frame(dir,animate=true,up=new THREE.Vector3(0,1,0)){const b=new THREE.Box3().setFromObject(root);if(b.isEmpty())return;const center=b.getCenter(new THREE.Vector3()),d0=dir.clone().normalize(),q=new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().lookAt(d0,new THREE.Vector3(),up)).invert(),tanV=Math.tan(camera.fov*Math.PI/360),tanH=tanV*camera.aspect;let d=0;for(const x of [b.min.x,b.max.x])for(const y of [b.min.y,b.max.y])for(const z of [b.min.z,b.max.z]){const p=new THREE.Vector3(x,y,z).sub(center).applyQuaternion(q);d=Math.max(d,p.z+Math.abs(p.x)/tanH,p.z+Math.abs(p.y)/tanV)}d*=1.1;const toPos=center.clone().addScaledVector(d0,d);camera.near=Math.max(.05,d/2000);camera.far=d*20+800;camera.updateProjectionMatrix();if(!animate){controls.target.copy(center);camera.position.copy(toPos);controls.update();render();return}flight={t0:performance.now(),fromPos:camera.position.clone(),fromT:controls.target.clone(),toPos,toT:center};requestAnimationFrame(fly)}
+function fly(now){if(!flight)return;const k=Math.min(1,(now-flight.t0)/650),e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;camera.position.lerpVectors(flight.fromPos,flight.toPos,e);controls.target.lerpVectors(flight.fromT,flight.toT,e);controls.update();render();if(k<1)requestAnimationFrame(fly);else flight=null}
+const VIEWS={iso:{dir:[.55,.75,.8]},top:{dir:[0,1,.001],up:[0,0,-1]},bottom:{dir:[0,-1,-.001],up:[0,0,-1]},edge:{dir:[0,.12,1]}};
+function show(v,animate=true){view=v;document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===v)));const V=VIEWS[v];frame(new THREE.Vector3(...V.dir),animate,new THREE.Vector3(...(V.up||[0,1,0])))}
+function showCard(){$('card-kicker').textContent=INFO.kicker;$('card-name').textContent=INFO.name;$('card-role').innerHTML=INFO.role;$('card').hidden=false}
+canvas.addEventListener('pointerdown',()=>{flight=null});canvas.addEventListener('dblclick',e=>zoomToPoint(e.clientX,e.clientY));
+$('card-close').onclick=()=>{$('card').hidden=true};$('zin').onclick=()=>zoomBy(.6);$('zout').onclick=()=>zoomBy(1/.6);$('fit').onclick=()=>show(view);
+document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>show(b.dataset.view));
+window.boardViewer={show,state:()=>({ready:!!board,view,calls:renderer.info.render.calls,tris:renderer.info.render.triangles}),box:()=>{const b=new THREE.Box3().setFromObject(root);return [b.min.toArray().map(v=>+v.toFixed(2)),b.max.toArray().map(v=>+v.toFixed(2))]}};
+resize();showCard();
+try{const g=await new GLTFLoader().loadAsync('models/carrier-4k-v7-l13.glb');board=compact(g.scene);board.scale.setScalar(1000);root.add(board);$('loading').hidden=true;document.body.dataset.ready='1';show('iso',false)}catch(err){console.error(err);$('loading').textContent='Unable to load the model: '+err.message}
+</script>
+</body></html>

@@ -1,0 +1,96 @@
+(version 1)
+# Option B LDO board V3, layout V12 (9 Dec 2026): clear power lanes. 10 copper layers:
+# L1_DATA_TOP_A, L2_DATA_TOP_B, L3_GND, L4_DPWR, L5_GND, L6_AGND, L7_APWR, L8_AGND_GND, L9_DATA_BOT_B, L10_DATA_BOT_A.
+# Via spans: laser L1-L2 and L9-L10 (0.10 / 0.26), buried L2-L9 (0.15 / 0.35 and 0.20 / 0.40), through L1-L10 (0.15 / 0.35).
+# The 10-layer stack in the board file is PROVISIONAL (the stack of FPGA-LDO A layout V36; JLC has not seen it). The earlier rules are kept below, values unchanged.
+# New in layout V12 (additions, none replaces an earlier rule):
+(rule "V12 no data in the middle strip (x 95..105, y 129.7..158.7)"
+   (condition "A.NetClass == 'DATA' && A.intersectsArea('V12_MIDDLE_STRIP_NO_DATA')")
+   (constraint disallow track via))
+(rule "V12 no data in the power landing south of J5 (x 98.18..102.98, y 126.9..129.7)"
+   (condition "A.NetClass == 'DATA' && A.intersectsArea('V12_POWER_LANDING_NO_DATA')")
+   (constraint disallow track via))
+(rule "V12 no drilled (buried / through) data via in the power column under the ports (x 98.18..102.98, y 117.7..126.9)"
+   (condition "A.Type == 'Via' && A.Via_Type != 'Micro' && A.NetClass == 'DATA' && A.intersectsArea('V12_POWER_COLUMN')")
+   (constraint disallow via))
+(rule "V12 no data track on L9 in the power column"
+   (layer "In8.Cu")
+   (condition "A.NetClass == 'DATA' && A.Type == 'Track' && A.intersectsArea('V12_POWER_COLUMN')")
+   (constraint disallow track))
+(rule "V12 no data track on L10 in the power column"
+   (layer "B.Cu")
+   (condition "A.NetClass == 'DATA' && A.Type == 'Track' && A.intersectsArea('V12_POWER_COLUMN')")
+   (constraint disallow track))
+(rule "V12 data only on L1, L2, L9, L10 (In2.Cu)"
+   (layer "In2.Cu")
+   (condition "A.NetClass == 'DATA' && A.Type == 'Track'")
+   (constraint disallow track))
+(rule "V12 data only on L1, L2, L9, L10 (In3.Cu)"
+   (layer "In3.Cu")
+   (condition "A.NetClass == 'DATA' && A.Type == 'Track'")
+   (constraint disallow track))
+(rule "V12 data only on L1, L2, L9, L10 (In4.Cu)"
+   (layer "In4.Cu")
+   (condition "A.NetClass == 'DATA' && A.Type == 'Track'")
+   (constraint disallow track))
+(rule "V12 data only on L1, L2, L9, L10 (In5.Cu)"
+   (layer "In5.Cu")
+   (condition "A.NetClass == 'DATA' && A.Type == 'Track'")
+   (constraint disallow track))
+(rule "V12 data only on L1, L2, L9, L10 (In6.Cu)"
+   (layer "In6.Cu")
+   (condition "A.NetClass == 'DATA' && A.Type == 'Track'")
+   (constraint disallow track))
+(rule "V12 data only on L1, L2, L9, L10 (In7.Cu)"
+   (layer "In7.Cu")
+   (condition "A.NetClass == 'DATA' && A.Type == 'Track'")
+   (constraint disallow track))
+# The notes and rules below are those of layout V11.
+# Option B LDO Board V3 · Layout V1 (25 Nov 2026)
+# Copied from FPGA-LDO A Layout V24 JLCPCB HDI rule set (Stack-up JLCH061611Y1-1078).
+# Sources: jlcpcb.com/help/article/hdi-pcb-capabilities-faq, jlcpcb.com/pcb-fabrication/hdi-pcb,
+# jlcpcb.com/capabilities/pcb-capabilities; JLC engineering review reply 20 Nov 2026.
+
+(rule "JLC HDI laser via ring 0.075 (matches Frontend Y56 0.10/0.25)"
+   (condition "A.Via_Type == 'Micro'")
+   (constraint annular_width (min 0.075mm)))
+
+(rule "JLC buried via ring 0.075 (matches Frontend Y56 0.15/0.30)"
+   (condition "A.Type == 'Via' && A.Via_Type == 'Buried'")
+   (constraint annular_width (min 0.075mm)))
+(rule "JLC through via conservative ring 0.10"
+   (condition "A.Type == 'Via' && A.Via_Type == 'Through'")
+   (constraint annular_width (min 0.1mm)))
+
+(rule "JLC hole to copper 0.2"
+   (constraint hole_clearance (min 0.2mm)))
+
+(rule "JLC copper to routed edge 0.2 (board keeps 0.3)"
+   (constraint edge_clearance (min 0.3mm)))
+
+(rule "JLC legend to pad 0.15"
+   (condition "B.Type == 'Pad'")
+   (constraint silk_clearance (min 0.15mm)))
+
+(rule "JLC legend text 1.0 mm high, 0.15 mm stroke"
+   (layer "?.Silkscreen")
+   (constraint text_height (min 1.0mm))
+   (constraint text_thickness (min 0.15mm)))
+
+# Top-side mechanical keep-outs (SYNTHESIS.md §3 & §5):
+# Under Router V3 (y 117.634..128.46): ONLY J5 and J6 on F.Cu.
+(rule "V3 router top keep-out: only J5/J6 on F.Cu"
+   (condition "A.Type == 'Footprint' && A.Layer == 'F.Cu' && A.Reference != 'J5' && A.Reference != 'J6' && A.Reference != 'R4' && A.Reference != 'R23' && A.intersectsArea('ROUTER_KO_TOP')")
+   (constraint disallow footprint))
+
+# Under Frontend V14 (y 128.46..153.88): ONLY J1 and J2 on F.Cu (Frontend bottom caps leave ~0.05 mm).
+(rule "V3 frontend top keep-out: only J1/J2 on F.Cu"
+   (condition "A.Type == 'Footprint' && A.Layer == 'F.Cu' && A.Reference != 'J1' && A.Reference != 'J2' && A.intersectsArea('FRONTEND_KO_TOP')")
+   (constraint disallow footprint))
+
+# Test Pad Plan B (25 Nov 2026): 13 plated half-hole (castellated) edge test pads TP21-TP31, TP33, TP34, hole centre on the board outline.
+# Same rule as FPGA-LDO A layout V26. JLCPCB castellated-hole rules read 23 Nov 2026: jlcpcb.com/blog/castellated-pcbs-introduction-and-design-requirements
+# and jlcpcb.com/help/article/what-is-castellated-holes (hole and hole-to-hole gap 0.6 mm or more, 3 mm from a corner, pad 0.5 mm into the board).
+(rule "Plan B half-hole wall to other-net copper 0.25"
+   (condition "A.Pad_Type == 'Through-hole' && A.Fabrication_Property == 'Castellated pad'")
+   (constraint hole_clearance (min 0.25mm)))
