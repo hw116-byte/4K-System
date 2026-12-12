@@ -1,9 +1,30 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>System overview · 11 board designs</title><link rel="icon" href="data:,"><link rel="stylesheet" href="viewer.css?v=20261212r3b"><script>if(new URLSearchParams(location.search).get('embed')==='1')document.documentElement.classList.add('embedded');</script><script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script><script type="module" src="viewer.js?v=20261212r3c"></script></head><body>
-<div class="controls"><div class="approach" role="group" aria-label="Approach"><button data-approach="custom" class="active">Custom FPGA approach</button><button data-approach="head">Head stages on sheep</button><button data-approach="direct">Direct approach</button></div><div class="tools"><a id="backend-box-v19" href="../../../../../backend-box/" target="_blank" rel="noopener" title="Open the current Backend Box design in a new tab">Backend Box V19 <span aria-hidden="true">↗</span></a><span class="customtools"><button id="hdmi-unplug" aria-pressed="false">Unplug Micro-HDMI</button></span><span class="headtools"><button id="unplug" aria-pressed="false">Unplug removable parts</button></span><button id="boxbtn" title="Cycle through legacy enclosure models or hide the enclosure">Legacy box · V4</button><button id="boxsolid" aria-pressed="false">Solid box</button><button id="explode" aria-pressed="false">Separate boards</button><button id="names" aria-pressed="false">Show all names</button><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="fit">Fit view</button><button id="show-boards" aria-haspopup="dialog" aria-controls="boards">Board files (11)</button></div></div>
-<div id="stage"><canvas id="canvas" aria-label="Interactive system overview. Drag to rotate, scroll to zoom."></canvas><div id="loading">Loading boards…</div><div id="labels"></div><div id="legend"></div><div id="tip" hidden></div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>System overview · 11 board designs</title><link rel="icon" href="data:,"><link rel="stylesheet" href="viewer.css?v=20261212r4"><script>if(new URLSearchParams(location.search).get('embed')==='1')document.documentElement.classList.add('embedded');</script><script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script><script type="module" src="viewer.js?v=20261212r4"></script></head><body>
+<div class="controls">
+ <div class="approach" role="group" aria-label="System view">
+  <button data-approach="custom" class="active">Custom FPGA</button>
+  <button data-approach="head">Head stages</button>
+  <button data-approach="direct">Direct</button>
+ </div>
+ <div class="tools">
+  <div class="case-tools" role="group" aria-label="Backend Box V19">
+   <select id="boxbtn" aria-label="V19 housing">
+    <option value="flat">V19 · Flat</option><option value="step">V19 · Stepped</option><option value="off">No box</option>
+   </select>
+   <button id="boxsolid" aria-pressed="false">Solid box</button>
+   <button id="boxinspect" aria-pressed="false">Inspect V19</button>
+  </div>
+  <span class="customtools"><button id="hdmi-unplug" aria-pressed="false">Unplug Micro-HDMI</button><button id="explode" aria-pressed="false">Separate boards</button></span>
+  <button id="names" aria-pressed="false">Labels</button>
+  <div class="viewtools">
+   <button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="fit">Fit view</button>
+   <button id="show-boards" aria-haspopup="dialog" aria-controls="boards">Board files (11)</button>
+  </div>
+ </div>
+</div>
+<div id="stage"><canvas id="canvas" aria-label="Interactive system overview. Drag to rotate, scroll to zoom."></canvas><div id="loading">Loading boards…</div><div id="labels"></div><span class="conflict" id="j7" hidden>J7 · lid post</span><span class="conflict" id="j3" hidden>J3 · floor</span><div id="legend"></div><div id="tip" hidden></div>
 <aside id="card" hidden><button id="card-close" aria-label="Close">×</button><span id="card-kicker"></span><strong id="card-name"></strong><p id="card-role"></p><p id="card-was"></p><p id="card-dl"></p></aside>
 <p id="hint" hidden></p></div>
-<div class="caption"><span id="scope"></span><span>Scroll to zoom to the pointer · double-click a part to zoom to it · drag to rotate</span></div>
+<div class="caption"><span id="scope"></span><a id="backend-box-v19" href="../../../../../backend-box/" target="_blank" rel="noopener">Box details ↗</a></div>
 <dialog id="boards" aria-labelledby="catalog-title">
 <header><h2 id="catalog-title">Board files</h2><form method="dialog"><button autofocus>Close</button></form></header>
 <p>12 December 2026 · KiCad design review · Models show individual boards without assembly frames. Links open in a new tab.</p>

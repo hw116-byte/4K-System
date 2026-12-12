@@ -40,3 +40,14 @@ main{background:transparent;padding:22px clamp(16px,3vw,55px) 20px;max-width:172
  .view .switch{flex-wrap:wrap}.view .panel.active{min-height:60dvh}.view .panel iframe{min-width:0}
 }
 @media(max-width:620px){.name-list{grid-template-columns:1fr}.overview-3d{height:64dvh;min-height:450px}#view-overview .approach-switch button{padding:8px;font-size:12.5px}.overview{gap:13px}.heading-row h1{font-size:26px}.slide .toolbar{flex-wrap:wrap}}
+
+.board-card.box-link{background:#e5f2f2}
+.name-list .box-link>button{background:transparent;color:#086469}
+.name-list .box-link>button:hover,.name-list .box-link>button.active{background:#cbe7e8;color:#064349}
+.name-list .box-link button.active small{color:#214d51}
+.box-link .board-actions a{padding:0;background:transparent;display:inline}
+.name-list .board-card>a.view-model{padding:13px 14px 8px;text-align:left;display:block;color:var(--ink);text-decoration:none}
+.view-model strong{display:block;font:650 16px/1.25 var(--type)}
+.view-model strong::after{content:' ↗';color:var(--accent)}
+.view-model small{display:block;font:400 13px/1.45 var(--type);margin-top:6px;color:var(--muted)}
+.view-model:hover{background:#e5f2f2}

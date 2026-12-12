@@ -17,7 +17,7 @@ The board index identifies the current designs. The earlier site
 
 HDMI Extension Board V48 is selected for prototype fabrication. Use Frontend V26 in frame V15 with Option A V46 in frame V17 or with Router V4 and LDO V20. The original 1.50 mm sockets stay in place. Both ASIC boards remain on hold for bond assignments and drill spacing. Confirm the first article before powered integration.
 
-[Backend Box V19](https://github.com/hw116-byte/backend-box) uses a V7 bench dummy. The present Option A J7 intersects both lid variants. Option B exceeds the housing length. Neither assembly fits the historical enclosure as drawn. Bench reference only.
+[Inspect the current Option A stack in V19](https://hw116-byte.github.io/4K-System/?focus=box). The 3D system overview places the flat or stepped shell over Frontend V26, FPGA-LDO A V46 and ASIC V17. J7 intersects a lid post and the lowest ASIC J3 overlaps the floor by 0.50 mm in both versions. Option B is 6.89 mm longer than the housing. The [standalone V19 viewer](https://hw116-byte.github.io/4K-System/backend-box/) retains the V7 bench dummy from the [enclosure repository](https://github.com/hw116-byte/backend-box). Both views are for mechanical review.
 
 | Board | Revision | Downloads |
 |---|---|---|

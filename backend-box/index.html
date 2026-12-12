@@ -20,7 +20,7 @@
 <div class="boxlinks"><a href="#files">Bench files ↓</a><a href="https://hw116-byte.github.io/backend-box/?view=model">Original viewer ↗</a></div>
 </div>
 <div class="boxwarning">
-<strong>Neither current stack fits as drawn.</strong> Option A’s upright J7 pin intersects a lid post in both versions. Option B is 58.69 mm long, beyond the 51.80 mm housing. The model uses the historical V7 dummy.
+<strong>Neither current stack fits as drawn.</strong> On Option A, J7 hits the lid and ASIC J3 overlaps the floor by 0.50 mm in both versions. Option B is 58.69 mm long, beyond the 51.80 mm housing. The model uses the historical V7 dummy.
 <a href="#fit-review">See fit review ↓</a>
 </div>
 <div class="boxworkspace">
@@ -69,7 +69,7 @@
 <section id="fit-review" class="boxsection">
 <div class="boxrow"><h2>Fit with current boards</h2><a href="COMPATIBILITY.md">Measurement notes ↗</a></div>
 <div class="boxgrid">
-<article><h3>Option A · Lid interference</h3><p>The fitted 6 mm J7 pin intersects a rear lid post in both V19 orientations when the stack is aligned to the original dummy. The shorter board outline alone does not establish clearance.</p><div class="boxlinks"><a href="../fab-review/fpga-ldo-a-v46/">FPGA-LDO A V46</a><a href="../fab-review/frontend-v26/">Frontend V26</a></div></article>
+<article><h3>Option A · Lid and floor interference</h3><p>The fitted 6 mm J7 pin intersects a rear lid post in both V19 orientations when the stack is aligned to the original dummy. J3 on the lowest ASIC board also extends 0.50 mm into both floors. The historical dummy omits this socket.</p><div class="boxlinks"><a href="../?focus=box">See both conflicts in 3D →</a><a href="../fab-review/fpga-ldo-a-v46/">FPGA-LDO A V46</a><a href="../fab-review/frontend-v26/">Frontend V26</a></div></article>
 <article><h3>Option B · Length conflict</h3><p>The board stack spans 58.69 mm along the cable axis, 6.89 mm beyond the outside length of the housing even before cable clearance. Revise the enclosure and dry-fit both stacks before use.</p><div class="boxlinks"><a href="../fab-review/option-b-ldo-v20/">LDO B V20</a><a href="../fab-review/option-b-router-v3-l4/">Router V4</a></div></article>
 </div>
 <div class="boxlinks boxcurrent"><b>Current models</b><a href="../presentation/meetings/2026-11-11-v1/assets/print-models/index.html?v=20261212-v9&amp;model=stack">Option A stack</a><a href="../presentation/meetings/2026-11-11-v1/assets/print-models/index.html?v=20261212-v9&amp;model=stack_b">Option B stack</a><a href="../presentation/meetings/2026-11-11-v1/assets/print-models/downloads/Board_3D_Models_All_V9.zip" download>V9 STEP + STL ↓</a></div>
