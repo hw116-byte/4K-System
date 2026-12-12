@@ -1,4 +1,4 @@
-// boards shown in the 9 Dec deck: KiCad sheets (paths from assets/) and 3D models, read from fab-review/ pages
+// 9 Dec deck. Native sheets in history/ are byte-identical to the paths this deck used at c4144ed. Model paths are unchanged.
 window.BOARDS={
  "hdmi-v46": {
   "name": "HDMI Extension Board",
@@ -6,7 +6,7 @@ window.BOARDS={
   "sheets": [
    {
     "name": "Top sheet",
-    "src": "../../../../boards/1_HDMI_Extension_Board_V46/project/HDMI_Extension_Board_V46.kicad_sch"
+    "src": "history/HDMI_Extension_Board_V46.kicad_sch"
    }
   ],
   "glb": "../../../../fab-review/hdmi-v46/3d/models/hdmi-v46.glb",
@@ -18,7 +18,7 @@ window.BOARDS={
   "sheets": [
    {
     "name": "Top sheet",
-    "src": "../../../../boards/2_Frontend_FPGA_Board_14_Layers_V25/V25_Frame_V14/project/Artix_Frontend_8L_V3.kicad_sch"
+    "src": "history/Artix_Frontend_8L_V3.kicad_sch"
    }
   ],
   "glb": "../../../../fab-review/frontend-v25/3d/models/frontend-v25.glb",
@@ -30,7 +30,7 @@ window.BOARDS={
   "sheets": [
    {
     "name": "Top sheet",
-    "src": "../../../../boards/8_Frontend_Breakout_Board_V3/project/Frontend_Breakout_V3.kicad_sch"
+    "src": "history/Frontend_Breakout_V3.kicad_sch"
    }
   ],
   "glb": "models/breakout-v3-full.glb",
@@ -42,7 +42,7 @@ window.BOARDS={
   "sheets": [
    {
     "name": "Top sheet",
-    "src": "../../../../boards/3_FPGA_LDO_Option_A_V41/Test_Pad_Plan_B_Layout_V41_Frame_V12/project/FPGA_LDO_A_Layout_V41.kicad_sch"
+    "src": "history/FPGA_LDO_A_Layout_V41.kicad_sch"
    }
   ],
   "glb": "../../../../fab-review/fpga-ldo-a-v41/3d/models/fpga-ldo-a-v41.glb",
@@ -54,7 +54,7 @@ window.BOARDS={
   "sheets": [
    {
     "name": "Top sheet",
-    "src": "../../../../boards/6_Option_B_Router_V3_and_LDO_Board_V3/router_V3_layout_V4/project/Option_B_Router_V3.kicad_sch"
+    "src": "history/Option_B_Router_V3.kicad_sch"
    }
   ],
   "glb": "../../../../fab-review/option-b-router-v3-l4/3d/models/optb-router-v3-l4.glb",
@@ -66,15 +66,15 @@ window.BOARDS={
   "sheets": [
    {
     "name": "Top sheet",
-    "src": "../../../../boards/6_Option_B_Router_V3_and_LDO_Board_V3/ldo_board_V3_layout_V16/project/Option_B_LDO_V3.kicad_sch"
+    "src": "history/Option_B_LDO_V3.kicad_sch"
    },
    {
     "name": "Frontend_And_Regulators",
-    "src": "../../../../boards/6_Option_B_Router_V3_and_LDO_Board_V3/ldo_board_V3_layout_V16/project/Option_B_LDO_V3_Frontend_And_Regulators.kicad_sch"
+    "src": "history/Option_B_LDO_V3_Frontend_And_Regulators.kicad_sch"
    },
    {
     "name": "Router_Interface",
-    "src": "../../../../boards/6_Option_B_Router_V3_and_LDO_Board_V3/ldo_board_V3_layout_V16/project/Option_B_LDO_V3_Router_Interface.kicad_sch"
+    "src": "history/Option_B_LDO_V3_Router_Interface.kicad_sch"
    }
   ],
   "glb": "../../../../fab-review/option-b-ldo-v16/3d/models/optb-ldo-v16.glb",
@@ -86,19 +86,19 @@ window.BOARDS={
   "sheets": [
    {
     "name": "Top sheet",
-    "src": "../../../../boards/7_4K_Direct_LDO_Carrier_V7_Layout_V11/project/4K_Carrier_Layout_V12.kicad_sch"
+    "src": "history/4K_Carrier_Layout_V12.kicad_sch"
    },
    {
     "name": "XEM_Power_USB",
-    "src": "../../../../boards/7_4K_Direct_LDO_Carrier_V7_Layout_V11/project/4K_Carrier_XEM_Power_USB.kicad_sch"
+    "src": "history/4K_Carrier_XEM_Power_USB.kicad_sch"
    },
    {
     "name": "ASIC_Rails",
-    "src": "../../../../boards/7_4K_Direct_LDO_Carrier_V7_Layout_V11/project/4K_Carrier_ASIC_Rails.kicad_sch"
+    "src": "history/4K_Carrier_ASIC_Rails.kicad_sch"
    },
    {
     "name": "Router_Interface",
-    "src": "../../../../boards/7_4K_Direct_LDO_Carrier_V7_Layout_V11/project/4K_Carrier_Router_Interface.kicad_sch"
+    "src": "history/4K_Carrier_Router_Interface.kicad_sch"
    }
   ],
   "glb": "../../../../fab-review/4k-direct-ldo-v7-l12/3d/models/carrier-4k-v7-l12.glb",
@@ -110,7 +110,7 @@ window.BOARDS={
   "sheets": [
    {
     "name": "Top sheet",
-    "src": "../../../../boards/4_ASIC_Boards_V16/ASIC_Top_Board_V16/ASIC_Top_Board_V16.kicad_sch"
+    "src": "history/ASIC_Top_Board_V16.kicad_sch"
    }
   ],
   "glb": "../../../../fab-review/asic-top-v16/3d/models/asic-top-v16.glb",
@@ -122,7 +122,7 @@ window.BOARDS={
   "sheets": [
    {
     "name": "Top sheet",
-    "src": "../../../../boards/4_ASIC_Boards_V16/ASIC_Bottom_Board_V16/ASIC_Bottom_Board_V16.kicad_sch"
+    "src": "history/ASIC_Bottom_Board_V16.kicad_sch"
    }
   ],
   "glb": "../../../../fab-review/asic-bottom-v16/3d/models/asic-bottom-v16.glb",
@@ -134,7 +134,7 @@ window.BOARDS={
   "sheets": [
    {
     "name": "Top sheet",
-    "src": "../../../../boards/10_Simulator_Routing_Board_V1/project/Sim_Routing_Board_V1.kicad_sch"
+    "src": "history/Sim_Routing_Board_V1.kicad_sch"
    }
   ],
   "glb": null,

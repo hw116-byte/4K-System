@@ -1,6 +1,6 @@
 # G-chip Direct LDO Carrier · V6 · BOM metadata V2
 
-**12 December 2026 · Engineering review only.** Built design. Reconfirm repeat-build sourcing and placement.
+**12 December 2026.** Built design. Reconfirm repeat-build sourcing and placement.
 
 Existing single-chip carrier. V6 copper retained and four sourcing fields completed in the review BOM.
 

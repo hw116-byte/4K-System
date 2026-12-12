@@ -1,6 +1,6 @@
 # Simulator Routing Board · V2
 
-**12 December 2026 · Engineering review only.** Use complementary firmware. Check reset and backfeed.
+**12 December 2026.** Use complementary firmware. Check reset and backfeed.
 
 Forty added ground vias reduce the largest signal-to-ground via distance from 4.233 to 1.115 mm.
 

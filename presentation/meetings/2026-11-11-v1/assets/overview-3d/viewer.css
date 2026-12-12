@@ -35,3 +35,8 @@
 .board-files a{display:inline-block;color:#07585e;background:#eff7f7;border-radius:3px;padding:6px 7px;text-decoration:none}
 .board-files a:hover,.board-files a:focus{color:white;background:#126a71}
 .board-files span{font-size:12px;color:#53656b}
+
+#backend-box-v19{display:inline-flex;gap:6px;align-items:center;white-space:nowrap;font-weight:600;color:white;background:#126a71;border:1px solid #126a71;border-radius:3px;padding:6px 10px;text-decoration:none}
+#backend-box-v19:hover{background:#095259}
+#backend-box-v19:focus-visible{outline:2px solid #172a32;outline-offset:2px}
+#boxbtn{color:#53656b}

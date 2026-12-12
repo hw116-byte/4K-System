@@ -1,6 +1,6 @@
 # ASIC Bottom Board · V17
 
-**12 December 2026 · Engineering review only.** Hold for 12 BIT pins and 111 different-net via pairs.
+**12 December 2026.** Hold for 12 BIT pins and 111 different-net via pairs.
 
 Two ASICs on the bottom board. V17 restores libraries and corrects schematic wiring and labels.
 

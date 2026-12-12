@@ -1,0 +1,25 @@
+board,net,confirmed pads,pull resistor,fitted value,pull supply,part code,path and hardware gate
+HDMI,FE_5V_RAW,C704.1 C705.1 C706.1 C707.1 C708.1 C763.1 Q3.5 Q3.6 Q3.7 Q3.8 R700.2 R731.1 R732.1 R733.1 TP700.1 U700.5 U700.8 U700.9 U709.1,,,,,U700 before protection. No R703 pull-up on this side.
+HDMI,FE_5V,C711.1 C712.1 C713.1 C714.1 C715.1 C716.1 C717.1 C718.1 D709.1 Q3.1 Q3.2 Q3.3 R703.2 R721.2 R722.2 R723.2 R724.2 R725.2 R726.2 R727.2 R728.2 TP741.1 U701.1 U702.1 U703.1 U704.1 U705.1 U706.1 U707.1 U708.1 U709.7,,,,,Q3 protected output supplies the eight switches and R703.
+HDMI,PORT_ENABLE,R703.1 TP736.1 U700.13 U701.3 U702.3 U703.3 U704.3 U705.3 U706.3 U707.3 U708.3,R703,10k,FE_5V,C98220,U700 PG releases all eight ports together. Capture TP700/741/736/740.
+FE,VIN_5V,C206.1 C207.1 C209.1 J1.32 J3.19 TP14.1 TP56.1 U16.13 U16.14 U16.4,,,,,J3.19 to U16 and J1.32. External backfeed path if BO powered.
+FE,VIN_3V3,C1.1 C102.1 C103.1 C12.1 C208.1 C21.1 C44.1 C48.1 C75.1 C82.1 C83.1 C85.1 J2.68 J2.69 J2.70 R3.1 R43.1 R47.1 R59.1 R66.1 R9.1 TP2.1 TP48.1 U10.11 U10.3 U10.6 U11.5 U12.4 U13.13 U13.14 U16.10 U16.3 U16.8 U16.9 U2.13 U2.14 U2.4 U3.13 U3.14 U4.13 U4.14 U5.4 U6.4,,,,,U16 to J2.68–70. Compare across contacts on startup and load.
+FE,PG_CORE_1V0,R3.2 TP23.1 U10.1 U2.12 U3.4,R3,4.99k,VIN_3V3,C273265,U2 starts U3 and U10.
+FE,PG_AUX_1V8,R66.2 TP19.1 U3.12 U4.4,R66,10k,VIN_3V3,C106225,U3 starts U4. Confirm the retained schematic ERC exception by measurement.
+FE,EN_GTPWR_1V5,R58.2 TP45.1 U1.M15 U15.3,R58,4.99k,VCCO_1V5,C273265,M15 must remain high.
+FE,EN_GTPWR_3V3,R57.1 U13.4 U15.4,,,,,Translated enable for U13.
+FE,PG_GTP_1V4,R43.2 U13.12 U5.5,R43,4.99k,VIN_3V3,C273265,U13 starts U5.
+FE,BOOT_RAILS_PG_3V3,R9.2 TP10.1 TP49.1 U12.3 U4.12 U5.3 U6.5,R9,22k,VIN_3V3,C474416,U4 and U5 jointly release U6 and U12 MR. Verify low ≤0.40 V and high >70% of VIN_3V3.
+FE,BOOT_RESET_N,R47.2 TP28.1 U11.1 U11.3 U12.6 U14.2,,,,,U12 to dual open-drain reset and SPI buffer enable. Check U6 output separately.
+FE,FPGA_INIT_B,R18.2 TP11.1 TP51.1 U1.T10 U11.4,,,,,Monitor until configuration starts.
+FE,FPGA_PROGRAM_B,R17.2 TP35.1 U1.P10 U11.6,,,,,Verify both GT rails before release.
+A,VIN_5V,J1.32 TP10.1,,,,,Exposed at TP10 only. Leave unpowered from this end.
+A,VIN_3V3,C1.1 C11.1 C2.1 C201.1 C3.1 C301.1 C401.1 C501.1 C601.1 C701.1 C801.1 J2.68 J2.69 J2.70 L11.1 TP1.1 TP4.1 TP40.1 TP45.1 U1.5 U1.8 U2.1 U2.2 U2.3 U2.6 U3.3 U3.4 U4.3 U4.4 U5.3 U5.4 U6.1 U6.2 U6.3 U6.6 U7.3 U7.4 U8.1 U8.2 U8.3 U8.6,,,,,Shared FE supply. Confirm contact sharing on J2.68–70.
+A,FE_RESET_SHARED,J2.54 J3.65 J4.65 R16.1 TP28.1,R16,10k,GND,C25744,Active polarity and release order require silicon-owner approval.
+A,CHIP_RESET_SHARED,J2.58 J3.71 J4.71 R19.1,R19,10k,ASIC_DVDD,C25744,Check mixed-power states and the application reset sequence.
+BL,VIN_5V,J1.32 TP10.1,,,,,Exposed at TP10 only. Leave unpowered from this end.
+BL,VIN_3V3,C1.1 C11.1 C2.1 C201.1 C3.1 C301.1 C401.1 C501.1 C601.1 C701.1 C801.1 J2.68 J2.69 J2.70 L11.1 TP1.1 TP23.1 TP26.1 TP4.1 U1.5 U1.8 U2.1 U2.2 U2.3 U2.6 U3.1 U3.3 U4.1 U4.3 U5.1 U5.3 U6.1 U6.2 U6.3 U6.6 U7.1 U7.3 U8.1 U8.2 U8.3 U8.6,,,,,Shared FE supply. Confirm contact sharing on J2.68–70.
+BL,FE_RESET_SHARED,J2.54 J5.65 J6.66 R16.1,R16,10k,GND,C25744,Active polarity and release order require silicon-owner approval.
+BL,CHIP_RESET_SHARED,J2.58 J5.71 J6.72 R19.1,R19,10k,ASIC_DVDD,C25744,Check mixed-power states and the application reset sequence.
+C4,FE_RESET_SHARED,J5.65 J6.66 MC1.39 R16.1,R16,10k,GND,C25744,Active polarity and release order require silicon-owner approval.
+C4,CHIP_RESET_SHARED,J5.71 J6.72 MC1.27 R19.1,R19,10k,ASIC_DVDD,C25744,Check mixed-power states and the application reset sequence.

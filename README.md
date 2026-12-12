@@ -10,28 +10,30 @@ The board index identifies the current designs. The earlier site
 - **Direct LDO carrier datasheet and programming guide** (XEM8305 pin map, XDC, power-up): [direct-ldo/datasheet/](https://hw116-byte.github.io/4K-System/direct-ldo/datasheet/) · [XDC](direct-ldo/datasheet/Direct_LDO_Carrier_V6_XEM8305.xdc)
 - **Boards for fab review (schematic + PCB in the browser):** [fab-review/](https://hw116-byte.github.io/4K-System/fab-review/)
 - **KiCad projects and fab files:** [boards/](boards/)
-- **12 December 2026** · [Board index and review findings](boards/START_HERE.md) · [Fit comparison](boards/Review_V2/fit.png) · [Native checks](boards/Review_V2/native_results.csv) · [Drill coverage](boards/Review_V2/coverage.csv)
-- **Fabrication on hold** · Use A layout V43 in frame V14 with Frontend V25 in frame V14 and the original 1.5 mm sockets. The previous V41 order was cancelled. Resolve assembly fit, HDI processing, ASIC bonds and drill spacing, power, sourcing and timing before authorizing a build.
+- [Complete Option B package](https://hw116-byte.github.io/4K-System/fab-review/option-b/) · [Backend Box V19](https://hw116-byte.github.io/4K-System/backend-box/) · [Mechanical fit findings](backend-box/COMPATIBILITY.md)
+- **12 December 2026** · [Board index](boards/START_HERE.md) · [Fit diagram](boards/Review_V3/fit.png) · [KiCad checks](boards/Review_V3/native_results.csv) · [Drill records](boards/Review_V3/coverage.csv)
 
-## Boards
+## Current hardware
 
-The 11 active designs below were checked from the same local set that supplies the browser viewers. The 4K Simulator Carrier is retained as historical documentation. Older guides, meeting illustrations and the V1 system PDF reflect the revisions they identify.
+HDMI Extension Board V48 is selected for prototype fabrication. Use Frontend V26 in frame V15 with Option A V46 in frame V17 or with Router V4 and LDO V20. The original 1.50 mm sockets stay in place. Both ASIC boards remain on hold for bond assignments and drill spacing. Confirm the first article before powered integration.
+
+[Backend Box V19](https://github.com/hw116-byte/backend-box) uses a V7 bench dummy. The present Option A J7 intersects both lid variants. Option B exceeds the housing length. Neither assembly fits the historical enclosure as drawn. Bench reference only.
 
 | Board | Revision | Downloads |
 |---|---|---|
-| [HDMI Extension Board](https://hw116-byte.github.io/4K-System/fab-review/hdmi-v47/) | V47 | [Project](boards/1_HDMI_Extension_Board_V47/HDMI_Extension_Board_V47_KiCad.zip) · [Notes](boards/1_HDMI_Extension_Board_V47/REVIEW.md) |
-| [Frontend FPGA Board](https://hw116-byte.github.io/4K-System/fab-review/frontend-v25/) | V25 · schematic V67 · frame V14 · 1.5 mm | [Project](boards/2_Frontend_FPGA_Board_14_Layers_V25/V25_Frame_V14/Artix_Frontend_14L_V25_Bare_KiCad_Package_V2.zip) · [Notes](boards/2_Frontend_FPGA_Board_14_Layers_V25/V25_Frame_V14/REVIEW.md) |
-| [FPGA-LDO PCB · Option A](https://hw116-byte.github.io/4K-System/fab-review/fpga-ldo-a-v43/) | Layout V43 · schematic V49 · frame V14 | [Project](boards/3_FPGA_LDO_Option_A_V43/Test_Pad_Plan_B_Layout_V43_Frame_V14/FPGA_LDO_A_Layout_V43_KiCad.zip) · [Notes](boards/3_FPGA_LDO_Option_A_V43/Test_Pad_Plan_B_Layout_V43_Frame_V14/REVIEW.md) |
+| [HDMI Extension Board](https://hw116-byte.github.io/4K-System/fab-review/hdmi-v48/) | V48 | [Project](boards/1_HDMI_Extension_Board_V48/HDMI_Extension_Board_V48_KiCad.zip) · [Notes](boards/1_HDMI_Extension_Board_V48/REVIEW.md) |
+| [Frontend FPGA Board](https://hw116-byte.github.io/4K-System/fab-review/frontend-v26/) | V26 · schematic V68 · frame V15 · 1.5 mm | [Project](boards/2_Frontend_FPGA_Board_14_Layers_V26/V26_Frame_V15/Artix_Frontend_14L_V26_Bare_KiCad_Package_V1.zip) · [Notes](boards/2_Frontend_FPGA_Board_14_Layers_V26/V26_Frame_V15/REVIEW.md) |
+| [FPGA-LDO PCB · Option A](https://hw116-byte.github.io/4K-System/fab-review/fpga-ldo-a-v46/) | Layout V46 · schematic V52 · frame V17 | [Project](boards/3_FPGA_LDO_Option_A_V46/Test_Pad_Plan_B_Layout_V46_Frame_V17/FPGA_LDO_A_Layout_V46_KiCad.zip) · [Notes](boards/3_FPGA_LDO_Option_A_V46/Test_Pad_Plan_B_Layout_V46_Frame_V17/REVIEW.md) |
 | [ASIC Top Board](https://hw116-byte.github.io/4K-System/fab-review/asic-top-v17/) | V17 | [Project](boards/4_ASIC_Boards_V17/ASIC_Top_Board_V17_KiCad.zip) · [Notes](boards/4_ASIC_Boards_V17/Review_ASIC_Top_Board_V17.md) |
 | [ASIC Bottom Board](https://hw116-byte.github.io/4K-System/fab-review/asic-bottom-v17/) | V17 | [Project](boards/4_ASIC_Boards_V17/ASIC_Bottom_Board_V17_KiCad.zip) · [Notes](boards/4_ASIC_Boards_V17/Review_ASIC_Bottom_Board_V17.md) |
 | [G-chip Direct LDO Carrier](https://hw116-byte.github.io/4K-System/fab-review/g-chip-direct-ldo-v6/) | V6 · BOM metadata V2 | [Project](boards/5_Direct_LDO_Carrier_V6/G_chip_Carrier_V6_KiCad.zip) · [Notes](boards/5_Direct_LDO_Carrier_V6/REVIEW.md) |
 | [Option B Router](https://hw116-byte.github.io/4K-System/fab-review/option-b-router-v3-l4/) | V3 · layout V4 · schematic V5 | [Project](boards/6_Option_B_Router_V3_and_LDO_Board_V3/router_V3_layout_V4/Router_Layout_V4_Schematic_V5_KiCad.zip) · [Notes](boards/6_Option_B_Router_V3_and_LDO_Board_V3/router_V3_layout_V4/REVIEW.md) |
-| [Option B LDO Board](https://hw116-byte.github.io/4K-System/fab-review/option-b-ldo-v18/) | V3 · layout V18 · schematic V8 | [Project](boards/6_Option_B_Router_V3_and_LDO_Board_V3/ldo_board_V3_layout_V18/LDO_Layout_V18_Schematic_V8_KiCad.zip) · [Notes](boards/6_Option_B_Router_V3_and_LDO_Board_V3/ldo_board_V3_layout_V18/REVIEW.md) |
-| [4K Direct LDO Carrier](https://hw116-byte.github.io/4K-System/fab-review/4k-direct-ldo-v7-l14/) | V7 · layout V14 | [Project](boards/7_4K_Direct_LDO_Carrier_V7_Layout_V14/4K_Carrier_Layout_V14_KiCad.zip) · [Notes](boards/7_4K_Direct_LDO_Carrier_V7_Layout_V14/REVIEW.md) |
+| [Option B LDO Board](https://hw116-byte.github.io/4K-System/fab-review/option-b-ldo-v20/) | V3 · layout V20 · schematic V10 | [Project](boards/6_Option_B_Router_V3_and_LDO_Board_V3/ldo_board_V3_layout_V20/LDO_Layout_V20_Schematic_V10_KiCad.zip) · [Notes](boards/6_Option_B_Router_V3_and_LDO_Board_V3/ldo_board_V3_layout_V20/REVIEW.md) |
+| [4K Direct LDO Carrier](https://hw116-byte.github.io/4K-System/fab-review/4k-direct-ldo-v7-l15/) | V7 · layout V15 · schematic V10 | [Project](boards/7_4K_Direct_LDO_Carrier_V7_Layout_V15/4K_Carrier_Layout_V15_KiCad.zip) · [Notes](boards/7_4K_Direct_LDO_Carrier_V7_Layout_V15/REVIEW.md) |
 | [Frontend Breakout Board](https://hw116-byte.github.io/4K-System/fab-review/frontend-breakout-v5/) | V5 | [Project](boards/8_Frontend_Breakout_Board_V5/Frontend_Breakout_V5_KiCad.zip) · [Notes](boards/8_Frontend_Breakout_Board_V5/REVIEW.md) |
 | [Simulator Routing Board](https://hw116-byte.github.io/4K-System/fab-review/simulator-routing-board-v2/) | V2 | [Project](boards/10_Simulator_Routing_Board_V2/Sim_Routing_Board_V2_KiCad.zip) · [Notes](boards/10_Simulator_Routing_Board_V2/REVIEW.md) |
 
-[File hashes](boards/SHA256SUMS.txt) · [V8 printable models](presentation/meetings/2026-11-11-v1/assets/print-models/downloads/Board_3D_Models_All_V8.zip) · [Retired carrier](boards/9_4K_Simulator_Carrier_V2/)
+[File hashes](boards/SHA256SUMS.txt) · [V9 printable models](presentation/meetings/2026-11-11-v1/assets/print-models/downloads/Board_3D_Models_All_V9.zip) · [Retired carrier](boards/9_4K_Simulator_Carrier_V2/)
 
 ## Earlier updates
 

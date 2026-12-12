@@ -1,0 +1,62 @@
+.boxpage{--ink:#142f38;--accent:#096c70;--line:#dbe4e7;--muted:#526a72;font:15px/1.48 system-ui,sans-serif;color:var(--ink);max-width:1720px;margin:0 auto;background:#f6f9fa;padding:24px clamp(16px,3vw,54px) 56px}
+.boxpage a{color:var(--accent);text-decoration:none;font-weight:600}
+.boxpage a:hover{text-decoration:underline}
+.boxpage h1,.boxpage h2,.boxpage h3,.boxpage p{margin:0}
+.boxpage h1{font-size:clamp(30px,2.6vw,43px);letter-spacing:-.04em;line-height:1.1}
+.boxpage h1 span{color:var(--accent);font-weight:500}
+.boxpage h2{font-size:17px;letter-spacing:-.02em;line-height:1.3}
+.boxpage h3{font-size:16px}
+.boxpage button{display:inline-flex;align-items:center;justify-content:center;font:600 13px/1.2 system-ui,sans-serif;color:var(--ink);border:1px solid var(--line);border-radius:7px;min-height:35px;padding:6px 12px}
+.boxpage button[aria-pressed=true]{background:var(--accent);color:white;border-color:var(--accent)}
+.boxpage button:hover{border-color:var(--accent)}
+.boxpage :focus-visible{outline:3px solid #eaaf49;outline-offset:2px}
+.boxpage :is(.boxtitle,.boxlinks,.boxrow,.boxangles,.boxactions){display:flex;align-items:center;gap:8px}
+.boxpage :is(.boxtitle,.boxrow){justify-content:space-between}
+.boxpage :is(.boxtitle,.boxlinks){flex-wrap:wrap}
+.boxpage .boxlinks{gap:10px 20px;font-size:14px}
+.boxpage .boxlabel{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--accent);margin-bottom:5px}
+.boxpage .boxwarning{background:#fff6e4;color:#654417;border:1px solid #eed7a6;border-left:4px solid #cf8421;border-radius:8px;margin:17px 0;padding:11px 15px;font-size:14px}
+.boxpage .boxwarning a{white-space:nowrap;margin-left:5px}
+.boxpage .boxworkspace{display:grid;grid-template-columns:minmax(0,1fr) 345px;gap:16px}
+.boxpage :is(.boxstage,.boxpanel,.boxsection){min-width:0;border:1px solid var(--line);border-radius:14px;background:white;box-shadow:0 3px 12px #16374605}
+.boxpage .boxstage{display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;min-height:clamp(530px,calc(100dvh - 286px),900px);background:radial-gradient(ellipse at center,#fff 26%,#f1f6f8)}
+.boxpage .boxstage.expanded{position:fixed;inset:0;z-index:9999;min-height:0;border:0;border-radius:0}
+.boxpage .boxbar{padding:14px 16px 0}
+.boxpage .boxfield{position:relative;min-height:0}
+.boxpage #cad{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+.boxpage #cad:active{cursor:grabbing}
+.boxpage .boxempty{position:absolute;inset:40% 0 auto;text-align:center}
+.boxpage .boxfoot{padding:0 16px 12px}
+.boxpage small{display:block;font-size:12px;color:var(--muted)}
+.boxpage #scale{height:7px;border:solid var(--muted);border-width:0 1px 1px;position:relative;margin:16px 0 4px 12px}
+.boxpage #scale span{position:absolute;bottom:6px;left:50%;transform:translateX(-50%);font-size:12px;white-space:nowrap}
+.boxpage .boxexplode{background:white;display:grid;align-items:center;grid-template-columns:auto minmax(0,1fr) auto;gap:18px;padding:14px 16px;border-radius:0 0 14px 14px;border-top:1px solid var(--line)}
+.boxpage input{cursor:pointer;accent-color:var(--accent)}
+.boxpage input[type=range]{width:100%;min-width:0;margin:0;height:28px;display:block}
+.boxpage .boxpanel{display:flex;flex-direction:column;justify-content:space-evenly;font-size:13px}
+.boxpage .boxpanel section{padding:18px 20px}
+.boxpage .boxpanel section+section{border-top:1px solid var(--line)}
+.boxpage .boxchoices,.boxpage .boxparts{display:grid;grid-template-columns:1fr 1fr;gap:10px 6px;margin:14px 0 0}
+.boxpage .boxchoices button{padding-inline:5px}
+.boxpage .boxdims{margin-top:12px}
+.boxpage .boxparts label{display:flex;align-items:center;gap:6px;cursor:pointer}
+.boxpage .boxparts input{margin:0;width:16px;height:16px}
+.boxpage .boxparts i{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--swatch)}
+.boxpage .boxtext{color:var(--accent);padding:0;border:0;min-height:auto}
+.boxpage .boxgap{margin:12px 0;background:#eff6f7;border-radius:8px;padding:9px 11px}
+.boxpage .boxgap strong{font-size:20px;font-variant-numeric:tabular-nums;color:var(--accent)}
+.boxpage .boxgap strong.collision{color:#ad390f}
+.boxpage #motion{font-variant-numeric:tabular-nums;font-weight:600}
+.boxpage #reason{margin:3px 0 7px}
+.boxpage .boxsection{margin-top:20px;padding:clamp(16px,2vw,30px);scroll-margin-top:108px}
+.boxpage .boxsection h2{font-size:22px}
+.boxpage .boxsection>.boxrow{flex-wrap:wrap;font-size:14px}
+.boxpage .boxgrid{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:20px}
+.boxpage .boxgrid p{margin:7px 0 14px;color:var(--muted);max-width:72ch}
+.boxpage .boxcurrent{margin-top:18px;border-top:1px solid var(--line);padding-top:16px}
+.boxpage .boxdownloads{margin-bottom:12px}
+.boxpage .boxdownloads a{display:flex;align-items:center;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line);font-size:14px}
+.boxpage .boxdownloads b{padding:3px 8px;font-size:11px;color:var(--muted);background:#edf4f5;border-radius:5px}
+@media(max-width:970px){.boxpage .boxworkspace{grid-template-columns:1fr}.boxpage .boxstage{min-height:0;height:clamp(415px,60dvh,650px)}.boxpage .boxstage.expanded{height:100dvh}.boxpage .boxpanel{display:grid;grid-template-columns:1fr 1fr}.boxpage .boxpanel section:last-child{grid-column:1/-1}.boxpage .boxpanel section:nth-child(2){border:0}}
+@media(max-width:700px){.boxpage{padding:16px 12px 32px}.boxpage .boxpanel,.boxpage .boxgrid{grid-template-columns:1fr}.boxpage .boxpanel section:nth-child(2){border-top:1px solid var(--line)}.boxpage .boxstage{height:clamp(350px,49dvh,520px)}.boxpage :is(.boxbar,.boxfoot,.boxexplode){padding:9px}.boxpage button{font-size:12px;padding:6px 8px}.boxpage :is(.boxangles,.boxactions,.boxbar){gap:3px}.boxpage .boxfoot small{display:none}.boxpage .boxexplode{gap:9px}.boxpage .boxwarning{font-size:13px;margin:12px 0}.boxpage .boxpanel section{padding:16px}.boxpage .boxlinks{font-size:13px}.boxpage .boxbar{flex-wrap:wrap}}
+@media(max-width:400px){.boxpage .boxbar button{padding:5px}.boxpage .boxparts label{font-size:12px}}

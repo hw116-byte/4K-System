@@ -21,15 +21,15 @@ main{padding:18px 22px 40px;max-width:1100px}h2{font-size:17px;margin:0 0 10px}t
 <div class="controls"><div class="approach" role="group" aria-label="View"><button data-view="pair" aria-pressed="true">Between two 4K carriers</button><button data-view="artix" aria-pressed="false">Over the Artix-7 headstage</button><button data-view="top" aria-pressed="false">Routing board · top</button><button data-view="bottom" aria-pressed="false">Routing board · bottom</button></div><div class="tools"><button id="apart" aria-pressed="false">Pull apart</button><button id="names" aria-pressed="true">Show names</button><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="fit">Fit view</button></div></div>
 <div id="stage"><canvas id="canvas" aria-label="Interactive 3D view of the Simulator Routing Board between two drive boards. Drag to rotate, scroll to zoom."></canvas><div id="loading">Loading four board models…</div><div id="labels"></div><div id="tip" hidden></div>
 <aside id="card" hidden><button id="card-close" aria-label="Close">×</button><span id="card-kicker"></span><strong id="card-name"></strong><p id="card-role"></p></aside></div>
-<div class="caption">Simulator Routing Board V2 · 4K Direct LDO Carrier V7 layout V14 · Option B LDO V3 layout V18 · Frontend FPGA Board V25. Drag to rotate, scroll to zoom or select a board for details.</div>
+<div class="caption">Simulator Routing Board V2 · 4K Direct LDO Carrier V7 layout V15 · Option B LDO V3 layout V20 · Frontend FPGA Board V26. Drag to rotate, scroll to zoom or select a board for details.</div>
 <main>
 <h2>Assembly choices</h2>
 <p><b>Engineering review only.</b> Both ends need complementary FPGA firmware. Two controller images could drive the same 33 control nets. Verify reset pull-ups, bank voltages and powered-off I/O behavior before connecting hardware. Shared reset links can backfeed DVDD even with the power contacts left open.</p>
 <table><thead><tr><th>Part</th><th>Position</th><th>Connection</th></tr></thead><tbody>
 <tr><td><b>Simulator Routing Board V2</b></td><td>22.69 × 10.47 mm · 4 layers · 1.60 mm thick</td><td>J4 lies below J1 and J3 below J2. V2 adds 40 ground vias and retains all 128 signal vias.</td></tr>
-<tr><td><b>Upper 4K Direct LDO Carrier V7</b> · layout V14</td><td>Upright, rotated one quarter turn</td><td>J5 mates with J1 and J6 with J2. This carrier would generate simulated ASIC data.</td></tr>
-<tr><td><b>Lower option 1 · second 4K carrier</b> · layout V14</td><td>Turned over</td><td>J5 mates with J3 and J6 with J4. This carrier would receive the simulated data.</td></tr>
-<tr><td><b>Lower option 2 · Artix-7 headstage</b></td><td>Option B LDO layout V18 under the routing board, Frontend V25 above the LDO board</td><td>The LDO board mates through J5 and J6. The Frontend mates through J1 and J2 to read the signals.</td></tr>
+<tr><td><b>Upper 4K Direct LDO Carrier V7</b> · layout V15</td><td>Upright, rotated one quarter turn</td><td>J5 mates with J1 and J6 with J2. This carrier would generate simulated ASIC data.</td></tr>
+<tr><td><b>Lower option 1 · second 4K carrier</b> · layout V15</td><td>Turned over</td><td>J5 mates with J3 and J6 with J4. This carrier would receive the simulated data.</td></tr>
+<tr><td><b>Lower option 2 · Artix-7 headstage</b></td><td>Option B LDO layout V20 under the routing board, Frontend V26 above the LDO board</td><td>The LDO board mates through J5 and J6. The Frontend mates through J1 and J2 to read the signals.</td></tr>
 </tbody></table>
 <p>Each face has 128 signal contacts, eight digital ground contacts and 24 open contacts. Seven signals appear on both endpoint connectors, giving 121 distinct endpoint signal nets.</p>
 <p>The model uses native connector centers and nominal 1.50 mm mating gaps. XEM8305 modules, cables and mounting hardware are omitted. Physical fit, signal integrity and powered operation remain unverified.</p>
@@ -44,13 +44,13 @@ const MODELS=(window.MODELS_PATH||'models/');
 const INFO={
  "pair": {
   "name": "Routing board between two 4K carriers",
-  "kicker": "Simulator Routing Board V2 · carrier layout V14",
+  "kicker": "Simulator Routing Board V2 · carrier layout V15",
   "role": "The upper carrier would generate simulated ASIC data. The lower carrier would receive it. Use complementary firmware and check for reset backfeed before connecting hardware."
  },
  "artix": {
   "name": "Routing board over the Artix-7 headstage",
-  "kicker": "Simulator Routing Board V2 · carrier layout V14",
-  "role": "The upper carrier would send simulated data through the routing board and Option B LDO layout V18 to the Frontend V25. Verify I/O directions and power sequencing first."
+  "kicker": "Simulator Routing Board V2 · carrier layout V15",
+  "role": "The upper carrier would send simulated data through the routing board and Option B LDO layout V20 to the Frontend V26. Verify I/O directions and power sequencing first."
  },
  "rt": {
   "name": "Simulator Routing Board V2",
@@ -59,22 +59,22 @@ const INFO={
  },
  "cartop": {
   "name": "4K Direct LDO Carrier V7 · top",
-  "kicker": "Layout V14 · simulator endpoint",
+  "kicker": "Layout V15 · simulator endpoint",
   "role": "A quarter turn aligns J5 and J6 with routing board J1 and J2. This endpoint needs simulator firmware."
  },
  "carbot": {
   "name": "4K Direct LDO Carrier V7 · bottom",
-  "kicker": "Layout V14 · receiving endpoint",
+  "kicker": "Layout V15 · receiving endpoint",
   "role": "The lower carrier faces down. Its plugs J5 and J6 face up into routing board J3 and J4."
  },
  "ldo": {
   "name": "Option B LDO Board V3",
-  "kicker": "Layout V18 · schematic V8",
+  "kicker": "Layout V20 · schematic V10",
   "role": "The routing board takes the place of the Option B router on J5 and J6. The Frontend mates with J1 and J2."
  },
  "fe": {
   "name": "Frontend FPGA Board",
-  "kicker": "V25 · schematic V67 · 14 layers",
+  "kicker": "V26 · schematic V68 · 14 layers",
   "role": "The Frontend would receive simulated ASIC signals through the LDO board and send data over Micro-HDMI."
  }
 };
@@ -97,7 +97,7 @@ function tag(obj,key,label,anchor,below=false){obj.userData={key,label,anchor,be
 const T=1.6,GAP=1.5,LDO_T=1.60,APART=16;   // DF40C stack height 1.5 mm, as under the Option B router
 const base={};let apart=false;
 async function build(){
- const [B,C,L,F]=(await Promise.all(["sim-routing-v2", "carrier-4k-v7-l14", "optb-ldo-v18", "frontend-v25"].map(f=>loader.loadAsync(MODELS+f+'.glb?v=20261212')))).map(g=>compact(g.scene));
+ const [B,C,L,F]=(await Promise.all(["sim-routing-v2", "carrier-4k-v7-l15", "optb-ldo-v20", "frontend-v26"].map(f=>loader.loadAsync(MODELS+f+'.glb?v=20261212r3')))).map(g=>compact(g.scene));
  const put=(m,key,label,anchor,below=false)=>{m.scale.setScalar(1000);const g=new THREE.Group();g.add(m);root.add(tag(g,key,label,anchor,below));return g};
  put(B,'rt','Routing board V2',[.5,.5]);
  // top: 4K carrier upright, a quarter turn so its J5/J6 land on J1/J2; plug face 1.5 mm above the routing board
@@ -105,8 +105,8 @@ async function build(){
  // bottom: second 4K carrier turned over (half turn about the x = z diagonal); plug face 1.5 mm below the routing board
  put(C.clone(),'carbot','4K carrier · receiver',[.5,.75],true).quaternion.set(Math.SQRT1_2,0,Math.SQRT1_2,0);base.carbot=[43.783,-GAP,37.46];
  // Native board origins. FE J1 + LDO J1 and FE J2 + LDO J2 each sum to (213.50, 250.38) mm.
- put(L,'ldo','Option B LDO V18',[.5,.85],true);base.ldo=[0,-GAP-LDO_T,0];
- put(F,'fe','Frontend V25',[.5,.75]).rotation.y=Math.PI;base.fe=[213.50,0,250.38];
+ put(L,'ldo','Option B LDO V20',[.5,.85],true);base.ldo=[0,-GAP-LDO_T,0];
+ put(F,'fe','Frontend V26',[.5,.75]).rotation.y=Math.PI;base.fe=[213.50,0,250.38];
  for(const [t,x,z,y,f] of [['J1 · top board J5',99.783,120.2,T+GAP,'top'],['J2 · top board J6',99.783,125.2,T+GAP,'top'],['J4 · bottom board J6',99.783,120.2,-GAP,'bottom'],['J3 · bottom board J5',99.783,125.2,-GAP,'bottom']])marks.push({text:t,v:new THREE.Vector3(x,y,z),face:f});
  ready=true;
 }

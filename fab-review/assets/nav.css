@@ -1,0 +1,24 @@
+:root{--ink:#142f38;--accent:#096c70;--line:#dbe4e7;--edge:#c5d5d9;--muted:#516871;--paper:white;--type:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+body{font-family:var(--type);color:var(--ink);-webkit-font-smoothing:antialiased}
+#site-nav{background:white;position:relative;z-index:100;border-bottom:1px solid var(--line);font:500 14px/1.35 var(--type);color:var(--ink);text-align:left}
+#site-nav *{box-sizing:border-box}
+#site-nav .nav-in,#site-nav nav,#site-nav .logo4{display:flex;align-items:center}
+#site-nav .nav-in{max-width:1720px;margin:auto;min-height:59px;padding:0 clamp(14px,3vw,55px);gap:24px}
+#site-nav nav{gap:clamp(14px,2vw,38px);margin-left:auto;flex-wrap:nowrap;white-space:nowrap;align-self:stretch}
+#site-nav a{color:var(--ink);text-decoration:none;display:inline-flex;align-items:center}
+#site-nav nav a{height:100%;border-bottom:3px solid transparent;padding-top:3px}
+#site-nav a[aria-current],#site-nav a:hover,#site-nav summary:hover{color:var(--accent)}
+#site-nav a[aria-current]{border-color:var(--accent);font-weight:650}
+#site-nav .logo4{gap:10px;font-size:17px;letter-spacing:-.45px;font-weight:690;white-space:nowrap}
+#site-nav .logo4 i{border-radius:9px;color:white;letter-spacing:-.5px;background:#0b696c;font:700 17px/34px var(--type);width:38px;text-align:center}
+#site-nav details{position:relative}
+#site-nav summary{cursor:pointer;list-style:none;white-space:nowrap;padding:9px 0}
+#site-nav summary::-webkit-details-marker{display:none}
+#site-nav summary:after{content:'⌄';margin-left:6px}
+#site-nav details div{position:absolute;top:100%;right:0;background:white;box-shadow:0 12px 30px #192c3821;padding:7px;border:1px solid var(--line);border-radius:10px;width:222px}
+#site-nav details div a{display:block;padding:10px;border-radius:5px}
+#site-nav details div a:hover{background:#f0f7f7}
+:focus-visible{outline:3px solid #18868b;outline-offset:2px}
+@media(max-width:925px){#site-nav .nav-in{flex-wrap:wrap;gap:0;padding-top:8px;justify-content:space-between}#site-nav nav{order:3;width:100%;overflow-x:auto;margin:0;gap:clamp(13px,3vw,22px);font-size:13px;min-height:44px}#site-nav nav a{height:44px;flex:none}#site-nav details{font-size:13px}#site-nav .logo4{font-size:16px}}
+@media(max-width:510px){#site-nav nav{justify-content:space-between;gap:6px;font-size:12px}}
+@media(max-width:380px){#site-nav nav{font-size:11.5px;gap:5px}#site-nav .nav-in{padding-inline:9px}}

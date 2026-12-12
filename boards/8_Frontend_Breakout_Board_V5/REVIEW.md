@@ -1,6 +1,6 @@
 # Frontend Breakout Board · V5
 
-**12 December 2026 · Engineering review only.** One supply only. Disconnect Micro-HDMI before local power.
+**12 December 2026.** One supply only. Disconnect Micro-HDMI before local power.
 
 Wider 5 V and 3.3 V power paths. Signal traces and connector assignments are retained.
 

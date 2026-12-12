@@ -1,0 +1,16 @@
+{
+  "title": "Frontend FPGA Board V26",
+  "revision": "V26 \u00b7 schematic V68 \u00b7 frame V15 \u00b7 1.5 mm",
+  "sha256": "d9767f998ee84df143c9693ced3132c461aadb6c87b4d0d82ed780b812b29a3f",
+  "defaults": [
+    "F.Cu",
+    "B.Cu"
+  ],
+  "expected": {
+    "copperLayers": 14
+  },
+  "native": "../../../boards/2_Frontend_FPGA_Board_14_Layers_V26/V26_Frame_V15/project/Artix_Frontend_8L_V3.kicad_pcb",
+  "vendor": "../../../presentation/meetings/2026-11-11-v1/assets/layout-viewer/vendor/kicanvas/",
+  "initialPlanes": false,
+  "source_note": "Unmodified copy of the saved native board in boards/."
+}

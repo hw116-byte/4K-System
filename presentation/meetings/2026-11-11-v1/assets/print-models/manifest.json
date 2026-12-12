@@ -1,5 +1,5 @@
 {
- "set": "V8",
+ "set": "V9",
  "generated": "12 Dec 2026",
  "kicad_cli": "10.0.6",
  "units": "mm",
@@ -8,10 +8,10 @@
  "boards": {
   "hdmi": {
    "name": "HDMI Extension Board",
-   "version": "V47",
-   "source": "HDMI_Extension_Board_V47.kicad_pcb",
-   "source_sha256": "1ec51b720ecdcd164c7284f0f3881e23403697b727fa4343bc7ae000173cb29c",
-   "file": "HDMI_Extension_Board_V47",
+   "version": "V48",
+   "source": "HDMI_Extension_Board_V48.kicad_pcb",
+   "source_sha256": "38719278ef1a3fa71227b502c76132abc4d66b196c26cbaa9a76448be17bbbc6",
+   "file": "HDMI_Extension_Board_V48",
    "triangles": 253455,
    "bbox_min": [
     64.67610168457031,
@@ -32,10 +32,10 @@
   },
   "fe": {
    "name": "Frontend FPGA Board",
-   "version": "14 layers V25",
+   "version": "14 layers V26",
    "source": "Artix_Frontend_8L_V3.kicad_pcb",
-   "source_sha256": "12544330a26a624ba1053bbc0f1232585df2571d360f99a5369d64ec3356b3f9",
-   "file": "Frontend_FPGA_Board_V25",
+   "source_sha256": "d9767f998ee84df143c9693ced3132c461aadb6c87b4d0d82ed780b812b29a3f",
+   "file": "Frontend_FPGA_Board_V26",
    "triangles": 119364,
    "bbox_min": [
     102.20999908447266,
@@ -52,14 +52,14 @@
     26.04,
     6.024
    ],
-   "limitations": "Nominal envelopes include the 1.5 mm mating sockets, oscillator and regulator modules."
+   "limitations": "Frame V15 removed. Nominal envelopes include the 1.5 mm mating sockets, oscillator and regulator modules."
   },
   "ldoa": {
    "name": "FPGA-LDO PCB · Option A",
-   "version": "layout V43",
-   "source": "FPGA_LDO_A_Layout_V43.kicad_pcb",
-   "source_sha256": "b27ef88d2611713fc358f178ffb563240d24e261d4d19cdddc2a70f63d2f884d",
-   "file": "FPGA_LDO_A_Layout_V43",
+   "version": "layout V46",
+   "source": "FPGA_LDO_A_Layout_V46.kicad_pcb",
+   "source_sha256": "2e56e5b05f20f58d5fbf9a4770368b2203582c030447c70e6e4e7534f06294d0",
+   "file": "FPGA_LDO_A_Layout_V46",
    "triangles": 63944,
    "bbox_min": [
     88.68000030517578,
@@ -76,7 +76,7 @@
     36.76,
     9.28
    ],
-   "limitations": "Regulators and the ground pin include converted, illustrative geometry."
+   "limitations": "Frame V17 removed. Regulators and the ground pin include converted, illustrative geometry."
   },
   "asic_top": {
    "name": "ASIC Top Board",
@@ -176,10 +176,10 @@
   },
   "ldob": {
    "name": "Option B LDO Board",
-   "version": "V3 layout V18",
+   "version": "V3 layout V20",
    "source": "Option_B_LDO_V3.kicad_pcb",
-   "source_sha256": "d8df6b5b6b0b3d2e429ecca9638c0f874f6de8fda67e85d533684b0c47448827",
-   "file": "Option_B_LDO_Board_V3_Layout_V18",
+   "source_sha256": "8cc6243f0e7d8cbb4238d77695f54c4f34e1c1f3bc0ae032abc7c8737e20ea9a",
+   "file": "Option_B_LDO_Board_V3_Layout_V20",
    "triangles": 64416,
    "bbox_min": [
     88.65499877929688,
@@ -200,10 +200,10 @@
   },
   "carrier": {
    "name": "4K Direct LDO Carrier",
-   "version": "V7 layout V14",
-   "source": "4K_Carrier_Layout_V14.kicad_pcb",
-   "source_sha256": "4effd7480658a9ff1d6d998ec9c9fbb4b6fa0673f8ca9e11faa1b8939ec491fa",
-   "file": "4K_Direct_LDO_Carrier_Layout_V14",
+   "version": "V7 layout V15",
+   "source": "4K_Carrier_Layout_V15.kicad_pcb",
+   "source_sha256": "17a85bf6c1d407f6f0c2178d0b8aa89d3a678886f4ff23b7d322a407d90bbffe",
+   "file": "4K_Direct_LDO_Carrier_Layout_V15",
    "triangles": 178492,
    "bbox_min": [
     80.17400360107422,
@@ -274,13 +274,13 @@
  "stacks": {
   "stack_a": {
    "name": "Option A head stack",
-   "file": "Option_A_Head_Stack_V8",
+   "file": "Option_A_Head_Stack_V9",
    "triangles": 302876,
    "members": [
     {
      "board": "ldoa",
      "label": "FPGA-LDO PCB · Option A",
-     "sub": "layout V43, main board",
+     "sub": "layout V46, main board",
      "rot180_about_z": false,
      "offset_mm": [
       -100.0,
@@ -291,7 +291,7 @@
     {
      "board": "fe",
      "label": "Frontend FPGA Board",
-     "sub": "14 layers V25, J1 and J2",
+     "sub": "14 layers V26, J1 and J2",
      "rot180_about_z": true,
      "offset_mm": [
       113.5,
@@ -353,13 +353,13 @@
   },
   "stack_b": {
    "name": "Option B head stack",
-   "file": "Option_B_Head_Stack_V8",
+   "file": "Option_B_Head_Stack_V9",
    "triangles": 355504,
    "members": [
     {
      "board": "ldob",
      "label": "Option B LDO Board",
-     "sub": "V3 layout V18, main board",
+     "sub": "V3 layout V20, main board",
      "rot180_about_z": false,
      "offset_mm": [
       -100.0,
@@ -381,7 +381,7 @@
     {
      "board": "fe",
      "label": "Frontend FPGA Board",
-     "sub": "14 layers V25, J1 and J2",
+     "sub": "14 layers V26, J1 and J2",
      "rot180_about_z": true,
      "offset_mm": [
       113.5,

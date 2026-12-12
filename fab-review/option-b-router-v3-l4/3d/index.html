@@ -24,7 +24,7 @@ import * as THREE from 'three';
 import {GLTFLoader} from '../../../wireless/vendor/GLTFLoader.js';
 import {OrbitControls} from '../../../wireless/vendor/OrbitControls.js';
 import {mergeGeometries} from '../../../wireless/vendor/BufferGeometryUtils.js';
-const INFO={"name": "Option B Router", "kicker": "V3 \u00b7 layout V4 \u00b7 schematic V5 \u00b7 edited 7 Dec 2026, 21:33 CST", "role": "Router layout V4 retained. Schematic V5 corrects mate, J7 and test-point notes.<br><b>22.7 \u00d7 17.6 mm</b>, 6 copper layers."};
+const INFO={"name": "Option B Router", "kicker": "V3 \u00b7 layout V4 \u00b7 schematic V5 \u00b7 edited 7 Dec 2026, 21:33 CST", "role": "Routes the Frontend and Option B supply to the ASIC boards. All 160 paths match.<br><b>22.7 \u00d7 17.6 mm</b>, 6 copper layers."};
 const $=id=>document.getElementById(id),stage=$('stage'),canvas=$('canvas');
 const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(35,1,.1,4000);
 const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.5));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=.95;

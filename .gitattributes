@@ -112,3 +112,6 @@ presentation/meetings/2026-11-18-v10/**/*.json -text -whitespace
 # Final Versions copy and fresh schematic PDFs: keep exact bytes.
 boards/** -text -whitespace
 fab-review/**/*.pdf binary
+
+# Preserve the original KiCad whitespace in archived 9 December drawings.
+presentation/meetings/2026-12-09-v1/assets/history/*.kicad_sch -text -whitespace

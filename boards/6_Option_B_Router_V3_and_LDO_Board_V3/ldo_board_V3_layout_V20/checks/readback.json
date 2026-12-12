@@ -1,0 +1,799 @@
+{
+ "files": {
+  "L1": {
+   "file": "Option_B_LDO_V3-L1_DATA_TOP_A.gtl",
+   "file_function": "Copper,L1,Top",
+   "format": "FSLAX46Y46",
+   "units": "MM",
+   "polarity": "Positive",
+   "via_pads_board": 342,
+   "via_pads_gerber": 342,
+   "via_pads_differ": 0,
+   "tracks_board": 337,
+   "tracks_gerber": 337,
+   "tracks_differ": 0,
+   "other_draws": 0,
+   "track_widths_gerber": [
+    0.1,
+    0.15,
+    0.2,
+    0.23,
+    0.24,
+    0.25,
+    0.3,
+    0.4,
+    0.8
+   ],
+   "min_track_width": 0.1,
+   "pads_board": 358,
+   "pads_gerber_flashed": 358,
+   "pads_missing_as_flash": 0,
+   "pads_extra": 0,
+   "plated_hole_lands_on_this_layer": 13,
+   "other_flashes": 0,
+   "etched_component_bounds_and_area_mm2": [],
+   "zone_area_board": {
+    "ASIC_DVDD": 26.014,
+    "/Frontend_And_Regulators/VIN_3V3": 79.071,
+    "ASIC_VDD_CGEN": 17.554,
+    "/Frontend_And_Regulators/STIM_PRE_NEG": 9.444,
+    "/Frontend_And_Regulators/STIM_NEG_12V": 21.196,
+    "/Frontend_And_Regulators/STIM_POS_12V": 17.548,
+    "AGND": 120.665
+   },
+   "zone_area_gerber": {
+    "ASIC_DVDD": 26.014,
+    "/Frontend_And_Regulators/VIN_3V3": 79.071,
+    "ASIC_VDD_CGEN": 17.554,
+    "/Frontend_And_Regulators/STIM_PRE_NEG": 9.444,
+    "/Frontend_And_Regulators/STIM_NEG_12V": 21.196,
+    "/Frontend_And_Regulators/STIM_POS_12V": 17.548,
+    "AGND": 120.665
+   },
+   "aperture_shapes": {
+    "C": 13,
+    "RoundRect": 7,
+    "R": 2
+   },
+   "arcs": 0,
+   "extent": [
+    88.655,
+    118.11,
+    111.345,
+    158.735
+   ]
+  },
+  "L2": {
+   "file": "Option_B_LDO_V3-L2_DATA_TOP_B.g1",
+   "file_function": "Copper,L2,Inr",
+   "format": "FSLAX46Y46",
+   "units": "MM",
+   "polarity": "Positive",
+   "via_pads_board": 595,
+   "via_pads_gerber": 595,
+   "via_pads_differ": 0,
+   "tracks_board": 255,
+   "tracks_gerber": 255,
+   "tracks_differ": 0,
+   "other_draws": 0,
+   "track_widths_gerber": [
+    0.1,
+    0.12
+   ],
+   "min_track_width": 0.1,
+   "pads_board": 0,
+   "pads_gerber_flashed": 0,
+   "pads_missing_as_flash": 0,
+   "pads_extra": 0,
+   "plated_hole_lands_on_this_layer": 2,
+   "other_flashes": 0,
+   "etched_component_bounds_and_area_mm2": [],
+   "zone_area_board": {},
+   "zone_area_gerber": {},
+   "aperture_shapes": {
+    "C": 7
+   },
+   "arcs": 0,
+   "extent": [
+    88.655,
+    118.11,
+    111.345,
+    157.44
+   ]
+  },
+  "L3": {
+   "file": "Option_B_LDO_V3-L3_GND.g2",
+   "file_function": "Copper,L3,Inr",
+   "format": "FSLAX46Y46",
+   "units": "MM",
+   "polarity": "Positive",
+   "via_pads_board": 368,
+   "via_pads_gerber": 368,
+   "via_pads_differ": 0,
+   "tracks_board": 2,
+   "tracks_gerber": 2,
+   "tracks_differ": 0,
+   "other_draws": 0,
+   "track_widths_gerber": [
+    0.4
+   ],
+   "min_track_width": 0.4,
+   "pads_board": 0,
+   "pads_gerber_flashed": 0,
+   "pads_missing_as_flash": 0,
+   "pads_extra": 0,
+   "plated_hole_lands_on_this_layer": 3,
+   "other_flashes": 0,
+   "etched_component_bounds_and_area_mm2": [],
+   "zone_area_board": {
+    "GND": 823.381
+   },
+   "zone_area_gerber": {
+    "GND": 823.381
+   },
+   "aperture_shapes": {
+    "C": 5
+   },
+   "arcs": 0,
+   "extent": [
+    88.655,
+    117.934,
+    111.044,
+    158.735
+   ]
+  },
+  "L4": {
+   "file": "Option_B_LDO_V3-L4_DPWR.g3",
+   "file_function": "Copper,L4,Inr",
+   "format": "FSLAX46Y46",
+   "units": "MM",
+   "polarity": "Positive",
+   "via_pads_board": 368,
+   "via_pads_gerber": 368,
+   "via_pads_differ": 0,
+   "tracks_board": 4,
+   "tracks_gerber": 4,
+   "tracks_differ": 0,
+   "other_draws": 0,
+   "track_widths_gerber": [
+    0.3
+   ],
+   "min_track_width": 0.3,
+   "pads_board": 0,
+   "pads_gerber_flashed": 0,
+   "pads_missing_as_flash": 0,
+   "pads_extra": 0,
+   "plated_hole_lands_on_this_layer": 3,
+   "other_flashes": 0,
+   "etched_component_bounds_and_area_mm2": [],
+   "zone_area_board": {
+    "ASIC_VDD10": 2.975,
+    "/Frontend_And_Regulators/STIM_PRE_NEG": 32.657,
+    "ASIC_VDD_DRIVER": 2.975,
+    "ASIC_VSS10": 2.975,
+    "/Frontend_And_Regulators/VIN_3V3": 351.853,
+    "/Frontend_And_Regulators/STIM_PRE_POS": 32.513,
+    "ASIC_DVDD": 2.979,
+    "ASIC_REF_VDD": 2.975,
+    "ASIC_VDD_CGEN": 37.419,
+    "ASIC_VDD_ADC": 2.979,
+    "ASIC_VDD_FE": 2.976,
+    "GND": 327.598,
+    "ASIC_REF_VCM": 2.976
+   },
+   "zone_area_gerber": {
+    "ASIC_VDD10": 2.975,
+    "/Frontend_And_Regulators/STIM_PRE_NEG": 32.657,
+    "ASIC_VDD_DRIVER": 2.975,
+    "ASIC_VSS10": 2.975,
+    "/Frontend_And_Regulators/VIN_3V3": 351.853,
+    "/Frontend_And_Regulators/STIM_PRE_POS": 32.513,
+    "ASIC_DVDD": 2.979,
+    "ASIC_REF_VDD": 2.975,
+    "ASIC_VDD_CGEN": 37.419,
+    "ASIC_VDD_ADC": 2.979,
+    "ASIC_VDD_FE": 2.976,
+    "GND": 327.598,
+    "ASIC_REF_VCM": 2.976
+   },
+   "aperture_shapes": {
+    "C": 5
+   },
+   "arcs": 0,
+   "extent": [
+    88.655,
+    117.934,
+    111.044,
+    158.735
+   ]
+  },
+  "L5": {
+   "file": "Option_B_LDO_V3-L5_GND.g4",
+   "file_function": "Copper,L5,Inr",
+   "format": "FSLAX46Y46",
+   "units": "MM",
+   "polarity": "Positive",
+   "via_pads_board": 368,
+   "via_pads_gerber": 368,
+   "via_pads_differ": 0,
+   "tracks_board": 0,
+   "tracks_gerber": 0,
+   "tracks_differ": 0,
+   "other_draws": 0,
+   "track_widths_gerber": [],
+   "min_track_width": null,
+   "pads_board": 0,
+   "pads_gerber_flashed": 0,
+   "pads_missing_as_flash": 0,
+   "pads_extra": 0,
+   "plated_hole_lands_on_this_layer": 3,
+   "other_flashes": 0,
+   "etched_component_bounds_and_area_mm2": [],
+   "zone_area_board": {
+    "GND": 823.381
+   },
+   "zone_area_gerber": {
+    "GND": 823.381
+   },
+   "aperture_shapes": {
+    "C": 4
+   },
+   "arcs": 0,
+   "extent": [
+    88.655,
+    117.934,
+    111.044,
+    158.735
+   ]
+  },
+  "L6": {
+   "file": "Option_B_LDO_V3-L6_AGND.g5",
+   "file_function": "Copper,L6,Inr",
+   "format": "FSLAX46Y46",
+   "units": "MM",
+   "polarity": "Positive",
+   "via_pads_board": 368,
+   "via_pads_gerber": 368,
+   "via_pads_differ": 0,
+   "tracks_board": 0,
+   "tracks_gerber": 0,
+   "tracks_differ": 0,
+   "other_draws": 0,
+   "track_widths_gerber": [],
+   "min_track_width": null,
+   "pads_board": 0,
+   "pads_gerber_flashed": 0,
+   "pads_missing_as_flash": 0,
+   "pads_extra": 0,
+   "plated_hole_lands_on_this_layer": 3,
+   "other_flashes": 0,
+   "etched_component_bounds_and_area_mm2": [],
+   "zone_area_board": {
+    "GND": 359.974,
+    "AGND": 462.212
+   },
+   "zone_area_gerber": {
+    "GND": 359.974,
+    "AGND": 462.212
+   },
+   "aperture_shapes": {
+    "C": 4
+   },
+   "arcs": 0,
+   "extent": [
+    88.655,
+    117.934,
+    111.044,
+    158.735
+   ]
+  },
+  "L7": {
+   "file": "Option_B_LDO_V3-L7_APWR.g6",
+   "file_function": "Copper,L7,Inr",
+   "format": "FSLAX46Y46",
+   "units": "MM",
+   "polarity": "Positive",
+   "via_pads_board": 368,
+   "via_pads_gerber": 368,
+   "via_pads_differ": 0,
+   "tracks_board": 5,
+   "tracks_gerber": 5,
+   "tracks_differ": 0,
+   "other_draws": 0,
+   "track_widths_gerber": [
+    0.2
+   ],
+   "min_track_width": 0.2,
+   "pads_board": 0,
+   "pads_gerber_flashed": 0,
+   "pads_missing_as_flash": 0,
+   "pads_extra": 0,
+   "plated_hole_lands_on_this_layer": 3,
+   "other_flashes": 0,
+   "etched_component_bounds_and_area_mm2": [],
+   "zone_area_board": {
+    "ASIC_VDD_ADC": 2.979,
+    "GND": 532.657,
+    "ASIC_VSS10": 30.476,
+    "ASIC_REF_VDD": 21.913,
+    "ASIC_VDD_FE": 13.722,
+    "ASIC_VDD_DRIVER": 2.975,
+    "AGND": 147.636,
+    "ASIC_REF_VCM": 16.754,
+    "ASIC_VDD10": 35.531,
+    "ASIC_DVDD": 2.98
+   },
+   "zone_area_gerber": {
+    "ASIC_VDD_ADC": 2.979,
+    "GND": 532.657,
+    "ASIC_VSS10": 30.476,
+    "ASIC_REF_VDD": 21.913,
+    "ASIC_VDD_FE": 13.722,
+    "ASIC_VDD_DRIVER": 2.975,
+    "AGND": 147.636,
+    "ASIC_REF_VCM": 16.754,
+    "ASIC_VDD10": 35.531,
+    "ASIC_DVDD": 2.98
+   },
+   "aperture_shapes": {
+    "C": 5
+   },
+   "arcs": 0,
+   "extent": [
+    88.655,
+    117.934,
+    111.044,
+    158.735
+   ]
+  },
+  "L8": {
+   "file": "Option_B_LDO_V3-L8_AGND_GND.g7",
+   "file_function": "Copper,L8,Inr",
+   "format": "FSLAX46Y46",
+   "units": "MM",
+   "polarity": "Positive",
+   "via_pads_board": 368,
+   "via_pads_gerber": 368,
+   "via_pads_differ": 0,
+   "tracks_board": 0,
+   "tracks_gerber": 0,
+   "tracks_differ": 0,
+   "other_draws": 0,
+   "track_widths_gerber": [],
+   "min_track_width": null,
+   "pads_board": 0,
+   "pads_gerber_flashed": 0,
+   "pads_missing_as_flash": 0,
+   "pads_extra": 0,
+   "plated_hole_lands_on_this_layer": 3,
+   "other_flashes": 0,
+   "etched_component_bounds_and_area_mm2": [],
+   "zone_area_board": {
+    "GND": 530.463,
+    "AGND": 291.819
+   },
+   "zone_area_gerber": {
+    "GND": 530.463,
+    "AGND": 291.819
+   },
+   "aperture_shapes": {
+    "C": 4
+   },
+   "arcs": 0,
+   "extent": [
+    88.655,
+    117.934,
+    111.044,
+    158.735
+   ]
+  },
+  "L9": {
+   "file": "Option_B_LDO_V3-L9_DATA_BOT_B.g8",
+   "file_function": "Copper,L9,Inr",
+   "format": "FSLAX46Y46",
+   "units": "MM",
+   "polarity": "Positive",
+   "via_pads_board": 637,
+   "via_pads_gerber": 637,
+   "via_pads_differ": 0,
+   "tracks_board": 176,
+   "tracks_gerber": 176,
+   "tracks_differ": 0,
+   "other_draws": 0,
+   "track_widths_gerber": [
+    0.1,
+    0.12,
+    0.15,
+    0.2,
+    0.3,
+    0.35,
+    0.74,
+    0.8
+   ],
+   "min_track_width": 0.1,
+   "pads_board": 0,
+   "pads_gerber_flashed": 0,
+   "pads_missing_as_flash": 0,
+   "pads_extra": 0,
+   "plated_hole_lands_on_this_layer": 0,
+   "other_flashes": 0,
+   "etched_component_bounds_and_area_mm2": [],
+   "zone_area_board": {
+    "ASIC_REF_VDD": 5.452,
+    "/Frontend_And_Regulators/VIN_3V3": 7.43,
+    "ASIC_VSS10": 9.822,
+    "/Frontend_And_Regulators/STIM_PRE_NEG": 7.469,
+    "ASIC_DVDD": 2.979,
+    "GND": 7.575,
+    "ASIC_REF_VCM": 5.452,
+    "ASIC_VDD10": 8.895,
+    "ASIC_VDD_ADC": 3.694,
+    "ASIC_VDD_FE": 5.452,
+    "AGND": 207.787,
+    "ASIC_VDD_DRIVER": 3.494,
+    "/Frontend_And_Regulators/STIM_PRE_POS": 3.497
+   },
+   "zone_area_gerber": {
+    "ASIC_REF_VDD": 5.452,
+    "/Frontend_And_Regulators/VIN_3V3": 7.43,
+    "ASIC_VSS10": 9.822,
+    "/Frontend_And_Regulators/STIM_PRE_NEG": 7.469,
+    "ASIC_DVDD": 2.979,
+    "GND": 7.575,
+    "ASIC_REF_VCM": 5.452,
+    "ASIC_VDD10": 8.895,
+    "ASIC_VDD_ADC": 3.694,
+    "ASIC_VDD_FE": 5.452,
+    "AGND": 207.787,
+    "ASIC_VDD_DRIVER": 3.494,
+    "/Frontend_And_Regulators/STIM_PRE_POS": 3.497
+   },
+   "aperture_shapes": {
+    "C": 12
+   },
+   "arcs": 0,
+   "extent": [
+    88.956,
+    117.95,
+    111.044,
+    157.44
+   ]
+  },
+  "L10": {
+   "file": "Option_B_LDO_V3-L10_DATA_BOT_A.gbl",
+   "file_function": "Copper,L10,Bot",
+   "format": "FSLAX46Y46",
+   "units": "MM",
+   "polarity": "Positive",
+   "via_pads_board": 384,
+   "via_pads_gerber": 384,
+   "via_pads_differ": 0,
+   "tracks_board": 372,
+   "tracks_gerber": 372,
+   "tracks_differ": 0,
+   "other_draws": 0,
+   "track_widths_gerber": [
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.36,
+    0.4,
+    0.8
+   ],
+   "min_track_width": 0.1,
+   "pads_board": 257,
+   "pads_gerber_flashed": 257,
+   "pads_missing_as_flash": 0,
+   "pads_extra": 0,
+   "plated_hole_lands_on_this_layer": 13,
+   "other_flashes": 0,
+   "etched_component_bounds_and_area_mm2": [
+    [
+     89.95,
+     151.91,
+     90.55,
+     152.41,
+     0.3
+    ],
+    [
+     107.85,
+     143.35,
+     108.35,
+     144.35,
+     0.5
+    ],
+    [
+     109.45,
+     153.06,
+     110.05,
+     153.56,
+     0.3
+    ]
+   ],
+   "zone_area_board": {
+    "AGND": 214.55,
+    "/Frontend_And_Regulators/STIM_POS_12V": 12.126,
+    "/Frontend_And_Regulators/STIM_NEG_12V": 26.846,
+    "/Frontend_And_Regulators/VIN_3V3": 26.239,
+    "/Frontend_And_Regulators/STIM_PRE_NEG": 4.553
+   },
+   "zone_area_gerber": {
+    "AGND": 214.55,
+    "/Frontend_And_Regulators/STIM_POS_12V": 12.126,
+    "/Frontend_And_Regulators/STIM_NEG_12V": 26.846,
+    "/Frontend_And_Regulators/VIN_3V3": 26.24,
+    "/Frontend_And_Regulators/STIM_PRE_NEG": 4.553
+   },
+   "aperture_shapes": {
+    "C": 16,
+    "RoundRect": 25,
+    "R": 4,
+    "FreePoly0": 1,
+    "FreePoly1": 1
+   },
+   "arcs": 0,
+   "extent": [
+    88.655,
+    117.95,
+    111.345,
+    158.735
+   ]
+  },
+  "edge": {
+   "file": "Option_B_LDO_V3-Edge_Cuts.gm1",
+   "segments": 4,
+   "closed": true,
+   "bbox": [
+    88.655,
+    117.634,
+    111.345,
+    158.735
+   ],
+   "size": [
+    22.69,
+    41.101
+   ],
+   "line_width": [
+    0.05
+   ],
+   "file_function": "Profile,NP",
+   "arcs": 0,
+   "board_edge_items": 4
+  },
+  "drill": {
+   "L1-L2": {
+    "file": "Option_B_LDO_V3-front-in1.drl",
+    "span": "L1-L2",
+    "tools": {
+     "1": 0.1
+    },
+    "hits": 227,
+    "board_vias": 227,
+    "differ": 0,
+    "attrs": [
+     "TF.FileFunction,Plated,1,2,Blind",
+     "TA.AperFunction,Plated,Buried,ViaDrill"
+    ],
+    "units": "METRIC",
+    "slots": 0
+   },
+   "L2-L9": {
+    "file": "Option_B_LDO_V3-in1-in8.drl",
+    "span": "L2-L9",
+    "tools": {
+     "1": 0.15,
+     "2": 0.2
+    },
+    "hits": 253,
+    "board_vias": 253,
+    "differ": 0,
+    "attrs": [
+     "TF.FileFunction,Plated,2,9,Buried",
+     "TA.AperFunction,Plated,Buried,ViaDrill",
+     "TA.AperFunction,Plated,Buried,ViaDrill"
+    ],
+    "units": "METRIC",
+    "slots": 0
+   },
+   "L9-L10": {
+    "file": "Option_B_LDO_V3-in8-back.drl",
+    "span": "L9-L10",
+    "tools": {
+     "1": 0.1
+    },
+    "hits": 269,
+    "board_vias": 269,
+    "differ": 0,
+    "attrs": [
+     "TF.FileFunction,Plated,9,10,Blind",
+     "TA.AperFunction,Plated,Buried,ViaDrill"
+    ],
+    "units": "METRIC",
+    "slots": 0
+   },
+   "PTH": {
+    "file": "Option_B_LDO_V3-PTH.drl",
+    "tools": {
+     "1": 0.15,
+     "2": 0.6
+    },
+    "round_holes": 128,
+    "slots": 0,
+    "board_through_vias": 115,
+    "board_plated_pad_holes": 13,
+    "differ": 0,
+    "attrs": [
+     "TF.FileFunction,Plated,1,10,PTH",
+     "TA.AperFunction,Plated,PTH,ViaDrill",
+     "TA.AperFunction,Plated,PTH,CastelletedDrill"
+    ],
+    "by_size": {
+     "0.15": 115,
+     "0.6": 13
+    }
+   }
+  },
+  "mask_top": {
+   "file": "Option_B_LDO_V3-F_Mask.gts",
+   "file_function": "Soldermask,Top",
+   "polarity": "Negative",
+   "regions": 0,
+   "flashes": 358,
+   "draws": 0,
+   "pads_with_opening_on_board": 358,
+   "pads_whose_centre_is_not_open": 0,
+   "pads_without_mask_layer": 0,
+   "of_those_open_anyway": 0,
+   "vias_on_this_side": 342,
+   "vias_under_an_opening": 208,
+   "via_centers_by_span": {
+    "(1, 10)": 26,
+    "(1, 2)": 182
+   },
+   "vias_open_and_not_in_a_pad": 0,
+   "region_only_area_mm2": 0,
+   "pad_bbox_area_mm2": 84.076,
+   "flashes_not_on_a_pad_centre": 0,
+   "pad_centres_without_flash": 0
+  },
+  "paste_top": {
+   "file": "Option_B_LDO_V3-F_Paste.gtp",
+   "file_function": "Paste,Top",
+   "flashes": 338,
+   "regions": 0,
+   "draws": 0,
+   "pads_with_paste_on_board": 338,
+   "differ": 0,
+   "paste_on_dnp_parts": 0,
+   "aperture_shapes": {
+    "RoundRect": 7,
+    "R": 2
+   }
+  },
+  "mask_bottom": {
+   "file": "Option_B_LDO_V3-B_Mask.gbs",
+   "file_function": "Soldermask,Bot",
+   "polarity": "Negative",
+   "regions": 2,
+   "flashes": 255,
+   "draws": 0,
+   "pads_with_opening_on_board": 255,
+   "pads_whose_centre_is_not_open": 0,
+   "pads_without_mask_layer": 2,
+   "of_those_open_anyway": 1,
+   "vias_on_this_side": 384,
+   "vias_under_an_opening": 196,
+   "via_centers_by_span": {
+    "(9, 10)": 181,
+    "(1, 10)": 15
+   },
+   "vias_open_and_not_in_a_pad": 0,
+   "region_only_area_mm2": 0.9,
+   "pad_bbox_area_mm2": 156.947,
+   "flashes_not_on_a_pad_centre": 0,
+   "pad_centres_without_flash": 0
+  },
+  "paste_bottom": {
+   "file": "Option_B_LDO_V3-B_Paste.gbp",
+   "file_function": "Paste,Bot",
+   "flashes": 244,
+   "regions": 0,
+   "draws": 0,
+   "pads_with_paste_on_board": 244,
+   "differ": 0,
+   "paste_on_dnp_parts": 0,
+   "aperture_shapes": {
+    "RoundRect": 28,
+    "R": 2
+   }
+  },
+  "silk_top": {
+   "file": "Option_B_LDO_V3-F_Silkscreen.gto",
+   "file_function": "Legend,Top",
+   "draws": 2135,
+   "regions": 0,
+   "flashes": 0,
+   "min_line": 0.12,
+   "line_widths": [
+    0.12,
+    0.15,
+    0.18
+   ],
+   "min_straight_line": 0.12,
+   "filled_dot_diameters": [],
+   "lines_thinner_than_0.15": 50,
+   "line_width_count": {
+    "0.12": 50,
+    "0.15": 1750,
+    "0.18": 335
+   }
+  },
+  "silk_bottom": {
+   "file": "Option_B_LDO_V3-B_Silkscreen.gbo",
+   "file_function": "Legend,Bot",
+   "draws": 1006,
+   "regions": 1,
+   "flashes": 0,
+   "min_line": 0.12,
+   "line_widths": [
+    0.12,
+    0.15
+   ],
+   "min_straight_line": 0.12,
+   "filled_dot_diameters": [
+    1.11
+   ],
+   "lines_thinner_than_0.15": 111,
+   "line_width_count": {
+    "0.12": 111,
+    "0.15": 889
+   }
+  }
+ },
+ "problems": [],
+ "file_list": [
+  "Option_B_LDO_V3-B_Mask.gbs",
+  "Option_B_LDO_V3-B_Paste.gbp",
+  "Option_B_LDO_V3-B_Silkscreen.gbo",
+  "Option_B_LDO_V3-Edge_Cuts.gm1",
+  "Option_B_LDO_V3-F_Mask.gts",
+  "Option_B_LDO_V3-F_Paste.gtp",
+  "Option_B_LDO_V3-F_Silkscreen.gto",
+  "Option_B_LDO_V3-L10_DATA_BOT_A.gbl",
+  "Option_B_LDO_V3-L1_DATA_TOP_A.gtl",
+  "Option_B_LDO_V3-L2_DATA_TOP_B.g1",
+  "Option_B_LDO_V3-L3_GND.g2",
+  "Option_B_LDO_V3-L4_DPWR.g3",
+  "Option_B_LDO_V3-L5_GND.g4",
+  "Option_B_LDO_V3-L6_AGND.g5",
+  "Option_B_LDO_V3-L7_APWR.g6",
+  "Option_B_LDO_V3-L8_AGND_GND.g7",
+  "Option_B_LDO_V3-L9_DATA_BOT_B.g8",
+  "Option_B_LDO_V3-PTH.drl",
+  "Option_B_LDO_V3-front-in1.drl",
+  "Option_B_LDO_V3-in1-in8.drl",
+  "Option_B_LDO_V3-in8-back.drl"
+ ],
+ "file_functions": {
+  "Option_B_LDO_V3-B_Mask.gbs": "Soldermask,Bot",
+  "Option_B_LDO_V3-B_Paste.gbp": "Paste,Bot",
+  "Option_B_LDO_V3-B_Silkscreen.gbo": "Legend,Bot",
+  "Option_B_LDO_V3-Edge_Cuts.gm1": "Profile,NP",
+  "Option_B_LDO_V3-F_Mask.gts": "Soldermask,Top",
+  "Option_B_LDO_V3-F_Paste.gtp": "Paste,Top",
+  "Option_B_LDO_V3-F_Silkscreen.gto": "Legend,Top",
+  "Option_B_LDO_V3-L10_DATA_BOT_A.gbl": "Copper,L10,Bot",
+  "Option_B_LDO_V3-L1_DATA_TOP_A.gtl": "Copper,L1,Top",
+  "Option_B_LDO_V3-L2_DATA_TOP_B.g1": "Copper,L2,Inr",
+  "Option_B_LDO_V3-L3_GND.g2": "Copper,L3,Inr",
+  "Option_B_LDO_V3-L4_DPWR.g3": "Copper,L4,Inr",
+  "Option_B_LDO_V3-L5_GND.g4": "Copper,L5,Inr",
+  "Option_B_LDO_V3-L6_AGND.g5": "Copper,L6,Inr",
+  "Option_B_LDO_V3-L7_APWR.g6": "Copper,L7,Inr",
+  "Option_B_LDO_V3-L8_AGND_GND.g7": "Copper,L8,Inr",
+  "Option_B_LDO_V3-L9_DATA_BOT_B.g8": "Copper,L9,Inr"
+ }
+}

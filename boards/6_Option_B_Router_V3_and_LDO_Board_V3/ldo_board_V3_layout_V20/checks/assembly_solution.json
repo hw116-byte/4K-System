@@ -1,0 +1,1694 @@
+[
+ {
+  "ref": "U1",
+  "lcsc": "C670975",
+  "title": "VQFN-16_L3.0-W3.0-P0.50-TL-EP1.5",
+  "side": "Bottom",
+  "kicad_angle": 180.0,
+  "xy": [
+   100.0,
+   -153.41
+  ],
+  "res": {
+   "c": {
+    "err_at_kicad_angle": 0.062,
+    "best": 180,
+    "err_best": 0.062,
+    "errs": {
+     "0": 3.298,
+     "90": 2.353,
+     "180": 0.062,
+     "270": 2.353
+    },
+    "err_best_shiftfree": 0.063,
+    "shift": [
+     -0.0,
+     -0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "GND",
+     "x": 101.438,
+     "y": 152.66
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "1",
+     "net": "GND",
+     "miss_mm": 0.062
+    }
+   },
+   "a": {
+    "err_at_kicad_angle": 3.298,
+    "best": 0,
+    "err_best": 0.062,
+    "errs": {
+     "0": 0.062,
+     "90": 2.353,
+     "180": 3.298,
+     "270": 2.353
+    },
+    "err_best_shiftfree": 0.063,
+    "shift": [
+     -0.0,
+     -0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "GND",
+     "x": 101.438,
+     "y": 152.66
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "9",
+     "net": "/Frontend_And_Regulators/STIM_POS_12V",
+     "miss_mm": 0.062
+    }
+   },
+   "b": {
+    "err_at_kicad_angle": 3.298,
+    "best": 0,
+    "err_best": 0.062,
+    "errs": {
+     "0": 0.062,
+     "90": 2.353,
+     "180": 3.298,
+     "270": 2.353
+    },
+    "err_best_shiftfree": 0.063,
+    "shift": [
+     -0.0,
+     -0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "GND",
+     "x": 101.438,
+     "y": 152.66
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "9",
+     "net": "/Frontend_And_Regulators/STIM_POS_12V",
+     "miss_mm": 0.062
+    }
+   },
+   "d": {
+    "err_at_kicad_angle": 0.062,
+    "best": 180,
+    "err_best": 0.062,
+    "errs": {
+     "0": 3.298,
+     "90": 2.353,
+     "180": 0.062,
+     "270": 2.353
+    },
+    "err_best_shiftfree": 0.063,
+    "shift": [
+     -0.0,
+     -0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "GND",
+     "x": 101.438,
+     "y": 152.66
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "1",
+     "net": "GND",
+     "miss_mm": 0.062
+    }
+   }
+  }
+ },
+ {
+  "ref": "U2",
+  "lcsc": "C580010",
+  "title": "TDFN-10_L3.0-W3.0-P0.50-BL-EP",
+  "side": "Bottom",
+  "kicad_angle": 90.0,
+  "xy": [
+   98.95,
+   -135.33
+  ],
+  "res": {
+   "c": {
+    "err_at_kicad_angle": 0.043,
+    "best": 90,
+    "err_best": 0.043,
+    "errs": {
+     "0": 2.484,
+     "90": 0.043,
+     "180": 2.484,
+     "270": 3.488
+    },
+    "err_best_shiftfree": 0.043,
+    "shift": [
+     0.0,
+     -0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "x": 97.5,
+     "y": 136.33
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "miss_mm": 0.043
+    }
+   },
+   "a": {
+    "err_at_kicad_angle": 0.043,
+    "best": 90,
+    "err_best": 0.043,
+    "errs": {
+     "0": 2.484,
+     "90": 0.043,
+     "180": 2.484,
+     "270": 3.488
+    },
+    "err_best_shiftfree": 0.043,
+    "shift": [
+     0.0,
+     -0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "x": 97.5,
+     "y": 136.33
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "miss_mm": 0.043
+    }
+   },
+   "b": {
+    "err_at_kicad_angle": 3.488,
+    "best": 270,
+    "err_best": 0.043,
+    "errs": {
+     "0": 2.484,
+     "90": 3.488,
+     "180": 2.484,
+     "270": 0.043
+    },
+    "err_best_shiftfree": 0.043,
+    "shift": [
+     0.0,
+     -0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "x": 97.5,
+     "y": 136.33
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "6",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "miss_mm": 0.043
+    }
+   },
+   "d": {
+    "err_at_kicad_angle": 3.488,
+    "best": 270,
+    "err_best": 0.043,
+    "errs": {
+     "0": 2.484,
+     "90": 3.488,
+     "180": 2.484,
+     "270": 0.043
+    },
+    "err_best_shiftfree": 0.043,
+    "shift": [
+     0.0,
+     -0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "x": 97.5,
+     "y": 136.33
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "6",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "miss_mm": 0.043
+    }
+   }
+  }
+ },
+ {
+  "ref": "U3",
+  "lcsc": "C2877859",
+  "title": "SOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR (TI TPS7A2015PDBVR), read 2026-11-26 15:10 CST",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "xy": [
+   101.25,
+   -131.45
+  ],
+  "res": {
+   "c": {
+    "err_at_kicad_angle": 0.038,
+    "best": 270,
+    "err_best": 0.038,
+    "errs": {
+     "0": 2.093,
+     "90": 2.936,
+     "180": 2.093,
+     "270": 0.038
+    },
+    "err_best_shiftfree": 0.045,
+    "shift": [
+     -0.0,
+     -0.008
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "x": 102.2,
+     "y": 132.587
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "miss_mm": 0.038
+    }
+   },
+   "a": {
+    "err_at_kicad_angle": 0.038,
+    "best": 270,
+    "err_best": 0.038,
+    "errs": {
+     "0": 2.093,
+     "90": 2.936,
+     "180": 2.093,
+     "270": 0.038
+    },
+    "err_best_shiftfree": 0.045,
+    "shift": [
+     -0.0,
+     -0.008
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "x": 102.2,
+     "y": 132.587
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "miss_mm": 0.038
+    }
+   },
+   "b": {
+    "err_at_kicad_angle": 2.936,
+    "best": 90,
+    "err_best": 0.038,
+    "errs": {
+     "0": 2.093,
+     "90": 0.038,
+     "180": 2.093,
+     "270": 2.936
+    },
+    "err_best_shiftfree": 0.045,
+    "shift": [
+     -0.0,
+     -0.008
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "x": 102.2,
+     "y": 132.587
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "4",
+     "net": "unconnected-(U3-NC-Pad4)",
+     "miss_mm": 0.038
+    }
+   },
+   "d": {
+    "err_at_kicad_angle": 2.936,
+    "best": 90,
+    "err_best": 0.038,
+    "errs": {
+     "0": 2.093,
+     "90": 0.038,
+     "180": 2.093,
+     "270": 2.936
+    },
+    "err_best_shiftfree": 0.045,
+    "shift": [
+     -0.0,
+     -0.008
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "x": 102.2,
+     "y": 132.587
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "4",
+     "net": "unconnected-(U3-NC-Pad4)",
+     "miss_mm": 0.038
+    }
+   }
+  }
+ },
+ {
+  "ref": "U4",
+  "lcsc": "C2877859",
+  "title": "SOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR (TI TPS7A2015PDBVR), read 2026-11-26 15:10 CST",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "xy": [
+   96.65,
+   -131.45
+  ],
+  "res": {
+   "c": {
+    "err_at_kicad_angle": 0.038,
+    "best": 270,
+    "err_best": 0.038,
+    "errs": {
+     "0": 2.093,
+     "90": 2.936,
+     "180": 2.093,
+     "270": 0.038
+    },
+    "err_best_shiftfree": 0.045,
+    "shift": [
+     -0.0,
+     -0.008
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "x": 97.6,
+     "y": 132.587
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "miss_mm": 0.038
+    }
+   },
+   "a": {
+    "err_at_kicad_angle": 0.038,
+    "best": 270,
+    "err_best": 0.038,
+    "errs": {
+     "0": 2.093,
+     "90": 2.936,
+     "180": 2.093,
+     "270": 0.038
+    },
+    "err_best_shiftfree": 0.045,
+    "shift": [
+     -0.0,
+     -0.008
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "x": 97.6,
+     "y": 132.587
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "miss_mm": 0.038
+    }
+   },
+   "b": {
+    "err_at_kicad_angle": 2.936,
+    "best": 90,
+    "err_best": 0.038,
+    "errs": {
+     "0": 2.093,
+     "90": 0.038,
+     "180": 2.093,
+     "270": 2.936
+    },
+    "err_best_shiftfree": 0.045,
+    "shift": [
+     -0.0,
+     -0.008
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "x": 97.6,
+     "y": 132.587
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "4",
+     "net": "unconnected-(U4-NC-Pad4)",
+     "miss_mm": 0.038
+    }
+   },
+   "d": {
+    "err_at_kicad_angle": 2.936,
+    "best": 90,
+    "err_best": 0.038,
+    "errs": {
+     "0": 2.093,
+     "90": 0.038,
+     "180": 2.093,
+     "270": 2.936
+    },
+    "err_best_shiftfree": 0.045,
+    "shift": [
+     -0.0,
+     -0.008
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "x": 97.6,
+     "y": 132.587
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "4",
+     "net": "unconnected-(U4-NC-Pad4)",
+     "miss_mm": 0.038
+    }
+   }
+  }
+ },
+ {
+  "ref": "U5",
+  "lcsc": "C2877859",
+  "title": "SOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR (TI TPS7A2015PDBVR), read 2026-11-26 15:10 CST",
+  "side": "Top",
+  "kicad_angle": 270.0,
+  "xy": [
+   102.95,
+   -156.0
+  ],
+  "res": {
+   "t": {
+    "err_at_kicad_angle": 0.038,
+    "best": 270,
+    "err_best": 0.038,
+    "errs": {
+     "0": 2.093,
+     "90": 2.936,
+     "180": 2.093,
+     "270": 0.038
+    },
+    "err_best_shiftfree": 0.045,
+    "shift": [
+     0.0,
+     -0.008
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "x": 102.0,
+     "y": 157.137
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "miss_mm": 0.038
+    }
+   }
+  }
+ },
+ {
+  "ref": "U6",
+  "lcsc": "C580010",
+  "title": "TDFN-10_L3.0-W3.0-P0.50-BL-EP",
+  "side": "Bottom",
+  "kicad_angle": 90.0,
+  "xy": [
+   98.95,
+   -142.77
+  ],
+  "res": {
+   "c": {
+    "err_at_kicad_angle": 0.043,
+    "best": 90,
+    "err_best": 0.043,
+    "errs": {
+     "0": 2.484,
+     "90": 0.043,
+     "180": 2.484,
+     "270": 3.488
+    },
+    "err_best_shiftfree": 0.043,
+    "shift": [
+     0.0,
+     -0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "x": 97.5,
+     "y": 143.77
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "miss_mm": 0.043
+    }
+   },
+   "a": {
+    "err_at_kicad_angle": 0.043,
+    "best": 90,
+    "err_best": 0.043,
+    "errs": {
+     "0": 2.484,
+     "90": 0.043,
+     "180": 2.484,
+     "270": 3.488
+    },
+    "err_best_shiftfree": 0.043,
+    "shift": [
+     0.0,
+     -0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "x": 97.5,
+     "y": 143.77
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "miss_mm": 0.043
+    }
+   },
+   "b": {
+    "err_at_kicad_angle": 3.488,
+    "best": 270,
+    "err_best": 0.043,
+    "errs": {
+     "0": 2.484,
+     "90": 3.488,
+     "180": 2.484,
+     "270": 0.043
+    },
+    "err_best_shiftfree": 0.043,
+    "shift": [
+     0.0,
+     -0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "x": 97.5,
+     "y": 143.77
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "6",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "miss_mm": 0.043
+    }
+   },
+   "d": {
+    "err_at_kicad_angle": 3.488,
+    "best": 270,
+    "err_best": 0.043,
+    "errs": {
+     "0": 2.484,
+     "90": 3.488,
+     "180": 2.484,
+     "270": 0.043
+    },
+    "err_best_shiftfree": 0.043,
+    "shift": [
+     0.0,
+     -0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "x": 97.5,
+     "y": 143.77
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "6",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "miss_mm": 0.043
+    }
+   }
+  }
+ },
+ {
+  "ref": "U7",
+  "lcsc": "C2877859",
+  "title": "SOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR (TI TPS7A2015PDBVR), read 2026-11-26 15:10 CST",
+  "side": "Top",
+  "kicad_angle": 270.0,
+  "xy": [
+   98.46,
+   -156.0
+  ],
+  "res": {
+   "t": {
+    "err_at_kicad_angle": 0.038,
+    "best": 270,
+    "err_best": 0.038,
+    "errs": {
+     "0": 2.093,
+     "90": 2.936,
+     "180": 2.093,
+     "270": 0.038
+    },
+    "err_best_shiftfree": 0.045,
+    "shift": [
+     0.0,
+     -0.008
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "x": 97.51,
+     "y": 157.137
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "miss_mm": 0.038
+    }
+   }
+  }
+ },
+ {
+  "ref": "U8",
+  "lcsc": "C580010",
+  "title": "TDFN-10_L3.0-W3.0-P0.50-BL-EP",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "xy": [
+   100.95,
+   -139.05
+  ],
+  "res": {
+   "c": {
+    "err_at_kicad_angle": 0.043,
+    "best": 270,
+    "err_best": 0.043,
+    "errs": {
+     "0": 2.484,
+     "90": 3.488,
+     "180": 2.484,
+     "270": 0.043
+    },
+    "err_best_shiftfree": 0.043,
+    "shift": [
+     0.0,
+     0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "x": 102.4,
+     "y": 138.05
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "miss_mm": 0.043
+    }
+   },
+   "a": {
+    "err_at_kicad_angle": 0.043,
+    "best": 270,
+    "err_best": 0.043,
+    "errs": {
+     "0": 2.484,
+     "90": 3.488,
+     "180": 2.484,
+     "270": 0.043
+    },
+    "err_best_shiftfree": 0.043,
+    "shift": [
+     0.0,
+     0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "x": 102.4,
+     "y": 138.05
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "miss_mm": 0.043
+    }
+   },
+   "b": {
+    "err_at_kicad_angle": 3.488,
+    "best": 90,
+    "err_best": 0.043,
+    "errs": {
+     "0": 2.484,
+     "90": 0.043,
+     "180": 2.484,
+     "270": 3.488
+    },
+    "err_best_shiftfree": 0.043,
+    "shift": [
+     0.0,
+     0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "x": 102.4,
+     "y": 138.05
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "6",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "miss_mm": 0.043
+    }
+   },
+   "d": {
+    "err_at_kicad_angle": 3.488,
+    "best": 90,
+    "err_best": 0.043,
+    "errs": {
+     "0": 2.484,
+     "90": 0.043,
+     "180": 2.484,
+     "270": 3.488
+    },
+    "err_best_shiftfree": 0.043,
+    "shift": [
+     0.0,
+     0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "x": 102.4,
+     "y": 138.05
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "6",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "miss_mm": 0.043
+    }
+   }
+  }
+ },
+ {
+  "ref": "U9",
+  "lcsc": "C580010",
+  "title": "TDFN-10_L3.0-W3.0-P0.50-BL-EP",
+  "side": "Bottom",
+  "kicad_angle": 90.0,
+  "xy": [
+   93.235,
+   -147.9
+  ],
+  "res": {
+   "c": {
+    "err_at_kicad_angle": 0.043,
+    "best": 90,
+    "err_best": 0.043,
+    "errs": {
+     "0": 2.484,
+     "90": 0.043,
+     "180": 2.484,
+     "270": 3.488
+    },
+    "err_best_shiftfree": 0.043,
+    "shift": [
+     0.0,
+     -0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/STIM_PRE_POS",
+     "x": 91.785,
+     "y": 148.9
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/STIM_PRE_POS",
+     "miss_mm": 0.043
+    }
+   },
+   "a": {
+    "err_at_kicad_angle": 0.043,
+    "best": 90,
+    "err_best": 0.043,
+    "errs": {
+     "0": 2.484,
+     "90": 0.043,
+     "180": 2.484,
+     "270": 3.488
+    },
+    "err_best_shiftfree": 0.043,
+    "shift": [
+     0.0,
+     -0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/STIM_PRE_POS",
+     "x": 91.785,
+     "y": 148.9
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/STIM_PRE_POS",
+     "miss_mm": 0.043
+    }
+   },
+   "b": {
+    "err_at_kicad_angle": 3.488,
+    "best": 270,
+    "err_best": 0.043,
+    "errs": {
+     "0": 2.484,
+     "90": 3.488,
+     "180": 2.484,
+     "270": 0.043
+    },
+    "err_best_shiftfree": 0.043,
+    "shift": [
+     0.0,
+     -0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/STIM_PRE_POS",
+     "x": 91.785,
+     "y": 148.9
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "6",
+     "net": "/Frontend_And_Regulators/STIM_PRE_POS",
+     "miss_mm": 0.043
+    }
+   },
+   "d": {
+    "err_at_kicad_angle": 3.488,
+    "best": 270,
+    "err_best": 0.043,
+    "errs": {
+     "0": 2.484,
+     "90": 3.488,
+     "180": 2.484,
+     "270": 0.043
+    },
+    "err_best_shiftfree": 0.043,
+    "shift": [
+     0.0,
+     -0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/STIM_PRE_POS",
+     "x": 91.785,
+     "y": 148.9
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "6",
+     "net": "/Frontend_And_Regulators/STIM_PRE_POS",
+     "miss_mm": 0.043
+    }
+   }
+  }
+ },
+ {
+  "ref": "U10",
+  "lcsc": "C670492",
+  "title": "WDFN-12_L3.0-W3.0-P0.45-BL-EP",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "xy": [
+   106.47,
+   -147.9
+  ],
+  "res": {
+   "c": {
+    "err_at_kicad_angle": 0.043,
+    "best": 270,
+    "err_best": 0.043,
+    "errs": {
+     "0": 2.59,
+     "90": 3.637,
+     "180": 2.59,
+     "270": 0.043
+    },
+    "err_best_shiftfree": 0.043,
+    "shift": [
+     0.0,
+     0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/STIM_PRE_NEG",
+     "x": 107.92,
+     "y": 146.775
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/STIM_PRE_NEG",
+     "miss_mm": 0.043
+    }
+   },
+   "a": {
+    "err_at_kicad_angle": 0.043,
+    "best": 270,
+    "err_best": 0.043,
+    "errs": {
+     "0": 2.59,
+     "90": 3.637,
+     "180": 2.59,
+     "270": 0.043
+    },
+    "err_best_shiftfree": 0.043,
+    "shift": [
+     0.0,
+     0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/STIM_PRE_NEG",
+     "x": 107.92,
+     "y": 146.775
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/STIM_PRE_NEG",
+     "miss_mm": 0.043
+    }
+   },
+   "b": {
+    "err_at_kicad_angle": 3.637,
+    "best": 90,
+    "err_best": 0.043,
+    "errs": {
+     "0": 2.59,
+     "90": 0.043,
+     "180": 2.59,
+     "270": 3.637
+    },
+    "err_best_shiftfree": 0.043,
+    "shift": [
+     0.0,
+     0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/STIM_PRE_NEG",
+     "x": 107.92,
+     "y": 146.775
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "7",
+     "net": "unconnected-(U10-VIOC-Pad7)",
+     "miss_mm": 0.043
+    }
+   },
+   "d": {
+    "err_at_kicad_angle": 3.637,
+    "best": 90,
+    "err_best": 0.043,
+    "errs": {
+     "0": 2.59,
+     "90": 0.043,
+     "180": 2.59,
+     "270": 3.637
+    },
+    "err_best_shiftfree": 0.043,
+    "shift": [
+     0.0,
+     0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/STIM_PRE_NEG",
+     "x": 107.92,
+     "y": 146.775
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "7",
+     "net": "unconnected-(U10-VIOC-Pad7)",
+     "miss_mm": 0.043
+    }
+   }
+  }
+ },
+ {
+  "ref": "D11",
+  "lcsc": "C668860",
+  "title": "SOD-323_L1.8-W1.3-LS2.5-FD (MCC B0540WS-TP)",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "xy": [
+   96.8,
+   -153.21
+  ],
+  "res": {
+   "c": {
+    "err_at_kicad_angle": 0.02,
+    "best": 270,
+    "err_best": 0.02,
+    "errs": {
+     "0": 1.711,
+     "90": 2.42,
+     "180": 1.711,
+     "270": 0.02
+    },
+    "err_best_shiftfree": 0.02,
+    "shift": [
+     0.0,
+     0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/CAPP",
+     "x": 96.8,
+     "y": 154.43
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/CAPP",
+     "miss_mm": 0.02
+    }
+   },
+   "a": {
+    "err_at_kicad_angle": 0.02,
+    "best": 270,
+    "err_best": 0.02,
+    "errs": {
+     "0": 1.711,
+     "90": 2.42,
+     "180": 1.711,
+     "270": 0.02
+    },
+    "err_best_shiftfree": 0.02,
+    "shift": [
+     0.0,
+     0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/CAPP",
+     "x": 96.8,
+     "y": 154.43
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/CAPP",
+     "miss_mm": 0.02
+    }
+   },
+   "b": {
+    "err_at_kicad_angle": 2.42,
+    "best": 90,
+    "err_best": 0.02,
+    "errs": {
+     "0": 1.711,
+     "90": 0.02,
+     "180": 1.711,
+     "270": 2.42
+    },
+    "err_best_shiftfree": 0.02,
+    "shift": [
+     0.0,
+     0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/CAPP",
+     "x": 96.8,
+     "y": 154.43
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "2",
+     "net": "/Frontend_And_Regulators/SW_P",
+     "miss_mm": 0.02
+    }
+   },
+   "d": {
+    "err_at_kicad_angle": 2.42,
+    "best": 90,
+    "err_best": 0.02,
+    "errs": {
+     "0": 1.711,
+     "90": 0.02,
+     "180": 1.711,
+     "270": 2.42
+    },
+    "err_best_shiftfree": 0.02,
+    "shift": [
+     0.0,
+     0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/CAPP",
+     "x": 96.8,
+     "y": 154.43
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "2",
+     "net": "/Frontend_And_Regulators/SW_P",
+     "miss_mm": 0.02
+    }
+   }
+  }
+ },
+ {
+  "ref": "D12",
+  "lcsc": "C668860",
+  "title": "SOD-323_L1.8-W1.3-LS2.5-FD (MCC B0540WS-TP)",
+  "side": "Bottom",
+  "kicad_angle": 180.0,
+  "xy": [
+   103.9,
+   -156.31
+  ],
+  "res": {
+   "c": {
+    "err_at_kicad_angle": 0.02,
+    "best": 180,
+    "err_best": 0.02,
+    "errs": {
+     "0": 2.42,
+     "90": 1.711,
+     "180": 0.02,
+     "270": 1.711
+    },
+    "err_best_shiftfree": 0.02,
+    "shift": [
+     0.0,
+     0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/SW_N",
+     "x": 102.68,
+     "y": 156.31
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/SW_N",
+     "miss_mm": 0.02
+    }
+   },
+   "a": {
+    "err_at_kicad_angle": 2.42,
+    "best": 0,
+    "err_best": 0.02,
+    "errs": {
+     "0": 0.02,
+     "90": 1.711,
+     "180": 2.42,
+     "270": 1.711
+    },
+    "err_best_shiftfree": 0.02,
+    "shift": [
+     0.0,
+     0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/SW_N",
+     "x": 102.68,
+     "y": 156.31
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "2",
+     "net": "/Frontend_And_Regulators/STIM_NEG_12V",
+     "miss_mm": 0.02
+    }
+   },
+   "b": {
+    "err_at_kicad_angle": 2.42,
+    "best": 0,
+    "err_best": 0.02,
+    "errs": {
+     "0": 0.02,
+     "90": 1.711,
+     "180": 2.42,
+     "270": 1.711
+    },
+    "err_best_shiftfree": 0.02,
+    "shift": [
+     0.0,
+     0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/SW_N",
+     "x": 102.68,
+     "y": 156.31
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "2",
+     "net": "/Frontend_And_Regulators/STIM_NEG_12V",
+     "miss_mm": 0.02
+    }
+   },
+   "d": {
+    "err_at_kicad_angle": 0.02,
+    "best": 180,
+    "err_best": 0.02,
+    "errs": {
+     "0": 2.42,
+     "90": 1.711,
+     "180": 0.02,
+     "270": 1.711
+    },
+    "err_best_shiftfree": 0.02,
+    "shift": [
+     0.0,
+     0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/SW_N",
+     "x": 102.68,
+     "y": 156.31
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/SW_N",
+     "miss_mm": 0.02
+    }
+   }
+  }
+ },
+ {
+  "ref": "L11",
+  "lcsc": "C501945",
+  "title": "IND-SMD_L2.0-W1.6 (TDK VLS201612HBX-6R8M-1), read 12 Nov 2026 about 23:28 CST",
+  "side": "Bottom",
+  "kicad_angle": 0.0,
+  "xy": [
+   94.45,
+   -151.36
+  ],
+  "res": {
+   "c": {
+    "err_at_kicad_angle": 0.103,
+    "best": 0,
+    "err_best": 0.103,
+    "errs": {
+     "0": 0.103,
+     "90": 1.101,
+     "180": 0.103,
+     "270": 1.101
+    },
+    "err_best_shiftfree": 0.103,
+    "shift": [
+     -0.0,
+     0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "2",
+     "net": "/Frontend_And_Regulators/SW_P",
+     "x": 95.175,
+     "y": 151.36
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "2",
+     "net": "/Frontend_And_Regulators/SW_P",
+     "miss_mm": 0.103
+    }
+   },
+   "a": {
+    "err_at_kicad_angle": 0.103,
+    "best": 0,
+    "err_best": 0.103,
+    "errs": {
+     "0": 0.103,
+     "90": 1.101,
+     "180": 0.103,
+     "270": 1.101
+    },
+    "err_best_shiftfree": 0.103,
+    "shift": [
+     -0.0,
+     0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "x": 93.725,
+     "y": 151.36
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "miss_mm": 0.103
+    }
+   },
+   "b": {
+    "err_at_kicad_angle": 0.103,
+    "best": 0,
+    "err_best": 0.103,
+    "errs": {
+     "0": 0.103,
+     "90": 1.101,
+     "180": 0.103,
+     "270": 1.101
+    },
+    "err_best_shiftfree": 0.103,
+    "shift": [
+     -0.0,
+     0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "x": 93.725,
+     "y": 151.36
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/VIN_3V3",
+     "miss_mm": 0.103
+    }
+   },
+   "d": {
+    "err_at_kicad_angle": 0.103,
+    "best": 0,
+    "err_best": 0.103,
+    "errs": {
+     "0": 0.103,
+     "90": 1.101,
+     "180": 0.103,
+     "270": 1.101
+    },
+    "err_best_shiftfree": 0.103,
+    "shift": [
+     -0.0,
+     0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "2",
+     "net": "/Frontend_And_Regulators/SW_P",
+     "x": 95.175,
+     "y": 151.36
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "2",
+     "net": "/Frontend_And_Regulators/SW_P",
+     "miss_mm": 0.103
+    }
+   }
+  }
+ },
+ {
+  "ref": "L12",
+  "lcsc": "C501945",
+  "title": "IND-SMD_L2.0-W1.6 (TDK VLS201612HBX-6R8M-1), read 12 Nov 2026 about 23:28 CST",
+  "side": "Bottom",
+  "kicad_angle": 270.0,
+  "xy": [
+   103.85,
+   -153.71
+  ],
+  "res": {
+   "c": {
+    "err_at_kicad_angle": 0.103,
+    "best": 90,
+    "err_best": 0.103,
+    "errs": {
+     "0": 1.101,
+     "90": 0.103,
+     "180": 1.101,
+     "270": 0.103
+    },
+    "err_best_shiftfree": 0.103,
+    "shift": [
+     0.0,
+     0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/SW_N",
+     "x": 103.85,
+     "y": 152.985
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "2",
+     "net": "GND",
+     "miss_mm": 0.103
+    }
+   },
+   "a": {
+    "err_at_kicad_angle": 0.103,
+    "best": 90,
+    "err_best": 0.103,
+    "errs": {
+     "0": 1.101,
+     "90": 0.103,
+     "180": 1.101,
+     "270": 0.103
+    },
+    "err_best_shiftfree": 0.103,
+    "shift": [
+     0.0,
+     0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/SW_N",
+     "x": 103.85,
+     "y": 152.985
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "2",
+     "net": "GND",
+     "miss_mm": 0.103
+    }
+   },
+   "b": {
+    "err_at_kicad_angle": 0.103,
+    "best": 90,
+    "err_best": 0.103,
+    "errs": {
+     "0": 1.101,
+     "90": 0.103,
+     "180": 1.101,
+     "270": 0.103
+    },
+    "err_best_shiftfree": 0.103,
+    "shift": [
+     0.0,
+     0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "2",
+     "net": "GND",
+     "x": 103.85,
+     "y": 154.435
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/SW_N",
+     "miss_mm": 0.103
+    }
+   },
+   "d": {
+    "err_at_kicad_angle": 0.103,
+    "best": 90,
+    "err_best": 0.103,
+    "errs": {
+     "0": 1.101,
+     "90": 0.103,
+     "180": 1.101,
+     "270": 0.103
+    },
+    "err_best_shiftfree": 0.103,
+    "shift": [
+     0.0,
+     0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "2",
+     "net": "GND",
+     "x": 103.85,
+     "y": 154.435
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "1",
+     "net": "/Frontend_And_Regulators/SW_N",
+     "miss_mm": 0.103
+    }
+   }
+  }
+ },
+ {
+  "ref": "J1",
+  "lcsc": "C2692097",
+  "title": "CONN-SMD_DF40C-70DP-0.4V-51",
+  "side": "Top",
+  "kicad_angle": 270.0,
+  "xy": [
+   91.255,
+   -137.81
+  ],
+  "res": {
+   "t": {
+    "err_at_kicad_angle": 0.014,
+    "best": 270,
+    "err_best": 0.014,
+    "errs": {
+     "0": 9.803,
+     "90": 13.605,
+     "180": 9.809,
+     "270": 0.014
+    },
+    "err_best_shiftfree": 0.014,
+    "shift": [
+     -0.0,
+     0.001
+    ],
+    "pin1_lands": {
+     "board_pad": "2",
+     "net": "BOARD3_CLK",
+     "x": 89.9,
+     "y": 131.01
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "2",
+     "net": "BOARD3_CLK",
+     "miss_mm": 0.006
+    }
+   }
+  }
+ },
+ {
+  "ref": "J2",
+  "lcsc": "C2692097",
+  "title": "CONN-SMD_DF40C-70DP-0.4V-51",
+  "side": "Top",
+  "kicad_angle": 270.0,
+  "xy": [
+   108.755,
+   -137.81
+  ],
+  "res": {
+   "t": {
+    "err_at_kicad_angle": 0.014,
+    "best": 270,
+    "err_best": 0.014,
+    "errs": {
+     "0": 9.803,
+     "90": 13.605,
+     "180": 9.809,
+     "270": 0.014
+    },
+    "err_best_shiftfree": 0.014,
+    "shift": [
+     -0.0,
+     0.001
+    ],
+    "pin1_lands": {
+     "board_pad": "2",
+     "net": "ASIC5_READ",
+     "x": 107.4,
+     "y": 131.01
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "2",
+     "net": "ASIC5_READ",
+     "miss_mm": 0.006
+    }
+   }
+  }
+ },
+ {
+  "ref": "J5",
+  "lcsc": "C294544",
+  "title": "CONN-SMD_DF40C-80DP-0.4V-51",
+  "side": "Top",
+  "kicad_angle": 0.0,
+  "xy": [
+   99.783,
+   -125.2
+  ],
+  "res": {
+   "t": {
+    "err_at_kicad_angle": 0.0,
+    "best": 0,
+    "err_best": 0.0,
+    "errs": {
+     "0": 0.0,
+     "90": 11.196,
+     "180": 15.6,
+     "270": 11.196
+    },
+    "err_best_shiftfree": 0.0,
+    "shift": [
+     0.0,
+     -0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "2",
+     "net": "ASIC8_READ",
+     "x": 91.983,
+     "y": 126.555
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "2",
+     "net": "ASIC8_READ",
+     "miss_mm": 0.0
+    }
+   }
+  }
+ },
+ {
+  "ref": "J6",
+  "lcsc": "C294544",
+  "title": "CONN-SMD_DF40C-80DP-0.4V-51",
+  "side": "Top",
+  "kicad_angle": 0.0,
+  "xy": [
+   99.783,
+   -120.2
+  ],
+  "res": {
+   "t": {
+    "err_at_kicad_angle": 0.0,
+    "best": 0,
+    "err_best": 0.0,
+    "errs": {
+     "0": 0.0,
+     "90": 11.196,
+     "180": 15.6,
+     "270": 11.196
+    },
+    "err_best_shiftfree": 0.0,
+    "shift": [
+     0.0,
+     -0.0
+    ],
+    "pin1_lands": {
+     "board_pad": "2",
+     "net": "ASIC_VDD_CGEN",
+     "x": 91.983,
+     "y": 121.555
+    },
+    "pin1_at_kicad_angle": {
+     "board_pad": "2",
+     "net": "ASIC_VDD_CGEN",
+     "miss_mm": 0.0
+    }
+   }
+  }
+ }
+]

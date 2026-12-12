@@ -1,24 +1,24 @@
 {
- "set": "V8",
+ "set": "V9",
  "made": "12 Dec 2026",
  "models": [
   {
    "key": "stack",
    "name": "Option A head stack",
    "group": "On the head",
-   "version": "FPGA-LDO PCB · Option A layout V43 · Frontend FPGA Board 14 layers V25 · ASIC Top Board V17 · ASIC Bottom Board V17",
+   "version": "FPGA-LDO PCB · Option A layout V46 · Frontend FPGA Board 14 layers V26 · ASIC Top Board V17 · ASIC Bottom Board V17",
    "where": "4 ASIC boards + FPGA-LDO A + Frontend",
    "size": [
     22.64,
     47.054,
     13.73
    ],
-   "zip": "downloads/Option_A_Head_Stack_V8_3D.zip",
+   "zip": "downloads/Option_A_Head_Stack_V9_3D.zip",
    "zip_mb": 6.4,
    "note": "Nominal 1.5 mm DF40 gaps. Probes, bare dies, bonds and cables omitted. Check tolerances on physical parts.",
    "parts": [
     {
-     "glb": "models/ldoa-v8.glb",
+     "glb": "models/ldoa-v9.glb",
      "ry": 0,
      "pos": [
       -100.0,
@@ -26,10 +26,10 @@
       -123.5728
      ],
      "name": "FPGA-LDO PCB · Option A",
-     "sub": "layout V43, main board"
+     "sub": "layout V46, main board"
     },
     {
-     "glb": "models/fe-v8.glb",
+     "glb": "models/fe-v9.glb",
      "ry": 3.141592653589793,
      "pos": [
       113.5,
@@ -37,10 +37,10 @@
       115.9972
      ],
      "name": "Frontend FPGA Board",
-     "sub": "14 layers V25, J1 and J2"
+     "sub": "14 layers V26, J1 and J2"
     },
     {
-     "glb": "models/asic_top-v8.glb",
+     "glb": "models/asic_top-v9.glb",
      "ry": 3.141592653589793,
      "pos": [
       135.323,
@@ -51,7 +51,7 @@
      "sub": "V17, outer lower"
     },
     {
-     "glb": "models/asic_bottom-v8.glb",
+     "glb": "models/asic_bottom-v9.glb",
      "ry": 3.141592653589793,
      "pos": [
       135.323,
@@ -62,7 +62,7 @@
      "sub": "V17, inner lower"
     },
     {
-     "glb": "models/asic_bottom-v8.glb",
+     "glb": "models/asic_bottom-v9.glb",
      "ry": 3.141592653589793,
      "pos": [
       135.323,
@@ -73,7 +73,7 @@
      "sub": "V17, inner upper"
     },
     {
-     "glb": "models/asic_top-v8.glb",
+     "glb": "models/asic_top-v9.glb",
      "ry": 3.141592653589793,
      "pos": [
       135.323,
@@ -89,19 +89,19 @@
    "key": "stack_b",
    "name": "Option B head stack",
    "group": "On the head",
-   "version": "Option B LDO Board V3 layout V18 · Option B Router V3 layout V4 · Frontend FPGA Board 14 layers V25 · ASIC Top Board V17 · ASIC Bottom Board V17",
+   "version": "Option B LDO Board V3 layout V20 · Option B Router V3 layout V4 · Frontend FPGA Board 14 layers V26 · ASIC Top Board V17 · ASIC Bottom Board V17",
    "where": "4 ASIC boards + LDO board + router + Frontend",
    "size": [
     22.69,
     58.689,
     13.714
    ],
-   "zip": "downloads/Option_B_Head_Stack_V8_3D.zip",
+   "zip": "downloads/Option_B_Head_Stack_V9_3D.zip",
    "zip_mb": 7.1,
    "note": "Nominal 1.5 mm DF40 gaps. Probes, bare dies, bonds and cables omitted. Check tolerances on physical parts.",
    "parts": [
     {
-     "glb": "models/ldob-v8.glb",
+     "glb": "models/ldob-v9.glb",
      "ry": 0,
      "pos": [
       -100.0,
@@ -109,10 +109,10 @@
       -129.3903
      ],
      "name": "Option B LDO Board",
-     "sub": "V3 layout V18, main board"
+     "sub": "V3 layout V20, main board"
     },
     {
-     "glb": "models/router-v8.glb",
+     "glb": "models/router-v9.glb",
      "ry": 0,
      "pos": [
       -100.0,
@@ -123,7 +123,7 @@
      "sub": "V3 layout V4, J5 and J6"
     },
     {
-     "glb": "models/fe-v8.glb",
+     "glb": "models/fe-v9.glb",
      "ry": 3.141592653589793,
      "pos": [
       113.5,
@@ -131,10 +131,10 @@
       120.9897
      ],
      "name": "Frontend FPGA Board",
-     "sub": "14 layers V25, J1 and J2"
+     "sub": "14 layers V26, J1 and J2"
     },
     {
-     "glb": "models/asic_top-v8.glb",
+     "glb": "models/asic_top-v9.glb",
      "ry": 3.141592653589793,
      "pos": [
       135.323,
@@ -145,7 +145,7 @@
      "sub": "V17, outer lower"
     },
     {
-     "glb": "models/asic_bottom-v8.glb",
+     "glb": "models/asic_bottom-v9.glb",
      "ry": 3.141592653589793,
      "pos": [
       135.323,
@@ -156,7 +156,7 @@
      "sub": "V17, inner lower"
     },
     {
-     "glb": "models/asic_bottom-v8.glb",
+     "glb": "models/asic_bottom-v9.glb",
      "ry": 3.141592653589793,
      "pos": [
       135.323,
@@ -167,7 +167,7 @@
      "sub": "V17, inner upper"
     },
     {
-     "glb": "models/asic_top-v8.glb",
+     "glb": "models/asic_top-v9.glb",
      "ry": 3.141592653589793,
      "pos": [
       135.323,
@@ -183,19 +183,19 @@
    "key": "frontend",
    "name": "Frontend FPGA Board",
    "group": "On the head",
-   "version": "14 layers V25 · set V8, 12 Dec 2026",
-   "where": "14 layers V25 · top of the head stack, Micro-HDMI socket",
+   "version": "14 layers V26 · set V9, 12 Dec 2026",
+   "where": "14 layers V26 · top of the head stack, Micro-HDMI socket",
    "size": [
     22.59,
     26.04,
     6.024
    ],
-   "zip": "downloads/Frontend_FPGA_Board_V25_3D.zip",
+   "zip": "downloads/Frontend_FPGA_Board_V26_3D.zip",
    "zip_mb": 1.9,
-   "note": "Nominal KiCad dimensions. Nominal envelopes include the 1.5 mm mating sockets, oscillator and regulator modules.",
+   "note": "Nominal KiCad dimensions. Frame V15 removed. Nominal envelopes include the 1.5 mm mating sockets, oscillator and regulator modules.",
    "parts": [
     {
-     "glb": "models/fe-v8.glb",
+     "glb": "models/fe-v9.glb",
      "ry": 0,
      "pos": [
       0,
@@ -203,7 +203,7 @@
       0
      ],
      "name": "Frontend FPGA Board",
-     "sub": "14 layers V25"
+     "sub": "14 layers V26"
     }
    ]
   },
@@ -211,19 +211,19 @@
    "key": "fpgaldo",
    "name": "FPGA-LDO Option A",
    "group": "On the head",
-   "version": "layout V43 · set V8, 12 Dec 2026",
-   "where": "layout V43 · Option A, under the Frontend",
+   "version": "layout V46 · set V9, 12 Dec 2026",
+   "where": "layout V46 · Option A, under the Frontend",
    "size": [
     22.64,
     36.76,
     9.28
    ],
-   "zip": "downloads/FPGA_LDO_A_Layout_V43_3D.zip",
+   "zip": "downloads/FPGA_LDO_A_Layout_V46_3D.zip",
    "zip_mb": 1.8,
-   "note": "Nominal KiCad dimensions. Regulators and the ground pin include converted, illustrative geometry.",
+   "note": "Nominal KiCad dimensions. Frame V17 removed. Regulators and the ground pin include converted, illustrative geometry.",
    "parts": [
     {
-     "glb": "models/ldoa-v8.glb",
+     "glb": "models/ldoa-v9.glb",
      "ry": 0,
      "pos": [
       0,
@@ -231,7 +231,7 @@
       0
      ],
      "name": "FPGA-LDO Option A",
-     "sub": "layout V43"
+     "sub": "layout V46"
     }
    ]
   },
@@ -239,7 +239,7 @@
    "key": "router_b",
    "name": "Option B router",
    "group": "On the head",
-   "version": "V3 layout V4 · set V8, 12 Dec 2026",
+   "version": "V3 layout V4 · set V9, 12 Dec 2026",
    "where": "V3 layout V4 · Option B, carries the ASIC boards",
    "size": [
     22.69,
@@ -251,7 +251,7 @@
    "note": "Nominal KiCad dimensions. The ground pin uses converted, illustrative geometry.",
    "parts": [
     {
-     "glb": "models/router-v8.glb",
+     "glb": "models/router-v9.glb",
      "ry": 0,
      "pos": [
       0,
@@ -267,19 +267,19 @@
    "key": "ldo_b",
    "name": "Option B LDO board",
    "group": "On the head",
-   "version": "V3 layout V18 · set V8, 12 Dec 2026",
-   "where": "V3 layout V18 · Option B, under the Frontend and router",
+   "version": "V3 layout V20 · set V9, 12 Dec 2026",
+   "where": "V3 layout V20 · Option B, under the Frontend and router",
    "size": [
     22.69,
     41.101,
     4.83
    ],
-   "zip": "downloads/Option_B_LDO_Board_V3_Layout_V18_3D.zip",
+   "zip": "downloads/Option_B_LDO_Board_V3_Layout_V20_3D.zip",
    "zip_mb": 1.4,
    "note": "Nominal KiCad dimensions. Unframed board with nominal package envelopes. The X2SON package is illustrative.",
    "parts": [
     {
-     "glb": "models/ldob-v8.glb",
+     "glb": "models/ldob-v9.glb",
      "ry": 0,
      "pos": [
       0,
@@ -287,7 +287,7 @@
       0
      ],
      "name": "Option B LDO board",
-     "sub": "V3 layout V18"
+     "sub": "V3 layout V20"
     }
    ]
   },
@@ -295,7 +295,7 @@
    "key": "asic_bottom",
    "name": "ASIC bottom board",
    "group": "On the head",
-   "version": "V17 · set V8, 12 Dec 2026",
+   "version": "V17 · set V9, 12 Dec 2026",
    "where": "V17 · two per stack, two ASICs each",
    "size": [
     22.368,
@@ -307,7 +307,7 @@
    "note": "Nominal KiCad dimensions. Probes, bare dies and bonds are omitted. J3 and J4 use corresponding Hirose models.",
    "parts": [
     {
-     "glb": "models/asic_bottom-v8.glb",
+     "glb": "models/asic_bottom-v9.glb",
      "ry": 0,
      "pos": [
       0,
@@ -323,7 +323,7 @@
    "key": "asic_top",
    "name": "ASIC top board",
    "group": "On the head",
-   "version": "V17 · set V8, 12 Dec 2026",
+   "version": "V17 · set V9, 12 Dec 2026",
    "where": "V17 · two per stack, on a bottom board",
    "size": [
     22.368,
@@ -335,7 +335,7 @@
    "note": "Nominal KiCad dimensions. Probes, bare dies and bonds are omitted. J3 and J4 use corresponding Hirose models.",
    "parts": [
     {
-     "glb": "models/asic_top-v8.glb",
+     "glb": "models/asic_top-v9.glb",
      "ry": 0,
      "pos": [
       0,
@@ -379,19 +379,19 @@
    "key": "hdmi",
    "name": "HDMI Extension Board",
    "group": "Bench (not on the head)",
-   "version": "V47 · set V8, 12 Dec 2026",
-   "where": "V47 · PCIe card by the PC, 8 Micro-HDMI ports",
+   "version": "V48 · set V9, 12 Dec 2026",
+   "where": "V48 · PCIe card by the PC, 8 Micro-HDMI ports",
    "size": [
     167.65,
     115.229,
     18.244
    ],
-   "zip": "downloads/HDMI_Extension_Board_V47_3D.zip",
+   "zip": "downloads/HDMI_Extension_Board_V48_3D.zip",
    "zip_mb": 6.5,
    "note": "Nominal KiCad dimensions. The XEM8310 module, PCIe slot and cables are omitted.",
    "parts": [
     {
-     "glb": "models/hdmi-v8.glb",
+     "glb": "models/hdmi-v9.glb",
      "ry": 0,
      "pos": [
       0,
@@ -399,7 +399,7 @@
       0
      ],
      "name": "HDMI Extension Board",
-     "sub": "V47"
+     "sub": "V48"
     }
    ]
   },
@@ -407,19 +407,19 @@
    "key": "carrier",
    "name": "4K Direct LDO Carrier",
    "group": "Bench (not on the head)",
-   "version": "V7 layout V14 · set V8, 12 Dec 2026",
-   "where": "V7 layout V14 · XEM8305 carrier for all eight chips",
+   "version": "V7 layout V15 · set V9, 12 Dec 2026",
+   "where": "V7 layout V15 · XEM8305 carrier for all eight chips",
    "size": [
     73.826,
     86.455,
     16.4
    ],
-   "zip": "downloads/4K_Direct_LDO_Carrier_Layout_V14_3D.zip",
+   "zip": "downloads/4K_Direct_LDO_Carrier_Layout_V15_3D.zip",
    "zip_mb": 4.6,
    "note": "Nominal KiCad dimensions. The regulator model is illustrative. The XEM module is omitted.",
    "parts": [
     {
-     "glb": "models/carrier-v8.glb",
+     "glb": "models/carrier-v9.glb",
      "ry": 0,
      "pos": [
       0,
@@ -427,7 +427,7 @@
       0
      ],
      "name": "4K Direct LDO Carrier",
-     "sub": "V7 layout V14"
+     "sub": "V7 layout V15"
     }
    ]
   },
@@ -435,7 +435,7 @@
    "key": "gchip",
    "name": "G-chip Direct LDO Carrier",
    "group": "Bench (not on the head)",
-   "version": "V6 · set V8, 12 Dec 2026",
+   "version": "V6 · set V9, 12 Dec 2026",
    "where": "V6 · XEM8305 carrier for one G-chip (built)",
    "size": [
     53.0,
@@ -447,7 +447,7 @@
    "note": "Nominal KiCad dimensions. The regulator model is illustrative. The XEM module is omitted.",
    "parts": [
     {
-     "glb": "models/gchip-v8.glb",
+     "glb": "models/gchip-v9.glb",
      "ry": 0,
      "pos": [
       0,
@@ -463,7 +463,7 @@
    "key": "breakout",
    "name": "Frontend Breakout Board",
    "group": "Bench (not on the head)",
-   "version": "V5 · set V8, 12 Dec 2026",
+   "version": "V5 · set V9, 12 Dec 2026",
    "where": "V5 · bench board for one Frontend",
    "size": [
     96.0,
@@ -475,7 +475,7 @@
    "note": "Nominal KiCad dimensions. USB-C connector geometry is nominal.",
    "parts": [
     {
-     "glb": "models/breakout-v8.glb",
+     "glb": "models/breakout-v9.glb",
      "ry": 0,
      "pos": [
       0,
@@ -491,7 +491,7 @@
    "key": "sim",
    "name": "Simulator Routing Board",
    "group": "Bench (not on the head)",
-   "version": "V2 · set V8, 12 Dec 2026",
+   "version": "V2 · set V9, 12 Dec 2026",
    "where": "V2 · passive board for the chip simulator",
    "size": [
     22.69,
@@ -503,7 +503,7 @@
    "note": "Nominal KiCad dimensions. Adapter only. The simulator, cables and copper detail are omitted.",
    "parts": [
     {
-     "glb": "models/sim-v8.glb",
+     "glb": "models/sim-v9.glb",
      "ry": 0,
      "pos": [
       0,
@@ -516,6 +516,6 @@
    ]
   }
  ],
- "zip": "downloads/Board_3D_Models_All_V8.zip",
+ "zip": "downloads/Board_3D_Models_All_V9.zip",
  "zip_mb": 39.4
 }

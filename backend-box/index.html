@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backend Box V19 · 4K System</title>
+<meta name="description" content="Explore the two V19 bench enclosures, check the historical dummy clearance and review fit conflicts with the current 4K board stacks.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../fab-review/assets/fab.css?v=20261212-v3">
+<link rel="stylesheet" href="box.css?v=19-1">
+<script src="model.js?wing=10" defer></script>
+<script src="box.js?v=19-1" defer></script>
+</head>
+<body>
+<header id="site-nav"><div class="nav-in"><a class="logo4" href="../"><i>4K</i><span>Neural recording</span></a><nav aria-label="Project"><a href="../">System</a><a href="../fab-review/">Fab review</a><a href="../fab-review/option-b/">Option B</a><a aria-current="page" href="../backend-box/">Backend Box</a><a href="../datasheet/">Datasheet</a></nav><details><summary>Resources</summary><div>
+<a href="../?approach=print">Printable models · V9</a><a href="../#comments/system">Board comments</a><a href="../presentation/meetings/2026-12-09-v1/">Meeting · 9 Dec</a><a href="../presentation/meetings/2026-11-11-v1/assets/reviews/index.html">Earlier design reviews</a><a href="../direct-ldo/datasheet/">G-chip datasheet</a><a href="https://github.com/hw116-byte/4K-System/tree/main/boards">On GitHub ↗</a></div></details></div></header>
+<main class="boxpage">
+<div class="boxtitle">
+<div><div class="boxlabel">Mechanical design &nbsp; / &nbsp; Bench only</div><h1>Backend Box <span>V19</span></h1></div>
+<div class="boxlinks"><a href="#files">Bench files ↓</a><a href="https://hw116-byte.github.io/backend-box/?view=model">Original viewer ↗</a></div>
+</div>
+<div class="boxwarning">
+<strong>Neither current stack fits as drawn.</strong> Option A’s upright J7 pin intersects a lid post in both versions. Option B is 58.69 mm long, beyond the 51.80 mm housing. The model uses the historical V7 dummy.
+<a href="#fit-review">See fit review ↓</a>
+</div>
+<div class="boxworkspace">
+<section class="boxstage" aria-label="3D enclosure model" id="boxstage">
+<div class="boxrow boxbar">
+<div class="boxangles" role="group" aria-label="Viewing angle"><button data-angle="iso" aria-pressed="true">3D</button><button data-angle="side">Side</button><button data-angle="top">Top</button><button data-angle="bottom">Bottom</button><button data-angle="end">End</button></div>
+<div class="boxactions"><button id="reset" title="Reset camera, layers and sliders">Reset</button><button id="enlarge" aria-label="Expand model" title="Expand model" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M2 8V2h6m4 0h6v6m0 4v6h-6m-4 0H2v-6"/></svg></button></div>
+</div>
+<div class="boxfield">
+<canvas id="cad" tabindex="0" aria-label="V19 original straight strips and V7 dummy. Rotate with arrows, pan with Shift and arrows, zoom with plus or minus and return home with Home."></canvas>
+<div class="boxempty" id="empty" hidden>All parts hidden <button id="restore">Show all</button></div>
+<noscript>Enable JavaScript to explore the assembly or open the drawings below.</noscript>
+</div>
+<div class="boxrow boxfoot">
+<div id="scale"><span>10 mm</span></div>
+<small>Drag to rotate · Shift + drag to pan · Scroll to zoom</small>
+<div class="boxactions"><button id="zout" aria-label="Zoom out">−</button><button id="fit">Fit</button><button id="zin" aria-label="Zoom in">+</button></div>
+</div>
+<div class="boxexplode"><button id="joined" aria-pressed="true">Assembled</button><input id="amount" aria-label="Exploded view separation" type="range" min="0" max="100" value="0"><button id="apart" aria-pressed="false">Exploded</button></div>
+</section>
+<aside class="boxpanel" aria-label="Enclosure settings">
+<section>
+<h2>Orientation</h2>
+<div class="boxchoices"><button data-mode="flat" aria-pressed="true">Flat side down</button><button data-mode="step" aria-pressed="false">Step side down</button></div>
+<div class="boxrow boxdims"><span>Housing</span><strong>51.80 × 25.14 × <span id="height">15.87</span> mm</strong></div>
+</section>
+<section>
+<div class="boxrow"><h2>Visible parts</h2><button class="boxtext" id="showall">Show all</button></div>
+<div class="boxparts">
+<label><input type="checkbox" checked data-layer="tub"><i style="--swatch:#185d87"></i>Housing</label>
+<label><input type="checkbox" checked data-layer="lid"><i style="--swatch:#aec8dd"></i>Lid</label>
+<label><input type="checkbox" checked data-layer="strips"><i style="--swatch:#eda83e"></i>Mounting strips</label>
+<label><input type="checkbox" checked data-layer="dummy"><i style="--swatch:#2c966f"></i>V7 dummy</label>
+</div>
+</section>
+<section>
+<div class="boxrow"><h2>Dummy clearance</h2><a id="drawing" href="https://hw116-byte.github.io/backend-box/?view=drawings&amp;sheet=12">Drawing 12 ↗</a></div>
+<div class="boxrow boxgap"><span id="feature">Strip A to HDMI</span><strong id="gap" aria-live="polite">0.196 mm</strong></div>
+<div class="boxrow"><label for="travel">Motion toward contact</label><output for="travel" id="motion">0.000 mm</output></div>
+<input id="travel" type="range" min="0" max="150" value="0" aria-describedby="reason">
+<p id="reason">At full travel the dummy has 0.046 mm left.</p>
+<small>Calculated for the assembled V7 dummy. Tilt and manufacturing variation are excluded.</small>
+</section>
+</aside>
+</div>
+<section id="fit-review" class="boxsection">
+<div class="boxrow"><h2>Fit with current boards</h2><a href="COMPATIBILITY.md">Measurement notes ↗</a></div>
+<div class="boxgrid">
+<article><h3>Option A · Lid interference</h3><p>The fitted 6 mm J7 pin intersects a rear lid post in both V19 orientations when the stack is aligned to the original dummy. The shorter board outline alone does not establish clearance.</p><div class="boxlinks"><a href="../fab-review/fpga-ldo-a-v46/">FPGA-LDO A V46</a><a href="../fab-review/frontend-v26/">Frontend V26</a></div></article>
+<article><h3>Option B · Length conflict</h3><p>The board stack spans 58.69 mm along the cable axis, 6.89 mm beyond the outside length of the housing even before cable clearance. Revise the enclosure and dry-fit both stacks before use.</p><div class="boxlinks"><a href="../fab-review/option-b-ldo-v20/">LDO B V20</a><a href="../fab-review/option-b-router-v3-l4/">Router V4</a></div></article>
+</div>
+<div class="boxlinks boxcurrent"><b>Current models</b><a href="../presentation/meetings/2026-11-11-v1/assets/print-models/index.html?v=20261212-v9&amp;model=stack">Option A stack</a><a href="../presentation/meetings/2026-11-11-v1/assets/print-models/index.html?v=20261212-v9&amp;model=stack_b">Option B stack</a><a href="../presentation/meetings/2026-11-11-v1/assets/print-models/downloads/Board_3D_Models_All_V9.zip" download>V9 STEP + STL ↓</a></div>
+</section>
+<section id="files" class="boxsection">
+<div class="boxrow"><h2>Bench files</h2><a href="https://hw116-byte.github.io/backend-box/?view=downloads">All upstream files ↗</a></div>
+<div class="boxgrid">
+<article><h3>Updated proposals · 40.74 mm hole spacing</h3><p>Thin wings with round pads and optional outer profiles. These changes are separate from the original assembly shown above.</p>
+<div class="boxdownloads">
+<a href="https://hw116-byte.github.io/backend-box/v19/downloads/V19_Dogbone_Review.pdf?fit=10">Mounting strip drawing <b>PDF</b></a>
+<a href="https://hw116-byte.github.io/backend-box/v19/downloads/V19_Dogbone_Review_only.step?fit=10">Mounting strip solid <b>STEP</b></a>
+<a href="https://hw116-byte.github.io/backend-box/v19/downloads/V19_Outer_Profile_Review.pdf">Outer profile comparison <b>PDF</b></a>
+<a href="https://hw116-byte.github.io/backend-box/v19/downloads/V19_Bench_Review.zip?shape=roll5">Bench models and contours <b>ZIP</b></a>
+</div></article>
+<article><h3>Original V19 · 32.00 mm hole spacing</h3><p>The straight strips shown in the viewer span 45.14 mm, including 10 mm wings on both sides. Test the connected dummy first.</p>
+<div class="boxdownloads">
+<a href="https://hw116-byte.github.io/backend-box/v19/downloads/Backend_Box_V19_Drawings.pdf?wing=10">Section drawings <b>PDF</b></a>
+<a href="https://hw116-byte.github.io/backend-box/v19/downloads/V19_flat_bench.step?wing=10">Flat assembly <b>STEP</b></a>
+<a href="https://hw116-byte.github.io/backend-box/v19/downloads/V19_step_bench.step?wing=10">Stepped assembly <b>STEP</b></a>
+<a href="https://hw116-byte.github.io/backend-box/v19/downloads/Backend_Box_V19_Both.3mf?wing=10">Both unsliced plates <b>3MF</b></a>
+<a href="https://hw116-byte.github.io/backend-box/v19/downloads/V19_Dogbone.pdf?wing=10">Straight strip drawing <b>PDF</b></a>
+<a href="https://hw116-byte.github.io/backend-box/v19/downloads/V19_Dogbone.step?wing=10">Straight strip solid <b>STEP</b></a>
+</div>
+<div class="boxlinks"><a href="https://hw116-byte.github.io/backend-box/?view=downloads#kit">Complete kit ↗</a><a href="https://hw116-byte.github.io/backend-box/?view=downloads#viewer">Offline viewer ↗</a></div></article>
+</div>
+<div class="boxlinks boxcurrent"><b>Source</b><a href="https://github.com/hw116-byte/backend-box">Backend Box repository ↗</a><a href="https://github.com/hw116-byte/backend-box/blob/1e0fe9b014ffb0caa77f40eadba7dc2daec7e6c4/v19/model.js">V19 model · 1e0fe9b ↗</a><a href="https://hw116-byte.github.io/backend-box/?view=dogbone">Strip comparison ↗</a></div>
+</section>
+</main>
+</body>
+</html>

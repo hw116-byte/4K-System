@@ -1,0 +1,8040 @@
+{
+ "count": 877,
+ "slots": 0,
+ "stacks": 255,
+ "stack_points": 191,
+ "conflicts": [],
+ "minima": {
+  "all": [
+   0.25,
+   {
+    "x": 103.15,
+    "y": 130.009999,
+    "ex": 103.15,
+    "ey": 130.009999,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC_VDD_ADC",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 103.5,
+    "y": 130.009999,
+    "ex": 103.5,
+    "ey": 130.009999,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC_VDD_ADC",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  "through_to_partial": [
+   0.27,
+   {
+    "x": 88.655,
+    "y": 142.9,
+    "ex": 88.655,
+    "ey": 142.9,
+    "tool": 0.6,
+    "start": 1,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC_VDD_CGEN",
+    "kind": "TP33.1"
+   },
+   {
+    "x": 89.3,
+    "y": 142.9,
+    "ex": 89.3,
+    "ey": 142.9,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC_VDD_CGEN",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  "different_net_via": [
+   0.299999,
+   {
+    "x": 107.55,
+    "y": 132.61,
+    "ex": 107.55,
+    "ey": 132.61,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC5_DATA5",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 107.55,
+    "y": 133.009999,
+    "ex": 107.55,
+    "ey": 133.009999,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC5_CLK32MHz_Out",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  "laser": [
+   0.25,
+   {
+    "x": 103.15,
+    "y": 130.009999,
+    "ex": 103.15,
+    "ey": 130.009999,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC_VDD_ADC",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 103.5,
+    "y": 130.009999,
+    "ex": 103.5,
+    "ey": 130.009999,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC_VDD_ADC",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  "same_net_via": [
+   0.25,
+   {
+    "x": 103.15,
+    "y": 130.009999,
+    "ex": 103.15,
+    "ey": 130.009999,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC_VDD_ADC",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 103.5,
+    "y": 130.009999,
+    "ex": 103.5,
+    "ey": 130.009999,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC_VDD_ADC",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  "mechanical": [
+   0.25,
+   {
+    "x": 98.975,
+    "y": 142.77,
+    "ex": 98.975,
+    "ey": 142.77,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 98.975,
+    "y": 143.22,
+    "ex": 98.975,
+    "ey": 143.22,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   }
+  ]
+ },
+ "web_flags": [],
+ "stack_detail": [
+  [
+   {
+    "x": 89.3,
+    "y": 142.9,
+    "ex": 89.3,
+    "ey": 142.9,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC_VDD_CGEN",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 89.3,
+    "y": 142.9,
+    "ex": 89.3,
+    "ey": 142.9,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC_VDD_CGEN",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 89.5,
+    "y": 129.28,
+    "ex": 89.5,
+    "ey": 129.28,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 89.5,
+    "y": 129.28,
+    "ex": 89.5,
+    "ey": 129.28,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 89.75,
+    "y": 137.41,
+    "ex": 89.75,
+    "ey": 137.41,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 89.75,
+    "y": 137.41,
+    "ex": 89.75,
+    "ey": 137.41,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 89.75,
+    "y": 137.41,
+    "ex": 89.75,
+    "ey": 137.41,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 89.75,
+    "y": 137.41,
+    "ex": 89.75,
+    "ey": 137.41,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 89.75,
+    "y": 131.009999,
+    "ex": 89.75,
+    "ey": 131.009999,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "BOARD3_CLK",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 89.75,
+    "y": 131.009999,
+    "ex": 89.75,
+    "ey": 131.009999,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "BOARD3_CLK",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 89.75,
+    "y": 131.009999,
+    "ex": 89.75,
+    "ey": 131.009999,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "BOARD3_CLK",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 89.75,
+    "y": 131.009999,
+    "ex": 89.75,
+    "ey": 131.009999,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "BOARD3_CLK",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 89.78,
+    "y": 140.61,
+    "ex": 89.78,
+    "ey": 140.61,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 89.78,
+    "y": 140.61,
+    "ex": 89.78,
+    "ey": 140.61,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 89.78,
+    "y": 143.81,
+    "ex": 89.78,
+    "ey": 143.81,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 89.78,
+    "y": 143.81,
+    "ex": 89.78,
+    "ey": 143.81,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 89.78,
+    "y": 138.21,
+    "ex": 89.78,
+    "ey": 138.21,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC2_DATA8",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 89.78,
+    "y": 138.21,
+    "ex": 89.78,
+    "ey": 138.21,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC2_DATA8",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 89.78,
+    "y": 139.01,
+    "ex": 89.78,
+    "ey": 139.01,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "BOARD1_CLK",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 89.78,
+    "y": 139.01,
+    "ex": 89.78,
+    "ey": 139.01,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "BOARD1_CLK",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 89.78,
+    "y": 139.01,
+    "ex": 89.78,
+    "ey": 139.01,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "BOARD1_CLK",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 89.78,
+    "y": 139.01,
+    "ex": 89.78,
+    "ey": 139.01,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "BOARD1_CLK",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 89.78,
+    "y": 139.81,
+    "ex": 89.78,
+    "ey": 139.81,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC4_DATA4",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 89.78,
+    "y": 139.81,
+    "ex": 89.78,
+    "ey": 139.81,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA4",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 89.78,
+    "y": 139.81,
+    "ex": 89.78,
+    "ey": 139.81,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA4",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 89.78,
+    "y": 139.81,
+    "ex": 89.78,
+    "ey": 139.81,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC4_DATA4",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 89.78,
+    "y": 141.41,
+    "ex": 89.78,
+    "ey": 141.41,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC4_SYNC",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 89.78,
+    "y": 141.41,
+    "ex": 89.78,
+    "ey": 141.41,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_SYNC",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 89.78,
+    "y": 141.41,
+    "ex": 89.78,
+    "ey": 141.41,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_SYNC",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 89.78,
+    "y": 141.41,
+    "ex": 89.78,
+    "ey": 141.41,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC4_SYNC",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 89.78,
+    "y": 142.21,
+    "ex": 89.78,
+    "ey": 142.21,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC4_DATA5",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 89.78,
+    "y": 142.21,
+    "ex": 89.78,
+    "ey": 142.21,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA5",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 89.78,
+    "y": 142.21,
+    "ex": 89.78,
+    "ey": 142.21,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA5",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 89.78,
+    "y": 142.21,
+    "ex": 89.78,
+    "ey": 142.21,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC4_DATA5",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 89.78,
+    "y": 143.01,
+    "ex": 89.78,
+    "ey": 143.01,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC4_DATA7",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 89.78,
+    "y": 143.01,
+    "ex": 89.78,
+    "ey": 143.01,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA7",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 89.78,
+    "y": 143.01,
+    "ex": 89.78,
+    "ey": 143.01,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA7",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 89.78,
+    "y": 143.01,
+    "ex": 89.78,
+    "ey": 143.01,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC4_DATA7",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 89.78,
+    "y": 144.61,
+    "ex": 89.78,
+    "ey": 144.61,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC2_DATA1",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 89.78,
+    "y": 144.61,
+    "ex": 89.78,
+    "ey": 144.61,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC2_DATA1",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 89.78,
+    "y": 144.61,
+    "ex": 89.78,
+    "ey": 144.61,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC2_DATA1",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 89.78,
+    "y": 144.61,
+    "ex": 89.78,
+    "ey": 144.61,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC2_DATA1",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 89.9,
+    "y": 133.41,
+    "ex": 89.9,
+    "ey": 133.41,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 89.9,
+    "y": 133.41,
+    "ex": 89.9,
+    "ey": 133.41,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 89.9,
+    "y": 133.41,
+    "ex": 89.9,
+    "ey": 133.41,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 89.9,
+    "y": 133.41,
+    "ex": 89.9,
+    "ey": 133.41,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 90.02,
+    "y": 137.01,
+    "ex": 90.02,
+    "ey": 137.01,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_5V",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 90.02,
+    "y": 137.01,
+    "ex": 90.02,
+    "ey": 137.01,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_5V",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 90.02,
+    "y": 137.81,
+    "ex": 90.02,
+    "ey": 137.81,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "BOARD3_SPI_LATCH",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 90.02,
+    "y": 137.81,
+    "ex": 90.02,
+    "ey": 137.81,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "BOARD3_SPI_LATCH",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 90.02,
+    "y": 137.81,
+    "ex": 90.02,
+    "ey": 137.81,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "BOARD3_SPI_LATCH",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 90.02,
+    "y": 137.81,
+    "ex": 90.02,
+    "ey": 137.81,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "BOARD3_SPI_LATCH",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 90.02,
+    "y": 138.61,
+    "ex": 90.02,
+    "ey": 138.61,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC2_READ",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 90.02,
+    "y": 138.61,
+    "ex": 90.02,
+    "ey": 138.61,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC2_READ",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 90.02,
+    "y": 139.41,
+    "ex": 90.02,
+    "ey": 139.41,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC4_DATA3",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 90.02,
+    "y": 139.41,
+    "ex": 90.02,
+    "ey": 139.41,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA3",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 90.02,
+    "y": 139.41,
+    "ex": 90.02,
+    "ey": 139.41,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA3",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 90.02,
+    "y": 139.41,
+    "ex": 90.02,
+    "ey": 139.41,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC4_DATA3",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 90.02,
+    "y": 140.21,
+    "ex": 90.02,
+    "ey": 140.21,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC4_SPI_DL",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 90.02,
+    "y": 140.21,
+    "ex": 90.02,
+    "ey": 140.21,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_SPI_DL",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 90.02,
+    "y": 140.21,
+    "ex": 90.02,
+    "ey": 140.21,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_SPI_DL",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 90.02,
+    "y": 140.21,
+    "ex": 90.02,
+    "ey": 140.21,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC4_SPI_DL",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 90.02,
+    "y": 141.01,
+    "ex": 90.02,
+    "ey": 141.01,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC4_SPI_DR",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 90.02,
+    "y": 141.01,
+    "ex": 90.02,
+    "ey": 141.01,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_SPI_DR",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 90.02,
+    "y": 141.01,
+    "ex": 90.02,
+    "ey": 141.01,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_SPI_DR",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 90.02,
+    "y": 141.01,
+    "ex": 90.02,
+    "ey": 141.01,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC4_SPI_DR",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 90.02,
+    "y": 141.81,
+    "ex": 90.02,
+    "ey": 141.81,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC4_CLK32MHz_Out",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 90.02,
+    "y": 141.81,
+    "ex": 90.02,
+    "ey": 141.81,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_CLK32MHz_Out",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 90.02,
+    "y": 141.81,
+    "ex": 90.02,
+    "ey": 141.81,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_CLK32MHz_Out",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 90.02,
+    "y": 141.81,
+    "ex": 90.02,
+    "ey": 141.81,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC4_CLK32MHz_Out",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 90.02,
+    "y": 142.61,
+    "ex": 90.02,
+    "ey": 142.61,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC4_DATA6",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 90.02,
+    "y": 142.61,
+    "ex": 90.02,
+    "ey": 142.61,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA6",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 90.02,
+    "y": 142.61,
+    "ex": 90.02,
+    "ey": 142.61,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA6",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 90.02,
+    "y": 142.61,
+    "ex": 90.02,
+    "ey": 142.61,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC4_DATA6",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 90.02,
+    "y": 143.41,
+    "ex": 90.02,
+    "ey": 143.41,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC4_DATA8",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 90.02,
+    "y": 143.41,
+    "ex": 90.02,
+    "ey": 143.41,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA8",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 90.02,
+    "y": 143.41,
+    "ex": 90.02,
+    "ey": 143.41,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA8",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 90.02,
+    "y": 143.41,
+    "ex": 90.02,
+    "ey": 143.41,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC4_DATA8",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 90.02,
+    "y": 144.21,
+    "ex": 90.02,
+    "ey": 144.21,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC4_READ",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 90.02,
+    "y": 144.21,
+    "ex": 90.02,
+    "ey": 144.21,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_READ",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 90.02,
+    "y": 144.21,
+    "ex": 90.02,
+    "ey": 144.21,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_READ",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 90.02,
+    "y": 144.21,
+    "ex": 90.02,
+    "ey": 144.21,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC4_READ",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 91.983,
+    "y": 120.75,
+    "ex": 91.983,
+    "ey": 120.75,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC4_READ",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 91.983,
+    "y": 120.75,
+    "ex": 91.983,
+    "ey": 120.75,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_READ",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 91.983,
+    "y": 120.75,
+    "ex": 91.983,
+    "ey": 120.75,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_READ",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 91.983,
+    "y": 120.75,
+    "ex": 91.983,
+    "ey": 120.75,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC4_READ",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 91.983,
+    "y": 122.85,
+    "ex": 91.983,
+    "ey": 122.85,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC_VDD_CGEN",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 91.983,
+    "y": 122.85,
+    "ex": 91.983,
+    "ey": 122.85,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC_VDD_CGEN",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 91.983,
+    "y": 122.3,
+    "ex": 91.983,
+    "ey": 122.3,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC_VDD_CGEN",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 91.983,
+    "y": 122.3,
+    "ex": 91.983,
+    "ey": 122.3,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC_VDD_CGEN",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 92.383,
+    "y": 122.58,
+    "ex": 92.383,
+    "ey": 122.58,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 92.383,
+    "y": 122.58,
+    "ex": 92.383,
+    "ey": 122.58,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 92.383,
+    "y": 123.12,
+    "ex": 92.383,
+    "ey": 123.12,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 92.383,
+    "y": 123.12,
+    "ex": 92.383,
+    "ey": 123.12,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 92.383,
+    "y": 120.97,
+    "ex": 92.383,
+    "ey": 120.97,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC4_DATA8",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 92.383,
+    "y": 120.97,
+    "ex": 92.383,
+    "ey": 120.97,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA8",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 92.383,
+    "y": 120.97,
+    "ex": 92.383,
+    "ey": 120.97,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA8",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 92.383,
+    "y": 120.97,
+    "ex": 92.383,
+    "ey": 120.97,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC4_DATA8",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 92.5,
+    "y": 139.01,
+    "ex": 92.5,
+    "ey": 139.01,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 92.5,
+    "y": 139.01,
+    "ex": 92.5,
+    "ey": 139.01,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 92.5,
+    "y": 141.41,
+    "ex": 92.5,
+    "ey": 141.41,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC2_DATA3",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 92.5,
+    "y": 141.41,
+    "ex": 92.5,
+    "ey": 141.41,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC2_DATA3",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 92.5,
+    "y": 142.21,
+    "ex": 92.5,
+    "ey": 142.21,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "STIM_CHIP2_SPI_DL",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 92.5,
+    "y": 142.21,
+    "ex": 92.5,
+    "ey": 142.21,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "STIM_CHIP2_SPI_DL",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 92.5,
+    "y": 143.01,
+    "ex": 92.5,
+    "ey": 143.01,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC2_SYNC",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 92.5,
+    "y": 143.01,
+    "ex": 92.5,
+    "ey": 143.01,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC2_SYNC",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 92.5,
+    "y": 143.81,
+    "ex": 92.5,
+    "ey": 143.81,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC2_DATA5",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 92.5,
+    "y": 143.81,
+    "ex": 92.5,
+    "ey": 143.81,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC2_DATA5",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 92.5,
+    "y": 144.61,
+    "ex": 92.5,
+    "ey": 144.61,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC2_DATA7",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 92.5,
+    "y": 144.61,
+    "ex": 92.5,
+    "ey": 144.61,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC2_DATA7",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 92.52,
+    "y": 122.1,
+    "ex": 92.52,
+    "ey": 122.1,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC2_DATA1",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 92.52,
+    "y": 122.1,
+    "ex": 92.52,
+    "ey": 122.1,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC2_DATA1",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 92.75,
+    "y": 141.01,
+    "ex": 92.75,
+    "ey": 141.01,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC2_DATA2",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 92.75,
+    "y": 141.01,
+    "ex": 92.75,
+    "ey": 141.01,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC2_DATA2",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 92.75,
+    "y": 141.81,
+    "ex": 92.75,
+    "ey": 141.81,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC2_DATA4",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 92.75,
+    "y": 141.81,
+    "ex": 92.75,
+    "ey": 141.81,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC2_DATA4",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 92.75,
+    "y": 142.61,
+    "ex": 92.75,
+    "ey": 142.61,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "STIM_CHIP2_SPI_DR",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 92.75,
+    "y": 142.61,
+    "ex": 92.75,
+    "ey": 142.61,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "STIM_CHIP2_SPI_DR",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 92.75,
+    "y": 143.41,
+    "ex": 92.75,
+    "ey": 143.41,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC2_CLK32MHz_Out",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 92.75,
+    "y": 143.41,
+    "ex": 92.75,
+    "ey": 143.41,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC2_CLK32MHz_Out",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 92.75,
+    "y": 144.21,
+    "ex": 92.75,
+    "ey": 144.21,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC2_DATA6",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 92.75,
+    "y": 144.21,
+    "ex": 92.75,
+    "ey": 144.21,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC2_DATA6",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 92.76,
+    "y": 136.21,
+    "ex": 92.76,
+    "ey": 136.21,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 92.76,
+    "y": 136.21,
+    "ex": 92.76,
+    "ey": 136.21,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 92.783,
+    "y": 122.85,
+    "ex": 92.783,
+    "ey": 122.85,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 92.783,
+    "y": 122.85,
+    "ex": 92.783,
+    "ey": 122.85,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 92.783,
+    "y": 120.75,
+    "ex": 92.783,
+    "ey": 120.75,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC4_DATA7",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 92.783,
+    "y": 120.75,
+    "ex": 92.783,
+    "ey": 120.75,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA7",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 92.783,
+    "y": 120.75,
+    "ex": 92.783,
+    "ey": 120.75,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA7",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 92.783,
+    "y": 120.75,
+    "ex": 92.783,
+    "ey": 120.75,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC4_DATA7",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 93.183,
+    "y": 121.675,
+    "ex": 93.183,
+    "ey": 121.675,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "BOARD1_CLK",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 93.183,
+    "y": 121.675,
+    "ex": 93.183,
+    "ey": 121.675,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "BOARD1_CLK",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 93.183,
+    "y": 120.97,
+    "ex": 93.183,
+    "ey": 120.97,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC4_DATA6",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 93.183,
+    "y": 120.97,
+    "ex": 93.183,
+    "ey": 120.97,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA6",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 93.183,
+    "y": 120.97,
+    "ex": 93.183,
+    "ey": 120.97,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA6",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 93.183,
+    "y": 120.97,
+    "ex": 93.183,
+    "ey": 120.97,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC4_DATA6",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 93.25,
+    "y": 140.61,
+    "ex": 93.25,
+    "ey": 140.61,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC4_DATA2",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 93.25,
+    "y": 140.61,
+    "ex": 93.25,
+    "ey": 140.61,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA2",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 93.25,
+    "y": 140.61,
+    "ex": 93.25,
+    "ey": 140.61,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA2",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 93.25,
+    "y": 140.61,
+    "ex": 93.25,
+    "ey": 140.61,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC4_DATA2",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 93.55,
+    "y": 140.21,
+    "ex": 93.55,
+    "ey": 140.21,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC4_DATA1",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 93.55,
+    "y": 140.21,
+    "ex": 93.55,
+    "ey": 140.21,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA1",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 93.55,
+    "y": 140.21,
+    "ex": 93.55,
+    "ey": 140.21,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA1",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 93.55,
+    "y": 140.21,
+    "ex": 93.55,
+    "ey": 140.21,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC4_DATA1",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 93.583,
+    "y": 121.435,
+    "ex": 93.583,
+    "ey": 121.435,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC2_READ",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 93.583,
+    "y": 121.435,
+    "ex": 93.583,
+    "ey": 121.435,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC2_READ",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 93.583,
+    "y": 120.75,
+    "ex": 93.583,
+    "ey": 120.75,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC4_DATA5",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 93.583,
+    "y": 120.75,
+    "ex": 93.583,
+    "ey": 120.75,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA5",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 93.583,
+    "y": 120.75,
+    "ex": 93.583,
+    "ey": 120.75,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA5",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 93.583,
+    "y": 120.75,
+    "ex": 93.583,
+    "ey": 120.75,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC4_DATA5",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 93.6,
+    "y": 141.8,
+    "ex": 93.6,
+    "ey": 141.8,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_5V",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 93.6,
+    "y": 141.8,
+    "ex": 93.6,
+    "ey": 141.8,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_5V",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 93.85,
+    "y": 139.81,
+    "ex": 93.85,
+    "ey": 139.81,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_READ",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 93.85,
+    "y": 139.81,
+    "ex": 93.85,
+    "ey": 139.81,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_READ",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 93.85,
+    "y": 139.81,
+    "ex": 93.85,
+    "ey": 139.81,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_READ",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 93.85,
+    "y": 139.81,
+    "ex": 93.85,
+    "ey": 139.81,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_READ",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 93.983,
+    "y": 121.675,
+    "ex": 93.983,
+    "ey": 121.675,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC2_DATA8",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 93.983,
+    "y": 121.675,
+    "ex": 93.983,
+    "ey": 121.675,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC2_DATA8",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 93.983,
+    "y": 120.97,
+    "ex": 93.983,
+    "ey": 120.97,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC4_CLK32MHz_Out",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 93.983,
+    "y": 120.97,
+    "ex": 93.983,
+    "ey": 120.97,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_CLK32MHz_Out",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 93.983,
+    "y": 120.97,
+    "ex": 93.983,
+    "ey": 120.97,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_CLK32MHz_Out",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 93.983,
+    "y": 120.97,
+    "ex": 93.983,
+    "ey": 120.97,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC4_CLK32MHz_Out",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 94.15,
+    "y": 139.41,
+    "ex": 94.15,
+    "ey": 139.41,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_DATA8",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 94.15,
+    "y": 139.41,
+    "ex": 94.15,
+    "ey": 139.41,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA8",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 94.15,
+    "y": 139.41,
+    "ex": 94.15,
+    "ey": 139.41,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA8",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 94.15,
+    "y": 139.41,
+    "ex": 94.15,
+    "ey": 139.41,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_DATA8",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 94.383,
+    "y": 120.75,
+    "ex": 94.383,
+    "ey": 120.75,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC4_SYNC",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 94.383,
+    "y": 120.75,
+    "ex": 94.383,
+    "ey": 120.75,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_SYNC",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 94.383,
+    "y": 120.75,
+    "ex": 94.383,
+    "ey": 120.75,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_SYNC",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 94.383,
+    "y": 120.75,
+    "ex": 94.383,
+    "ey": 120.75,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC4_SYNC",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 94.383,
+    "y": 121.435,
+    "ex": 94.383,
+    "ey": 121.435,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC2_DATA7",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 94.383,
+    "y": 121.435,
+    "ex": 94.383,
+    "ey": 121.435,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC2_DATA7",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 94.45,
+    "y": 138.61,
+    "ex": 94.45,
+    "ey": 138.61,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_DATA7",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 94.45,
+    "y": 138.61,
+    "ex": 94.45,
+    "ey": 138.61,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA7",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 94.45,
+    "y": 138.61,
+    "ex": 94.45,
+    "ey": 138.61,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA7",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 94.45,
+    "y": 138.61,
+    "ex": 94.45,
+    "ey": 138.61,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_DATA7",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 94.783,
+    "y": 120.97,
+    "ex": 94.783,
+    "ey": 120.97,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC4_SPI_DR",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 94.783,
+    "y": 120.97,
+    "ex": 94.783,
+    "ey": 120.97,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_SPI_DR",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 94.783,
+    "y": 120.97,
+    "ex": 94.783,
+    "ey": 120.97,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_SPI_DR",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 94.783,
+    "y": 120.97,
+    "ex": 94.783,
+    "ey": 120.97,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC4_SPI_DR",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 94.783,
+    "y": 121.675,
+    "ex": 94.783,
+    "ey": 121.675,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC2_DATA6",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 94.783,
+    "y": 121.675,
+    "ex": 94.783,
+    "ey": 121.675,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC2_DATA6",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 94.8,
+    "y": 145.06,
+    "ex": 94.8,
+    "ey": 145.06,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC_VDD_CGEN",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 94.8,
+    "y": 145.06,
+    "ex": 94.8,
+    "ey": 145.06,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC_VDD_CGEN",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 94.845,
+    "y": 137.42,
+    "ex": 94.845,
+    "ey": 137.42,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC_VDD_CGEN",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 94.845,
+    "y": 137.42,
+    "ex": 94.845,
+    "ey": 137.42,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC_VDD_CGEN",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 95.183,
+    "y": 120.75,
+    "ex": 95.183,
+    "ey": 120.75,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC4_SPI_DL",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 95.183,
+    "y": 120.75,
+    "ex": 95.183,
+    "ey": 120.75,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_SPI_DL",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 95.183,
+    "y": 120.75,
+    "ex": 95.183,
+    "ey": 120.75,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_SPI_DL",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 95.183,
+    "y": 120.75,
+    "ex": 95.183,
+    "ey": 120.75,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC4_SPI_DL",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 95.183,
+    "y": 121.435,
+    "ex": 95.183,
+    "ey": 121.435,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC2_DATA5",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 95.183,
+    "y": 121.435,
+    "ex": 95.183,
+    "ey": 121.435,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC2_DATA5",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 95.583,
+    "y": 120.97,
+    "ex": 95.583,
+    "ey": 120.97,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC4_DATA4",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 95.583,
+    "y": 120.97,
+    "ex": 95.583,
+    "ey": 120.97,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA4",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 95.583,
+    "y": 120.97,
+    "ex": 95.583,
+    "ey": 120.97,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA4",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 95.583,
+    "y": 120.97,
+    "ex": 95.583,
+    "ey": 120.97,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC4_DATA4",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 95.583,
+    "y": 121.675,
+    "ex": 95.583,
+    "ey": 121.675,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC2_CLK32MHz_Out",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 95.583,
+    "y": 121.675,
+    "ex": 95.583,
+    "ey": 121.675,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC2_CLK32MHz_Out",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 95.983,
+    "y": 120.75,
+    "ex": 95.983,
+    "ey": 120.75,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC4_DATA3",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 95.983,
+    "y": 120.75,
+    "ex": 95.983,
+    "ey": 120.75,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA3",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 95.983,
+    "y": 120.75,
+    "ex": 95.983,
+    "ey": 120.75,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA3",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 95.983,
+    "y": 120.75,
+    "ex": 95.983,
+    "ey": 120.75,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC4_DATA3",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 95.983,
+    "y": 121.435,
+    "ex": 95.983,
+    "ey": 121.435,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC2_SYNC",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 95.983,
+    "y": 121.435,
+    "ex": 95.983,
+    "ey": 121.435,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC2_SYNC",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 96.1,
+    "y": 155.52,
+    "ex": 96.1,
+    "ey": 155.52,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 96.1,
+    "y": 155.52,
+    "ex": 96.1,
+    "ey": 155.52,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 96.2,
+    "y": 156.48,
+    "ex": 96.2,
+    "ey": 156.48,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 96.2,
+    "y": 156.48,
+    "ex": 96.2,
+    "ey": 156.48,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 96.2,
+    "y": 157.44,
+    "ex": 96.2,
+    "ey": 157.44,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 96.2,
+    "y": 157.44,
+    "ex": 96.2,
+    "ey": 157.44,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 96.383,
+    "y": 118.938,
+    "ex": 96.383,
+    "ey": 118.938,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC4_DATA2",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 96.383,
+    "y": 118.938,
+    "ex": 96.383,
+    "ey": 118.938,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA2",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 96.383,
+    "y": 118.938,
+    "ex": 96.383,
+    "ey": 118.938,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA2",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 96.383,
+    "y": 118.938,
+    "ex": 96.383,
+    "ey": 118.938,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC4_DATA2",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 96.383,
+    "y": 121.675,
+    "ex": 96.383,
+    "ey": 121.675,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "STIM_CHIP2_SPI_DR",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 96.383,
+    "y": 121.675,
+    "ex": 96.383,
+    "ey": 121.675,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "STIM_CHIP2_SPI_DR",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 96.783,
+    "y": 118.731,
+    "ex": 96.783,
+    "ey": 118.731,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC4_DATA1",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 96.783,
+    "y": 118.731,
+    "ex": 96.783,
+    "ey": 118.731,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA1",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 96.783,
+    "y": 118.731,
+    "ex": 96.783,
+    "ey": 118.731,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC4_DATA1",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 96.783,
+    "y": 118.731,
+    "ex": 96.783,
+    "ey": 118.731,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC4_DATA1",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 96.783,
+    "y": 121.435,
+    "ex": 96.783,
+    "ey": 121.435,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "STIM_CHIP2_SPI_DL",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 96.783,
+    "y": 121.435,
+    "ex": 96.783,
+    "ey": 121.435,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "STIM_CHIP2_SPI_DL",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 96.925,
+    "y": 131.3,
+    "ex": 96.925,
+    "ey": 131.3,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 96.925,
+    "y": 131.3,
+    "ex": 96.925,
+    "ey": 131.3,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 96.925,
+    "y": 137.45,
+    "ex": 96.925,
+    "ey": 137.45,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC_VDD_CGEN",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 96.925,
+    "y": 137.45,
+    "ex": 96.925,
+    "ey": 137.45,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC_VDD_CGEN",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 96.925,
+    "y": 138.0,
+    "ex": 96.925,
+    "ey": 138.0,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC_VDD_CGEN",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 96.925,
+    "y": 138.0,
+    "ex": 96.925,
+    "ey": 138.0,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC_VDD_CGEN",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 97.183,
+    "y": 118.938,
+    "ex": 97.183,
+    "ey": 118.938,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_READ",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 97.183,
+    "y": 118.938,
+    "ex": 97.183,
+    "ey": 118.938,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_READ",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 97.183,
+    "y": 118.938,
+    "ex": 97.183,
+    "ey": 118.938,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_READ",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 97.183,
+    "y": 118.938,
+    "ex": 97.183,
+    "ey": 118.938,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_READ",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 97.183,
+    "y": 121.675,
+    "ex": 97.183,
+    "ey": 121.675,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC2_DATA4",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 97.183,
+    "y": 121.675,
+    "ex": 97.183,
+    "ey": 121.675,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC2_DATA4",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 97.25,
+    "y": 127.93,
+    "ex": 97.25,
+    "ey": 127.93,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 97.25,
+    "y": 127.93,
+    "ex": 97.25,
+    "ey": 127.93,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 97.25,
+    "y": 128.9,
+    "ex": 97.25,
+    "ey": 128.9,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 97.25,
+    "y": 128.9,
+    "ex": 97.25,
+    "ey": 128.9,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 97.51,
+    "y": 157.137,
+    "ex": 97.51,
+    "ey": 157.137,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 97.51,
+    "y": 157.137,
+    "ex": 97.51,
+    "ey": 157.137,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 97.583,
+    "y": 118.731,
+    "ex": 97.583,
+    "ey": 118.731,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_DATA8",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 97.583,
+    "y": 118.731,
+    "ex": 97.583,
+    "ey": 118.731,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA8",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 97.583,
+    "y": 118.731,
+    "ex": 97.583,
+    "ey": 118.731,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA8",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 97.583,
+    "y": 118.731,
+    "ex": 97.583,
+    "ey": 118.731,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_DATA8",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 97.583,
+    "y": 121.435,
+    "ex": 97.583,
+    "ey": 121.435,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC2_DATA3",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 97.583,
+    "y": 121.435,
+    "ex": 97.583,
+    "ey": 121.435,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC2_DATA3",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 97.69,
+    "y": 138.52,
+    "ex": 97.69,
+    "ey": 138.52,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC_REF_VCM",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 97.69,
+    "y": 138.52,
+    "ex": 97.69,
+    "ey": 138.52,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC_REF_VCM",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 97.69,
+    "y": 138.03,
+    "ex": 97.69,
+    "ey": 138.03,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC_REF_VCM",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 97.69,
+    "y": 138.03,
+    "ex": 97.69,
+    "ey": 138.03,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC_REF_VCM",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 97.983,
+    "y": 118.938,
+    "ex": 97.983,
+    "ey": 118.938,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_DATA7",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 97.983,
+    "y": 118.938,
+    "ex": 97.983,
+    "ey": 118.938,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA7",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 97.983,
+    "y": 118.938,
+    "ex": 97.983,
+    "ey": 118.938,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA7",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 97.983,
+    "y": 118.938,
+    "ex": 97.983,
+    "ey": 118.938,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_DATA7",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 97.983,
+    "y": 121.675,
+    "ex": 97.983,
+    "ey": 121.675,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC2_DATA2",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 97.983,
+    "y": 121.675,
+    "ex": 97.983,
+    "ey": 121.675,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC2_DATA2",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 98.21,
+    "y": 138.52,
+    "ex": 98.21,
+    "ey": 138.52,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC_REF_VCM",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 98.21,
+    "y": 138.52,
+    "ex": 98.21,
+    "ey": 138.52,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC_REF_VCM",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 98.21,
+    "y": 138.03,
+    "ex": 98.21,
+    "ey": 138.03,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC_REF_VCM",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 98.21,
+    "y": 138.03,
+    "ex": 98.21,
+    "ey": 138.03,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC_REF_VCM",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 98.41,
+    "y": 156.6,
+    "ex": 98.41,
+    "ey": 156.6,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 98.41,
+    "y": 156.6,
+    "ex": 98.41,
+    "ey": 156.6,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 98.5,
+    "y": 157.26,
+    "ex": 98.5,
+    "ey": 157.26,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 98.5,
+    "y": 157.26,
+    "ex": 98.5,
+    "ey": 157.26,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 98.975,
+    "y": 132.889999,
+    "ex": 98.975,
+    "ey": 132.889999,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 98.975,
+    "y": 132.889999,
+    "ex": 98.975,
+    "ey": 132.889999,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 100.1,
+    "y": 135.83,
+    "ex": 100.1,
+    "ey": 135.83,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC_VDD_FE",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 100.1,
+    "y": 135.83,
+    "ex": 100.1,
+    "ey": 135.83,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC_VDD_FE",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 100.1,
+    "y": 136.33,
+    "ex": 100.1,
+    "ey": 136.33,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC_VDD_FE",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 100.1,
+    "y": 136.33,
+    "ex": 100.1,
+    "ey": 136.33,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC_VDD_FE",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 100.36,
+    "y": 153.77,
+    "ex": 100.36,
+    "ey": 153.77,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 100.36,
+    "y": 153.77,
+    "ex": 100.36,
+    "ey": 153.77,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 100.36,
+    "y": 153.05,
+    "ex": 100.36,
+    "ey": 153.05,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 100.36,
+    "y": 153.05,
+    "ex": 100.36,
+    "ey": 153.05,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 100.6,
+    "y": 140.6,
+    "ex": 100.6,
+    "ey": 140.6,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 100.6,
+    "y": 140.6,
+    "ex": 100.6,
+    "ey": 140.6,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 100.6,
+    "y": 148.9,
+    "ex": 100.6,
+    "ey": 148.9,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 100.6,
+    "y": 148.9,
+    "ex": 100.6,
+    "ey": 148.9,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 100.65,
+    "y": 156.53,
+    "ex": 100.65,
+    "ey": 156.53,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 100.65,
+    "y": 156.53,
+    "ex": 100.65,
+    "ey": 156.53,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 100.7,
+    "y": 157.44,
+    "ex": 100.7,
+    "ey": 157.44,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 100.7,
+    "y": 157.44,
+    "ex": 100.7,
+    "ey": 157.44,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 100.85,
+    "y": 156.1,
+    "ex": 100.85,
+    "ey": 156.1,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 100.85,
+    "y": 156.1,
+    "ex": 100.85,
+    "ey": 156.1,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 101.08,
+    "y": 157.01,
+    "ex": 101.08,
+    "ey": 157.01,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 101.08,
+    "y": 157.01,
+    "ex": 101.08,
+    "ey": 157.01,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 101.69,
+    "y": 143.3,
+    "ex": 101.69,
+    "ey": 143.3,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC_REF_VDD",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 101.69,
+    "y": 143.3,
+    "ex": 101.69,
+    "ey": 143.3,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC_REF_VDD",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 101.69,
+    "y": 143.79,
+    "ex": 101.69,
+    "ey": 143.79,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC_REF_VDD",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 101.69,
+    "y": 143.79,
+    "ex": 101.69,
+    "ey": 143.79,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC_REF_VDD",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 102.0,
+    "y": 136.9,
+    "ex": 102.0,
+    "ey": 136.9,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 102.0,
+    "y": 136.9,
+    "ex": 102.0,
+    "ey": 136.9,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 102.0,
+    "y": 144.4,
+    "ex": 102.0,
+    "ey": 144.4,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 102.0,
+    "y": 144.4,
+    "ex": 102.0,
+    "ey": 144.4,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 102.0,
+    "y": 157.137,
+    "ex": 102.0,
+    "ey": 157.137,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 102.0,
+    "y": 157.137,
+    "ex": 102.0,
+    "ey": 157.137,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 102.21,
+    "y": 143.79,
+    "ex": 102.21,
+    "ey": 143.79,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC_REF_VDD",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 102.21,
+    "y": 143.79,
+    "ex": 102.21,
+    "ey": 143.79,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC_REF_VDD",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 102.21,
+    "y": 143.3,
+    "ex": 102.21,
+    "ey": 143.3,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC_REF_VDD",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 102.21,
+    "y": 143.3,
+    "ex": 102.21,
+    "ey": 143.3,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC_REF_VDD",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 102.95,
+    "y": 157.337,
+    "ex": 102.95,
+    "ey": 157.337,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 102.95,
+    "y": 157.337,
+    "ex": 102.95,
+    "ey": 157.337,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 103.075,
+    "y": 131.449999,
+    "ex": 103.075,
+    "ey": 131.449999,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 103.075,
+    "y": 131.449999,
+    "ex": 103.075,
+    "ey": 131.449999,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 103.075,
+    "y": 132.889999,
+    "ex": 103.075,
+    "ey": 132.889999,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 103.075,
+    "y": 132.889999,
+    "ex": 103.075,
+    "ey": 132.889999,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 103.183,
+    "y": 118.731,
+    "ex": 103.183,
+    "ey": 118.731,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_DATA6",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 103.183,
+    "y": 118.731,
+    "ex": 103.183,
+    "ey": 118.731,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA6",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 103.183,
+    "y": 118.731,
+    "ex": 103.183,
+    "ey": 118.731,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA6",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 103.183,
+    "y": 118.731,
+    "ex": 103.183,
+    "ey": 118.731,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_DATA6",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 103.183,
+    "y": 121.435,
+    "ex": 103.183,
+    "ey": 121.435,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "STIM_CHIP1_SPI_DR",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 103.183,
+    "y": 121.435,
+    "ex": 103.183,
+    "ey": 121.435,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "STIM_CHIP1_SPI_DR",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 103.5,
+    "y": 131.93,
+    "ex": 103.5,
+    "ey": 131.93,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 103.5,
+    "y": 131.93,
+    "ex": 103.5,
+    "ey": 131.93,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 103.5,
+    "y": 131.93,
+    "ex": 103.5,
+    "ey": 131.93,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 103.5,
+    "y": 131.93,
+    "ex": 103.5,
+    "ey": 131.93,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 103.5,
+    "y": 154.435,
+    "ex": 103.5,
+    "ey": 154.435,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 103.5,
+    "y": 154.435,
+    "ex": 103.5,
+    "ey": 154.435,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 103.583,
+    "y": 118.938,
+    "ex": 103.583,
+    "ey": 118.938,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_DATA5",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 103.583,
+    "y": 118.938,
+    "ex": 103.583,
+    "ey": 118.938,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA5",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 103.583,
+    "y": 118.938,
+    "ex": 103.583,
+    "ey": 118.938,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA5",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 103.583,
+    "y": 118.938,
+    "ex": 103.583,
+    "ey": 118.938,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_DATA5",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 103.583,
+    "y": 121.675,
+    "ex": 103.583,
+    "ey": 121.675,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "STIM_CHIP1_SPI_DL",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 103.583,
+    "y": 121.675,
+    "ex": 103.583,
+    "ey": 121.675,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "STIM_CHIP1_SPI_DL",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 103.6,
+    "y": 148.9,
+    "ex": 103.6,
+    "ey": 148.9,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 103.6,
+    "y": 148.9,
+    "ex": 103.6,
+    "ey": 148.9,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 103.9,
+    "y": 140.6,
+    "ex": 103.9,
+    "ey": 140.6,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 103.9,
+    "y": 140.6,
+    "ex": 103.9,
+    "ey": 140.6,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 103.983,
+    "y": 118.731,
+    "ex": 103.983,
+    "ey": 118.731,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_CLK32MHz_Out",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 103.983,
+    "y": 118.731,
+    "ex": 103.983,
+    "ey": 118.731,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_CLK32MHz_Out",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 103.983,
+    "y": 118.731,
+    "ex": 103.983,
+    "ey": 118.731,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_CLK32MHz_Out",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 103.983,
+    "y": 118.731,
+    "ex": 103.983,
+    "ey": 118.731,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_CLK32MHz_Out",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 103.983,
+    "y": 121.435,
+    "ex": 103.983,
+    "ey": 121.435,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "BOARD1_SPI_LATCH",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 103.983,
+    "y": 121.435,
+    "ex": 103.983,
+    "ey": 121.435,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "BOARD1_SPI_LATCH",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 104.2,
+    "y": 154.435,
+    "ex": 104.2,
+    "ey": 154.435,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 104.2,
+    "y": 154.435,
+    "ex": 104.2,
+    "ey": 154.435,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 104.383,
+    "y": 118.524,
+    "ex": 104.383,
+    "ey": 118.524,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_SYNC",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 104.383,
+    "y": 118.524,
+    "ex": 104.383,
+    "ey": 118.524,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_SYNC",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 104.383,
+    "y": 118.524,
+    "ex": 104.383,
+    "ey": 118.524,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_SYNC",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 104.383,
+    "y": 118.524,
+    "ex": 104.383,
+    "ey": 118.524,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_SYNC",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 104.383,
+    "y": 121.675,
+    "ex": 104.383,
+    "ey": 121.675,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "BOARD1_SPI_CLK",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 104.383,
+    "y": 121.675,
+    "ex": 104.383,
+    "ey": 121.675,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "BOARD1_SPI_CLK",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 104.55,
+    "y": 131.3,
+    "ex": 104.55,
+    "ey": 131.3,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC_VSS10",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 104.55,
+    "y": 131.3,
+    "ex": 104.55,
+    "ey": 131.3,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC_VSS10",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 104.783,
+    "y": 120.97,
+    "ex": 104.783,
+    "ey": 120.97,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_SPI_DR",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 104.783,
+    "y": 120.97,
+    "ex": 104.783,
+    "ey": 120.97,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_SPI_DR",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 104.783,
+    "y": 120.97,
+    "ex": 104.783,
+    "ey": 120.97,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_SPI_DR",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 104.783,
+    "y": 120.97,
+    "ex": 104.783,
+    "ey": 120.97,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_SPI_DR",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 105.183,
+    "y": 120.75,
+    "ex": 105.183,
+    "ey": 120.75,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_SPI_DL",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 105.183,
+    "y": 120.75,
+    "ex": 105.183,
+    "ey": 120.75,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_SPI_DL",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 105.183,
+    "y": 120.75,
+    "ex": 105.183,
+    "ey": 120.75,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_SPI_DL",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 105.183,
+    "y": 120.75,
+    "ex": 105.183,
+    "ey": 120.75,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_SPI_DL",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 105.22,
+    "y": 140.21,
+    "ex": 105.22,
+    "ey": 140.21,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "BOARD1_SPI_LATCH",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 105.22,
+    "y": 140.21,
+    "ex": 105.22,
+    "ey": 140.21,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "BOARD1_SPI_LATCH",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 105.22,
+    "y": 141.01,
+    "ex": 105.22,
+    "ey": 141.01,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "BOARD1_SPI_CLK",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 105.22,
+    "y": 141.01,
+    "ex": 105.22,
+    "ey": 141.01,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "BOARD1_SPI_CLK",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 105.22,
+    "y": 141.81,
+    "ex": 105.22,
+    "ey": 141.81,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "IMP_TST_SHARED",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 105.22,
+    "y": 141.81,
+    "ex": 105.22,
+    "ey": 141.81,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "IMP_TST_SHARED",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 105.43,
+    "y": 139.01,
+    "ex": 105.43,
+    "ey": 139.01,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA6",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 105.43,
+    "y": 139.01,
+    "ex": 105.43,
+    "ey": 139.01,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_DATA6",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 105.43,
+    "y": 141.41,
+    "ex": 105.43,
+    "ey": 141.41,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "FE_RESET_SHARED",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 105.43,
+    "y": 141.41,
+    "ex": 105.43,
+    "ey": 141.41,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "FE_RESET_SHARED",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 105.43,
+    "y": 142.21,
+    "ex": 105.43,
+    "ey": 142.21,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "CHIP_RESET_SHARED",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 105.43,
+    "y": 142.21,
+    "ex": 105.43,
+    "ey": 142.21,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "CHIP_RESET_SHARED",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 105.583,
+    "y": 120.97,
+    "ex": 105.583,
+    "ey": 120.97,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_4_TOP_SPI_LATCH",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 105.583,
+    "y": 120.97,
+    "ex": 105.583,
+    "ey": 120.97,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_4_TOP_SPI_LATCH",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 105.583,
+    "y": 120.97,
+    "ex": 105.583,
+    "ey": 120.97,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_4_TOP_SPI_LATCH",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 105.583,
+    "y": 120.97,
+    "ex": 105.583,
+    "ey": 120.97,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_4_TOP_SPI_LATCH",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 105.583,
+    "y": 126.36,
+    "ex": 105.583,
+    "ey": 126.36,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC7_8_TOP_SPI_LATCH",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 105.583,
+    "y": 126.36,
+    "ex": 105.583,
+    "ey": 126.36,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC7_8_TOP_SPI_LATCH",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 105.583,
+    "y": 126.36,
+    "ex": 105.583,
+    "ey": 126.36,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC7_8_TOP_SPI_LATCH",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 105.583,
+    "y": 126.36,
+    "ex": 105.583,
+    "ey": 126.36,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC7_8_TOP_SPI_LATCH",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 105.9,
+    "y": 128.419999,
+    "ex": 105.9,
+    "ey": 128.419999,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 105.9,
+    "y": 128.419999,
+    "ex": 105.9,
+    "ey": 128.419999,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 105.983,
+    "y": 120.75,
+    "ex": 105.983,
+    "ey": 120.75,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_4_TOP_SPI_CLK",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 105.983,
+    "y": 120.75,
+    "ex": 105.983,
+    "ey": 120.75,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_4_TOP_SPI_CLK",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 105.983,
+    "y": 120.75,
+    "ex": 105.983,
+    "ey": 120.75,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_4_TOP_SPI_CLK",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 105.983,
+    "y": 120.75,
+    "ex": 105.983,
+    "ey": 120.75,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_4_TOP_SPI_CLK",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 105.983,
+    "y": 126.76,
+    "ex": 105.983,
+    "ey": 126.76,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC7_8_TOP_SPI_CLK",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 105.983,
+    "y": 126.76,
+    "ex": 105.983,
+    "ey": 126.76,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC7_8_TOP_SPI_CLK",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 105.983,
+    "y": 126.76,
+    "ex": 105.983,
+    "ey": 126.76,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC7_8_TOP_SPI_CLK",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 105.983,
+    "y": 126.76,
+    "ex": 105.983,
+    "ey": 126.76,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC7_8_TOP_SPI_CLK",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 106.15,
+    "y": 128.77,
+    "ex": 106.15,
+    "ey": 128.77,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 106.15,
+    "y": 128.77,
+    "ex": 106.15,
+    "ey": 128.77,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 106.15,
+    "y": 140.61,
+    "ex": 106.15,
+    "ey": 140.61,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 106.15,
+    "y": 140.61,
+    "ex": 106.15,
+    "ey": 140.61,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 106.383,
+    "y": 120.97,
+    "ex": 106.383,
+    "ey": 120.97,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_DATA4",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 106.383,
+    "y": 120.97,
+    "ex": 106.383,
+    "ey": 120.97,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA4",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 106.383,
+    "y": 120.97,
+    "ex": 106.383,
+    "ey": 120.97,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA4",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 106.383,
+    "y": 120.97,
+    "ex": 106.383,
+    "ey": 120.97,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_DATA4",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 106.383,
+    "y": 121.435,
+    "ex": 106.383,
+    "ey": 121.435,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC1_DATA4",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 106.383,
+    "y": 121.435,
+    "ex": 106.383,
+    "ey": 121.435,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC1_DATA4",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 106.783,
+    "y": 120.75,
+    "ex": 106.783,
+    "ey": 120.75,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_DATA3",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 106.783,
+    "y": 120.75,
+    "ex": 106.783,
+    "ey": 120.75,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA3",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 106.783,
+    "y": 120.75,
+    "ex": 106.783,
+    "ey": 120.75,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA3",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 106.783,
+    "y": 120.75,
+    "ex": 106.783,
+    "ey": 120.75,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_DATA3",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 106.783,
+    "y": 121.675,
+    "ex": 106.783,
+    "ey": 121.675,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC1_DATA3",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 106.783,
+    "y": 121.675,
+    "ex": 106.783,
+    "ey": 121.675,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC1_DATA3",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 106.95,
+    "y": 143.83,
+    "ex": 106.95,
+    "ey": 143.83,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 106.95,
+    "y": 143.83,
+    "ex": 106.95,
+    "ey": 143.83,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 107.183,
+    "y": 120.97,
+    "ex": 107.183,
+    "ey": 120.97,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_DATA2",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 107.183,
+    "y": 120.97,
+    "ex": 107.183,
+    "ey": 120.97,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA2",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 107.183,
+    "y": 120.97,
+    "ex": 107.183,
+    "ey": 120.97,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA2",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 107.183,
+    "y": 120.97,
+    "ex": 107.183,
+    "ey": 120.97,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_DATA2",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 107.183,
+    "y": 121.435,
+    "ex": 107.183,
+    "ey": 121.435,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC1_DATA2",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 107.183,
+    "y": 121.435,
+    "ex": 107.183,
+    "ey": 121.435,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC1_DATA2",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 107.25,
+    "y": 144.21,
+    "ex": 107.25,
+    "ey": 144.21,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 107.25,
+    "y": 144.21,
+    "ex": 107.25,
+    "ey": 144.21,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 107.5,
+    "y": 144.61,
+    "ex": 107.5,
+    "ey": 144.61,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 107.5,
+    "y": 144.61,
+    "ex": 107.5,
+    "ey": 144.61,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 107.5,
+    "y": 143.81,
+    "ex": 107.5,
+    "ey": 143.81,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 107.5,
+    "y": 143.81,
+    "ex": 107.5,
+    "ey": 143.81,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 107.563,
+    "y": 120.72,
+    "ex": 107.563,
+    "ey": 120.72,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_DATA1",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 107.563,
+    "y": 120.72,
+    "ex": 107.563,
+    "ey": 120.72,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA1",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 107.563,
+    "y": 120.72,
+    "ex": 107.563,
+    "ey": 120.72,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA1",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 107.563,
+    "y": 120.72,
+    "ex": 107.563,
+    "ey": 120.72,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_DATA1",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 107.9,
+    "y": 145.6,
+    "ex": 107.9,
+    "ey": 145.6,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 107.9,
+    "y": 145.6,
+    "ex": 107.9,
+    "ey": 145.6,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "AGND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 107.95,
+    "y": 144.4,
+    "ex": 107.95,
+    "ey": 144.4,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 107.95,
+    "y": 144.4,
+    "ex": 107.95,
+    "ey": 144.4,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 108.1,
+    "y": 143.43,
+    "ex": 108.1,
+    "ey": 143.43,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 108.1,
+    "y": 143.43,
+    "ex": 108.1,
+    "ey": 143.43,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 108.11,
+    "y": 150.31,
+    "ex": 108.11,
+    "ey": 150.31,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 108.11,
+    "y": 150.31,
+    "ex": 108.11,
+    "ey": 150.31,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 108.4,
+    "y": 144.4,
+    "ex": 108.4,
+    "ey": 144.4,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 108.4,
+    "y": 144.4,
+    "ex": 108.4,
+    "ey": 144.4,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 108.9,
+    "y": 144.4,
+    "ex": 108.9,
+    "ey": 144.4,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 108.9,
+    "y": 144.4,
+    "ex": 108.9,
+    "ey": 144.4,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 109.25,
+    "y": 143.865,
+    "ex": 109.25,
+    "ey": 143.865,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 109.25,
+    "y": 143.865,
+    "ex": 109.25,
+    "ey": 143.865,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 109.3,
+    "y": 144.65,
+    "ex": 109.3,
+    "ey": 144.65,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 109.3,
+    "y": 144.65,
+    "ex": 109.3,
+    "ey": 144.65,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 109.37,
+    "y": 146.95,
+    "ex": 109.37,
+    "ey": 146.95,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/STIM_PRE_NEG",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 109.37,
+    "y": 146.95,
+    "ex": 109.37,
+    "ey": 146.95,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/STIM_PRE_NEG",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 109.4,
+    "y": 143.43,
+    "ex": 109.4,
+    "ey": 143.43,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 109.4,
+    "y": 143.43,
+    "ex": 109.4,
+    "ey": 143.43,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 109.8,
+    "y": 144.865,
+    "ex": 109.8,
+    "ey": 144.865,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 109.8,
+    "y": 144.865,
+    "ex": 109.8,
+    "ey": 144.865,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 109.97,
+    "y": 146.95,
+    "ex": 109.97,
+    "ey": 146.95,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/STIM_PRE_NEG",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   },
+   {
+    "x": 109.97,
+    "y": 146.95,
+    "ex": 109.97,
+    "ey": 146.95,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/STIM_PRE_NEG",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 109.98,
+    "y": 133.81,
+    "ex": 109.98,
+    "ey": 133.81,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 109.98,
+    "y": 133.81,
+    "ex": 109.98,
+    "ey": 133.81,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 109.98,
+    "y": 136.21,
+    "ex": 109.98,
+    "ey": 136.21,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 109.98,
+    "y": 136.21,
+    "ex": 109.98,
+    "ey": 136.21,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 109.98,
+    "y": 141.01,
+    "ex": 109.98,
+    "ey": 141.01,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC1_DATA8",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 109.98,
+    "y": 141.01,
+    "ex": 109.98,
+    "ey": 141.01,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC1_DATA8",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 109.98,
+    "y": 141.81,
+    "ex": 109.98,
+    "ey": 141.81,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC1_DATA6",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 109.98,
+    "y": 141.81,
+    "ex": 109.98,
+    "ey": 141.81,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC1_DATA6",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 109.98,
+    "y": 142.61,
+    "ex": 109.98,
+    "ey": 142.61,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC1_CLK32MHz_Out",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 109.98,
+    "y": 142.61,
+    "ex": 109.98,
+    "ey": 142.61,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC1_CLK32MHz_Out",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 109.98,
+    "y": 135.41,
+    "ex": 109.98,
+    "ey": 135.41,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_DATA5",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 109.98,
+    "y": 135.41,
+    "ex": 109.98,
+    "ey": 135.41,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA5",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 109.98,
+    "y": 135.41,
+    "ex": 109.98,
+    "ey": 135.41,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA5",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 109.98,
+    "y": 135.41,
+    "ex": 109.98,
+    "ey": 135.41,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_DATA5",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 109.98,
+    "y": 137.01,
+    "ex": 109.98,
+    "ey": 137.01,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_SPI_DR",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 109.98,
+    "y": 137.01,
+    "ex": 109.98,
+    "ey": 137.01,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_SPI_DR",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 109.98,
+    "y": 137.01,
+    "ex": 109.98,
+    "ey": 137.01,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_SPI_DR",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 109.98,
+    "y": 137.01,
+    "ex": 109.98,
+    "ey": 137.01,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_SPI_DR",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 109.98,
+    "y": 137.81,
+    "ex": 109.98,
+    "ey": 137.81,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_4_TOP_SPI_LATCH",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 109.98,
+    "y": 137.81,
+    "ex": 109.98,
+    "ey": 137.81,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_4_TOP_SPI_LATCH",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 109.98,
+    "y": 137.81,
+    "ex": 109.98,
+    "ey": 137.81,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_4_TOP_SPI_LATCH",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 109.98,
+    "y": 137.81,
+    "ex": 109.98,
+    "ey": 137.81,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_4_TOP_SPI_LATCH",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 109.98,
+    "y": 138.61,
+    "ex": 109.98,
+    "ey": 138.61,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_DATA4",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 109.98,
+    "y": 138.61,
+    "ex": 109.98,
+    "ey": 138.61,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA4",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 109.98,
+    "y": 138.61,
+    "ex": 109.98,
+    "ey": 138.61,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA4",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 109.98,
+    "y": 138.61,
+    "ex": 109.98,
+    "ey": 138.61,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_DATA4",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 109.98,
+    "y": 139.41,
+    "ex": 109.98,
+    "ey": 139.41,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_DATA3",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 109.98,
+    "y": 139.41,
+    "ex": 109.98,
+    "ey": 139.41,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA3",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 109.98,
+    "y": 139.41,
+    "ex": 109.98,
+    "ey": 139.41,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA3",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 109.98,
+    "y": 139.41,
+    "ex": 109.98,
+    "ey": 139.41,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_DATA3",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 109.98,
+    "y": 140.21,
+    "ex": 109.98,
+    "ey": 140.21,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_DATA1",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 109.98,
+    "y": 140.21,
+    "ex": 109.98,
+    "ey": 140.21,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA1",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 109.98,
+    "y": 140.21,
+    "ex": 109.98,
+    "ey": 140.21,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA1",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 109.98,
+    "y": 140.21,
+    "ex": 109.98,
+    "ey": 140.21,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_DATA1",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 110.21,
+    "y": 125.9,
+    "ex": 110.21,
+    "ey": 125.9,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 110.21,
+    "y": 125.9,
+    "ex": 110.21,
+    "ey": 125.9,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 110.22,
+    "y": 144.61,
+    "ex": 110.22,
+    "ey": 144.61,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 110.22,
+    "y": 144.61,
+    "ex": 110.22,
+    "ey": 144.61,
+    "tool": 0.2,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "/Frontend_And_Regulators/VIN_3V3",
+    "kind": "via",
+    "land": 0.4,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 110.22,
+    "y": 139.01,
+    "ex": 110.22,
+    "ey": 139.01,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 110.22,
+    "y": 139.01,
+    "ex": 110.22,
+    "ey": 139.01,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 110.22,
+    "y": 140.61,
+    "ex": 110.22,
+    "ey": 140.61,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC1_READ",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 110.22,
+    "y": 140.61,
+    "ex": 110.22,
+    "ey": 140.61,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC1_READ",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 110.22,
+    "y": 141.41,
+    "ex": 110.22,
+    "ey": 141.41,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC1_DATA7",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 110.22,
+    "y": 141.41,
+    "ex": 110.22,
+    "ey": 141.41,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC1_DATA7",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 110.22,
+    "y": 142.21,
+    "ex": 110.22,
+    "ey": 142.21,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC1_DATA5",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 110.22,
+    "y": 142.21,
+    "ex": 110.22,
+    "ey": 142.21,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC1_DATA5",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 110.22,
+    "y": 143.01,
+    "ex": 110.22,
+    "ey": 143.01,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC1_SYNC",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 110.22,
+    "y": 143.01,
+    "ex": 110.22,
+    "ey": 143.01,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC1_SYNC",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 110.22,
+    "y": 135.81,
+    "ex": 110.22,
+    "ey": 135.81,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_CLK32MHz_Out",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 110.22,
+    "y": 135.81,
+    "ex": 110.22,
+    "ey": 135.81,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_CLK32MHz_Out",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 110.22,
+    "y": 135.81,
+    "ex": 110.22,
+    "ey": 135.81,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_CLK32MHz_Out",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 110.22,
+    "y": 135.81,
+    "ex": 110.22,
+    "ey": 135.81,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_CLK32MHz_Out",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 110.22,
+    "y": 136.61,
+    "ex": 110.22,
+    "ey": 136.61,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_SYNC",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 110.22,
+    "y": 136.61,
+    "ex": 110.22,
+    "ey": 136.61,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_SYNC",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 110.22,
+    "y": 136.61,
+    "ex": 110.22,
+    "ey": 136.61,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_SYNC",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 110.22,
+    "y": 136.61,
+    "ex": 110.22,
+    "ey": 136.61,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_SYNC",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 110.22,
+    "y": 137.41,
+    "ex": 110.22,
+    "ey": 137.41,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_SPI_DL",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 110.22,
+    "y": 137.41,
+    "ex": 110.22,
+    "ey": 137.41,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_SPI_DL",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 110.22,
+    "y": 137.41,
+    "ex": 110.22,
+    "ey": 137.41,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_SPI_DL",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 110.22,
+    "y": 137.41,
+    "ex": 110.22,
+    "ey": 137.41,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_SPI_DL",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 110.22,
+    "y": 138.21,
+    "ex": 110.22,
+    "ey": 138.21,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_4_TOP_SPI_CLK",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 110.22,
+    "y": 138.21,
+    "ex": 110.22,
+    "ey": 138.21,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_4_TOP_SPI_CLK",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 110.22,
+    "y": 138.21,
+    "ex": 110.22,
+    "ey": 138.21,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_4_TOP_SPI_CLK",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 110.22,
+    "y": 138.21,
+    "ex": 110.22,
+    "ey": 138.21,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_4_TOP_SPI_CLK",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 110.22,
+    "y": 139.81,
+    "ex": 110.22,
+    "ey": 139.81,
+    "tool": 0.1,
+    "start": 1,
+    "stop": 2,
+    "npth": false,
+    "net": "ASIC3_DATA2",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   },
+   {
+    "x": 110.22,
+    "y": 139.81,
+    "ex": 110.22,
+    "ey": 139.81,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA2",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   }
+  ],
+  [
+   {
+    "x": 110.22,
+    "y": 139.81,
+    "ex": 110.22,
+    "ey": 139.81,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "ASIC3_DATA2",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 110.22,
+    "y": 139.81,
+    "ex": 110.22,
+    "ey": 139.81,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "ASIC3_DATA2",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ],
+  [
+   {
+    "x": 110.5,
+    "y": 122.27,
+    "ex": 110.5,
+    "ey": 122.27,
+    "tool": 0.15,
+    "start": 2,
+    "stop": 9,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.3,
+    "laser": false
+   },
+   {
+    "x": 110.5,
+    "y": 122.27,
+    "ex": 110.5,
+    "ey": 122.27,
+    "tool": 0.1,
+    "start": 9,
+    "stop": 10,
+    "npth": false,
+    "net": "GND",
+    "kind": "via",
+    "land": 0.25,
+    "laser": true
+   }
+  ]
+ ],
+ "source": "project/Option_B_LDO_V3.kicad_pcb",
+ "sha256": "8cc6243f0e7d8cbb4238d77695f54c4f34e1c1f3bc0ae032abc7c8737e20ea9a",
+ "layers": 10,
+ "minimum_track_width": 0.1,
+ "archives": [
+  {
+   "file": "review_unframed/Option_B_LDO_V20_Review_Gerbers.zip",
+   "sha256": "08322afab53157796f9a0fdfec51fe1f62688a67f6fd9d8c9faef7ae1f7ea855",
+   "count": 877,
+   "delta": {
+    "only_CAD": [],
+    "only_ZIP": []
+   },
+   "max_axis_error_mm": 1e-06,
+   "stacks": 255,
+   "conflicts": [],
+   "minima": {
+    "all": [
+     0.25,
+     {
+      "x": 103.15,
+      "y": 130.01,
+      "ex": 103.15,
+      "ey": 130.01,
+      "tool": 0.1,
+      "start": 9,
+      "stop": 10,
+      "npth": false,
+      "net": "ASIC_VDD_ADC",
+      "kind": "via",
+      "laser": true
+     },
+     {
+      "x": 103.5,
+      "y": 130.01,
+      "ex": 103.5,
+      "ey": 130.01,
+      "tool": 0.1,
+      "start": 9,
+      "stop": 10,
+      "npth": false,
+      "net": "ASIC_VDD_ADC",
+      "kind": "via",
+      "laser": true
+     }
+    ],
+    "through_to_partial": [
+     0.27,
+     {
+      "x": 88.655,
+      "y": 142.9,
+      "ex": 88.655,
+      "ey": 142.9,
+      "tool": 0.6,
+      "start": 1,
+      "stop": 10,
+      "npth": false,
+      "net": "ASIC_VDD_CGEN",
+      "kind": "TP33.1"
+     },
+     {
+      "x": 89.3,
+      "y": 142.9,
+      "ex": 89.3,
+      "ey": 142.9,
+      "tool": 0.15,
+      "start": 2,
+      "stop": 9,
+      "npth": false,
+      "net": "ASIC_VDD_CGEN",
+      "kind": "via",
+      "laser": false
+     }
+    ],
+    "different_net_via": [
+     0.3,
+     {
+      "x": 107.55,
+      "y": 132.61,
+      "ex": 107.55,
+      "ey": 132.61,
+      "tool": 0.1,
+      "start": 1,
+      "stop": 2,
+      "npth": false,
+      "net": "ASIC5_DATA5",
+      "kind": "via",
+      "laser": true
+     },
+     {
+      "x": 107.55,
+      "y": 133.01,
+      "ex": 107.55,
+      "ey": 133.01,
+      "tool": 0.1,
+      "start": 1,
+      "stop": 2,
+      "npth": false,
+      "net": "ASIC5_CLK32MHz_Out",
+      "kind": "via",
+      "laser": true
+     }
+    ],
+    "laser": [
+     0.25,
+     {
+      "x": 103.15,
+      "y": 130.01,
+      "ex": 103.15,
+      "ey": 130.01,
+      "tool": 0.1,
+      "start": 9,
+      "stop": 10,
+      "npth": false,
+      "net": "ASIC_VDD_ADC",
+      "kind": "via",
+      "laser": true
+     },
+     {
+      "x": 103.5,
+      "y": 130.01,
+      "ex": 103.5,
+      "ey": 130.01,
+      "tool": 0.1,
+      "start": 9,
+      "stop": 10,
+      "npth": false,
+      "net": "ASIC_VDD_ADC",
+      "kind": "via",
+      "laser": true
+     }
+    ],
+    "same_net_via": [
+     0.25,
+     {
+      "x": 103.15,
+      "y": 130.01,
+      "ex": 103.15,
+      "ey": 130.01,
+      "tool": 0.1,
+      "start": 9,
+      "stop": 10,
+      "npth": false,
+      "net": "ASIC_VDD_ADC",
+      "kind": "via",
+      "laser": true
+     },
+     {
+      "x": 103.5,
+      "y": 130.01,
+      "ex": 103.5,
+      "ey": 130.01,
+      "tool": 0.1,
+      "start": 9,
+      "stop": 10,
+      "npth": false,
+      "net": "ASIC_VDD_ADC",
+      "kind": "via",
+      "laser": true
+     }
+    ],
+    "mechanical": [
+     0.25,
+     {
+      "x": 98.975,
+      "y": 142.77,
+      "ex": 98.975,
+      "ey": 142.77,
+      "tool": 0.2,
+      "start": 2,
+      "stop": 9,
+      "npth": false,
+      "net": "AGND",
+      "kind": "via",
+      "laser": false
+     },
+     {
+      "x": 98.975,
+      "y": 143.22,
+      "ex": 98.975,
+      "ey": 143.22,
+      "tool": 0.2,
+      "start": 2,
+      "stop": 9,
+      "npth": false,
+      "net": "AGND",
+      "kind": "via",
+      "laser": false
+     }
+    ]
+   },
+   "web_flags": []
+  }
+ ]
+}

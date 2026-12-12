@@ -1,10 +1,10 @@
 # Option B Router · V3 · layout V4 · schematic V5
 
-**12 December 2026 · Engineering review only.** Check the 42 joins, connector orientation and return path.
+**12 December 2026.** Retained · Layout V4 pairs with LDO V20
 
-Router layout V4 retained. Schematic V5 corrects mate, J7 and test-point notes.
+Routes the Frontend and Option B supply to the ASIC boards. All 160 paths match.
 
-The 394 drills match the existing order V2 archive. Check J7 access and verify the 160 router contacts before mating. The 121 digital nets have 33.799 mm in aggregate outside the sampled reference fills. This includes antipads. Use the actual six-layer cross-section for channel analysis.
+Confirm J7 access, the intended odd and even row exchange on J6, the 42 stacked joins and connector orientation. The closest opposing courtyard gap to the LDO board measures 0.107 mm at J5 and R4.
 
 [Open KiCad project](project/Option_B_Router_V3.kicad_pro) · [Schematic](project/Option_B_Router_V3.kicad_sch) · [Layout](project/Option_B_Router_V3.kicad_pcb) · [Project ZIP](Router_Layout_V4_Schematic_V5_KiCad.zip)
 
