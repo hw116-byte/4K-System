@@ -14,17 +14,17 @@
 <script>if(new URLSearchParams(location.search).get('embed'))document.documentElement.classList.add('embed')</script>
 <style>.embed .bar{display:none}.embed body{display:flex;flex-direction:column;height:100vh}.embed #stage{flex:1;height:auto;min-height:0}</style>
 <script type="importmap">{"imports":{"three":"../../../wireless/vendor/three.module.js"}}</script></head><body>
-<header class="bar"><a class="brand" href="../">4K neural recording · G-chip Direct LDO Carrier in 3D</a><span>V6 · edited 31 Oct 2026, 20:17 CST</span></header>
+<header class="bar"><a class="brand" href="../">4K neural recording · G-chip Direct LDO Carrier in 3D</a><span>V6 · BOM metadata V2 · edited 31 Oct 2026, 20:17 CST</span></header>
 <div class="controls"><div class="approach" role="group" aria-label="View"><button data-view="iso" aria-pressed="true">Angled</button><button data-view="top" aria-pressed="false">Top</button><button data-view="bottom" aria-pressed="false">Bottom</button><button data-view="edge" aria-pressed="false">Edge</button></div><div class="tools"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="fit">Fit view</button></div></div>
 <div id="stage"><canvas id="canvas" aria-label="Interactive 3D view of the G-chip Direct LDO Carrier. Drag to rotate, scroll to zoom."></canvas><div id="loading">Loading board (6 MB)…</div>
 <aside id="card"><button id="card-close" aria-label="Close">×</button><span id="card-kicker"></span><strong id="card-name"></strong><p id="card-role"></p></aside></div>
-<div class="caption">Real KiCad model of the G-chip Direct LDO Carrier V6 (edited 31 Oct 2026, 20:17 CST), exported from the board file with its parts. Drag to rotate · scroll to zoom · double-click to zoom to a point.</div>
+<div class="caption">Real KiCad model of the G-chip Direct LDO Carrier V6 · BOM metadata V2 (edited 31 Oct 2026, 20:17 CST), exported from the board file with its parts. Drag to rotate · scroll to zoom · double-click to zoom to a point.</div>
 <script type="module">
 import * as THREE from 'three';
 import {GLTFLoader} from '../../../wireless/vendor/GLTFLoader.js';
 import {OrbitControls} from '../../../wireless/vendor/OrbitControls.js';
 import {mergeGeometries} from '../../../wireless/vendor/BufferGeometryUtils.js';
-const INFO={"name": "G-chip Direct LDO Carrier", "kicker": "V6 \u00b7 edited 31 Oct 2026, 20:17 CST", "role": "XEM8305 bench carrier for one G-chip. Built; boards arrived 23 Nov 2026. The XEM8305 module is not drawn.<br><b>53.0 \u00d7 83.0 mm</b>, 4 copper layers."};
+const INFO={"name": "G-chip Direct LDO Carrier", "kicker": "V6 \u00b7 BOM metadata V2 \u00b7 edited 31 Oct 2026, 20:17 CST", "role": "Existing single-chip carrier. V6 copper retained and four sourcing fields completed in the review BOM.<br><b>53.0 \u00d7 83.0 mm</b>, 4 copper layers."};
 const $=id=>document.getElementById(id),stage=$('stage'),canvas=$('canvas');
 const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(35,1,.1,4000);
 const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.5));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=.95;

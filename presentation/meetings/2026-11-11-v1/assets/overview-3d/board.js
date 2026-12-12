@@ -5,14 +5,22 @@ import {addPcb5Bodies} from './pcb5.js?v=3';
 import {addProbeBodies} from './probe.js?v=1';
 
 const boards = {
+ hdmi_v47: ["HDMI Extension Board · V47", "hdmi-v47.glb?v=20261212", "6 layers · Wider 5 V input traces at U702 through U708."],
+ frontend_v25: ["Frontend FPGA Board · V25", "frontend-v25.glb?v=20261212", "14 layers · Board shown without frame V14. The nominal mated gap is 1.50 mm."],
+ ldo_v43: ["FPGA-LDO PCB · Option A · Layout V43", "fpga-ldo-a-v43.glb?v=20261212", "10 layers · Board shown without frame V14. Revised drilling and regulator placement."],
+ asic_top_v17: ["ASIC Top Board · V17", "asic-top-v17.glb?v=20261212", "10 layers · 0.8 mm PCB with Hirose DF40 connectors. The probe outlines are illustrative."],
+ asic_bottom_v17: ["ASIC Bottom Board · V17", "asic-bottom-v17.glb?v=20261212", "10 layers · 0.8 mm PCB with Hirose DF40 connectors. The probe outlines are illustrative."],
+ gchip_v6: ["G-chip Direct LDO Carrier · V6 · BOM metadata V2", "g-chip-carrier-v6.glb?v=20261212", "4 layers · XEM8305 carrier for the existing LDO board."],
+ ldob_router_v3_l4: ["Option B Router · V3 · layout V4", "optb-router-v3-l4.glb?v=20261212", "6 layers · Connects the ASIC boards to the Option B LDO board or 4K Direct LDO Carrier."],
+ ldob_ldo_v3_l18: ["Option B LDO Board · V3 · layout V18", "optb-ldo-v18.glb?v=20261212", "10 layers · Unframed review model. C54, C56 and C60 sit closer to the supply contacts on J5."],
+ carrier_v7_l14: ["4K Direct LDO Carrier · V7 · layout V14", "carrier-4k-v7-l14.glb?v=20261212", "8 layers · XEM8305 carrier for the Option B router."],
+ breakout_v5: ["Frontend Breakout Board · V5", "breakout-v5.glb?v=20261212", "4 layers · Wider 3.3 V and 5 V power traces."],
+ sim_routing_v2: ["Simulator Routing Board · V2", "sim-routing-v2.glb?v=20261212", "4 layers · Passive interconnect for the simulator configuration."],
  hdmi: ['HDMI Extension Board · V40','hdmi-extension-v40.glb?v=20261123','V39 copper (20 probe pads) with four stocked-part swaps (V40) · nine voltage test holes at J920'],
  frontend: ['Frontend FPGA Board · 14 layers V14 in test frame V4','frontend-test-frame-v4.glb?v=20261123','The board in its break-off test frame, the fab and assembly panel · 2x8 box header C3406 · 14 layers · pin map V8'],
  ldo: ['FPGA-LDO Option A · V24 in test frame V4','fpga-ldo-a-test-frame-v4.glb?v=20261119','The board in its break-off test frame, the fab and assembly panel · 2x10 box header C3405 · pin map V8 · vendor connector models'],
- asic: ['ASIC board · PCB-5','asic-pcb5-real.glb','0.8 mm board · Hirose DF40C-80 connectors · two ASIC dies with probes (probe size illustrative)'],
  asic_top: ['ASIC board · top · V15','asic-top-v15.glb?v=20261119','0.8 mm board · Hirose DF40C-80 connectors · two ASIC dies, each with its SC512 probe'],
  asic_bottom: ['ASIC board · bottom · V15','asic-bottom-v15.glb?v=20261119','0.8 mm board · Hirose DF40C-80 connectors · two ASIC dies, each with its SC512 probe'],
- ldob_router: ['FPGA-LDO Option B · router V2','fpga-ldo-b-router-v2.glb','On the head · J5 (120-pin) has no vendor model yet'],
- ldob_ldo: ['FPGA-LDO Option B · LDO board V2','fpga-ldo-b-ldo-v2.glb','Plug-in board · J5 (120-pin) has no vendor model yet'],
  ldob_router_v3: ['FPGA-LDO Option B · router V3','optb-router-v3-placement.glb?v=202611241613','Stays on the animal · 22.69 × 17.62 mm · J3 top / J4 bottom to the ASIC boards, J6 + J5 DF40C-80DS to the drive board · placement only, not routed'],
  ldob_router_v3_l1: ['Option B Router V3 · layout V1 (routed)','optb-router-v3-layout-v1.glb?v=202611250754','Stays on the animal · 22.69 × 17.62 mm · 6 layers 1+4+1 HDI · all 142 nets routed, DRC 0 · J3 top / J4 bottom to the ASIC boards, J6 + J5 DF40C-80DS to the drive board'],
  ldob_ldo_v3: ['FPGA-LDO Option B · LDO board V3','optb-ldo-board-v3-placement.glb?v=202611241613','Plugs in each session · 22.69 × 40.30 mm · J6 + J5 DF40C-80DP to the router, J1/J2 to the Frontend, regulators on the bottom · placement only, not routed'],
@@ -21,7 +29,6 @@ const boards = {
  fe_v18_f8: ['Frontend · 14 layers V18 · half-hole test pads · frame V8','frontend-v18-frame-v8.glb?v=202611241115','9 plated half holes on the south edge + the probe pads · new 4 × 3 mm flash U7 · U12 and Y1 have no 3D model'],
  ldo_v26_f6: ['FPGA-LDO A · layout V26 · half-hole test pads · frame V6','fpga-ldo-a-v26-frame-v6.glb?v=202611231013','15 plated half holes on four edges + the probe pads'],
  hdmi_v46: ['HDMI Extension Board · V46','hdmi-extension-v46.glb?v=202612071421','V45 with wider 12 V and 5 V power copper at Q2 and Q3 · edited 7 Dec 2026, 14:21 CST'],
- ldob_router_v3_l4: ['Option B Router V3 · layout V4','optb-router-v3-l4.glb?v=202612072133','Stays on the animal · gold pin J7 for the animal ground · one analog-ground net · edited 7 Dec 2026, 21:33 CST'],
  ldob_ldo_v3_l16: ['Option B LDO board V3 · layout V16','optb-ldo-board-v3-l16.glb?v=202612101440','Plugs in each session · 10 layers, data at the two sides, five power lanes on layer 7, ground tie beside the Frontend ground pin, smaller HDI vias · half-hole test pads · edited 10 Dec 2026, 14:40 CST'],
  ldob_ldo_v3_l11: ['Option B LDO board V3 · layout V11 (test pads on the face)','optb-ldo-board-v3-l11.glb?v=202612071924','Plugs in each session · 8 layers with a layer-4 analog-ground plane · edited 7 Dec 2026, 19:24 CST'],
  hdmi_v45: ['HDMI Extension Board · V45','hdmi-extension-v45.glb?v=202612051945','V44 + 5 V OVP disconnect (U709 LTC4365 + Q3 AO4402 + D709), R510 HOST_TDO 1 kΩ, C762 Q2 Cgs, wider U801–U816 ground lands, closer FT232H bypass caps, common-origin order_V7 · edited 5 Dec 2026, 19:45 CST'],
@@ -36,7 +43,7 @@ const boards = {
 };
 const views = {iso:[.8,1.1,1.25],top:[0,1,.001],bottom:[0,-1,.001]};
 const key = new URLSearchParams(location.search).get('board');
-const config = Object.hasOwn(boards,key) ? boards[key] : boards.hdmi;
+const config = Object.hasOwn(boards,key) ? boards[key] : boards.hdmi_v47;
 const [title,filename,detail] = config;
 const loading = document.getElementById('loading');
 document.title = title;
@@ -44,6 +51,13 @@ document.getElementById('title').textContent = title;
 document.getElementById('detail').textContent = detail;
 
 async function showBoard(){
+ if(key && !Object.hasOwn(boards,key)){
+  document.title = 'Board model unavailable';
+  document.getElementById('title').textContent = document.title;
+  document.getElementById('detail').textContent = '';
+  loading.innerHTML = 'This model is unavailable. <a href="index.html?v=20261212#boards">View current boards</a>';
+  return;
+ }
  const canvas = document.getElementById('canvas');
  const stage = document.getElementById('stage');
  const renderer = new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});
@@ -95,6 +109,6 @@ async function showBoard(){
  document.body.dataset.ready = 'true';
 }
 showBoard().catch(error => {
- loading.textContent = 'Unable to load the 3D model. Open the deck through its local launcher.';
+ loading.textContent = 'The 3D model could not be loaded. Check the connection and WebGL support.';
  console.error(error);
 });

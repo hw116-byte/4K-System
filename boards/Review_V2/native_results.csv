@@ -1,0 +1,14 @@
+board,DRC_errors,opens,parity,ERC_active,ERC_exclusions,DRC_warnings,warning_classes
+hdmi-v47,0,0,0,0,0,0,
+frontend-v25,0,0,0,0,1,124,64 holes_co_located | 33 lib_footprint_mismatch | 27 track_not_centered_on_via
+frontend-v25_frame,0,0,n/a,n/a,0,135,61 holes_co_located | 14 isolated_copper | 33 lib_footprint_mismatch | 27 track_not_centered_on_via
+fpga-ldo-a-v43,0,0,0,0,0,145,145 holes_co_located
+fpga-ldo-a-v43_frame,0,0,0,0,0,145,145 holes_co_located
+asic-top-v17,0,0,0,12,0,0,
+asic-bottom-v17,0,0,0,12,0,0,
+g-chip-direct-ldo-v6,0,0,0,0,0,0,
+option-b-router-v3-l4,0,0,0,0,0,42,42 holes_co_located
+option-b-ldo-v18,0,0,0,0,0,199,199 holes_co_located
+4k-direct-ldo-v7-l14,0,0,0,0,0,0,
+frontend-breakout-v5,0,0,0,0,0,0,
+simulator-routing-board-v2,0,0,0,0,0,0,

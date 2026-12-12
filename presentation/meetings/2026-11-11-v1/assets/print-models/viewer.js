@@ -1,4 +1,4 @@
-// 3D models of every board, set V7 (10 Dec 2026). GLBs are KiCad exports (Y up, metres, KiCad page origin);
+// 3D models of every board, set V8 (12 Dec 2026). GLBs are KiCad exports (Y up, metres, KiCad page origin);
 // each part is scaled to mm, turned about Y (180° where the board is flipped end for end in a stack) and placed.
 import * as THREE from 'three';
 import {GLTFLoader} from '../overview-3d/vendor/GLTFLoader.js';
@@ -63,7 +63,7 @@ $('fit').onclick=()=>fit();
 $('dims').onclick=()=>{showDims=!showDims;$('dims').setAttribute('aria-pressed',String(showDims));if(boxHelper)boxHelper.visible=showDims;render()};
 window.addEventListener('message',e=>{if(e.origin!==location.origin)return;const d=e.data||{};if(d.type==='print-set-model'&&data)show(d.key);if(d.type==='presentation-slide-active'&&d.active)resize()});
 
-data=await (await fetch('models.json?v=20261210-v10')).json();
+data=await (await fetch('models.json?v=20261212-v8')).json();
 $('zip').href=data.zip;$('zip').textContent=`Download all (STEP + STL, ZIP, ${Math.round(data.zip_mb)} MB) ↓`;
 let lastGroup='';const items=$('items');
 for(const m of data.models){if(m.group!==lastGroup){const g=document.createElement('p');g.className='group';g.textContent=m.group;items.appendChild(g);lastGroup=m.group}

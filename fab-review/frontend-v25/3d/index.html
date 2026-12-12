@@ -14,17 +14,17 @@
 <script>if(new URLSearchParams(location.search).get('embed'))document.documentElement.classList.add('embed')</script>
 <style>.embed .bar{display:none}.embed body{display:flex;flex-direction:column;height:100vh}.embed #stage{flex:1;height:auto;min-height:0}</style>
 <script type="importmap">{"imports":{"three":"../../../wireless/vendor/three.module.js"}}</script></head><body>
-<header class="bar"><a class="brand" href="../">4K neural recording · Frontend FPGA Board in 3D</a><span>14 layers V25 · edited 9 Dec 2026, 20:37 CST</span></header>
+<header class="bar"><a class="brand" href="../">4K neural recording · Frontend FPGA Board in 3D</a><span>V25 · schematic V67 · frame V14 · 1.5 mm · edited 12 Dec 2026, 05:56 CST</span></header>
 <div class="controls"><div class="approach" role="group" aria-label="View"><button data-view="iso" aria-pressed="true">Angled</button><button data-view="top" aria-pressed="false">Top</button><button data-view="bottom" aria-pressed="false">Bottom</button><button data-view="edge" aria-pressed="false">Edge</button></div><div class="tools"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="fit">Fit view</button></div></div>
 <div id="stage"><canvas id="canvas" aria-label="Interactive 3D view of the Frontend FPGA Board. Drag to rotate, scroll to zoom."></canvas><div id="loading">Loading board (7 MB)…</div>
 <aside id="card"><button id="card-close" aria-label="Close">×</button><span id="card-kicker"></span><strong id="card-name"></strong><p id="card-role"></p></aside></div>
-<div class="caption">Real KiCad model of the Frontend FPGA Board 14 layers V25 (edited 9 Dec 2026, 20:37 CST), exported from the board file with its parts. Drag to rotate · scroll to zoom · double-click to zoom to a point.</div>
+<div class="caption">Real KiCad model of the Frontend FPGA Board V25 · schematic V67 · frame V14 · 1.5 mm (edited 12 Dec 2026, 05:56 CST), exported from the board file with its parts. Drag to rotate · scroll to zoom · double-click to zoom to a point.</div>
 <script type="module">
 import * as THREE from 'three';
 import {GLTFLoader} from '../../../wireless/vendor/GLTFLoader.js';
 import {OrbitControls} from '../../../wireless/vendor/OrbitControls.js';
 import {mergeGeometries} from '../../../wireless/vendor/BufferGeometryUtils.js';
-const INFO={"name": "Frontend FPGA Board", "kicker": "14 layers V25 \u00b7 edited 9 Dec 2026, 20:37 CST", "role": "Head stage FPGA (Artix-7). Test access: 9 plated half holes on the south edge. V25 adds 32 power vias at the regulator outputs. The board alone; the frame it is built in is on the Frame layout tab.<br><b>22.6 \u00d7 25.4 mm</b>, 14 copper layers."};
+const INFO={"name": "Frontend FPGA Board", "kicker": "V25 \u00b7 schematic V67 \u00b7 frame V14 \u00b7 1.5 mm \u00b7 edited 12 Dec 2026, 05:56 CST", "role": "Original 1.5 mm J1/J2 sockets. The 14-layer board retains the 32 power vias added in V25.<br><b>22.6 \u00d7 25.4 mm</b>, 14 copper layers."};
 const $=id=>document.getElementById(id),stage=$('stage'),canvas=$('canvas');
 const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(35,1,.1,4000);
 const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.5));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=.95;

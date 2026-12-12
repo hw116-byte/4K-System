@@ -1,0 +1,21 @@
+HOLD FOR CAM, PARTS AND PLACEMENT REVIEW   |   12 Dec 2026   |   4K Direct LDO Carrier layout V14
+
+Use 4K_Carrier_Layout_V14_Gerbers.zip, 4K_Carrier_Layout_V14_BOM_JLC.csv and 4K_Carrier_Layout_V14_CPL_JLC.csv as one set. Pin1_Table.csv is a placement reference. The V12 BOM specifies the previous jack and must stay with V12.
+
+V14 keeps the V13 circuit, bill of materials, placement, pin table and five drill groups. V14 revises the bottom-side stimulation feeds and version legend. Confirm the refilled 3.3 V pour, loaded supplies and actual USB stack geometry before release.
+
+Proposed PCB setup from the project
+Single FR-4 TG170 8-layer, 1+6+1 HDI, 73.826 by 83.000 mm, 1.6 mm nominal thickness, green mask, white silkscreen, 1 oz all layers, ENIG. Outline includes a west tongue. No V-cut, no internal balancing copper or serial mark. Remove assembly rails before delivery. Confirm stack JLCH081611Y1-1078 or send an alternative for review. The proposed 0.186 mm middle prepreg differs from the CAD 0.201 mm. Confirm the actual stack before production and review impedance of the USB pair. Request engineering review of 0.10 mm track and space, 0.20 mm drill to unrelated copper, 0.25 mm hole gap and 0.30 mm copper edge clearance.
+Use 8 copper layers in filename order, two masks, two paste and two silk layers, one outline and five drill files. Process counts
+  Drill_PTH_L1-L8          380, including 377 vias, 178 of 0.15 mm, 104 of 0.25 mm, 95 of 0.30 mm, and three open 1.60 mm plated holes for J3
+  Drill_Laser_L1-L2        202 of 0.10 mm
+  Drill_Buried_L2-L7       208 of 0.15 mm
+  Drill_Laser_L7-L8        209 of 0.10 mm
+  Drill_NPTH                16, including two 0.65, two 0.85, six 0.95, two 2.20 and four 3.20 mm holes
+Use copper fill for laser vias, approved resin or epoxy fill and copper caps for mechanical vias, planarize all vias in pads. Leave the J3 component holes and all non-plated holes open. Maintain solderable pad areas at J5/J6, MC1–3, exposed pads and test pads. No blanket expansion of the supplied mask. Review the 0.4 mm connector pitch and the Samtec 0.635 mm sockets. The NT1 ground tie and JP1/JP2 bridges are intentional. Confirm finished holes, fill, stack and production plots with us before building.
+
+Assembly and placement
+Standard assembly on both faces, 178 fitted references in 64 BOM lines, 151 bottom and 27 top. The 37 sensitive placement rows give PCB pad positions in CPL coordinates. Their angle convention is supplier-specific. Verify centers, polarity and actual supplier pad overlays before production. Confirm all parts are available and allocated. No substitutions or omissions without review.
+J3 is Same Sky PJ-102A C20518877, bottom through-hole, three open 1.60 mm holes. The retained CAD land name PJ102AH is historical. The J3 body opening faces the north board edge. Confirm the completed hole fits the real tabs. Confirm pin 1 at (138.300,-36.300) raw positive, pin 2 at (138.300,-30.300) ground and pin 3 at (143.000,-33.300) NC. CPL uses (140.650,-33.300) and 0 degrees provisionally. A matching supplier library model was unavailable in the prior check. Require a pad overlay and body confirmation. The design record rates the new jack at 2.5 A, 24 V. The board input is 12 V.
+J4 and SW1 also have supplier origin offsets. SW1 actuator faces north. Check SW1 and Q1 explicitly. Pin 1 of Q1 is source at (118.025,-36.905). D1 SMBJ15A cathode is the switched +12 V pad. For D11–13 verify the marked cathode against the pin-1 table even if supplier diode numbering is reversed. J5/J6 can land backwards on the same pads. Match the Hirose pin-1 indicators. Verify MC1, MC2, MC3, U1 and Y1 against mechanical drawings.
+Fit C2, 220 µF 25 V. Do not omit it for stock reasons. Fit U8 93AA56B-I/MS blank. Fit U11 LT3582EUD-12#PBF, only the -12 option specified. Confirm the exact switches, inductors, regulators and connectors. C42 is unpopulated. H1–6, JP1–2, NT1 and test pads are board features. No dies or wire bonding on this board.

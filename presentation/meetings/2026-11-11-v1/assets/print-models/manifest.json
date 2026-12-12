@@ -1,0 +1,509 @@
+{
+ "set": "V8",
+ "generated": "12 Dec 2026",
+ "kicad_cli": "10.0.6",
+ "units": "mm",
+ "nominal_DF40_gap_mm": 1.5,
+ "export_flags": "--subst-models --no-dnp for STEP and STL. GLB adds --include-silkscreen.",
+ "boards": {
+  "hdmi": {
+   "name": "HDMI Extension Board",
+   "version": "V47",
+   "source": "HDMI_Extension_Board_V47.kicad_pcb",
+   "source_sha256": "1ec51b720ecdcd164c7284f0f3881e23403697b727fa4343bc7ae000173cb29c",
+   "file": "HDMI_Extension_Board_V47",
+   "triangles": 253455,
+   "bbox_min": [
+    64.67610168457031,
+    -162.05360412597656,
+    -6.434999942779541
+   ],
+   "bbox_max": [
+    232.3260955810547,
+    -46.82500076293945,
+    11.809399604797363
+   ],
+   "size_mm": [
+    167.65,
+    115.229,
+    18.244
+   ],
+   "limitations": "The XEM8310 module, PCIe slot and cables are omitted."
+  },
+  "fe": {
+   "name": "Frontend FPGA Board",
+   "version": "14 layers V25",
+   "source": "Artix_Frontend_8L_V3.kicad_pcb",
+   "source_sha256": "12544330a26a624ba1053bbc0f1232585df2571d360f99a5369d64ec3356b3f9",
+   "file": "Frontend_FPGA_Board_V25",
+   "triangles": 119364,
+   "bbox_min": [
+    102.20999908447266,
+    -121.91999816894531,
+    -1.534999966621399
+   ],
+   "bbox_max": [
+    124.80000305175781,
+    -95.87999725341797,
+    4.488999843597412
+   ],
+   "size_mm": [
+    22.59,
+    26.04,
+    6.024
+   ],
+   "limitations": "Nominal envelopes include the 1.5 mm mating sockets, oscillator and regulator modules."
+  },
+  "ldoa": {
+   "name": "FPGA-LDO PCB · Option A",
+   "version": "layout V43",
+   "source": "FPGA_LDO_A_Layout_V43.kicad_pcb",
+   "source_sha256": "b27ef88d2611713fc358f178ffb563240d24e261d4d19cdddc2a70f63d2f884d",
+   "file": "FPGA_LDO_A_Layout_V43",
+   "triangles": 63944,
+   "bbox_min": [
+    88.68000030517578,
+    -147.10000610351562,
+    -1.684999942779541
+   ],
+   "bbox_max": [
+    111.31999969482422,
+    -110.33999633789062,
+    7.594987869262695
+   ],
+   "size_mm": [
+    22.64,
+    36.76,
+    9.28
+   ],
+   "limitations": "Regulators and the ground pin include converted, illustrative geometry."
+  },
+  "asic_top": {
+   "name": "ASIC Top Board",
+   "version": "V17",
+   "source": "ASIC_Top_Board_V17.kicad_pcb",
+   "source_sha256": "1a014d47d6faed1506b93716965ce6519eacd939dc8b83fc3422805a3e02f467",
+   "file": "ASIC_Top_Board_V17",
+   "triangles": 29892,
+   "bbox_min": [
+    124.13899993896484,
+    -84.47239685058594,
+    -1.534999966621399
+   ],
+   "bbox_max": [
+    146.50709533691406,
+    -67.44000244140625,
+    1.934999942779541
+   ],
+   "size_mm": [
+    22.368,
+    17.032,
+    3.47
+   ],
+   "limitations": "Probes, bare dies and bonds are omitted. J3 and J4 use corresponding Hirose models."
+  },
+  "asic_bottom": {
+   "name": "ASIC Bottom Board",
+   "version": "V17",
+   "source": "ASIC_Bottom_Board_V17.kicad_pcb",
+   "source_sha256": "5669b914d54979c25e3b42a41b35683992f040f031b018a5fd33c6ca498ef932",
+   "file": "ASIC_Bottom_Board_V17",
+   "triangles": 29892,
+   "bbox_min": [
+    124.13899993896484,
+    -84.47239685058594,
+    -1.534999966621399
+   ],
+   "bbox_max": [
+    146.50709533691406,
+    -67.44000244140625,
+    1.934999942779541
+   ],
+   "size_mm": [
+    22.368,
+    17.032,
+    3.47
+   ],
+   "limitations": "Probes, bare dies and bonds are omitted. J3 and J4 use corresponding Hirose models."
+  },
+  "gchip": {
+   "name": "G-chip Direct LDO Carrier",
+   "version": "V6",
+   "source": "Carrier_V1.kicad_pcb",
+   "source_sha256": "d9db1f01d0649196dd799c2348af74ed3c1ef6dbeda343e94275f9968d26b540",
+   "file": "G-chip_Direct_LDO_Carrier_V6",
+   "triangles": 144374,
+   "bbox_min": [
+    101.0,
+    -109.05500030517578,
+    -11.085000038146973
+   ],
+   "bbox_max": [
+    154.0,
+    -22.600000381469727,
+    5.284200191497803
+   ],
+   "size_mm": [
+    53.0,
+    86.455,
+    16.369
+   ],
+   "limitations": "The regulator model is illustrative. The XEM module is omitted."
+  },
+  "router": {
+   "name": "Option B Router",
+   "version": "V3 layout V4",
+   "source": "Option_B_Router_V3.kicad_pcb",
+   "source_sha256": "73138ba0dc00af882b42a618329dfe3d062d7efc81c546d1968e3ad3eb3f1afd",
+   "file": "Option_B_Router_V3_Layout_V4",
+   "triangles": 52156,
+   "bbox_min": [
+    88.65499877929688,
+    -127.93499755859375,
+    -1.4850000143051147
+   ],
+   "bbox_max": [
+    111.34500122070312,
+    -110.31500244140625,
+    7.578988075256348
+   ],
+   "size_mm": [
+    22.69,
+    17.62,
+    9.064
+   ],
+   "limitations": "The ground pin uses converted, illustrative geometry."
+  },
+  "ldob": {
+   "name": "Option B LDO Board",
+   "version": "V3 layout V18",
+   "source": "Option_B_LDO_V3.kicad_pcb",
+   "source_sha256": "d8df6b5b6b0b3d2e429ecca9638c0f874f6de8fda67e85d533684b0c47448827",
+   "file": "Option_B_LDO_Board_V3_Layout_V18",
+   "triangles": 64416,
+   "bbox_min": [
+    88.65499877929688,
+    -158.73500061035156,
+    -1.684999942779541
+   ],
+   "bbox_max": [
+    111.34500122070312,
+    -117.63400268554688,
+    3.1449999809265137
+   ],
+   "size_mm": [
+    22.69,
+    41.101,
+    4.83
+   ],
+   "limitations": "Unframed board with nominal package envelopes. The X2SON package is illustrative."
+  },
+  "carrier": {
+   "name": "4K Direct LDO Carrier",
+   "version": "V7 layout V14",
+   "source": "4K_Carrier_Layout_V14.kicad_pcb",
+   "source_sha256": "4effd7480658a9ff1d6d998ec9c9fbb4b6fa0673f8ca9e11faa1b8939ec491fa",
+   "file": "4K_Direct_LDO_Carrier_Layout_V14",
+   "triangles": 178492,
+   "bbox_min": [
+    80.17400360107422,
+    -109.05500030517578,
+    -11.085000038146973
+   ],
+   "bbox_max": [
+    154.0,
+    -22.600000381469727,
+    5.315000057220459
+   ],
+   "size_mm": [
+    73.826,
+    86.455,
+    16.4
+   ],
+   "limitations": "The regulator model is illustrative. The XEM module is omitted."
+  },
+  "breakout": {
+   "name": "Frontend Breakout Board",
+   "version": "V5",
+   "source": "Frontend_Breakout_V5.kicad_pcb",
+   "source_sha256": "1929caafc898c70cfa8717f38eee9f9f1a89c82031648c3b5a73702267fe6399",
+   "file": "Frontend_Breakout_Board_V5",
+   "triangles": 45752,
+   "bbox_min": [
+    52.0,
+    -176.0,
+    -1.4049999713897705
+   ],
+   "bbox_max": [
+    148.0,
+    -78.0,
+    10.135000228881836
+   ],
+   "size_mm": [
+    96.0,
+    98.0,
+    11.54
+   ],
+   "limitations": "USB-C connector geometry is nominal."
+  },
+  "sim": {
+   "name": "Simulator Routing Board",
+   "version": "V2",
+   "source": "Sim_Routing_Board_V2.kicad_pcb",
+   "source_sha256": "855160b1e679fb7e5fbb2a475780023672a595a62ba2197e6e8cb07c3c86e381",
+   "file": "Simulator_Routing_Board_V2",
+   "triangles": 55996,
+   "bbox_min": [
+    88.65499877929688,
+    -127.93499755859375,
+    -1.4850000143051147
+   ],
+   "bbox_max": [
+    111.34500122070312,
+    -117.46499633789062,
+    3.001199960708618
+   ],
+   "size_mm": [
+    22.69,
+    10.47,
+    4.486
+   ],
+   "limitations": "Adapter only. The simulator, cables and copper detail are omitted."
+  }
+ },
+ "stacks": {
+  "stack_a": {
+   "name": "Option A head stack",
+   "file": "Option_A_Head_Stack_V8",
+   "triangles": 302876,
+   "members": [
+    {
+     "board": "ldoa",
+     "label": "FPGA-LDO PCB · Option A",
+     "sub": "layout V43, main board",
+     "rot180_about_z": false,
+     "offset_mm": [
+      -100.0,
+      123.5728,
+      6.135
+     ]
+    },
+    {
+     "board": "fe",
+     "label": "Frontend FPGA Board",
+     "sub": "14 layers V25, J1 and J2",
+     "rot180_about_z": true,
+     "offset_mm": [
+      113.5,
+      -115.9972,
+      9.235
+     ]
+    },
+    {
+     "board": "asic_top",
+     "label": "ASIC Top Board",
+     "sub": "V17, outer lower",
+     "rot180_about_z": true,
+     "offset_mm": [
+      135.323,
+      -60.9452,
+      1.535
+     ]
+    },
+    {
+     "board": "asic_bottom",
+     "label": "ASIC Bottom Board",
+     "sub": "V17, inner lower",
+     "rot180_about_z": true,
+     "offset_mm": [
+      135.323,
+      -60.9502,
+      3.835
+     ]
+    },
+    {
+     "board": "asic_bottom",
+     "label": "ASIC Bottom Board",
+     "sub": "V17, inner upper",
+     "rot180_about_z": true,
+     "offset_mm": [
+      135.323,
+      -60.9502,
+      9.235
+     ]
+    },
+    {
+     "board": "asic_top",
+     "label": "ASIC Top Board",
+     "sub": "V17, outer upper",
+     "rot180_about_z": true,
+     "offset_mm": [
+      135.323,
+      -60.9552,
+      11.535
+     ]
+    }
+   ],
+   "size_mm": [
+    22.64,
+    47.054,
+    13.73
+   ],
+   "note": "Use the page origin. Rotate specified boards 180 degrees about Z, then translate in millimetres. Nominal mating spacing 1.5 mm. Check physical tolerances."
+  },
+  "stack_b": {
+   "name": "Option B head stack",
+   "file": "Option_B_Head_Stack_V8",
+   "triangles": 355504,
+   "members": [
+    {
+     "board": "ldob",
+     "label": "Option B LDO Board",
+     "sub": "V3 layout V18, main board",
+     "rot180_about_z": false,
+     "offset_mm": [
+      -100.0,
+      129.3903,
+      3.035
+     ]
+    },
+    {
+     "board": "router",
+     "label": "Option B Router",
+     "sub": "V3 layout V4, J5 and J6",
+     "rot180_about_z": false,
+     "offset_mm": [
+      -100.0,
+      129.3903,
+      6.135
+     ]
+    },
+    {
+     "board": "fe",
+     "label": "Frontend FPGA Board",
+     "sub": "14 layers V25, J1 and J2",
+     "rot180_about_z": true,
+     "offset_mm": [
+      113.5,
+      -120.9897,
+      6.135
+     ]
+    },
+    {
+     "board": "asic_top",
+     "label": "ASIC Top Board",
+     "sub": "V17, outer lower",
+     "rot180_about_z": true,
+     "offset_mm": [
+      135.323,
+      -55.1277,
+      1.535
+     ]
+    },
+    {
+     "board": "asic_bottom",
+     "label": "ASIC Bottom Board",
+     "sub": "V17, inner lower",
+     "rot180_about_z": true,
+     "offset_mm": [
+      135.323,
+      -55.1327,
+      3.835
+     ]
+    },
+    {
+     "board": "asic_bottom",
+     "label": "ASIC Bottom Board",
+     "sub": "V17, inner upper",
+     "rot180_about_z": true,
+     "offset_mm": [
+      135.323,
+      -55.1327,
+      9.219
+     ]
+    },
+    {
+     "board": "asic_top",
+     "label": "ASIC Top Board",
+     "sub": "V17, outer upper",
+     "rot180_about_z": true,
+     "offset_mm": [
+      135.323,
+      -55.1377,
+      11.519
+     ]
+    }
+   ],
+   "size_mm": [
+    22.69,
+    58.689,
+    13.714
+   ],
+   "note": "Use the page origin. Rotate specified boards 180 degrees about Z, then translate in millimetres. Nominal mating spacing 1.5 mm. Check physical tolerances."
+  }
+ },
+ "model_fixes": [
+  {
+   "board": "asic_top",
+   "ref": "J4",
+   "action": "Hirose housing model from the matching Option A local library"
+  },
+  {
+   "board": "asic_top",
+   "ref": "J3",
+   "action": "Hirose housing model from the matching Option A local library"
+  },
+  {
+   "board": "asic_bottom",
+   "ref": "J4",
+   "action": "Hirose housing model from the matching Option A local library"
+  },
+  {
+   "board": "asic_bottom",
+   "ref": "J3",
+   "action": "Hirose housing model from the matching Option A local library"
+  },
+  {
+   "board": "ldoa",
+   "ref": "XKB_X4611WVS-01I-C40D44",
+   "action": "Converted the original VRML to STEP",
+   "faces": 18
+  },
+  {
+   "board": "ldoa",
+   "ref": "Texas_X2SON-4_1x1mm_P0.65mm",
+   "action": "Converted the original VRML to STEP",
+   "faces": 42
+  },
+  {
+   "board": "gchip",
+   "ref": "TLV75515_DRV_Illustrative_V2",
+   "action": "Converted the original VRML to STEP",
+   "faces": 74
+  },
+  {
+   "board": "router",
+   "ref": "XKB_X4611WVS-01I-C40D44",
+   "action": "Converted the original VRML to STEP",
+   "faces": 18
+  },
+  {
+   "board": "ldob",
+   "ref": "Texas_X2SON-4_1x1mm_P0.65mm",
+   "action": "Converted the original VRML to STEP",
+   "faces": 42
+  },
+  {
+   "board": "carrier",
+   "ref": "TLV75515_DRV_Illustrative_V2",
+   "action": "Converted the original VRML to STEP",
+   "faces": 74
+  },
+  {
+   "board": "carrier",
+   "ref": "Texas_X2SON-4_1x1mm_P0.65mm",
+   "action": "Converted the original VRML to STEP",
+   "faces": 42
+  }
+ ]
+}

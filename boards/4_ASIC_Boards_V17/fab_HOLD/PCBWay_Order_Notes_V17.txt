@@ -1,0 +1,22 @@
+HOLD FOR BOND MAP AND DFM   |   12 Dec 2026   |   ASIC boards V17
+
+Treat Top and Bottom as two distinct PCB designs. Use only corresponding V17 Gerber ZIP, BOM and CPL files. Keep types separate and label each bag. A recording head uses two of each. Top and Bottom each have silkscreen revision V17. Each ZIP includes 10 copper layers, solder mask, paste and silkscreen for both sides, outline, KiCad job file and three Excellon files. The NPTH file is empty.
+
+Confirm before quoting or manufacturing
+1. Confirm the 22.37 by 17.03 mm outline, ten copper layers in 0.8 mm, stack, minimum 0.0762 mm track and spacing, 0.1524 mm hole-to-unrelated-copper and 0.20 mm routed-edge clearance. Propose a revised stack for review if needed. Native stack in mm from L1 through L10, excluding surface coatings
+   0.035 Cu / 0.06 / 0.0175 Cu / 0.05 / 0.0175 Cu / 0.10 / 0.0175 Cu / 0.05 / 0.0175 Cu / 0.05 / 0.0175 Cu / 0.05 / 0.0175 Cu / 0.10 / 0.0175 Cu / 0.05 / 0.0175 Cu / 0.06 / 0.035 Cu
+2. Confirm via-in-pad filling, planarization and copper capping for every via. Both boards have 400 plated through vias of 0.15 mm with 0.305 mm pads except one 0.3026 mm pad. The other through hole is a 0.50 mm AGND component hole at J1. Keep it open and unpopulated. Top has 126 and Bottom has 125 laser vias of 0.10 mm with 0.255 mm pads, L1 to L2 only. Confirm processes for both drill sizes. Do not fill J1.
+3. Minimum actual Excellon drill edge gaps in mm, rounded down at six decimals
+   Top     0.159253 same net, 0.232294 different nets. 117 different-net pairs below 0.300 mm. Different-net minimum pitch 0.358848 mm.
+   Bottom  0.159253 same net, 0.232005 different nets. 111 different-net pairs below 0.300 mm. Different-net minimum pitch 0.358632 mm.
+   Closest same-net pair on both boards is AGND at (138.000,81.850) and (137.780,82.030), reported as KiCad positive-down coordinates. Drill-file Y values have opposite signs. Obtain written approval for spacings before production.
+4. Use wire-bondable ENEPIG. Agree Pd and Au thickness with bonding house before production. Protect all 352 bond fingers. Keep the central die-attach regions masked, maintain the supplied finger openings, no solder paste, flux residue, ink or adhesive over bond fingers.
+5. Confirm bow and twist over the DF40 connector span, targeting no more than 0.05 to 0.10 mm bow over 17.5 mm. Obtain supplier panel drawing for approval. Tab route with 1.6 mm routing gap and stamp holes at least 0.45 mm. Rails at least 5 mm on both long sides, three 1 mm fiducials with 1.7 mm openings per face and four NPTH tooling holes in rails. Tabs only along connector edge Y 67.44 away from J1. No tabs on the probe edge Y 84.472, the east or west edges or near the bond rows. No V-score. Mill or cut for depaneling. Keep probe edge flush.
+
+Assembly
+33 fitted references per board. On B.Cu assemble J3 plus 24 capacitors first. On F.Cu assemble J4 plus seven capacitors second. Two reflow cycles maximum. Use no-clean paste and keep DF40 sockets and plugs free of wet washing and ultrasonic cleaning. No substitutions without approval.
+J3 underside receptacle, Hirose DF40C-80DS-0.4V(51), C312960, CL0684-4002-0-51.
+J4 top plug, Hirose DF40C-80DP-0.4V(51), C294544, CL0684-4001-8-51.
+The design uses a 1.5 mm mating height. Confirm pin 1, angle and side using component drawings and silkscreen marks. Check both component origins before assembly.
+15 × 10 nF Murata GRM033R71E103KE14D and 16 × 100 nF Samsung CL03A104KA3NNNC, all 0201.
+J1, U01_BCD1 and U01_BCD2 stay out of PCB assembly. Dies are attached and bonded separately. Require a confirmed bond map for all BITL and BITR pins, acceptance of the 0.1016 mm fingers and shared pads, adhesive, bond loop, encapsulation and height clearance before release. Use nonconductive die-attach adhesive per project notes.

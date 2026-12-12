@@ -1546,6 +1546,11 @@
 			)
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/extra_models/MPM3833C_body.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
+		)
 	)
 	(footprint "LearningFPGA:TestPoint_Pad_D0.6mm_Edge_NoPaste"
 		(layer "F.Cu")
@@ -3634,6 +3639,11 @@
 			)
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/extra_models/MPM3833C_body.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
+		)
 	)
 	(footprint "LearningFPGA:R_0201_ERA1A_Panasonic_0p30Gap"
 		(layer "F.Cu")
@@ -14255,6 +14265,11 @@
 			)
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/extra_models/MPM3833C_body.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
+		)
 	)
 	(footprint "LearningFPGA:TestPoint_HalfHole_D0.6mm_Pad1.1mm"
 		(layer "F.Cu")
@@ -15029,6 +15044,11 @@
 			)
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/extra_models/MPM3833C_body.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
+		)
 	)
 	(footprint "LearningFPGA:TestPoint_HalfHole_D0.6mm_Pad1.1mm"
 		(layer "F.Cu")
@@ -19158,6 +19178,11 @@
 			)
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/extra_models/MPM3833C_body.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
+		)
 	)
 	(footprint "LearningFPGA:R_0201_ERA1A_Panasonic_0p30Gap"
 		(layer "F.Cu")
@@ -32715,6 +32740,11 @@
 			(uuid "e94c4305-5b3a-49e0-b167-af53c85ab8bb")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/extra_models/Crystal_SMD_2016-4Pin_2.0x1.6mm.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
+		)
 	)
 	(footprint "LearningFPGA:C_0201_GRM03_Murata_0p22Gap"
 		(layer "B.Cu")
@@ -48718,6 +48748,11 @@
 			(uuid "4ef37b4d-2506-4129-86e2-a6c24ea9da9f")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/extra_models/DF40C-70DS_body.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
+		)
 	)
 	(footprint "LearningFPGA:C_0201_GRM03_Murata_0p22Gap"
 		(layer "B.Cu")
@@ -50015,6 +50050,11 @@
 			(uuid "b4e0966b-c098-44b4-8e0f-b821066e4cd1")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/extra_models/DF40C-70DS_body.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
+		)
 	)
 	(footprint "LearningFPGA:C_0201_GRM03_Murata_0p22Gap"
 		(layer "B.Cu")
@@ -58657,12 +58697,12 @@
 			(uuid "aea7fcdc-16d9-43d5-9fc2-2ce7bb03f8b6")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3dmodels/Abracon_AX3_3p2x2p5x1p0_Nominal_Envelope.wrl"
+		(model "${KIPRJMOD}/3dmodels/Abracon_AX3_3p2x2p5x1p0_Nominal_Envelope.step"
 			(offset
 				(xyz 0 0 0)
 			)
 			(scale
-				(xyz 0.3937007874 0.3937007874 0.3937007874)
+				(xyz 1 1 1)
 			)
 			(rotate
 				(xyz 0 0 0)

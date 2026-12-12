@@ -294,8 +294,9 @@
     (size 1.5 2.55)
     (drill oval 0.65 1.7)
     (property pad_prop_mechanical)
-    (layers "*.Cu" "*.Mask")
-    (remove_unused_layers no)
+    (layers "*.Cu" "*.Mask" "F.Paste")
+    (remove_unused_layers yes)
+    (keep_end_layers yes)
     (uuid "d4149c3a-fc6d-408b-912f-852372488bac"))
   (pad
     "SH"
@@ -305,8 +306,9 @@
     (size 1.5 2.55)
     (drill oval 0.65 1.7)
     (property pad_prop_mechanical)
-    (layers "*.Cu" "*.Mask")
-    (remove_unused_layers no)
+    (layers "*.Cu" "*.Mask" "F.Paste")
+    (remove_unused_layers yes)
+    (keep_end_layers yes)
     (uuid "0bfe6a09-40a9-4e93-bcb7-b47daa2a62e9"))
   (pad
     "SH"
@@ -316,8 +318,9 @@
     (size 1.5 2.55)
     (drill oval 0.65 1.7)
     (property pad_prop_mechanical)
-    (layers "*.Cu" "*.Mask")
-    (remove_unused_layers no)
+    (layers "*.Cu" "*.Mask" "F.Paste")
+    (remove_unused_layers yes)
+    (keep_end_layers yes)
     (uuid "48698a7d-d726-47ce-aec9-a56dd920933e"))
   (pad
     "SH"
@@ -327,8 +330,9 @@
     (size 1.5 2.55)
     (drill oval 0.65 1.7)
     (property pad_prop_mechanical)
-    (layers "*.Cu" "*.Mask")
-    (remove_unused_layers no)
+    (layers "*.Cu" "*.Mask" "F.Paste")
+    (remove_unused_layers yes)
+    (keep_end_layers yes)
     (uuid "b53c4c10-b446-40ff-a393-cb85ef14b5ec"))
   (zone
     (layer "F.Cu")

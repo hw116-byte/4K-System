@@ -1,0 +1,20 @@
+HOLD FOR CAM AND PLACEMENT REVIEW | Simulator Routing Board V2 | 12 Dec 2026
+
+Use Sim_Routing_Board_V2_Layout_V2_Gerbers.zip, the V2 BOM_JLC and CPL_JLC files and V2 pin-1 reference as a single set. Do not mix with the V1 drill file.
+
+Proposed build
+Four-layer FR-4, nominal 1.6 mm, 22.69 x 10.47 mm, JLC04161H-7628, ENIG, 1 oz outer and 0.5 oz inner copper. F.Cu and B.Cu carry the receptacles. In1 and In2 are GND. Use flat epoxy-filled and copper-capped vias on both sides. Confirm 0.20 mm drill in the 0.30 mm land at 0.4 mm connector pitch and the 0.30 mm minimum hole gap. Keep solder off the added ground stitching vias under the housings. Confirm flatness, registration and finish with CAM. No V-cut. For assembly place temporary rails and fiducials on the two short edges only, with mouse bites. Remove rails before delivery.
+
+Drill and copper check
+The archive contains four copper plots, two masks, two paste, two legends, one outline, one plated drill file and one empty NPTH file. There are 192 plated through vias, all 0.20 mm drill. The 136 in the joined socket pads and the 16 original ground stitches have 0.30 mm lands. Forty additional stitches have 0.35 mm lands. The new vias connect GND only. Signal lands, mask, paste, outline, BOM, CPL and pin-1 positions are unchanged from V1.
+
+Assembly
+Fit four C312960 DF40C-80DS-0.4V(51) receptacles, two per face. Check the 0.10 mm stencil and pad registration at both faces. In a common top-view frame J4 is directly below J1, and J3 is directly below J2. The CPL lists all four at 0 degrees. Confirm actual pad overlays and connector orientation before placement. Historical library comparisons show up to 0.220 mm offset. Do not rely on rotation alone.
+
+Ref  Side       Center X     Center Y     Pin 1 X     Pin 1 Y    mm, CPL coordinates
+J1   Top         99.783     -120.200      91.983     -121.740
+J4   Bottom      99.783     -120.200      91.983     -118.660
+J2   Top         99.783     -125.200      91.983     -126.740
+J3   Bottom      99.783     -125.200      91.983     -123.660
+
+This passive adapter passes 128 signals and eight digital ground positions. It leaves 24 positions per face open. Signals can still conduct through endpoint pull-ups and I/O protection. Require complementary controller directions and a powered-off backfeed check before connecting systems. No functional firmware qualification is included.

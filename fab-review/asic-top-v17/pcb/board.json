@@ -1,0 +1,16 @@
+{
+  "title": "ASIC Top Board V17",
+  "revision": "V17",
+  "sha256": "1a014d47d6faed1506b93716965ce6519eacd939dc8b83fc3422805a3e02f467",
+  "defaults": [
+    "F.Cu",
+    "B.Cu"
+  ],
+  "expected": {
+    "copperLayers": 10
+  },
+  "native": "../../../boards/4_ASIC_Boards_V17/ASIC_Top_Board_V17/ASIC_Top_Board_V17.kicad_pcb",
+  "vendor": "../../../presentation/meetings/2026-11-11-v1/assets/layout-viewer/vendor/kicanvas/",
+  "initialPlanes": false,
+  "source_note": "Unmodified copy of the saved native board in boards/."
+}

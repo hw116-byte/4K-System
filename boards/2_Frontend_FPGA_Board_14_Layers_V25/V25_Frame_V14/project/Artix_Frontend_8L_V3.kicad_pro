@@ -284,7 +284,7 @@
     "erc_exclusions": [
       [
         "pin_not_driven|15055850|9728200|888a7fce-4879-49c0-990c-717c6c1596af|00000000-0000-0000-0000-000000000000|/e23c2eb3-37e9-4a5e-a927-86e4885d6e2f|/e23c2eb3-37e9-4a5e-a927-86e4885d6e2f|",
-        "U4 EN is driven by U3 PG: open drain with an internal 440k pull-up to its 3.3 V input (MPS MPM3833C Rev 1.0, PG pin description). The symbol cannot show the internal pull-up. Schematic V53, Howard 16 Nov 2026: R65 dropped (no layout room)."
+        "V67 PG_AUX_1V8 joins U3 PG (pin 12), U4 EN (pin 4) and R66 (10k to VIN_3V3). The passive pull-up is not an ERC output. MPS MPM3833C Rev 1.0 p.12. Confirm startup sequencing on hardware."
       ]
     ],
     "meta": {
@@ -1977,11 +1977,11 @@
   "sheets": [
     [
       "e23c2eb3-37e9-4a5e-a927-86e4885d6e2f",
-      "Artix_Frontend_V5"
+      "Artix_Frontend_8L_V3"
     ]
   ],
   "text_variables": {
-    "PLANNING_STATUS": "V5 schematic only: J3 contact 19 is a 5 V input; U16 MPM3834C makes VIN_3V3; no layout",
+    "PLANNING_STATUS": "14L V25 and frame V14. J3.19 is VIN_5V. U16 MPM3833CGRH generates VIN_3V3. Qualification pending.",
     "STACK_DK_STATUS": "4.2 is an assumed sensitivity value, not a material specification"
   },
   "tuning_profiles": {

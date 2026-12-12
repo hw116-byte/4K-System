@@ -14,17 +14,17 @@
 <script>if(new URLSearchParams(location.search).get('embed'))document.documentElement.classList.add('embed')</script>
 <style>.embed .bar{display:none}.embed body{display:flex;flex-direction:column;height:100vh}.embed #stage{flex:1;height:auto;min-height:0}</style>
 <script type="importmap">{"imports":{"three":"../../../wireless/vendor/three.module.js"}}</script></head><body>
-<header class="bar"><a class="brand" href="../">4K neural recording · Option B Router in 3D</a><span>V3 · layout V4 · edited 7 Dec 2026, 21:33 CST</span></header>
+<header class="bar"><a class="brand" href="../">4K neural recording · Option B Router in 3D</a><span>V3 · layout V4 · schematic V5 · edited 7 Dec 2026, 21:33 CST</span></header>
 <div class="controls"><div class="approach" role="group" aria-label="View"><button data-view="iso" aria-pressed="true">Angled</button><button data-view="top" aria-pressed="false">Top</button><button data-view="bottom" aria-pressed="false">Bottom</button><button data-view="edge" aria-pressed="false">Edge</button></div><div class="tools"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="fit">Fit view</button></div></div>
 <div id="stage"><canvas id="canvas" aria-label="Interactive 3D view of the Option B Router. Drag to rotate, scroll to zoom."></canvas><div id="loading">Loading board (3 MB)…</div>
 <aside id="card"><button id="card-close" aria-label="Close">×</button><span id="card-kicker"></span><strong id="card-name"></strong><p id="card-role"></p></aside></div>
-<div class="caption">Real KiCad model of the Option B Router V3 · layout V4 (edited 7 Dec 2026, 21:33 CST), exported from the board file with its parts. Drag to rotate · scroll to zoom · double-click to zoom to a point.</div>
+<div class="caption">Real KiCad model of the Option B Router V3 · layout V4 · schematic V5 (edited 7 Dec 2026, 21:33 CST), exported from the board file with its parts. Drag to rotate · scroll to zoom · double-click to zoom to a point.</div>
 <script type="module">
 import * as THREE from 'three';
 import {GLTFLoader} from '../../../wireless/vendor/GLTFLoader.js';
 import {OrbitControls} from '../../../wireless/vendor/OrbitControls.js';
 import {mergeGeometries} from '../../../wireless/vendor/BufferGeometryUtils.js';
-const INFO={"name": "Option B Router", "kicker": "V3 \u00b7 layout V4 \u00b7 edited 7 Dec 2026, 21:33 CST", "role": "Stays on the animal: routes the ASIC boards (J3 top, J4 bottom) to the Option B LDO board (J5, J6). The gold pin J7 is the animal-ground connection.<br><b>22.7 \u00d7 17.6 mm</b>, 6 copper layers."};
+const INFO={"name": "Option B Router", "kicker": "V3 \u00b7 layout V4 \u00b7 schematic V5 \u00b7 edited 7 Dec 2026, 21:33 CST", "role": "Router layout V4 retained. Schematic V5 corrects mate, J7 and test-point notes.<br><b>22.7 \u00d7 17.6 mm</b>, 6 copper layers."};
 const $=id=>document.getElementById(id),stage=$('stage'),canvas=$('canvas');
 const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(35,1,.1,4000);
 const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.5));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=.95;

@@ -1,4 +1,7 @@
 (version 1)
+# Package V2, 12 Dec 2026. Use the 14-layer definitions below for layout V25 and frame V14.
+# 3+8+3, 1.574 mm CAD, JLCH141611Y3-1078 target. Older stack descriptions record prior trials.
+# L1-2, 2-3, 3-4 and L11-12,12-13,13-14 lasers. Buried L4-11. See the final span guard.
 
 # V8 JLC working rules, from JLC HDI FAQ updated 26 Oct 2026 and capabilities page. Provisional until JLC stack review.
 # Actual BGA/DF40 trial copper is allowed; no whole-board or fabrication release.

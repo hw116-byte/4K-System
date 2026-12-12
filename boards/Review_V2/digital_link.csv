@@ -1,0 +1,153 @@
+port,pin,FE J3,extension,owner,trace
+1,1,CABLE_TARGET_SENSE,HDMI1_VREF,FE sense via R27,HDMI.U611.13
+1,2,FPGA_JTAG_TMS,HDMI1_JTAG_TMS,TMS host,HDMI.U611.15 via R642
+1,3,GTP_TX0_N,MGT_RXP0_224,FE TX with reversed polarity,C745 to MC3.1
+1,4,GND,DGND,return path,
+1,5,GTP_TX0_P,MGT_RXN0_224,FE TX with reversed polarity,C746 to MC3.3
+1,6,CABLE_CLK_P,B64_L6P,extension drives FE,MC1.9
+1,7,GND,DGND,return path,
+1,8,CABLE_CLK_N,B64_L6N,extension drives FE,MC1.11
+1,9,CABLE_CMDSYNC_P,B64_L5P,extension drives FE,MC1.5
+1,10,GND,DGND,return path,
+1,11,CABLE_CMDSYNC_N,B64_L5N,extension drives FE,MC1.7
+1,12,CABLE_SYNC_P,unconnected-(J610-SYNC_P-Pad12),extension open,
+1,13,GND,DGND,return path,
+1,14,CABLE_SYNC_N,unconnected-(J610-SYNC_N-Pad14),extension open,
+1,15,FPGA_JTAG_TDI,HDMI1_JTAG_TDI,TDI host,HDMI.U611.16 via R641
+1,16,GND,DGND,return path,
+1,17,FPGA_JTAG_TCK,HDMI1_JTAG_TCK,TCK host,HDMI.U611.17 via R640
+1,18,FPGA_JTAG_TDO,HDMI1_JTAG_TDO,TDO selected FE,HDMI.U611.18 via R643
+1,19,VIN_5V,PORT1_5V,extension switched power,HDMI.U701.6
+2,1,CABLE_TARGET_SENSE,HDMI2_VREF,FE sense via R27,HDMI.U612.13
+2,2,FPGA_JTAG_TMS,HDMI2_JTAG_TMS,TMS host,HDMI.U612.15 via R646
+2,3,GTP_TX0_N,MGT_RXP1_224,FE TX with reversed polarity,C747 to MC3.5
+2,4,GND,DGND,return path,
+2,5,GTP_TX0_P,MGT_RXN1_224,FE TX with reversed polarity,C748 to MC3.7
+2,6,CABLE_CLK_P,B64_L19P,extension drives FE,MC1.17
+2,7,GND,DGND,return path,
+2,8,CABLE_CLK_N,B64_L19N,extension drives FE,MC1.19
+2,9,CABLE_CMDSYNC_P,B64_L3P,extension drives FE,MC1.13
+2,10,GND,DGND,return path,
+2,11,CABLE_CMDSYNC_N,B64_L3N,extension drives FE,MC1.15
+2,12,CABLE_SYNC_P,unconnected-(J611-SYNC_P-Pad12),extension open,
+2,13,GND,DGND,return path,
+2,14,CABLE_SYNC_N,unconnected-(J611-SYNC_N-Pad14),extension open,
+2,15,FPGA_JTAG_TDI,HDMI2_JTAG_TDI,TDI host,HDMI.U612.16 via R645
+2,16,GND,DGND,return path,
+2,17,FPGA_JTAG_TCK,HDMI2_JTAG_TCK,TCK host,HDMI.U612.17 via R644
+2,18,FPGA_JTAG_TDO,HDMI2_JTAG_TDO,TDO selected FE,HDMI.U612.18 via R647
+2,19,VIN_5V,PORT2_5V,extension switched power,HDMI.U702.6
+3,1,CABLE_TARGET_SENSE,HDMI3_VREF,FE sense via R27,HDMI.U613.13
+3,2,FPGA_JTAG_TMS,HDMI3_JTAG_TMS,TMS host,HDMI.U613.15 via R650
+3,3,GTP_TX0_N,MGT_RXP2_224,FE TX with reversed polarity,C749 to MC3.9
+3,4,GND,DGND,return path,
+3,5,GTP_TX0_P,MGT_RXN2_224,FE TX with reversed polarity,C750 to MC3.11
+3,6,CABLE_CLK_P,B64_L13P_GC,extension drives FE,MC1.25
+3,7,GND,DGND,return path,
+3,8,CABLE_CLK_N,B64_L13N_GC,extension drives FE,MC1.27
+3,9,CABLE_CMDSYNC_P,B64_L7P,extension drives FE,MC1.21
+3,10,GND,DGND,return path,
+3,11,CABLE_CMDSYNC_N,B64_L7N,extension drives FE,MC1.23
+3,12,CABLE_SYNC_P,B64_L16P,extension drives FE,MC1.49
+3,13,GND,DGND,return path,
+3,14,CABLE_SYNC_N,B64_L16N,extension drives FE,MC1.51
+3,15,FPGA_JTAG_TDI,HDMI3_JTAG_TDI,TDI host,HDMI.U613.16 via R649
+3,16,GND,DGND,return path,
+3,17,FPGA_JTAG_TCK,HDMI3_JTAG_TCK,TCK host,HDMI.U613.17 via R648
+3,18,FPGA_JTAG_TDO,HDMI3_JTAG_TDO,TDO selected FE,HDMI.U613.18 via R651
+3,19,VIN_5V,PORT3_5V,extension switched power,HDMI.U703.6
+4,1,CABLE_TARGET_SENSE,HDMI4_VREF,FE sense via R27,HDMI.U614.13
+4,2,FPGA_JTAG_TMS,HDMI4_JTAG_TMS,TMS host,HDMI.U614.15 via R654
+4,3,GTP_TX0_N,MGT_RXP3_224,FE TX with reversed polarity,C751 to MC3.13
+4,4,GND,DGND,return path,
+4,5,GTP_TX0_P,MGT_RXN3_224,FE TX with reversed polarity,C752 to MC3.15
+4,6,CABLE_CLK_P,B64_L11P_GC,extension drives FE,MC1.37
+4,7,GND,DGND,return path,
+4,8,CABLE_CLK_N,B64_L11N_GC,extension drives FE,MC1.39
+4,9,CABLE_CMDSYNC_P,B64_L15P,extension drives FE,MC1.33
+4,10,GND,DGND,return path,
+4,11,CABLE_CMDSYNC_N,B64_L15N,extension drives FE,MC1.35
+4,12,CABLE_SYNC_P,B64_L23P,extension drives FE,MC1.53
+4,13,GND,DGND,return path,
+4,14,CABLE_SYNC_N,B64_L23N,extension drives FE,MC1.55
+4,15,FPGA_JTAG_TDI,HDMI4_JTAG_TDI,TDI host,HDMI.U614.16 via R653
+4,16,GND,DGND,return path,
+4,17,FPGA_JTAG_TCK,HDMI4_JTAG_TCK,TCK host,HDMI.U614.17 via R652
+4,18,FPGA_JTAG_TDO,HDMI4_JTAG_TDO,TDO selected FE,HDMI.U614.18 via R655
+4,19,VIN_5V,PORT4_5V,extension switched power,HDMI.U704.6
+5,1,CABLE_TARGET_SENSE,HDMI5_VREF,FE sense via R27,HDMI.U615.13
+5,2,FPGA_JTAG_TMS,HDMI5_JTAG_TMS,TMS host,HDMI.U615.15 via R658
+5,3,GTP_TX0_N,MGT_RXP0_226,FE TX with reversed polarity,C753 to MC3.41
+5,4,GND,DGND,return path,
+5,5,GTP_TX0_P,MGT_RXN0_226,FE TX with reversed polarity,C754 to MC3.43
+5,6,CABLE_CLK_P,B64_L1P,extension drives FE,MC1.10
+5,7,GND,DGND,return path,
+5,8,CABLE_CLK_N,B64_L1N,extension drives FE,MC1.12
+5,9,CABLE_CMDSYNC_P,B64_L4P,extension drives FE,MC1.6
+5,10,GND,DGND,return path,
+5,11,CABLE_CMDSYNC_N,B64_L4N,extension drives FE,MC1.8
+5,12,CABLE_SYNC_P,B64_L22P,extension drives FE,MC1.50
+5,13,GND,DGND,return path,
+5,14,CABLE_SYNC_N,B64_L22N,extension drives FE,MC1.52
+5,15,FPGA_JTAG_TDI,HDMI5_JTAG_TDI,TDI host,HDMI.U615.16 via R657
+5,16,GND,DGND,return path,
+5,17,FPGA_JTAG_TCK,HDMI5_JTAG_TCK,TCK host,HDMI.U615.17 via R656
+5,18,FPGA_JTAG_TDO,HDMI5_JTAG_TDO,TDO selected FE,HDMI.U615.18 via R659
+5,19,VIN_5V,PORT5_5V,extension switched power,HDMI.U705.6
+6,1,CABLE_TARGET_SENSE,HDMI6_VREF,FE sense via R27,HDMI.U616.13
+6,2,FPGA_JTAG_TMS,HDMI6_JTAG_TMS,TMS host,HDMI.U616.15 via R662
+6,3,GTP_TX0_N,MGT_RXP1_226,FE TX with reversed polarity,C755 to MC3.45
+6,4,GND,DGND,return path,
+6,5,GTP_TX0_P,MGT_RXN1_226,FE TX with reversed polarity,C756 to MC3.47
+6,6,CABLE_CLK_P,B64_L8P,extension drives FE,MC1.18
+6,7,GND,DGND,return path,
+6,8,CABLE_CLK_N,B64_L8N,extension drives FE,MC1.20
+6,9,CABLE_CMDSYNC_P,B64_L2P,extension drives FE,MC1.14
+6,10,GND,DGND,return path,
+6,11,CABLE_CMDSYNC_N,B64_L2N,extension drives FE,MC1.16
+6,12,CABLE_SYNC_P,B64_L18P,extension drives FE,MC1.54
+6,13,GND,DGND,return path,
+6,14,CABLE_SYNC_N,B64_L18N,extension drives FE,MC1.56
+6,15,FPGA_JTAG_TDI,HDMI6_JTAG_TDI,TDI host,HDMI.U616.16 via R661
+6,16,GND,DGND,return path,
+6,17,FPGA_JTAG_TCK,HDMI6_JTAG_TCK,TCK host,HDMI.U616.17 via R660
+6,18,FPGA_JTAG_TDO,HDMI6_JTAG_TDO,TDO selected FE,HDMI.U616.18 via R663
+6,19,VIN_5V,PORT6_5V,extension switched power,HDMI.U706.6
+7,1,CABLE_TARGET_SENSE,HDMI7_VREF,FE sense via R27,HDMI.U617.13
+7,2,FPGA_JTAG_TMS,HDMI7_JTAG_TMS,TMS host,HDMI.U617.15 via R666
+7,3,GTP_TX0_N,MGT_RXP2_226,FE TX with reversed polarity,C757 to MC3.49
+7,4,GND,DGND,return path,
+7,5,GTP_TX0_P,MGT_RXN2_226,FE TX with reversed polarity,C758 to MC3.51
+7,6,CABLE_CLK_P,B64_L10P,extension drives FE,MC1.26
+7,7,GND,DGND,return path,
+7,8,CABLE_CLK_N,B64_L10N,extension drives FE,MC1.28
+7,9,CABLE_CMDSYNC_P,B64_L9P,extension drives FE,MC1.22
+7,10,GND,DGND,return path,
+7,11,CABLE_CMDSYNC_N,B64_L9N,extension drives FE,MC1.24
+7,12,CABLE_SYNC_P,unconnected-(J616-SYNC_P-Pad12),extension open,
+7,13,GND,DGND,return path,
+7,14,CABLE_SYNC_N,unconnected-(J616-SYNC_N-Pad14),extension open,
+7,15,FPGA_JTAG_TDI,HDMI7_JTAG_TDI,TDI host,HDMI.U617.16 via R665
+7,16,GND,DGND,return path,
+7,17,FPGA_JTAG_TCK,HDMI7_JTAG_TCK,TCK host,HDMI.U617.17 via R664
+7,18,FPGA_JTAG_TDO,HDMI7_JTAG_TDO,TDO selected FE,HDMI.U617.18 via R667
+7,19,VIN_5V,PORT7_5V,extension switched power,HDMI.U707.6
+8,1,CABLE_TARGET_SENSE,HDMI8_VREF,FE sense via R27,HDMI.U618.13
+8,2,FPGA_JTAG_TMS,HDMI8_JTAG_TMS,TMS host,HDMI.U618.15 via R670
+8,3,GTP_TX0_N,MGT_RXP3_226,FE TX with reversed polarity,C759 to MC3.53
+8,4,GND,DGND,return path,
+8,5,GTP_TX0_P,MGT_RXN3_226,FE TX with reversed polarity,C760 to MC3.55
+8,6,CABLE_CLK_P,B64_L24P,extension drives FE,MC1.46
+8,7,GND,DGND,return path,
+8,8,CABLE_CLK_N,B64_L24N,extension drives FE,MC1.48
+8,9,CABLE_CMDSYNC_P,B64_L21P,extension drives FE,MC1.34
+8,10,GND,DGND,return path,
+8,11,CABLE_CMDSYNC_N,B64_L21N,extension drives FE,MC1.36
+8,12,CABLE_SYNC_P,unconnected-(J617-SYNC_P-Pad12),extension open,
+8,13,GND,DGND,return path,
+8,14,CABLE_SYNC_N,unconnected-(J617-SYNC_N-Pad14),extension open,
+8,15,FPGA_JTAG_TDI,HDMI8_JTAG_TDI,TDI host,HDMI.U618.16 via R669
+8,16,GND,DGND,return path,
+8,17,FPGA_JTAG_TCK,HDMI8_JTAG_TCK,TCK host,HDMI.U618.17 via R668
+8,18,FPGA_JTAG_TDO,HDMI8_JTAG_TDO,TDO selected FE,HDMI.U618.18 via R671
+8,19,VIN_5V,PORT8_5V,extension switched power,HDMI.U708.6
