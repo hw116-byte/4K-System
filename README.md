@@ -5,6 +5,7 @@ The board index identifies the current designs. The earlier site
 (HowardWHSrun/FPGA_4K) is offline.
 
 - **Website:** https://hw116-byte.github.io/4K-System/
+- [Routing changes · Option A V50 and Frontend V27](https://hw116-byte.github.io/4K-System/routing-changes/) · review decisions, 21 before-and-after comparisons and all 64 data lanes. These layouts are under review. The V46 and V26 fabrication files are unchanged.
 - **Datasheet and user guide:** [datasheet/](https://hw116-byte.github.io/4K-System/datasheet/) (web) or [System_Datasheet_V1.pdf](System_Datasheet_V1.pdf)
 - **Direct LDO carrier page:** [direct-ldo/](https://hw116-byte.github.io/4K-System/direct-ldo/)
 - **Direct LDO carrier datasheet and programming guide** (XEM8305 pin map, XDC, power-up): [direct-ldo/datasheet/](https://hw116-byte.github.io/4K-System/direct-ldo/datasheet/) · [XDC](direct-ldo/datasheet/Direct_LDO_Carrier_V6_XEM8305.xdc)
