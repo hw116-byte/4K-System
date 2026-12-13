@@ -1,0 +1,30 @@
+{
+  "bare_pcb_sha256": "7c6d95d40378dd81328d55dc4d117c72921eae8e558c699bfc0b48fa3f14d04c",
+  "frame_pcb_sha256": "3e5ad3196620d2148b3a76e0d2dd21ccbcd7145e41ea53996ab201e5ec9223dc",
+  "cad_frame_fills_identical": true,
+  "cad_frame_items_identical": true,
+  "cad_frame_max_copper_delta_mm2": 0.0,
+  "logical_nets_matched_in_gerber_x2": 121,
+  "connector_pads_matched_in_gerber_x2": 249,
+  "kicad_version": "10.0.6",
+  "frame_saved_and_refilled_drc": {
+    "active_errors": 0,
+    "unconnected_items": 0,
+    "schematic_parity_issues": 0,
+    "holes_co_located_warnings_each": 144
+  },
+  "gerber_zip_sha256": "3f91e2fe4bf84c1daaab5b5b105c9497986e5e765f0eb420e6c3b6256501db47",
+  "drills": 702,
+  "slots": 0,
+  "stacked_pairs": 144,
+  "stack_points": 114,
+  "max_axis_error_mm": 1e-06,
+  "readback_problems": [],
+  "laser_1_2": 191,
+  "laser_9_10": 216,
+  "buried_2_9": 171,
+  "plated_through": 100,
+  "nonplated_through": 24,
+  "tracks": 1279,
+  "vias": 663
+}
