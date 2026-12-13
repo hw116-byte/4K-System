@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Option B LDO V22 · fab review</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23126a71'/%3E%3Ctext x='20' y='28' text-anchor='middle' fill='white' font-size='22' font-family='Arial'%3E4K%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../fab-review/assets/fab.css?v=20261213-v4">
+<style>@media(min-width:926px) and (max-width:1080px){#site-nav .nav-in{gap:14px;padding-inline:16px}#site-nav nav{gap:14px;font-size:13px}}
+@media(max-width:510px){#site-nav nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0;align-content:center;margin:4px auto 1px;overflow:visible}#site-nav nav a{height:31px;justify-content:center;font-size:12px;padding-top:2px;border-bottom-width:2px}}
+@media(max-width:360px){#site-nav nav a{font-size:11px}}
+.proof p{margin:.45em 0 0;line-height:1.45;font-size:14px}.proof a{color:#075e69;font-weight:600}.filelist li a{overflow-wrap:anywhere}
+ @media(max-width:580px){.board-head h1{font-size:24px}.board-head .sub{font-size:12px}.board-head .version{font-size:12px}.version .status{white-space:nowrap;display:inline-block;padding:0 5px;border-radius:4px}.tabs{gap:0;justify-content:space-between}.tabs button{font-size:clamp(11px,3.2vw,13px);padding:8px clamp(2px,1vw,6px)}.filetools{gap:4px}.filetools input{flex:1;min-width:0}.filetools #file-count{font-size:12px}.downloads a{padding:5px 7px}.board-head{gap:6px}}
+ .version .status{display:inline-block;color:#7c3610;background:#fff0d7;padding:1px 7px;border:1px solid #eec48b;border-radius:5px;font-weight:600;text-decoration:none}
+.board-head .downloads{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));flex:0 0 356px;width:356px;max-width:100%}
+.board-head .downloads a{text-align:center}.board-head .downloads .dl{grid-column:span 2}
+@media(max-width:960px){.board-head .downloads{flex:0 0 auto}}
+@media(max-width:600px){.board-head .downloads{width:100%}.board-head .downloads a{padding:6px 3px}}
+.version .status:hover{text-decoration:underline}.board-head .crumb{line-height:1.45}.board-head .sub{line-height:1.4}.filelist li[hidden],.filelist[hidden],.bom tr[hidden]{display:none}
+@media(max-width:700px){.filetools{display:flex;flex-wrap:wrap}.filetools a{width:100%}.board-head .crumb{font-size:12px}.board-page .panel[data-panel=bom] .row{flex-wrap:wrap;gap:6px}.board-page #bom-filter{min-width:0;max-width:100%;flex:1 0 70%}}
+</style></head><body>
+<header id="site-nav"><div class="nav-in"><a class="logo4" href="../../"><i>4K</i><span>Neural recording</span></a><nav aria-label="Project"><a href="../../">System</a><a href="../../fab-review/" aria-current="page">Fab review</a><a href="../../routing-changes/">Routing changes</a><a href="../../fab-review/option-b/">Option B</a><a href="../../backend-box/">Backend Box</a><a href="../../datasheet/">Datasheet</a></nav><details><summary>Resources</summary><div>
+<a href="../../?approach=print">Printable models · V9</a><a href="../../#comments/system">Board comments</a><a href="../../presentation/meetings/2026-12-09-v1/">Meeting · 9 Dec</a><a href="../../presentation/meetings/2026-11-11-v1/assets/reviews/index.html">Earlier design reviews</a><a href="../../direct-ldo/datasheet/">G-chip datasheet</a><a href="https://github.com/hw116-byte/4K-System/tree/main/boards">On GitHub ↗</a></div></details></div></header>
+<main class="board-page">
+<div class="board-head"><div><p class="crumb"><a href="../#option-b-ldo-v22">Board library</a> / Design files &nbsp; · &nbsp; <a href="../option-b/">Option B overview</a> · <a href="../checks/#b-B">Open checks</a></p>
+<h1>Option B LDO V22</h1>
+<p class="sub">Resolve the LT3094 input bypass at U10. Check 103 stacked via pairs, 12 partial drill intersections under J6 and 13 castellations. The assembly exceeds the V20 cavity by 10.54 mm.</p><p class="version">Layout V22 · Schematic V10 · 10 layers · 13 Dec 2026 &nbsp; <a class="status" href="#files">Engineering hold</a></p></div>
+<div class="downloads"><a class="dl" style="color:white;background:#10696a" download href="../../boards/option-b-ldo-v22/Option_B_LDO_V22_Fab_Review.zip">Full V22 ZIP ↓</a><a href="schematic.pdf" download>PDF</a><a download href="../../boards/option-b-ldo-v22/Option_B_LDO_V22_KiCad.zip">KiCad</a><a download href="../../boards/option-b-ldo-v22/Fab_review/Option_B_LDO_V22_Gerbers.zip">Gerbers</a><a download href="../../boards/option-b-ldo-v22/Fab_review/Option_B_LDO_V22_BOM_JLC.csv">BOM</a><a download href="../../boards/option-b-ldo-v22/Fab_review/Option_B_LDO_V22_CPL_JLC.csv">CPL</a><a href="https://github.com/hw116-byte/4K-System/tree/main/boards/option-b-ldo-v22">Source ↗</a></div></div>
+<div class="tabs" aria-label="Board views" role="tablist"><button role="tab" data-tab="sch" id="t-sch" aria-controls="p-sch" aria-selected="true">Schematic</button><button role="tab" data-tab="pdf" id="t-pdf" aria-controls="p-pdf" aria-selected="false">PDF</button><button role="tab" data-tab="pcb" id="t-pcb" aria-controls="p-pcb" aria-selected="false">PCB</button><button role="tab" data-tab="3d" id="t-3d" aria-controls="p-3d" aria-selected="false">3D</button><button role="tab" data-tab="bom" id="t-bom" aria-controls="p-bom" aria-selected="false">BOM</button><button role="tab" data-tab="files" id="t-files" aria-controls="p-files" aria-selected="false">Files</button></div>
+
+<section class="panel active" data-panel="sch" role="tabpanel" id="p-sch" aria-labelledby="t-sch"><div class="sheetbar"><span>Sheets</span><button data-sheet="0" aria-pressed="true">Top sheet</button><button data-sheet="1" aria-pressed="false">Frontend and regulators</button><button data-sheet="2" aria-pressed="false">Router interface</button><span class="hint">Scroll to zoom · drag to pan · click a part for its fields</span></div><div id="sch-host" class="host light"><p class="wait">Loading native KiCad schematic…</p></div></section>
+<section class="panel" data-panel="pdf" role="tabpanel" id="p-pdf" aria-labelledby="t-pdf"><div class="hint row">Schematic V10 · 3 sheets. Ctrl/⌘ F searches part references and net names. <a href="schematic.pdf" target="_blank" rel="noopener">Open in a new tab ↗</a></div><iframe data-src="schematic.pdf#view=FitH" title="Schematic PDF"></iframe></section>
+<section class="panel" data-panel="pcb" role="tabpanel" id="p-pcb" aria-labelledby="t-pcb"><iframe data-src="pcb/index.html?v=20261213-v4" title="PCB layout" allow="fullscreen"></iframe></section>
+<section class="panel" data-panel="3d" role="tabpanel" id="p-3d" aria-labelledby="t-3d"><iframe data-src="3d/index.html?embed=1&amp;v=20261213-v4" title="3D view" allow="fullscreen"></iframe></section>
+<section class="panel scroll" data-panel="bom" role="tabpanel" id="p-bom" aria-labelledby="t-bom"><div class="row"><input id="bom-filter" aria-label="Filter bill of materials" type="search" placeholder="Search reference, value or part number"><span id="bom-count" role="status" class="hint">22 lines · 91 parts</span><a download href="../../boards/option-b-ldo-v22/Fab_review/Option_B_LDO_V22_BOM_JLC.csv">Download CSV</a></div><table class="bom"><thead><tr><th scope="col">Comment</th><th scope="col">Designator</th><th scope="col">Footprint</th><th scope="col">JLCPCB Part #</th><th scope="col">Qty</th></tr></thead><tbody>
+<tr><td>Samsung CL21A226MAYNNNE 22uF 25V X5R 0805</td><td>C1,C14,C21</td><td>C_0805_2012Metric</td><td>C602037</td><td>3</td></tr>
+<tr><td>Samsung CL05B104KB54PNC 100nF 50V X7R 0402</td><td>C2</td><td>C_0402_1005Metric</td><td>C307331</td><td>1</td></tr>
+<tr><td>Samsung CL10A475KP8NNNC 4.7uF 10V X5R 0603</td><td>C3,C11</td><td>C_0603_1608Metric</td><td>C1705</td><td>2</td></tr>
+<tr><td>Samsung CL10A105KA8NNNC 1uF 25V X5R 0603</td><td>C15,C903,C1003</td><td>C_0603_1608Metric</td><td>C5673</td><td>3</td></tr>
+<tr><td>Samsung CL05B103KB5NNNC 10nF 50V X7R 0402</td><td>C16,C17</td><td>C_0402_1005Metric</td><td>C15195</td><td>2</td></tr>
+<tr><td>Samsung CL05A105KA5NQNC 1uF 25V X5R 0402</td><td>C51,C52,C53,C54,C55,C56,C57,C58,C59,C60,C61,C62,C63,C64,C65,C66,C67,C203,C301,C302,C401,C402,C501,C502,C603,C701,C702,C803</td><td>C_0402_1005Metric</td><td>C52923</td><td>28</td></tr>
+<tr><td>Samsung CL10A106KP8NNNC 10uF 10V X5R 0603</td><td>C201,C202,C601,C602,C801,C802</td><td>C_0603_1608Metric</td><td>C19702</td><td>6</td></tr>
+<tr><td>Samsung CL21A106KAYNNNE 10uF 25V X5R 0805</td><td>C901,C1001,C1004</td><td>C_0805_2012Metric</td><td>C15850</td><td>3</td></tr>
+<tr><td>Samsung CL31A226KAHNNNE 22uF 25V X5R 1206</td><td>C902,C1002</td><td>C_1206_3216Metric</td><td>C12891</td><td>2</td></tr>
+<tr><td>MCC B0540WS-TP 40V 0.5A Schottky SOD-323</td><td>D11,D12</td><td>D_SOD-323</td><td>C668860</td><td>2</td></tr>
+<tr><td>Hirose DF40C-70DP-0.4V(51)</td><td>J1,J2</td><td>Hirose_DF40C-70DP-0.4V_2x35-1MP_P0.4mm</td><td>C2692097</td><td>2</td></tr>
+<tr><td>Hirose DF40C-80DP-0.4V(51)</td><td>J5,J6</td><td>Hirose_DF40C-80DP-0.4V_2x40-1MP_P0.4mm</td><td>C294544</td><td>2</td></tr>
+<tr><td>TDK VLS201612HBX-6R8M-1 6.8uH 2.0x1.6x1.2mm</td><td>L11,L12</td><td>L_Murata_DFE201610P</td><td>C501945</td><td>2</td></tr>
+<tr><td>Uniroyal 0402WGF1002TCE 10k 1% 0402</td><td>R2,R3,R4,R5,R16,R17,R18,R19,R20,R21,R22,R23,R24,R25,R26,R27,R28</td><td>R_0402_1005Metric</td><td>C25744</td><td>17</td></tr>
+<tr><td>Uniroyal 0402WGF1502TCE 15k 1% 0402</td><td>R201,R601</td><td>R_0402_1005Metric</td><td>C25756</td><td>2</td></tr>
+<tr><td>Uniroyal 0402WGF7501TCE 7.5k 1% 0402</td><td>R801</td><td>R_0402_1005Metric</td><td>C25918</td><td>1</td></tr>
+<tr><td>Uniroyal 0402WGF4702TCE 47k 1% 0402</td><td>R802</td><td>R_0402_1005Metric</td><td>C25792</td><td>1</td></tr>
+<tr><td>Uniroyal 0402WGF8062TCE 80.6k 1% 0402</td><td>R901,R1001</td><td>R_0402_1005Metric</td><td>C25921</td><td>2</td></tr>
+<tr><td>Analog Devices LT3582EUD-12#PBF</td><td>U1</td><td>QFN-16-1EP_3x3mm_P0.5mm_EP1.45x1.45mm</td><td>C670975</td><td>1</td></tr>
+<tr><td>Analog Devices LT3042EDD#TRPBF (same part as LT3042EDD#PBF, on tape and reel)</td><td>U2,U6,U8,U9</td><td>DFN-10-1EP_3x3mm_P0.5mm_EP1.65x2.38mm</td><td>C580010</td><td>4</td></tr>
+<tr><td>Texas Instruments TPS7A2015PDBVR 1.5V LDO SOT-23-5</td><td>U3,U4,U5,U7</td><td>SOT-23-5</td><td>C2877859</td><td>4</td></tr>
+<tr><td>Analog Devices LT3094EDD#PBF</td><td>U10</td><td>DFN-12-1EP_3x3mm_P0.45mm_EP1.65x2.38mm</td><td>C670492</td><td>1</td></tr>
+</tbody></table></section>
+<section class="panel scroll" data-panel="files" role="tabpanel" id="p-files" aria-labelledby="t-files"><div class="filetools"><a style="font-weight:600" href="../checks/#b-B">Review before fabrication ↗</a><input type="search" id="file-search" aria-label="Filter files" placeholder="Find a file by name or extension"><span role="status" id="file-count"></span></div>
+<div class="proof"><strong>Option B LDO V22 &nbsp;·&nbsp; Engineering hold</strong>
+<p>Regulates the ASIC supplies and carries the Frontend FPGA signals through the Option B Router V6. Retain V16 for ASIC6_DATA1 and U12 for ASIC8_DATA1.</p><p>The project name and platform silk retain V3. Check the V22 layout label and V10 schematic.</p>
+<p>732 drill and slot operations · 91 placements (12 top, 79 bottom) · 121 signals checked. No active ERC or DRC errors, opens or schematic mismatches. 103 stacked-hole warnings remain.</p>
+<p><a download href="../../boards/option-b-ldo-v22/Option_B_LDO_V22_Fab_Review.zip">Download full set (5.2 MB)</a> &nbsp;·&nbsp; <a download href="../../boards/option-b-ldo-v22/Fab_review/READ_FIRST_HOLD.md">Fabrication notes</a> &nbsp;·&nbsp; <a download href="../../boards/option-b-ldo-v22/Checks/bypass_options.csv">Bypass estimates</a> &nbsp;·&nbsp; <a download href="../../boards/option-b-ldo-v22/Fab_review/PROBE_MAP.csv">Probe map</a> &nbsp;·&nbsp; <a download href="../../boards/option-b-ldo-v22/Fab_review/Option_B_LDO_V22_Pin1_Table.csv">Pin 1 table</a> &nbsp;·&nbsp; <a download href="../../boards/option-b-ldo-v22/Interfaces/stack_contacts.csv">160 contacts</a> &nbsp;·&nbsp; <a download href="../../boards/option-b-ldo-v22/SHA256SUMS.txt">File hashes</a> &nbsp;·&nbsp; <a href="../option-b-ldo-v20/#files">V20 archive</a></p>
+<details><summary style="cursor:pointer;font-weight:600;margin-top:9px">Changes and unresolved checks</summary><p>V22 removes all 63 triple stacks from V21. Stacked pairs drop from 253 to 103, and drill operations from 876 to 732. Three DATA routes on L2 are shorter. ASIC3_DATA4 retains a projected reference gap of 0.629 mm away from transitions.</p><ul><li>C1001 provides an estimated 1.88 µF at 12 V bias. Even with full upstream contribution the estimate is 5.57 µF, below the usual 10 µF LT3094 input guidance. Check the application conditions, stability and startup under load.</li><li>A two-capacitor layout trial for U10 displaces JP2 and R22 and interferes with ASIC3_DATA1 through ASIC3_DATA3. A revised layout must preserve the return path. The trial remains outside these production files.</li><li>Review the process for 103 two-level stacked pairs, filled and capped vias, 12 partial bore intersections at odd J6 pads 33 through 55 and all 13 castellated edge pads. The diagnostic check with ignored categories enabled flags missing courtyards on those 13 pads.</li><li>Confirm seating, local bow and DF40 stencil apertures. The assembled Option B span is 58.69 mm, exceeding the V20 enclosure cavity by 10.54 mm. Resolve the housing before installation.</li><li>Recheck availability of C501945 and C670975. The prior five-set screen flagged both. No part substitutions are included.</li></ul></details></div>
+<h3>Review package</h3><ul class="filelist">
+<li><a download href="../../boards/option-b-ldo-v22/Option_B_LDO_V22_Fab_Review.zip">Option_B_LDO_V22_Fab_Review.zip</a><span>5.2 MB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/START_HERE.md">START_HERE.md</a><span>3.7 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Option_B_LDO_V22_KiCad.zip">Option_B_LDO_V22_KiCad.zip</a><span>1.7 MB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/SHA256SUMS.txt">SHA256SUMS.txt</a><span>9.5 KB</span></li>
+</ul>
+<h3>Fabrication and assembly</h3><ul class="filelist">
+<li><a download href="../../boards/option-b-ldo-v22/Fab_review/READ_FIRST_HOLD.md">READ_FIRST_HOLD.md</a><span>2.8 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Fab_review/Option_B_LDO_V22_Gerbers.zip">Option_B_LDO_V22_Gerbers.zip</a><span>440.0 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Fab_review/Option_B_LDO_V22_BOM_JLC.csv">Option_B_LDO_V22_BOM_JLC.csv</a><span>2.1 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Fab_review/Option_B_LDO_V22_CPL_JLC.csv">Option_B_LDO_V22_CPL_JLC.csv</a><span>3.7 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Fab_review/Option_B_LDO_V22_Pin1_Table.csv">Option_B_LDO_V22_Pin1_Table.csv</a><span>1.8 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Fab_review/PROBE_MAP.csv">PROBE_MAP.csv</a><span>3.5 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Fab_review/Option_B_LDO_V22_assembly_bottom.pdf">Option_B_LDO_V22_assembly_bottom.pdf</a><span>203.5 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Fab_review/Option_B_LDO_V22_assembly_top.pdf">Option_B_LDO_V22_assembly_top.pdf</a><span>183.3 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Fab_review/Option_B_LDO_V22_layers.pdf">Option_B_LDO_V22_layers.pdf</a><span>1.8 MB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Fab_review/Option_B_LDO_V22_schematic.pdf">Option_B_LDO_V22_schematic.pdf</a><span>284.2 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Fab_review/SHA256SUMS.txt">SHA256SUMS.txt</a><span>942 B</span></li>
+</ul>
+<h3>Pin maps and path estimates</h3><ul class="filelist">
+<li><a download href="../../boards/option-b-ldo-v22/Interfaces/Frontend_140_contacts.csv">Frontend_140_contacts.csv</a><span>4.6 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Interfaces/Return_paths_88.csv">Return_paths_88.csv</a><span>18.0 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Interfaces/Router_160_contacts.csv">Router_160_contacts.csv</a><span>12.4 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Interfaces/SHA256SUMS.txt">SHA256SUMS.txt</a><span>438 B</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Interfaces/Signal_summary.csv">Signal_summary.csv</a><span>2.9 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Interfaces/stack_contacts.csv">stack_contacts.csv</a><span>14.5 KB</span></li>
+</ul>
+<h3>KiCad project · complete libraries in the KiCad ZIP</h3><ul class="filelist">
+<li><a download href="../../boards/option-b-ldo-v22/project/Option_B_LDO_V3.kicad_dru">Option_B_LDO_V3.kicad_dru</a><span>5.3 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/project/Option_B_LDO_V3.kicad_pcb">Option_B_LDO_V3.kicad_pcb</a><span>2.7 MB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/project/Option_B_LDO_V3.kicad_pro">Option_B_LDO_V3.kicad_pro</a><span>20.5 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/project/Option_B_LDO_V3.kicad_sch">Option_B_LDO_V3.kicad_sch</a><span>3.3 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/project/Option_B_LDO_V3.kicad_sym">Option_B_LDO_V3.kicad_sym</a><span>67.6 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/project/Option_B_LDO_V3_Frontend_And_Regulators.kicad_sch">Option_B_LDO_V3_Frontend_And_Regulators.kicad_sch</a><span>391.6 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/project/Option_B_LDO_V3_Router_Interface.kicad_sch">Option_B_LDO_V3_Router_Interface.kicad_sch</a><span>228.2 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/project/fp-lib-table">fp-lib-table</a><span>165 B</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/project/sym-lib-table">sym-lib-table</a><span>166 B</span></li>
+</ul>
+<h3>Board checks</h3><ul class="filelist">
+<li><a download href="../../boards/option-b-ldo-v22/Checks/121_signals.csv">121_signals.csv</a><span>9.0 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Checks/SHA256SUMS.txt">SHA256SUMS.txt</a><span>2.3 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Checks/after_openings.csv">after_openings.csv</a><span>831 B</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Checks/assembly_by_reference.csv">assembly_by_reference.csv</a><span>9.6 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Checks/audit.json">audit.json</a><span>922 B</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Checks/before_openings.csv">before_openings.csv</a><span>1.2 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Checks/bypass_geometry.csv">bypass_geometry.csv</a><span>125 B</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Checks/bypass_options.csv">bypass_options.csv</a><span>951 B</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Checks/cam_summary.csv">cam_summary.csv</a><span>197 B</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Checks/changed_routes.csv">changed_routes.csv</a><span>3.1 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Checks/drills.json">drills.json</a><span>68.1 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Checks/drills_holes.csv">drills_holes.csv</a><span>52.5 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Checks/drills_pads.csv">drills_pads.csv</a><span>21.3 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Checks/erc.json">erc.json</a><span>1.4 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Checks/expanded_review.json">expanded_review.json</a><span>907 B</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Checks/gerber_contacts.csv">gerber_contacts.csv</a><span>5.8 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Checks/gerber_tracks.csv">gerber_tracks.csv</a><span>426 B</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Checks/publication_checks.json">publication_checks.json</a><span>2.0 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Checks/refill.json">refill.json</a><span>87.8 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Checks/saved.json">saved.json</a><span>87.8 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Checks/schematic_comparison.json">schematic_comparison.json</a><span>194 B</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Checks/via_pad_after.csv">via_pad_after.csv</a><span>22.5 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Checks/via_pad_before.csv">via_pad_before.csv</a><span>22.6 KB</span></li>
+</ul>
+<h3>LDO routing and drill checks</h3><ul class="filelist">
+<li><a download href="../../boards/option-b-ldo-v22/Checks/LDO/Bq21_pad_check.csv">Bq21_pad_check.csv</a><span>21.6 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Checks/LDO/min_via.json">min_via.json</a><span>11.9 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Checks/LDO/notes.md">notes.md</a><span>2.8 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Checks/LDO/signal_deltas.csv">signal_deltas.csv</a><span>9.4 KB</span></li>
+<li><a download href="../../boards/option-b-ldo-v22/Checks/LDO/summary.json">summary.json</a><span>4.9 KB</span></li>
+</ul>
+</section>
+</main>
+<script>window.SHEETS=[{"name": "Top sheet", "src": "../../boards/option-b-ldo-v22/project/Option_B_LDO_V3.kicad_sch"}, {"name": "Frontend and regulators", "src": "../../boards/option-b-ldo-v22/project/Option_B_LDO_V3_Frontend_And_Regulators.kicad_sch"}, {"name": "Router interface", "src": "../../boards/option-b-ldo-v22/project/Option_B_LDO_V3_Router_Interface.kicad_sch"}];window.KICANVAS='../../presentation/meetings/2026-11-11-v1/assets/layout-viewer/vendor/kicanvas/';</script>
+<script type="module" src="../assets/board.js?v=20261213-v4"></script>
+</body></html>

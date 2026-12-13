@@ -42,7 +42,7 @@
       markPrint(printModel);
       return;
     }
-    if (!frame.getAttribute('src')) frame.src = 'presentation/meetings/2026-11-11-v1/assets/overview-3d/index.html?embed=1&approach=' + next;
+    if (!frame.getAttribute('src')) frame.src = 'presentation/meetings/2026-11-11-v1/assets/overview-3d/index-20261213.html?embed=1&approach=' + next;
     else post({type: 'overview-set-approach', value: next});
   }
   buttons.forEach(b => b.onclick = () => {

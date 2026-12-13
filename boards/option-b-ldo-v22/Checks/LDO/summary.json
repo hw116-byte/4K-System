@@ -1,0 +1,213 @@
+{
+  "V21": {
+    "signals": {
+      "planar": 2511.630215,
+      "open": 59.250603,
+      "agnd": 0.0,
+      "foreign": 12.146602,
+      "foreign_count": 27,
+      "longest_foreign_mm": 0.778524
+    },
+    "DATA": {
+      "planar": 1272.094533,
+      "open": 27.633428,
+      "agnd": 0.0,
+      "foreign": 4.668083,
+      "foreign_count": 10,
+      "longest_foreign_mm": 0.577961
+    },
+    "clock": {
+      "planar": 165.044806,
+      "open": 2.7777,
+      "agnd": 0.0,
+      "foreign": 0.0,
+      "foreign_count": 0,
+      "longest_foreign_mm": 0
+    },
+    "hash": "bb694f6b58bd348bedf4c1d82a18fa16bbbe02c3b81783f772c9a177e7390b6a",
+    "via_count": 863,
+    "segments": 1168,
+    "drills": 876,
+    "stacks": 253,
+    "stack_histogram": {
+      "2": 127,
+      "1": 420,
+      "3": 63
+    },
+    "via_types": {
+      "L1-L2 0.10 mm bore": 227,
+      "L1-L10 0.15 mm bore": 115,
+      "L2-L9 0.15 mm bore": 180,
+      "L2-L9 0.20 mm bore": 72,
+      "L9-L10 0.10 mm bore": 269
+    },
+    "min_different_net_wall_mm": 0.284626276,
+    "walls_under_03": 11,
+    "tp10": [
+      89.64,
+      134.31
+    ],
+    "tp10_branch_mm": 2.7579898987322333,
+    "tp10_drill_count": 3,
+    "tp10_nearest_other_pad_boundary_mm": 0.8072382982521347,
+    "tp10_nearest_pad": "R28.2",
+    "net_tie_bridge": [
+      107.85,
+      143.35,
+      108.35,
+      144.35
+    ],
+    "nt1_agnd_c1004_contact_mm2": 0.1043425114156179,
+    "planes_mm2": {
+      "L3": 823.7901,
+      "L7": 536.1873,
+      "L8": 530.87423
+    },
+    "tp10_min_edge_mm": 0.48579,
+    "offsets": {
+      "mean_abs_mm": 4.751885046874999,
+      "max_abs_mm": 20.289578,
+      "over_10mm": 7
+    }
+  },
+  "V22": {
+    "signals": {
+      "planar": 2486.71971,
+      "open": 57.117342,
+      "agnd": 0.0,
+      "foreign": 7.917943,
+      "foreign_count": 18,
+      "longest_foreign_mm": 0.778524
+    },
+    "DATA": {
+      "planar": 1249.445226,
+      "open": 25.998998,
+      "agnd": 0.0,
+      "foreign": 1.786754,
+      "foreign_count": 4,
+      "longest_foreign_mm": 0.629238
+    },
+    "clock": {
+      "planar": 163.677847,
+      "open": 2.774882,
+      "agnd": 0.0,
+      "foreign": 0.0,
+      "foreign_count": 0,
+      "longest_foreign_mm": 0
+    },
+    "hash": "eed6823ccf6d14a0ddd75ce615ef78bb6a66ceee760a0dad71dfe36002d44127",
+    "via_count": 719,
+    "segments": 1208,
+    "drills": 732,
+    "stacks": 103,
+    "stack_histogram": {
+      "1": 513,
+      "2": 103
+    },
+    "via_types": {
+      "L1-L10 0.15 mm bore": 189,
+      "L1-L2 0.10 mm bore": 157,
+      "L2-L9 0.15 mm bore": 106,
+      "L2-L9 0.20 mm bore": 59,
+      "L9-L10 0.10 mm bore": 195,
+      "L1-L10 0.20 mm bore": 13
+    },
+    "min_different_net_wall_mm": 0.3,
+    "walls_under_03": 0,
+    "tp10": [
+      89.64,
+      134.31
+    ],
+    "tp10_branch_mm": 2.7579898987322333,
+    "tp10_drill_count": 3,
+    "tp10_nearest_other_pad_boundary_mm": 0.8072382982521347,
+    "tp10_nearest_pad": "R28.2",
+    "net_tie_bridge": [
+      107.85,
+      143.35,
+      108.35,
+      144.35
+    ],
+    "nt1_agnd_c1004_contact_mm2": 0.1043425114156179,
+    "planes_mm2": {
+      "L3": 823.45155,
+      "L7": 535.85374,
+      "L8": 530.53597
+    },
+    "tp10_min_edge_mm": 0.48579,
+    "offsets": {
+      "mean_abs_mm": 4.2523135937499985,
+      "max_abs_mm": 19.72138,
+      "over_10mm": 5
+    }
+  },
+  "checks": {
+    "baseline_drc": {
+      "holes_co_located": 199
+    },
+    "saved": {
+      "holes_co_located": 103
+    },
+    "refill": {
+      "holes_co_located": 103
+    },
+    "strictold": {
+      "track_not_centered_on_via": 9,
+      "missing_courtyard": 13,
+      "holes_co_located": 199
+    },
+    "strictnew": {
+      "missing_courtyard": 13,
+      "holes_co_located": 103
+    }
+  },
+  "offset_assumption": "Model includes original Frontend, Router V5 and ASIC contributions held fixed. Only the LDO trace + via + ideal contact-center path deltas vary. The 10 mm bin is a comparison screen.",
+  "changes": [
+    "ASIC1_CLK32MHz_Out",
+    "ASIC1_DATA5",
+    "ASIC1_DATA6",
+    "ASIC1_DATA7",
+    "ASIC1_DATA8",
+    "ASIC1_READ",
+    "ASIC1_SYNC",
+    "ASIC2_DATA3",
+    "ASIC3_4_TOP_SPI_CLK",
+    "ASIC3_4_TOP_SPI_LATCH",
+    "ASIC3_CLK32MHz_Out",
+    "ASIC3_DATA1",
+    "ASIC3_DATA2",
+    "ASIC3_DATA3",
+    "ASIC3_DATA4",
+    "ASIC3_DATA5",
+    "ASIC3_DATA6",
+    "ASIC3_DATA7",
+    "ASIC3_DATA8",
+    "ASIC3_READ",
+    "ASIC3_SPI_DL",
+    "ASIC3_SPI_DR",
+    "ASIC3_SYNC",
+    "ASIC4_CLK32MHz_Out",
+    "ASIC4_DATA1",
+    "ASIC4_DATA2",
+    "ASIC4_DATA3",
+    "ASIC4_DATA4",
+    "ASIC4_DATA5",
+    "ASIC4_DATA6",
+    "ASIC4_DATA7",
+    "ASIC4_DATA8",
+    "ASIC4_READ",
+    "ASIC4_SPI_DL",
+    "ASIC4_SPI_DR",
+    "ASIC4_SYNC",
+    "ASIC7_DATA5",
+    "ASIC7_DATA6",
+    "ASIC7_DATA7",
+    "ASIC7_DATA8",
+    "ASIC7_READ",
+    "ASIC8_DATA1",
+    "ASIC8_DATA2",
+    "BOARD3_SPI_LATCH",
+    "STIM_CHIP1_SPI_DR",
+    "STIM_CHIP2_SPI_DL"
+  ]
+}

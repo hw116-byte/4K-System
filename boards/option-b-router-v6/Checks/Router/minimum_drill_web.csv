@@ -1,0 +1,9 @@
+rev,kind,net_relation,pairs,web_mm,rule_mm,screen_mm,screen_margin_mm,net_a,ax,ay,net_b,bx,by
+V5,laser_present,different,46272,0.3,0.24,0.24,0.06,BOARD3_CLK,93.183,112.3,ASIC6_READ,93.583,112.3
+V5,laser_present,same,1980,0.19,0.13,0.13,0.06,ASIC_VDD_CGEN,91.983,121.74,ASIC_VDD_CGEN,91.983,121.45
+V5,mechanical_only,different,17281,0.381507,0.24,0.24,0.141507,ASIC_VDD_CGEN,91.983,123.485,GND,92.383,123.835
+V5,mechanical_only,same,5510,0.25,0.13,0.2,0.05,GND,92.783,114.1,GND,92.383,114.1
+V6,laser_present,different,46616,0.3,0.24,0.24,0.06,ASIC_VDD_CGEN,91.983,121.74,GND,92.383,121.74
+V6,laser_present,same,2038,0.19,0.13,0.13,0.06,ASIC_VDD_CGEN,91.983,121.74,ASIC_VDD_CGEN,91.983,121.45
+V6,mechanical_only,different,17677,0.313923,0.24,0.24,0.073923,ASIC5_DATA8,99.183,123.08,ASIC5_DATA7,99.583,123.315
+V6,mechanical_only,same,5543,0.25,0.13,0.2,0.05,GND,92.783,114.1,GND,92.383,114.1

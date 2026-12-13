@@ -1,0 +1,12 @@
+key,board,layers,parts,DRC_errors,warnings,ERC_errors,ERC_excluded,CAM_probes,NC_commands,intended_ties,HDI_F_flags,HDI_D_flags,DNP_paste_pads
+HDMI,HDMI Extension Board V48,6,301,0,0,0,0,10005,1239,0,0,0,0
+FE,Frontend FPGA V27 · Frame V16,14,169,0,126,0,1,3813,2824,0,1,0,6
+A,LDO A V50 · Frame V19,10,82,0,144,0,0,3150,702,3,0,0,0
+Top,ASIC Top V17,10,33,0,0,12,0,3212,527,0,13,2,0
+Bottom,ASIC Bottom V17,10,33,0,0,12,0,3364,526,0,13,2,0
+G,G-chip Direct LDO Carrier V6,4,80,0,0,0,0,1863,234,0,0,0,0
+Router,Option B Router V6,6,6,0,0,0,0,1832,396,0,0,0,0
+B,Option B LDO V22,10,91,0,103,0,0,3015,732,3,0,0,0
+4K,4K Direct LDO Carrier V17,8,180,0,0,0,0,7547,1078,3,0,0,2
+Breakout,Frontend Breakout V5,4,19,0,0,0,0,2650,515,0,0,0,0
+Sim,Simulator Routing Board V2,4,4,0,0,0,0,320,192,0,0,0,0

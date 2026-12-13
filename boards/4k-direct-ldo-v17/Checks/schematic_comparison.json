@@ -1,0 +1,59 @@
+{
+  "parts_and_values_same": false,
+  "net_map_same": false,
+  "changed_pin_assignments": {
+    "C72.1": [
+      null,
+      "/XEM_Power_USB/+12V_RAW"
+    ],
+    "R37.1": [
+      null,
+      "/XEM_Power_USB/+12V_RAW"
+    ],
+    "C72.2": [
+      null,
+      "/XEM_Power_USB/+12V_SW_GATE"
+    ],
+    "SW1.2": [
+      "/XEM_Power_USB/+12V_SW_CTL",
+      "/XEM_Power_USB/+12V_SW_GATE"
+    ],
+    "R37.2": [
+      null,
+      "/XEM_Power_USB/SW_OFF"
+    ],
+    "SW1.1": [
+      "unconnected-(SW1-A-Pad1)",
+      "/XEM_Power_USB/SW_OFF"
+    ],
+    "R36.1": [
+      "/XEM_Power_USB/+12V_SW_GATE",
+      "/XEM_Power_USB/SW_ON"
+    ],
+    "SW1.3": [
+      "GND",
+      "/XEM_Power_USB/SW_ON"
+    ],
+    "R36.2": [
+      "/XEM_Power_USB/+12V_SW_CTL",
+      "GND"
+    ]
+  },
+  "sourcing_and_added_parts": {
+    "C2": [
+      "C190724",
+      "EEEFTE221XAP"
+    ],
+    "C72": [
+      "C21120",
+      "CL10B224KA8NNNC"
+    ],
+    "R37": [
+      "C2076825",
+      "CRCW04025K10FKEDC"
+    ]
+  },
+  "component_count": 216,
+  "nets": 295,
+  "pin_assignments": 999
+}

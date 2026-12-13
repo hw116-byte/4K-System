@@ -1,0 +1,39 @@
+[
+  {
+    "layout": "ldo0",
+    "ignored_in_project": [
+      "footprint_filters_mismatch",
+      "footprint_type_mismatch",
+      "lib_footprint_issues",
+      "lib_footprint_mismatch",
+      "missing_courtyard",
+      "track_not_centered_on_via",
+      "tuning_profile_track_geometries"
+    ],
+    "erc_ignored": [],
+    "expanded_DRC": {
+      "track_not_centered_on_via": 9,
+      "missing_courtyard": 13,
+      "holes_co_located": 199
+    },
+    "exclusions": []
+  },
+  {
+    "layout": "ldo1",
+    "ignored_in_project": [
+      "footprint_filters_mismatch",
+      "footprint_type_mismatch",
+      "lib_footprint_issues",
+      "lib_footprint_mismatch",
+      "missing_courtyard",
+      "track_not_centered_on_via",
+      "tuning_profile_track_geometries"
+    ],
+    "erc_ignored": [],
+    "expanded_DRC": {
+      "missing_courtyard": 13,
+      "holes_co_located": 103
+    },
+    "exclusions": []
+  }
+]

@@ -1,0 +1,10 @@
+Frontend V27 DATA in Frame V16
+One 22.59 x 25.42 mm board in a customer panel 70 x 70 mm, 1 by 1. Keep all four break-off tabs and ship each panel whole. The frame provides rails, six fiducials and four tooling holes. Do not add a second frame. Place any required marking on the frame only.
+
+Proposed construction for supplier review
+FR-4 TG170. Nominal 1.6 mm with a 1.574 mm CAD stack. 14 layers, 3+8+3 HDI, JLCH141611Y3-1078, nominal 1 oz copper on all layers. Confirm finished thickness and copper profile. CAD uses 35 µm outer and 30 µm inner. ENIG 1 microinch. Review the stack and impedances before manufacturing.
+Keep the nine plated 0.60 mm half holes TP48 through TP56 at the inner board's south edge. The routed slot cuts each barrel at Y -121.92 mm. Both faces are exposed. No paste on half holes. Confirm pitch down to 1.30 mm and clean edges.
+PTH file also includes four G85 shield slots for J3, 0.65 x 1.70 mm each. NPTH has 19 tab holes and 4 tooling holes.
+Fill and planarize all 0.10 mm laser vias on L1 to L2, L2 to L3, L3 to L4, L11 to L12, L12 to L13 and L13 to L14. Fill and copper cap 0.15 mm buried L4 to L11 vias. Confirm via-in-pad flatness, registration, and all 29 full seven-span columns.
+Check the two staggered ground laser drills at X111.300 Y-101.500 on L1 to L2 and X111.220 Y-101.600 on L2 to L3. Their projected hole edge gap is 0.0281 mm across adjacent spans. Keep the adjacent 3.3 V copper on L12. Keep the isolated balancing copper on the frame. Confirm these features before CAM release.
+Target 100 ohms differential. Check GTP_TX0 on L1 with L2 reference, width 0.10 mm, nominal main parallel gap 0.32 mm. Check CABLE_CLK, CABLE_CMDSYNC and CABLE_SYNC LVDS paths on L8 and L10, including CABLE_SYNC_N on L12, 0.08 mm width and 0.31 mm nominal gap, adjacent ground references. Return proposed geometry and stack for review before making changes. Keep the fine pitch mask bridges. Confirm fabrication files before production.

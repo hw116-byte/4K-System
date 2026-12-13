@@ -20,6 +20,9 @@
  }
  function initial(){
   const params=new URLSearchParams(location.search)
+  const legacy={"frontend-v26": "frontend-v27", "option-b-router-v3-l4": "option-b-router-v6", "option-b-ldo-v20": "option-b-ldo-v22", "4k-direct-ldo-v7-l15": "4k-direct-ldo-v17"}
+  const card=legacy[location.hash.slice(1)]
+  if(card){history.replaceState(null,'',location.pathname+location.search+'#'+card);requestAnimationFrame(()=>document.getElementById(card)?.scrollIntoView())}
   search.value=params.get('q')||''
   current=location.hash==='#option-b'?'option-b':params.get('group')||'all'
   if(!btns.some(b=>b.dataset.filter===current))current='all'

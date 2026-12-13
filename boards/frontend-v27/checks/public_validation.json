@@ -1,0 +1,51 @@
+{
+  "tool": "KiCad 10.0.6",
+  "design": "Frontend FPGA V27 · Frame V16 · schematic V68",
+  "status": "HOLD",
+  "bare_sha256": "687a7c29d91362ec0c6b59bc44942e652341d53b5e75fbd90672b0c8917baa48",
+  "frame_sha256": "c98dd829693eb75e4a05673ea9f21c4a7dc1ec8becfc9041c8d6b7a4443fb6c0",
+  "reports": {
+    "frame_drc": {
+      "active_errors": 0,
+      "warnings": 126,
+      "excluded": 0
+    },
+    "frame_refill": {
+      "active_errors": 0,
+      "warnings": 126,
+      "excluded": 0
+    },
+    "project_drc": {
+      "active_errors": 0,
+      "warnings": 114,
+      "excluded": 0
+    },
+    "project_erc": {
+      "active_errors": 0,
+      "warnings": 0,
+      "excluded": 1
+    },
+    "project_refill": {
+      "active_errors": 0,
+      "warnings": 114,
+      "excluded": 0
+    }
+  },
+  "original_schematic_nets_verified": 235,
+  "reviewed_gerber_plots_equivalent_except_timestamps": 21,
+  "reviewed_drill_files_equivalent_except_timestamps": 9,
+  "identical_assembly_drawing_content_streams": 2,
+  "absolute_position_export_equal": true,
+  "assembly": {
+    "BOM_lines": 52,
+    "placements": 169,
+    "top": 44,
+    "bottom": 125,
+    "pin_1_records": 22,
+    "suppress_bottom_paste": [
+      "C4",
+      "C59",
+      "C89"
+    ]
+  }
+}

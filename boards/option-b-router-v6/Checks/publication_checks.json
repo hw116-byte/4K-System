@@ -1,0 +1,45 @@
+{
+  "title": "Option B Router V6",
+  "source_pcb_sha256": "99fe4460398e1db1e6f90cb32d39f9edc562bcd03cdfb56803c4677c98c1ae00",
+  "source_gerber_sha256": "9cb2498db24a941ec1b05034dca258f9b82c9d6ffc54b1dd05962b7e77a9bcba",
+  "KiCad_archive": "Option_B_Router_V6_KiCad.zip",
+  "KiCad_archive_sha256": "4a6ff641108df306bdc03e493e5d84821fc30659d8b2a4753e1deae3e18b603a",
+  "schematic_annotation_changes": [
+    "Option_B_Router_V3.kicad_sch"
+  ],
+  "exported_component_values_footprints_MPN_LCSC_and_pin_nets_match": true,
+  "component_count": 7,
+  "nets": 141,
+  "matched_assembly_codes_and_refs": 6,
+  "fitted_top": 3,
+  "fitted_bottom": 3,
+  "fab_exact_sha256": {
+    "Option_B_Router_V6_BOM_JLC.csv": "5af8ad999187ef3e73a39a41f2db38ac785a361f493f4aab1418cde803e3a3ff",
+    "Option_B_Router_V6_CPL_JLC.csv": "fda6a06e248df204731a4d940746dc110f7dca6617ac1f25e9dab2d0bf3381fc",
+    "Option_B_Router_V6_Gerbers.zip": "9cb2498db24a941ec1b05034dca258f9b82c9d6ffc54b1dd05962b7e77a9bcba",
+    "Option_B_Router_V6_Pin1_Table.csv": "3c2f30281e39bc73155eb458d56ccc00e03289e9ea6452cf7af3172a680e6bbc",
+    "Option_B_Router_V6_assembly_bottom.pdf": "01fd876dba70fcb9435666bc60b562fc99d95d344d27551c38d9942d9a99cb17",
+    "Option_B_Router_V6_assembly_top.pdf": "5aed3871142581876a26f054b7f233c45872d450bdea7cea36b62901be9cf80b",
+    "Option_B_Router_V6_layers.pdf": "f9902cba6c7e145bcb51ff7c94be7009cbdabbd29fdd21a5afc0c8a3c8137ea7"
+  },
+  "schematic_pdf_sha256": "cb959ee079d723e565acaf573981c561c853842c357971aee7c611cf6ed1c797",
+  "erc": {
+    "errors": 0,
+    "warnings": 0,
+    "exclusions": 0
+  },
+  "saved": {
+    "errors": 0,
+    "warnings": 0,
+    "exclusions": 0,
+    "unconnected": 0,
+    "parity": 0
+  },
+  "refill": {
+    "errors": 0,
+    "warnings": 0,
+    "exclusions": 0,
+    "unconnected": 0,
+    "parity": 0
+  }
+}

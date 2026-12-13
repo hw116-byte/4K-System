@@ -1,0 +1,60 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>System overview · 11 board designs</title><link rel="icon" href="data:,"><link rel="stylesheet" href="viewer.css?v=20261212r4"><script>if(new URLSearchParams(location.search).get('embed')==='1')document.documentElement.classList.add('embedded');</script><script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script><script type="module" src="viewer-20261213.js?v=20261213r1"></script><style>
+.drive,.b-mode .case-tools,.b-mode #hdmi-unplug,.b-mode #backend-box-v19 {display:none}
+.b-mode .drive {display:flex;gap:7px;align-items:center;color:#315757;font-weight:550;font-size:12px}
+.drive select {color:#095c63;background:#ebf6f6;border-color:#b1d4d5}
+@media(max-height:430px){#stage{min-height:100px}.controls,.embedded .controls{padding:4px}.caption{padding:4px 7px}}
+</style></head><body>
+<div class="controls">
+ <div class="approach" role="group" aria-label="System view">
+  <button data-approach="custom" class="active">Custom FPGA</button>
+  <button data-approach="b">Option B</button>
+  <button data-approach="head">Head stages</button>
+  <button data-approach="direct">Direct</button>
+ </div>
+ <div class="tools">
+  <div class="case-tools" role="group" aria-label="Historical Backend Box V19">
+   <select id="boxbtn" aria-label="Historical V19 housing">
+    <option value="flat">V19 · Flat</option><option value="step">V19 · Stepped</option><option value="off">No box</option>
+   </select>
+   <button id="boxsolid" aria-pressed="false">Solid box</button>
+   <button id="boxinspect" aria-pressed="false">Inspect V19</button>
+  </div>
+  <label class="drive">Router input <select id="drive">
+   <option value="b">Frontend V27 + LDO V22</option>
+   <option value="carrier">4K Direct LDO Carrier V17</option>
+  </select></label>
+  <span class="customtools"><button id="hdmi-unplug" aria-pressed="false">Unplug Micro-HDMI</button><button id="explode" aria-pressed="false">Separate boards</button></span>
+  <button id="names" aria-pressed="false">Labels</button>
+  <div class="viewtools">
+   <button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="fit">Fit view</button>
+   <button id="show-boards" aria-haspopup="dialog" aria-controls="boards">Board files (11)</button>
+  </div>
+ </div>
+</div>
+<div id="stage"><canvas id="canvas" aria-label="Interactive system overview. Drag to rotate, scroll to zoom."></canvas><div id="loading">Loading boards…</div><div id="labels"></div><span class="conflict" id="j7" hidden>J7 · lid post</span><span class="conflict" id="j3" hidden>J3 · floor</span><div id="legend"></div><div id="tip" hidden></div>
+<aside id="card" hidden><button id="card-close" aria-label="Close">×</button><span id="card-kicker"></span><strong id="card-name"></strong><p id="card-role"></p><p id="card-was"></p><p id="card-dl"></p></aside>
+<p id="hint" hidden></p></div>
+<div class="caption"><span id="scope"></span><a id="backend-box-v19" href="../../../../../backend-box/" target="_blank" rel="noopener">Historical V19 ↗</a></div>
+<dialog id="boards" aria-labelledby="catalog-title">
+<header><h2 id="catalog-title">Board files</h2><form method="dialog"><button autofocus>Close</button></form></header>
+<p>13 December 2026 · KiCad design review. Open each fab review for its files and release status. The assembly views show nominal geometry. Links open in a new tab.</p>
+<div class="board-files">
+<section><h3>HDMI Extension Board</h3><p>V48 · 6 layers</p><div><a target="_blank" rel="noopener" href="../../../../../fab-review/hdmi-v48/">Fab review</a><a target="_blank" rel="noopener" href="../../../../../fab-review/hdmi-v48/pcb/">PCB layers</a><a target="_blank" rel="noopener" href="../../../../../fab-review/hdmi-v48/3d/">3D model</a><a target="_blank" rel="noopener" href="../../../../../fab-review/hdmi-v48/schematic.pdf">Schematic PDF</a></div></section>
+<section><h3>Frontend FPGA Board</h3><p>V27 · schematic V68 · frame V16 · 14 layers</p><div><a target="_blank" rel="noopener" href="../../../../../fab-review/frontend-v27/">Fab review</a><a target="_blank" rel="noopener" href="../../../../../fab-review/frontend-v27/pcb/">PCB layers</a><a target="_blank" rel="noopener" href="../../../../../fab-review/frontend-v27/3d/">3D model</a><a target="_blank" rel="noopener" href="../../../../../fab-review/frontend-v27/schematic.pdf">Schematic PDF</a><a target="_blank" rel="noopener" href="../../../../../fab-review/frontend-v27/frame/">Frame</a></div></section>
+<section><h3>FPGA-LDO · Option A</h3><p>Layout V50 · schematic V52 · frame V19 · 10 layers</p><div><a target="_blank" rel="noopener" href="../../../../../fab-review/fpga-ldo-a-v50/">Fab review</a><a target="_blank" rel="noopener" href="../../../../../fab-review/fpga-ldo-a-v50/pcb/">PCB layers</a><a target="_blank" rel="noopener" href="../../../../../fab-review/fpga-ldo-a-v50/3d/">3D model</a><a target="_blank" rel="noopener" href="../../../../../fab-review/fpga-ldo-a-v50/schematic.pdf">Schematic PDF</a><a target="_blank" rel="noopener" href="../../../../../fab-review/fpga-ldo-a-v50/frame/">Frame</a></div></section>
+<section><h3>Option B Router</h3><p>Layout V6 · schematic V6 · 6 layers</p><div><a target="_blank" rel="noopener" href="../../../../../fab-review/option-b-router-v6/">Fab review</a><a target="_blank" rel="noopener" href="../../../../../fab-review/option-b-router-v6/pcb/">PCB layers</a><a target="_blank" rel="noopener" href="../../../../../fab-review/option-b-router-v6/3d/">3D model</a><a target="_blank" rel="noopener" href="../../../../../fab-review/option-b-router-v6/schematic.pdf">Schematic PDF</a></div></section>
+<section><h3>Option B LDO Board</h3><p>Layout V22 · schematic V10 · 10 layers</p><div><a target="_blank" rel="noopener" href="../../../../../fab-review/option-b-ldo-v22/">Fab review</a><a target="_blank" rel="noopener" href="../../../../../fab-review/option-b-ldo-v22/pcb/">PCB layers</a><a target="_blank" rel="noopener" href="../../../../../fab-review/option-b-ldo-v22/3d/">3D model</a><a target="_blank" rel="noopener" href="../../../../../fab-review/option-b-ldo-v22/schematic.pdf">Schematic PDF</a></div></section>
+<section><h3>ASIC Top Board</h3><p>V17 · 10 layers</p><div><a target="_blank" rel="noopener" href="../../../../../fab-review/asic-top-v17/">Fab review</a><a target="_blank" rel="noopener" href="../../../../../fab-review/asic-top-v17/pcb/">PCB layers</a><a target="_blank" rel="noopener" href="../../../../../fab-review/asic-top-v17/3d/">3D model</a><a target="_blank" rel="noopener" href="../../../../../fab-review/asic-top-v17/schematic.pdf">Schematic PDF</a></div></section>
+<section><h3>ASIC Bottom Board</h3><p>V17 · 10 layers</p><div><a target="_blank" rel="noopener" href="../../../../../fab-review/asic-bottom-v17/">Fab review</a><a target="_blank" rel="noopener" href="../../../../../fab-review/asic-bottom-v17/pcb/">PCB layers</a><a target="_blank" rel="noopener" href="../../../../../fab-review/asic-bottom-v17/3d/">3D model</a><a target="_blank" rel="noopener" href="../../../../../fab-review/asic-bottom-v17/schematic.pdf">Schematic PDF</a></div></section>
+<section><h3>G-chip Direct LDO Carrier</h3><p>V6 · BOM metadata V2 · 4 layers</p><div><a target="_blank" rel="noopener" href="../../../../../fab-review/g-chip-direct-ldo-v6/">Fab review</a><a target="_blank" rel="noopener" href="../../../../../fab-review/g-chip-direct-ldo-v6/pcb/">PCB layers</a><a target="_blank" rel="noopener" href="../../../../../fab-review/g-chip-direct-ldo-v6/3d/">3D model</a><a target="_blank" rel="noopener" href="../../../../../fab-review/g-chip-direct-ldo-v6/schematic.pdf">Schematic PDF</a></div></section>
+<section><h3>4K Direct LDO Carrier</h3><p>Layout V17 · schematic V11 · 8 layers</p><div><a target="_blank" rel="noopener" href="../../../../../fab-review/4k-direct-ldo-v17/">Fab review</a><a target="_blank" rel="noopener" href="../../../../../fab-review/4k-direct-ldo-v17/pcb/">PCB layers</a><a target="_blank" rel="noopener" href="../../../../../fab-review/4k-direct-ldo-v17/3d/">3D model</a><a target="_blank" rel="noopener" href="../../../../../fab-review/4k-direct-ldo-v17/schematic.pdf">Schematic PDF</a></div></section>
+<section><h3>Frontend Breakout Board</h3><p>V5 · 4 layers</p><div><a target="_blank" rel="noopener" href="../../../../../fab-review/frontend-breakout-v5/">Fab review</a><a target="_blank" rel="noopener" href="../../../../../fab-review/frontend-breakout-v5/pcb/">PCB layers</a><a target="_blank" rel="noopener" href="../../../../../fab-review/frontend-breakout-v5/3d/">3D model</a><a target="_blank" rel="noopener" href="../../../../../fab-review/frontend-breakout-v5/schematic.pdf">Schematic PDF</a></div></section>
+<section><h3>Simulator Routing Board</h3><p>V2 · 4 layers</p><div><a target="_blank" rel="noopener" href="../../../../../fab-review/simulator-routing-board-v2/">Fab review</a><a target="_blank" rel="noopener" href="../../../../../fab-review/simulator-routing-board-v2/pcb/">PCB layers</a><a target="_blank" rel="noopener" href="../../../../../fab-review/simulator-routing-board-v2/3d/">3D model</a><a target="_blank" rel="noopener" href="../../../../../fab-review/simulator-routing-board-v2/schematic.pdf">Schematic PDF</a></div></section>
+</div>
+</dialog>
+<script>
+const catalog = document.getElementById('boards');
+document.getElementById('show-boards').addEventListener('click', () => catalog.showModal());
+if (location.hash === '#boards') catalog.showModal();
+</script>
+</body></html>

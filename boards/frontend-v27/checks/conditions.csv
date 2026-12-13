@@ -1,0 +1,9 @@
+Case,Units,Low,Nom,High
+"U6 headroom if regulated, legacy",V,0.134926,0.200802,0.267479
+"U6 headroom if regulated, new",V,0.149344,0.200802,0.253082
+Y2 divider if VOH = AUX,V,1.426572,1.474699,1.524088
+VCCO needed for Y2 to stay <= VCCO + 0.2,V,1.226572,1.274699,1.324088
+"Y2 pin injection assuming VCCO=0, clamp at +0.30 V",mA,9.109576,9.558824,10.02532
+LVDS VCCO+0.2 minus 1.652 at estimated VCCO,mV,22.2303,48.0,73.8303
+U12 CT charge time,ms,780.0,1069.565217,1576.666667
+Eight TPS2553 current-limit thresholds totaled,A,5.0416,5.568,6.1664

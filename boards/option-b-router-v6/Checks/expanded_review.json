@@ -1,0 +1,35 @@
+[
+  {
+    "layout": "router0",
+    "ignored_in_project": [
+      "footprint_filters_mismatch",
+      "footprint_type_mismatch",
+      "lib_footprint_issues",
+      "lib_footprint_mismatch",
+      "missing_courtyard",
+      "track_not_centered_on_via",
+      "tuning_profile_track_geometries"
+    ],
+    "erc_ignored": [],
+    "expanded_DRC": {
+      "track_not_centered_on_via": 33,
+      "holes_co_located": 42
+    },
+    "exclusions": []
+  },
+  {
+    "layout": "router1",
+    "ignored_in_project": [
+      "footprint_filters_mismatch",
+      "footprint_type_mismatch",
+      "lib_footprint_issues",
+      "lib_footprint_mismatch",
+      "missing_courtyard",
+      "track_not_centered_on_via",
+      "tuning_profile_track_geometries"
+    ],
+    "erc_ignored": [],
+    "expanded_DRC": {},
+    "exclusions": []
+  }
+]

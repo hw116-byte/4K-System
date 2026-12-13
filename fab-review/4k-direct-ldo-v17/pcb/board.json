@@ -1,0 +1,20 @@
+{
+  "title": "4K Direct LDO Carrier V17",
+  "revision": "Layout V17 · schematic V11",
+  "sha256": "7cef6dd8d5d4d2cefb851f7d017600177a4fcd5d2bd2d32310a01ab9570de8f7",
+  "defaults": [
+    "F.Cu",
+    "In1.Cu",
+    "In3.Cu",
+    "In4.Cu",
+    "In6.Cu",
+    "B.Cu"
+  ],
+  "expected": {
+    "copperLayers": 8
+  },
+  "native": "../../../boards/4k-direct-ldo-v17/project/4K_Carrier_Layout_V15.kicad_pcb",
+  "vendor": "../../../presentation/meetings/2026-11-11-v1/assets/layout-viewer/vendor/kicanvas/",
+  "initialPlanes": false,
+  "source_note": "Unmodified copy of the saved native board in boards/."
+}

@@ -1,0 +1,9 @@
+Board,Ref,CAD_deg,CPL_deg,JLC_convention_deg,Library1_if_JLC_interpretation,Pad1_x,Pad1_y,Pad80_x,Pad80_y,Max_nearest_mm,Result
+Sim,J3,0.0,0.0,180.0,80,91.983,123.66,107.583,126.74,0.219962,conflict
+Sim,J4,0.0,0.0,180.0,80,91.983,118.66,107.583,121.74,0.219962,conflict
+Router,J4,0.0,180.0,180.0,1,91.983,111.978,107.583,115.058,0.219962,agrees
+Router,J5,0.0,180.0,180.0,1,91.983,123.66,107.583,126.74,0.219962,agrees
+Router,J6,0.0,180.0,180.0,1,91.983,118.66,107.583,121.74,0.219962,agrees
+A,J4,0.0,180.0,180.0,1,91.983,111.978,107.583,115.058,0.219962,agrees
+Top,J3,180.0,180.0,0.0,80,143.34,72.55,127.74,69.47,0.219962,"PCBWay preview, JLC convention conditional only"
+Bottom,J3,180.0,180.0,0.0,80,143.34,72.55,127.74,69.47,0.219962,"PCBWay preview, JLC convention conditional only"

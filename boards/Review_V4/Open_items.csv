@@ -1,0 +1,9 @@
+﻿board,topic,owner_type,status,evidence,close_when
+LDO B,HDI,Supplier,OPEN,"103 two-level stacks, 12 partial pad intersections at J6 odd 33–55, 13 castellated lands.","Confirm stacked microvia process, planar fill, capping, coupons, castellation sequence, panel support and finished web."
+Router,Registration,Supplier,OPEN,0.0075 mm minimum projected edge margin in the J5 crossing band. Mechanical annulus at project minimum.,"Review actual drill registration, etch, fill and cap and the stack-specific impedance. Confirm edge overlap on four DATA nets."
+Carrier,Assembly,Supplier,OPEN,"Check the mirrored J3 slots, underside switch and positive end of C2.","Approve CAM, CPL origin and rotation, PTH tolerances, cable and rework access."
+All,Availability,Sourcing,OPEN,Four of 68 exact part codes below five boards of each design.,Confirm allocated stock or qualified exact sourcing. Do not substitute the programmable LT3582 or -5 for the fixed -12 without a redesign.
+Option B,Enclosure,Mechanical,OPEN,The unchanged 58.69 mm span exceeds the V20 cavity by 10.54 mm.,Plan a longer or different housing before mechanical signoff. Check J7 vertical lead access and R4 to J5.
+Carrier,Protection and startup,Bench,OPEN,"A 500 µF example predicts 3.11 A peak. No qualified reverse, surge or inrush protection.","Define source, load, discharge and thermal limits, verify gate, current and rails with external protection before connecting the XEM."
+All,Timing,Electrical,OPEN,Five B lanes remain above 10 mm. Actual delay budgets unresolved.,"Verify launch and capture edges, pin constraints, clock uncertainty, propagation, setup, hold and errors across real operating conditions."
+All,Ground and rails,Electrical,OPEN,Carrier has four 2.2 mm L2 routes next to L1 analog return. Other signal and via openings remain.,"Measure noise at NT1 and at distant loads, rail droop and ringing under concurrent traffic. Check idle, startup, load steps, shutdown and thermal soak."

@@ -1,0 +1,18 @@
+{
+  "title": "Option B Router V6",
+  "revision": "Layout V6 · schematic V6",
+  "sha256": "99fe4460398e1db1e6f90cb32d39f9edc562bcd03cdfb56803c4677c98c1ae00",
+  "defaults": [
+    "F.Cu",
+    "In1.Cu",
+    "In4.Cu",
+    "B.Cu"
+  ],
+  "expected": {
+    "copperLayers": 6
+  },
+  "native": "../../../boards/option-b-router-v6/project/Option_B_Router_V3.kicad_pcb",
+  "vendor": "../../../presentation/meetings/2026-11-11-v1/assets/layout-viewer/vendor/kicanvas/",
+  "initialPlanes": false,
+  "source_note": "Unmodified copy of the saved native board in boards/."
+}

@@ -1,0 +1,33 @@
+﻿ref,kind,net,side,x_mm,y_mm,pad_mm,drill_mm,note
+TP1,test pad,VIN_3V3,top,94.1,155.21,1.0,0.0,Verify access on the unpowered separated assembly.
+TP2,test pad,STIM_POS_12V,top,92.5,156.81,1.0,0.0,Verify access on the unpowered separated assembly.
+TP3,test pad,STIM_NEG_12V,top,108.0,156.71,1.0,0.0,Verify access on the unpowered separated assembly.
+TP4,test pad,VIN_3V3,top,94.1,156.81,1.0,0.0,Verify access on the unpowered separated assembly.
+TP5,test pad,GND,top,92.5,155.21,1.0,0.0,Verify access on the unpowered separated assembly.
+TP6,test pad,AGND,top,108.0,155.11,1.0,0.0,Verify access on the unpowered separated assembly.
+TP8,test pad,STIM_PRE_POS,bottom,92.35,151.11,1.0,0.0,Verify access on the unpowered separated assembly.
+TP9,test pad,STIM_PRE_NEG,top,109.6,155.11,1.0,0.0,Verify access on the unpowered separated assembly.
+TP10,test pad,VIN_5V,bottom,89.64,134.31,1.0,0.0,Verify access on the unpowered separated assembly.
+TP11,test pad,ASIC_VDD_FE,bottom,103.95,136.955,0.6,0.0,Verify access on the unpowered separated assembly.
+TP12,test pad,ASIC_VDD_ADC,bottom,104.5,130.0,0.6,0.0,Verify access on the unpowered separated assembly.
+TP13,test pad,ASIC_VDD_DRIVER,bottom,104.8,132.9,1.0,0.0,Verify access on the unpowered separated assembly.
+TP14,test pad,ASIC_DVDD,bottom,95.95,140.675,0.6,0.0,Verify access on the unpowered separated assembly.
+TP15,test pad,ASIC_REF_VDD,bottom,103.95,141.14,0.6,0.0,Verify access on the unpowered separated assembly.
+TP16,test pad,ASIC_VDD_CGEN,bottom,94.9,145.06,0.6,0.0,Verify access on the unpowered separated assembly.
+TP17,test pad,ASIC_REF_VCM,bottom,96.77,137.42,0.6,0.0,Verify access on the unpowered separated assembly.
+TP18,test pad,ASIC_VDD10,bottom,93.6,145.0,1.0,0.0,Verify access on the unpowered separated assembly.
+TP19,test pad,ASIC_VSS10,bottom,104.8,131.3,1.0,0.0,Verify access on the unpowered separated assembly.
+TP20,test pad,AGND,bottom,93.6,143.4,1.0,0.0,Verify access on the unpowered separated assembly.
+TP21,half-hole edge pad,STIM_POS_12V,edge,91.75,158.735,1.1,0.6,Verify access on the unpowered separated assembly.
+TP22,half-hole edge pad,GND,edge,93.15,158.735,1.1,0.6,Verify access on the unpowered separated assembly.
+TP23,half-hole edge pad,VIN_3V3,edge,94.5,158.735,1.1,0.6,Verify access on the unpowered separated assembly.
+TP24,half-hole edge pad,GND,edge,99.45,158.735,1.1,0.6,Verify access on the unpowered separated assembly.
+TP25,half-hole edge pad,STIM_NEG_12V,edge,107.6,158.735,1.1,0.6,Verify access on the unpowered separated assembly.
+TP26,half-hole edge pad,VIN_3V3,edge,111.345,154.86,1.1,0.6,Verify access on the unpowered separated assembly.
+TP27,half-hole edge pad,STIM_PRE_NEG,edge,111.345,146.71,1.1,0.6,Verify access on the unpowered separated assembly.
+TP28,half-hole edge pad,AGND,edge,111.345,145.25,1.1,0.6,Verify access on the unpowered separated assembly.
+TP29,half-hole edge pad,STIM_EN_SHARED,edge,111.345,148.0,1.1,0.6,Verify access on the unpowered separated assembly.
+TP30,half-hole edge pad,STIM_CLK_SHARED,edge,111.345,149.3,1.1,0.6,Verify access on the unpowered separated assembly.
+TP31,half-hole edge pad,STIM_START_SHARED,edge,111.345,121.0,1.1,0.6,Verify access on the unpowered separated assembly.
+TP33,half-hole edge pad,ASIC_VDD_CGEN,edge,88.655,142.9,1.1,0.6,Verify access on the unpowered separated assembly.
+TP34,half-hole edge pad,GND,edge,88.655,150.4,1.1,0.6,Verify access on the unpowered separated assembly.

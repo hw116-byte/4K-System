@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Option B Router V6 · fab review</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23126a71'/%3E%3Ctext x='20' y='28' text-anchor='middle' fill='white' font-size='22' font-family='Arial'%3E4K%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../fab-review/assets/fab.css?v=20261213-v4">
+<style>@media(min-width:926px) and (max-width:1080px){#site-nav .nav-in{gap:14px;padding-inline:16px}#site-nav nav{gap:14px;font-size:13px}}
+@media(max-width:510px){#site-nav nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0;align-content:center;margin:4px auto 1px;overflow:visible}#site-nav nav a{height:31px;justify-content:center;font-size:12px;padding-top:2px;border-bottom-width:2px}}
+@media(max-width:360px){#site-nav nav a{font-size:11px}}
+.proof p{margin:.45em 0 0;line-height:1.45;font-size:14px}.proof a{color:#075e69;font-weight:600}.filelist li a{overflow-wrap:anywhere}
+ @media(max-width:580px){.board-head h1{font-size:24px}.board-head .sub{font-size:12px}.board-head .version{font-size:12px}.version .status{white-space:nowrap;display:inline-block;padding:0 5px;border-radius:4px}.tabs{gap:0;justify-content:space-between}.tabs button{font-size:clamp(11px,3.2vw,13px);padding:8px clamp(2px,1vw,6px)}.filetools{gap:4px}.filetools input{flex:1;min-width:0}.filetools #file-count{font-size:12px}.downloads a{padding:5px 7px}.board-head{gap:6px}}
+ .version .status{display:inline-block;color:#7c3610;background:#fff0d7;padding:1px 7px;border:1px solid #eec48b;border-radius:5px;font-weight:600;text-decoration:none}
+.board-head .downloads{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));flex:0 0 356px;width:356px;max-width:100%}
+.board-head .downloads a{text-align:center}.board-head .downloads .dl{grid-column:span 2}
+@media(max-width:960px){.board-head .downloads{flex:0 0 auto}}
+@media(max-width:600px){.board-head .downloads{width:100%}.board-head .downloads a{padding:6px 3px}}
+.version .status:hover{text-decoration:underline}.board-head .crumb{line-height:1.45}.board-head .sub{line-height:1.4}.filelist li[hidden],.filelist[hidden],.bom tr[hidden]{display:none}
+@media(max-width:700px){.filetools{display:flex;flex-wrap:wrap}.filetools a{width:100%}.board-head .crumb{font-size:12px}.board-page .panel[data-panel=bom] .row{flex-wrap:wrap;gap:6px}.board-page #bom-filter{min-width:0;max-width:100%;flex:1 0 70%}}
+</style></head><body>
+<header id="site-nav"><div class="nav-in"><a class="logo4" href="../../"><i>4K</i><span>Neural recording</span></a><nav aria-label="Project"><a href="../../">System</a><a href="../../fab-review/" aria-current="page">Fab review</a><a href="../../routing-changes/">Routing changes</a><a href="../../fab-review/option-b/">Option B</a><a href="../../backend-box/">Backend Box</a><a href="../../datasheet/">Datasheet</a></nav><details><summary>Resources</summary><div>
+<a href="../../?approach=print">Printable models · V9</a><a href="../../#comments/system">Board comments</a><a href="../../presentation/meetings/2026-12-09-v1/">Meeting · 9 Dec</a><a href="../../presentation/meetings/2026-11-11-v1/assets/reviews/index.html">Earlier design reviews</a><a href="../../direct-ldo/datasheet/">G-chip datasheet</a><a href="https://github.com/hw116-byte/4K-System/tree/main/boards">On GitHub ↗</a></div></details></div></header>
+<main class="board-page">
+<div class="board-head"><div><p class="crumb"><a href="../#option-b-router-v6">Board library</a> / Design files &nbsp; · &nbsp; <a href="../option-b/">Option B overview</a> · <a href="../checks/#b-Router">Open checks</a></p>
+<h1>Option B Router V6</h1>
+<p class="sub">J5 has only 7.5 µm of projected margin near ASIC7_DATA7. Confirm layer registration, annular rings, via fill, four DATA crossings and J7 access.</p><p class="version">Layout V6 · Schematic V6 · 6 layers · 13 Dec 2026 &nbsp; <a class="status" href="#files">Engineering hold</a></p></div>
+<div class="downloads"><a class="dl" style="color:white;background:#10696a" download href="../../boards/option-b-router-v6/Option_B_Router_V6_Fab_Review.zip">Full V6 ZIP ↓</a><a href="schematic.pdf" download>PDF</a><a download href="../../boards/option-b-router-v6/Option_B_Router_V6_KiCad.zip">KiCad</a><a download href="../../boards/option-b-router-v6/Fab_review/Option_B_Router_V6_Gerbers.zip">Gerbers</a><a download href="../../boards/option-b-router-v6/Fab_review/Option_B_Router_V6_BOM_JLC.csv">BOM</a><a download href="../../boards/option-b-router-v6/Fab_review/Option_B_Router_V6_CPL_JLC.csv">CPL</a><a href="https://github.com/hw116-byte/4K-System/tree/main/boards/option-b-router-v6">Source ↗</a></div></div>
+<div class="tabs" aria-label="Board views" role="tablist"><button role="tab" data-tab="sch" id="t-sch" aria-controls="p-sch" aria-selected="true">Schematic</button><button role="tab" data-tab="pdf" id="t-pdf" aria-controls="p-pdf" aria-selected="false">PDF</button><button role="tab" data-tab="pcb" id="t-pcb" aria-controls="p-pcb" aria-selected="false">PCB</button><button role="tab" data-tab="3d" id="t-3d" aria-controls="p-3d" aria-selected="false">3D</button><button role="tab" data-tab="bom" id="t-bom" aria-controls="p-bom" aria-selected="false">BOM</button><button role="tab" data-tab="files" id="t-files" aria-controls="p-files" aria-selected="false">Files</button></div>
+
+<section class="panel active" data-panel="sch" role="tabpanel" id="p-sch" aria-labelledby="t-sch"><div class="sheetbar"><span>Sheets</span><button data-sheet="0" aria-pressed="true">Top sheet</button><span class="hint">Scroll to zoom · drag to pan · click a part for its fields</span></div><div id="sch-host" class="host light"><p class="wait">Loading native KiCad schematic…</p></div></section>
+<section class="panel" data-panel="pdf" role="tabpanel" id="p-pdf" aria-labelledby="t-pdf"><div class="hint row">Schematic V6 · 1 sheet. Ctrl/⌘ F searches part references and net names. <a href="schematic.pdf" target="_blank" rel="noopener">Open in a new tab ↗</a></div><iframe data-src="schematic.pdf#view=FitH" title="Schematic PDF"></iframe></section>
+<section class="panel" data-panel="pcb" role="tabpanel" id="p-pcb" aria-labelledby="t-pcb"><iframe data-src="pcb/index.html?v=20261213-v4" title="PCB layout" allow="fullscreen"></iframe></section>
+<section class="panel" data-panel="3d" role="tabpanel" id="p-3d" aria-labelledby="t-3d"><iframe data-src="3d/index.html?embed=1&amp;v=20261213-v4" title="3D view" allow="fullscreen"></iframe></section>
+<section class="panel scroll" data-panel="bom" role="tabpanel" id="p-bom" aria-labelledby="t-bom"><div class="row"><input id="bom-filter" aria-label="Filter bill of materials" type="search" placeholder="Search reference, value or part number"><span id="bom-count" role="status" class="hint">4 lines · 6 parts</span><a download href="../../boards/option-b-router-v6/Fab_review/Option_B_Router_V6_BOM_JLC.csv">Download CSV</a></div><table class="bom"><thead><tr><th scope="col">Comment</th><th scope="col">Designator</th><th scope="col">Footprint</th><th scope="col">JLCPCB Part #</th><th scope="col">Qty</th><th scope="col">Note</th></tr></thead><tbody>
+<tr><td>Hirose DF40C-80DP-0.4V(51)</td><td>J3</td><td>Hirose_DF40C-80DP-0.4V_2x40-1MP_P0.4mm</td><td>C294544</td><td>1</td><td></td></tr>
+<tr><td>Hirose DF40C-80DS-0.4V(51)</td><td>J4,J5,J6</td><td>Hirose_DF40C-80DS-0.4V_2x40_P0.4mm</td><td>C312960</td><td>3</td><td></td></tr>
+<tr><td>XKB X4611WVS-01I-C40D44R2 SMD upright pin, 1 pin, 2.0 mm base</td><td>J7</td><td>XKB_X4611WVS-01I-C40D44_PinHeader_1x01_P2.00mm_Vertical_SMD</td><td>C2882892</td><td>1</td><td>Upright pin on the top face. Its solder tail lies on the one pad; the base and the pin are at the north end of the pad and the pin stands vertical. Solder paste on the pad.</td></tr>
+<tr><td>Uniroyal 0402WGF1002TCE 10k 1% 0402</td><td>R6</td><td>R_0402_1005Metric</td><td>C25744</td><td>1</td><td>JLC Basic part. Pull-down from ASIC_AC_IN to AGND.</td></tr>
+</tbody></table></section>
+<section class="panel scroll" data-panel="files" role="tabpanel" id="p-files" aria-labelledby="t-files"><div class="filetools"><a style="font-weight:600" href="../checks/#b-Router">Review before fabrication ↗</a><input type="search" id="file-search" aria-label="Filter files" placeholder="Find a file by name or extension"><span role="status" id="file-count"></span></div>
+<div class="proof"><strong>Option B Router V6 &nbsp;·&nbsp; Engineering hold</strong>
+<p>Connects either the Option B LDO or the 4K carrier to the ASIC boards. J5 maps straight through. J6 swaps adjacent odd and even pins.</p><p>The project name and platform silk retain V3. Check the V6 layout label and V6 schematic.</p>
+<p>396 drill and slot operations · 6 placements (3 top, 3 bottom) · 121 signals checked. No active ERC or DRC errors, opens or schematic mismatches. </p>
+<p><a download href="../../boards/option-b-router-v6/Option_B_Router_V6_Fab_Review.zip">Download full set (2.8 MB)</a> &nbsp;·&nbsp; <a download href="../../boards/option-b-router-v6/Fab_review/READ_FIRST_HOLD.md">Fabrication notes</a> &nbsp;·&nbsp; <a download href="../../boards/option-b-router-v6/Fab_review/Option_B_Router_V6_Pin1_Table.csv">Pin 1 table</a> &nbsp;·&nbsp; <a download href="../../boards/option-b-router-v6/Interfaces/stack_contacts.csv">160 contacts</a> &nbsp;·&nbsp; <a download href="../../boards/option-b-router-v6/SHA256SUMS.txt">File hashes</a> &nbsp;·&nbsp; <a href="../option-b-router-v3-l4/#files">V4 archive</a></p>
+<details><summary style="cursor:pointer;font-weight:600;margin-top:9px">Changes and unresolved checks</summary><p>V6 separates all 42 stacked pairs from V5, corrects 33 off-center track ends and removes 26 unrelated openings from the reference-plane projection. Two additional AGND stitches and a digital ground shield change the return paths.</p><ul><li>At J5 near ASIC7_DATA7 the nominal trace-edge projection has 0.0075 mm margin at (97.583, 123.105) mm. Check registration across layers and review the annular rings, plated via process and pad flatness. The projected margin concerns manufacturing tolerance. Nominal continuity passed.</li><li>Four DATA trace edges still overlap adjacent AGND in projection. Review ASIC1_DATA5, ASIC1_DATA6, ASIC5_DATA5 and ASIC5_DATA6 for coupling and return current with the intended stackup.</li><li>Check the two 80-pin interfaces by contact number, especially the odd/even swap at J6. Confirm J7 access, mechanical seating, local bow and actual DF40 stencil apertures.</li><li>The Option B assembly spans 58.69 mm and exceeds the V20 enclosure cavity by 10.54 mm. Resolve the housing before installation.</li></ul></details></div>
+<h3>Review package</h3><ul class="filelist">
+<li><a download href="../../boards/option-b-router-v6/Option_B_Router_V6_Fab_Review.zip">Option_B_Router_V6_Fab_Review.zip</a><span>2.8 MB</span></li>
+<li><a download href="../../boards/option-b-router-v6/START_HERE.md">START_HERE.md</a><span>3.6 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Option_B_Router_V6_KiCad.zip">Option_B_Router_V6_KiCad.zip</a><span>1.2 MB</span></li>
+<li><a download href="../../boards/option-b-router-v6/SHA256SUMS.txt">SHA256SUMS.txt</a><span>7.8 KB</span></li>
+</ul>
+<h3>Fabrication and assembly</h3><ul class="filelist">
+<li><a download href="../../boards/option-b-router-v6/Fab_review/READ_FIRST_HOLD.md">READ_FIRST_HOLD.md</a><span>2.1 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Fab_review/Option_B_Router_V6_Gerbers.zip">Option_B_Router_V6_Gerbers.zip</a><span>72.4 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Fab_review/Option_B_Router_V6_BOM_JLC.csv">Option_B_Router_V6_BOM_JLC.csv</a><span>652 B</span></li>
+<li><a download href="../../boards/option-b-router-v6/Fab_review/Option_B_Router_V6_CPL_JLC.csv">Option_B_Router_V6_CPL_JLC.csv</a><span>265 B</span></li>
+<li><a download href="../../boards/option-b-router-v6/Fab_review/Option_B_Router_V6_Pin1_Table.csv">Option_B_Router_V6_Pin1_Table.csv</a><span>935 B</span></li>
+<li><a download href="../../boards/option-b-router-v6/Fab_review/Option_B_Router_V6_assembly_bottom.pdf">Option_B_Router_V6_assembly_bottom.pdf</a><span>47.3 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Fab_review/Option_B_Router_V6_assembly_top.pdf">Option_B_Router_V6_assembly_top.pdf</a><span>38.7 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Fab_review/Option_B_Router_V6_layers.pdf">Option_B_Router_V6_layers.pdf</a><span>288.4 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Fab_review/Option_B_Router_V6_schematic.pdf">Option_B_Router_V6_schematic.pdf</a><span>157.8 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Fab_review/SHA256SUMS.txt">SHA256SUMS.txt</a><span>878 B</span></li>
+</ul>
+<h3>Pin maps and path estimates</h3><ul class="filelist">
+<li><a download href="../../boards/option-b-router-v6/Interfaces/Frontend_140_contacts.csv">Frontend_140_contacts.csv</a><span>4.6 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Interfaces/Return_paths_88.csv">Return_paths_88.csv</a><span>18.0 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Interfaces/Router_160_contacts.csv">Router_160_contacts.csv</a><span>12.4 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Interfaces/SHA256SUMS.txt">SHA256SUMS.txt</a><span>438 B</span></li>
+<li><a download href="../../boards/option-b-router-v6/Interfaces/Signal_summary.csv">Signal_summary.csv</a><span>2.9 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Interfaces/stack_contacts.csv">stack_contacts.csv</a><span>14.5 KB</span></li>
+</ul>
+<h3>KiCad project · complete libraries in the KiCad ZIP</h3><ul class="filelist">
+<li><a download href="../../boards/option-b-router-v6/project/Option_B_Router_V3.kicad_dru">Option_B_Router_V3.kicad_dru</a><span>1.9 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/project/Option_B_Router_V3.kicad_pcb">Option_B_Router_V3.kicad_pcb</a><span>535.9 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/project/Option_B_Router_V3.kicad_pro">Option_B_Router_V3.kicad_pro</a><span>10.2 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/project/Option_B_Router_V3.kicad_sch">Option_B_Router_V3.kicad_sch</a><span>183.7 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/project/Option_B_Router_V3.kicad_sym">Option_B_Router_V3.kicad_sym</a><span>25.2 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/project/fp-lib-table">fp-lib-table</a><span>171 B</span></li>
+<li><a download href="../../boards/option-b-router-v6/project/sym-lib-table">sym-lib-table</a><span>172 B</span></li>
+</ul>
+<h3>Board checks</h3><ul class="filelist">
+<li><a download href="../../boards/option-b-router-v6/Checks/121_signals.csv">121_signals.csv</a><span>8.5 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/SHA256SUMS.txt">SHA256SUMS.txt</a><span>3.8 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/assembly_by_reference.csv">assembly_by_reference.csv</a><span>806 B</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/audit.json">audit.json</a><span>843 B</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/before_openings.csv">before_openings.csv</a><span>1.1 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/cam_summary.csv">cam_summary.csv</a><span>200 B</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/changed_routes.csv">changed_routes.csv</a><span>5.8 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/drills.json">drills.json</a><span>8.4 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/drills_holes.csv">drills_holes.csv</a><span>27.5 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/drills_pads.csv">drills_pads.csv</a><span>11.7 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/erc.json">erc.json</a><span>1.0 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/expanded_review.json">expanded_review.json</a><span>816 B</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/gerber_contacts.csv">gerber_contacts.csv</a><span>6.4 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/gerber_tracks.csv">gerber_tracks.csv</a><span>258 B</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/publication_checks.json">publication_checks.json</a><span>1.8 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/refill.json">refill.json</a><span>1.4 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/saved.json">saved.json</a><span>1.4 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/schematic_comparison.json">schematic_comparison.json</a><span>192 B</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/via_pad_after.csv">via_pad_after.csv</a><span>11.9 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/via_pad_before.csv">via_pad_before.csv</a><span>11.9 KB</span></li>
+</ul>
+<h3>Router registration, geometry and path checks</h3><ul class="filelist">
+<li><a download href="../../boards/option-b-router-v6/Checks/Router/adjacent_zone_exposure.csv">adjacent_zone_exposure.csv</a><span>11.8 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/Router/alternative_all_refill.json">alternative_all_refill.json</a><span>398 B</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/Router/alternative_erc.json">alternative_erc.json</a><span>1.0 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/Router/alternative_nearby_parallel.csv">alternative_nearby_parallel.csv</a><span>3.1 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/Router/alternative_openings.csv">alternative_openings.csv</a><span>4.8 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/Router/alternative_refill.json">alternative_refill.json</a><span>1.4 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/Router/alternative_saved.json">alternative_saved.json</a><span>1.4 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/Router/baseline_all_refill.json">baseline_all_refill.json</a><span>61.4 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/Router/baseline_erc.json">baseline_erc.json</a><span>1.0 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/Router/baseline_nearby_parallel.csv">baseline_nearby_parallel.csv</a><span>1.7 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/Router/baseline_openings.csv">baseline_openings.csv</a><span>4.7 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/Router/baseline_refill.json">baseline_refill.json</a><span>35.5 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/Router/baseline_saved.json">baseline_saved.json</a><span>35.5 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/Router/changed_nets.csv">changed_nets.csv</a><span>10.9 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/Router/data_clock_delta.csv">data_clock_delta.csv</a><span>4.8 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/Router/dc_mesh_checks.csv">dc_mesh_checks.csv</a><span>968 B</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/Router/dc_pairs.csv">dc_pairs.csv</a><span>8.1 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/Router/metrics.json">metrics.json</a><span>10.0 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/Router/minimum_drill_web.csv">minimum_drill_web.csv</a><span>898 B</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/Router/nominal_annulus.csv">nominal_annulus.csv</a><span>374 B</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/Router/router_graph.csv">router_graph.csv</a><span>10.0 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/Router/router_review.md">router_review.md</a><span>7.8 KB</span></li>
+<li><a download href="../../boards/option-b-router-v6/Checks/Router/via_changes.csv">via_changes.csv</a><span>9.5 KB</span></li>
+</ul>
+</section>
+</main>
+<script>window.SHEETS=[{"name": "Top sheet", "src": "../../boards/option-b-router-v6/project/Option_B_Router_V3.kicad_sch"}];window.KICANVAS='../../presentation/meetings/2026-11-11-v1/assets/layout-viewer/vendor/kicanvas/';</script>
+<script type="module" src="../assets/board.js?v=20261213-v4"></script>
+</body></html>

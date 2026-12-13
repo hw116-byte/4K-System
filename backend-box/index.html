@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Backend Box V19 · 4K System</title>
-<meta name="description" content="Explore the two V19 bench enclosures, check the historical dummy clearance and review fit conflicts with the current 4K board stacks.">
+<meta name="description" content="Explore the two V19 bench enclosures, check the historical dummy clearance and review historical fit conflicts with the current 4K board stacks.">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../fab-review/assets/fab.css?v=20261212-v3">
 <link rel="stylesheet" href="box.css?v=19-1">
@@ -16,7 +16,7 @@
 <a href="../?approach=print">Printable models · V9</a><a href="../#comments/system">Board comments</a><a href="../presentation/meetings/2026-12-09-v1/">Meeting · 9 Dec</a><a href="../presentation/meetings/2026-11-11-v1/assets/reviews/index.html">Earlier design reviews</a><a href="../direct-ldo/datasheet/">G-chip datasheet</a><a href="https://github.com/hw116-byte/4K-System/tree/main/boards">On GitHub ↗</a></div></details></div></header>
 <main class="boxpage">
 <div class="boxtitle">
-<div><div class="boxlabel">Mechanical design &nbsp; / &nbsp; Bench only</div><h1>Backend Box <span>V19</span></h1></div>
+<div><div class="boxlabel">Mechanical design &nbsp; / &nbsp; Bench only</div><h1>Backend Box <span>V19</span></h1><p style="max-width:62ch;font-size:15px;line-height:1.5">V19 shows the previous board set. Option B V22 / V6 also exceeds the V20 study cavity by 10.54 mm. <a href="../fab-review/checks/">See current board checks →</a></p></div>
 <div class="boxlinks"><a href="#files">Bench files ↓</a><a href="https://hw116-byte.github.io/backend-box/?view=model">Original viewer ↗</a></div>
 </div>
 <div class="boxwarning">
@@ -67,7 +67,7 @@
 </aside>
 </div>
 <section id="fit-review" class="boxsection">
-<div class="boxrow"><h2>Fit with current boards</h2><a href="COMPATIBILITY.md">Measurement notes ↗</a></div>
+<div class="boxrow"><h2>Historical fit · V19</h2><a href="COMPATIBILITY.md">Measurement notes ↗</a></div>
 <div class="boxgrid">
 <article><h3>Option A · Lid and floor interference</h3><p>The fitted 6 mm J7 pin intersects a rear lid post in both V19 orientations when the stack is aligned to the original dummy. J3 on the lowest ASIC board also extends 0.50 mm into both floors. The historical dummy omits this socket.</p><div class="boxlinks"><a href="../?focus=box">See both conflicts in 3D →</a><a href="../fab-review/fpga-ldo-a-v46/">FPGA-LDO A V46</a><a href="../fab-review/frontend-v26/">Frontend V26</a></div></article>
 <article><h3>Option B · Length conflict</h3><p>The board stack spans 58.69 mm along the cable axis, 6.89 mm beyond the outside length of the housing even before cable clearance. Revise the enclosure and dry-fit both stacks before use.</p><div class="boxlinks"><a href="../fab-review/option-b-ldo-v20/">LDO B V20</a><a href="../fab-review/option-b-router-v3-l4/">Router V4</a></div></article>

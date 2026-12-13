@@ -1,0 +1,18 @@
+{
+  "title": "Option B LDO Board V22",
+  "revision": "Layout V22 · schematic V10",
+  "sha256": "eed6823ccf6d14a0ddd75ce615ef78bb6a66ceee760a0dad71dfe36002d44127",
+  "defaults": [
+    "F.Cu",
+    "In1.Cu",
+    "In8.Cu",
+    "B.Cu"
+  ],
+  "expected": {
+    "copperLayers": 10
+  },
+  "native": "../../../boards/option-b-ldo-v22/project/Option_B_LDO_V3.kicad_pcb",
+  "vendor": "../../../presentation/meetings/2026-11-11-v1/assets/layout-viewer/vendor/kicanvas/",
+  "initialPlanes": false,
+  "source_note": "Unmodified copy of the saved native board in boards/."
+}

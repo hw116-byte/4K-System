@@ -1,0 +1,47 @@
+{
+  "title": "Option B LDO V22",
+  "source_pcb_sha256": "eed6823ccf6d14a0ddd75ce615ef78bb6a66ceee760a0dad71dfe36002d44127",
+  "source_gerber_sha256": "6f43ac20780ec913416dd375f5e6c84554fb1099411e4d716b0519149da05b37",
+  "KiCad_archive": "Option_B_LDO_V22_KiCad.zip",
+  "KiCad_archive_sha256": "eebb4cb6811b2b50087186069b10fd599bc15eb7e935c651d37e6441ca0bf194",
+  "schematic_annotation_changes": [
+    "Option_B_LDO_V3_Frontend_And_Regulators.kicad_sch",
+    "Option_B_LDO_V3_Router_Interface.kicad_sch"
+  ],
+  "exported_component_values_footprints_MPN_LCSC_and_pin_nets_match": true,
+  "component_count": 126,
+  "nets": 160,
+  "matched_assembly_codes_and_refs": 91,
+  "fitted_top": 12,
+  "fitted_bottom": 79,
+  "fab_exact_sha256": {
+    "Option_B_LDO_V22_BOM_JLC.csv": "50750ae322a5828c85ca409b825052f60796279166768ca5f64bbd97797cb181",
+    "Option_B_LDO_V22_CPL_JLC.csv": "72650e2f823ade85eac547202147df44dc6d90a44f060b67caf4c697b03f1f26",
+    "Option_B_LDO_V22_Gerbers.zip": "6f43ac20780ec913416dd375f5e6c84554fb1099411e4d716b0519149da05b37",
+    "Option_B_LDO_V22_Pin1_Table.csv": "88662c526e7563d9c2ff585338469678d65e53382847b8d23e5cb5849dfabc4a",
+    "Option_B_LDO_V22_assembly_bottom.pdf": "47d03433718ff7bc1f2edce590715e13b726401143abe5641cdd4ad6a9a4be87",
+    "Option_B_LDO_V22_assembly_top.pdf": "c0a72d3f90131af07029295a0f52dd7211ce456ef9c4900492c79052339514f1",
+    "Option_B_LDO_V22_layers.pdf": "21f0f927983130386d3d01973db39918ea428687e6f06bd8707689b8a1eb16cd",
+    "PROBE_MAP.csv": "84dec2b9d92e976381f62dcb58e56edf4912e452952d01258a923dac1e2c3a19"
+  },
+  "schematic_pdf_sha256": "a00cb0b41f28ef33260874523206d3a4f65d6fd7549472da4471d93459d92fc7",
+  "erc": {
+    "errors": 0,
+    "warnings": 0,
+    "exclusions": 0
+  },
+  "saved": {
+    "errors": 0,
+    "warnings": 103,
+    "exclusions": 0,
+    "unconnected": 0,
+    "parity": 0
+  },
+  "refill": {
+    "errors": 0,
+    "warnings": 103,
+    "exclusions": 0,
+    "unconnected": 0,
+    "parity": 0
+  }
+}

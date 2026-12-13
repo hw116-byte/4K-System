@@ -1,0 +1,392 @@
+{
+  "count": 1078,
+  "slots": 3,
+  "stacks": 0,
+  "stack_points": 0,
+  "conflicts": [],
+  "minima": {
+    "all": [
+      0.25,
+      {
+        "x": 95.4,
+        "y": 56.2,
+        "ex": 95.4,
+        "ey": 56.2,
+        "tool": 0.15,
+        "start": 1,
+        "stop": 8,
+        "npth": false,
+        "net": "AGND",
+        "kind": "via",
+        "land": 0.35,
+        "laser": false
+      },
+      {
+        "x": 95.8,
+        "y": 56.2,
+        "ex": 95.8,
+        "ey": 56.2,
+        "tool": 0.15,
+        "start": 1,
+        "stop": 8,
+        "npth": false,
+        "net": "AGND",
+        "kind": "via",
+        "land": 0.35,
+        "laser": false
+      }
+    ],
+    "different_net_via": [
+      0.3,
+      {
+        "x": 116.6,
+        "y": 56.6,
+        "ex": 116.6,
+        "ey": 56.6,
+        "tool": 0.1,
+        "start": 1,
+        "stop": 2,
+        "npth": false,
+        "net": "ASIC5_DATA5",
+        "kind": "via",
+        "land": 0.26,
+        "laser": true
+      },
+      {
+        "x": 116.6,
+        "y": 56.2,
+        "ex": 116.6,
+        "ey": 56.2,
+        "tool": 0.1,
+        "start": 1,
+        "stop": 2,
+        "npth": false,
+        "net": "ASIC5_DATA6",
+        "kind": "via",
+        "land": 0.26,
+        "laser": true
+      }
+    ],
+    "mechanical": [
+      0.25,
+      {
+        "x": 95.4,
+        "y": 56.2,
+        "ex": 95.4,
+        "ey": 56.2,
+        "tool": 0.15,
+        "start": 1,
+        "stop": 8,
+        "npth": false,
+        "net": "AGND",
+        "kind": "via",
+        "land": 0.35,
+        "laser": false
+      },
+      {
+        "x": 95.8,
+        "y": 56.2,
+        "ex": 95.8,
+        "ey": 56.2,
+        "tool": 0.15,
+        "start": 1,
+        "stop": 8,
+        "npth": false,
+        "net": "AGND",
+        "kind": "via",
+        "land": 0.35,
+        "laser": false
+      }
+    ],
+    "same_net_via": [
+      0.25,
+      {
+        "x": 95.4,
+        "y": 56.2,
+        "ex": 95.4,
+        "ey": 56.2,
+        "tool": 0.15,
+        "start": 1,
+        "stop": 8,
+        "npth": false,
+        "net": "AGND",
+        "kind": "via",
+        "land": 0.35,
+        "laser": false
+      },
+      {
+        "x": 95.8,
+        "y": 56.2,
+        "ex": 95.8,
+        "ey": 56.2,
+        "tool": 0.15,
+        "start": 1,
+        "stop": 8,
+        "npth": false,
+        "net": "AGND",
+        "kind": "via",
+        "land": 0.35,
+        "laser": false
+      }
+    ],
+    "through_to_partial": [
+      0.3139235,
+      {
+        "x": 80.95,
+        "y": 53.8,
+        "ex": 80.95,
+        "ey": 53.8,
+        "tool": 0.15,
+        "start": 2,
+        "stop": 7,
+        "npth": false,
+        "net": "GND",
+        "kind": "via",
+        "land": 0.35,
+        "laser": false
+      },
+      {
+        "x": 81.185,
+        "y": 53.4,
+        "ex": 81.185,
+        "ey": 53.4,
+        "tool": 0.15,
+        "start": 1,
+        "stop": 8,
+        "npth": false,
+        "net": "ASIC3_READ",
+        "kind": "via",
+        "land": 0.35,
+        "laser": false
+      }
+    ],
+    "laser": [
+      0.255789,
+      {
+        "x": 104.5,
+        "y": 90.9,
+        "ex": 104.5,
+        "ey": 90.9,
+        "tool": 0.15,
+        "start": 2,
+        "stop": 7,
+        "npth": false,
+        "net": "ASIC3_DATA3",
+        "kind": "via",
+        "land": 0.35,
+        "laser": false
+      },
+      {
+        "x": 104.85,
+        "y": 90.749999,
+        "ex": 104.85,
+        "ey": 90.749999,
+        "tool": 0.1,
+        "start": 1,
+        "stop": 2,
+        "npth": false,
+        "net": "ASIC3_DATA3",
+        "kind": "via",
+        "land": 0.26,
+        "laser": true
+      }
+    ]
+  },
+  "web_flags": [],
+  "stack_detail": [],
+  "source": "4K_Carrier_Layout_V15.kicad_pcb",
+  "sha256": "7cef6dd8d5d4d2cefb851f7d017600177a4fcd5d2bd2d32310a01ab9570de8f7",
+  "layers": 8,
+  "minimum_track_width": 0.1,
+  "archives": [
+    {
+      "file": "4K_Direct_LDO_Carrier_V17_Gerbers.zip",
+      "sha256": "c4993d5bf95e3519feae2d213958e657dab59b71d098a95e8a9ce7f0f37058e8",
+      "count": 1078,
+      "delta": {
+        "only_CAD": [],
+        "only_ZIP": []
+      },
+      "max_axis_error_mm": 0.0005,
+      "stacks": 0,
+      "conflicts": [],
+      "minima": {
+        "all": [
+          0.25,
+          {
+            "x": 95.4,
+            "y": 56.2,
+            "ex": 95.4,
+            "ey": 56.2,
+            "tool": 0.15,
+            "start": 1,
+            "stop": 8,
+            "npth": false,
+            "net": "AGND",
+            "kind": "via",
+            "laser": false
+          },
+          {
+            "x": 95.8,
+            "y": 56.2,
+            "ex": 95.8,
+            "ey": 56.2,
+            "tool": 0.15,
+            "start": 1,
+            "stop": 8,
+            "npth": false,
+            "net": "AGND",
+            "kind": "via",
+            "laser": false
+          }
+        ],
+        "different_net_via": [
+          0.3,
+          {
+            "x": 116.6,
+            "y": 60.6,
+            "ex": 116.6,
+            "ey": 60.6,
+            "tool": 0.1,
+            "start": 1,
+            "stop": 2,
+            "npth": false,
+            "net": "BOARD3_SPI_CLK",
+            "kind": "via",
+            "laser": true
+          },
+          {
+            "x": 116.6,
+            "y": 61.0,
+            "ex": 116.6,
+            "ey": 61.0,
+            "tool": 0.1,
+            "start": 1,
+            "stop": 2,
+            "npth": false,
+            "net": "FE_RESET_SHARED",
+            "kind": "via",
+            "laser": true
+          }
+        ],
+        "mechanical": [
+          0.25,
+          {
+            "x": 95.4,
+            "y": 56.2,
+            "ex": 95.4,
+            "ey": 56.2,
+            "tool": 0.15,
+            "start": 1,
+            "stop": 8,
+            "npth": false,
+            "net": "AGND",
+            "kind": "via",
+            "laser": false
+          },
+          {
+            "x": 95.8,
+            "y": 56.2,
+            "ex": 95.8,
+            "ey": 56.2,
+            "tool": 0.15,
+            "start": 1,
+            "stop": 8,
+            "npth": false,
+            "net": "AGND",
+            "kind": "via",
+            "laser": false
+          }
+        ],
+        "through_to_partial": [
+          0.3139235,
+          {
+            "x": 80.95,
+            "y": 62.6,
+            "ex": 80.95,
+            "ey": 62.6,
+            "tool": 0.15,
+            "start": 2,
+            "stop": 7,
+            "npth": false,
+            "net": "GND",
+            "kind": "via",
+            "laser": false
+          },
+          {
+            "x": 81.185,
+            "y": 63.0,
+            "ex": 81.185,
+            "ey": 63.0,
+            "tool": 0.15,
+            "start": 1,
+            "stop": 8,
+            "npth": false,
+            "net": "ASIC3_DATA3",
+            "kind": "via",
+            "laser": false
+          }
+        ],
+        "laser": [
+          0.2557887,
+          {
+            "x": 104.5,
+            "y": 90.9,
+            "ex": 104.5,
+            "ey": 90.9,
+            "tool": 0.15,
+            "start": 2,
+            "stop": 7,
+            "npth": false,
+            "net": "ASIC3_DATA3",
+            "kind": "via",
+            "laser": false
+          },
+          {
+            "x": 104.85,
+            "y": 90.75,
+            "ex": 104.85,
+            "ey": 90.75,
+            "tool": 0.1,
+            "start": 1,
+            "stop": 2,
+            "npth": false,
+            "net": "ASIC3_DATA3",
+            "kind": "via",
+            "laser": true
+          }
+        ],
+        "same_net_via": [
+          0.25,
+          {
+            "x": 95.4,
+            "y": 56.2,
+            "ex": 95.4,
+            "ey": 56.2,
+            "tool": 0.15,
+            "start": 1,
+            "stop": 8,
+            "npth": false,
+            "net": "AGND",
+            "kind": "via",
+            "laser": false
+          },
+          {
+            "x": 95.8,
+            "y": 56.2,
+            "ex": 95.8,
+            "ey": 56.2,
+            "tool": 0.15,
+            "start": 1,
+            "stop": 8,
+            "npth": false,
+            "net": "AGND",
+            "kind": "via",
+            "laser": false
+          }
+        ]
+      },
+      "web_flags": []
+    }
+  ]
+}

@@ -1,6 +1,8 @@
 # HDMI Extension Board V48 · order V10
 
-Use this revision as a complete set for a fresh DFM review. No order has been placed from this set. Approved by the design owner for prototype fabrication. Confirm stack and connector placement with the fabricator.
+**Archived.** Use [order V11](../order_V11/ORDER_NOTE_FOR_JLC_V48.md) with the corrected connector origins.
+
+Use this revision as a complete set for a fresh DFM review. Archived placement file. Confirm stack and connector placement with the fabricator.
 
 ## Board
 

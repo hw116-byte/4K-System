@@ -1,0 +1,16 @@
+{
+  "title": "Frontend FPGA Board V27",
+  "revision": "V27 · schematic V68 · frame V16 · 14 layers",
+  "sha256": "687a7c29d91362ec0c6b59bc44942e652341d53b5e75fbd90672b0c8917baa48",
+  "defaults": [
+    "F.Cu",
+    "B.Cu"
+  ],
+  "expected": {
+    "copperLayers": 14
+  },
+  "native": "../../../boards/frontend-v27/project/Artix_Frontend_8L_V3.kicad_pcb",
+  "vendor": "../../../presentation/meetings/2026-11-11-v1/assets/layout-viewer/vendor/kicanvas/",
+  "initialPlanes": false,
+  "source_note": "Public KiCad copy. Personal notes removed. Geometry checked against the V27 release."
+}

@@ -1,0 +1,392 @@
+{
+  "count": 396,
+  "slots": 0,
+  "stacks": 0,
+  "stack_points": 0,
+  "conflicts": [],
+  "minima": {
+    "all": [
+      0.19,
+      {
+        "x": 91.983,
+        "y": 121.74,
+        "ex": 91.983,
+        "ey": 121.74,
+        "tool": 0.1,
+        "start": 5,
+        "stop": 6,
+        "npth": false,
+        "net": "/ASIC_VDD_CGEN",
+        "kind": "via",
+        "land": 0.26,
+        "laser": true
+      },
+      {
+        "x": 91.983,
+        "y": 121.45,
+        "ex": 91.983,
+        "ey": 121.45,
+        "tool": 0.1,
+        "start": 5,
+        "stop": 6,
+        "npth": false,
+        "net": "/ASIC_VDD_CGEN",
+        "kind": "via",
+        "land": 0.26,
+        "laser": true
+      }
+    ],
+    "same_net_via": [
+      0.19,
+      {
+        "x": 91.983,
+        "y": 121.74,
+        "ex": 91.983,
+        "ey": 121.74,
+        "tool": 0.1,
+        "start": 5,
+        "stop": 6,
+        "npth": false,
+        "net": "/ASIC_VDD_CGEN",
+        "kind": "via",
+        "land": 0.26,
+        "laser": true
+      },
+      {
+        "x": 91.983,
+        "y": 121.45,
+        "ex": 91.983,
+        "ey": 121.45,
+        "tool": 0.1,
+        "start": 5,
+        "stop": 6,
+        "npth": false,
+        "net": "/ASIC_VDD_CGEN",
+        "kind": "via",
+        "land": 0.26,
+        "laser": true
+      }
+    ],
+    "mechanical": [
+      0.25,
+      {
+        "x": 92.383,
+        "y": 114.1,
+        "ex": 92.383,
+        "ey": 114.1,
+        "tool": 0.15,
+        "start": 1,
+        "stop": 6,
+        "npth": false,
+        "net": "GND",
+        "kind": "via",
+        "land": 0.35,
+        "laser": false
+      },
+      {
+        "x": 92.783,
+        "y": 114.1,
+        "ex": 92.783,
+        "ey": 114.1,
+        "tool": 0.15,
+        "start": 1,
+        "stop": 6,
+        "npth": false,
+        "net": "GND",
+        "kind": "via",
+        "land": 0.35,
+        "laser": false
+      }
+    ],
+    "through_to_partial": [
+      0.3088479,
+      {
+        "x": 91.983,
+        "y": 111.9,
+        "ex": 91.983,
+        "ey": 111.9,
+        "tool": 0.1,
+        "start": 1,
+        "stop": 2,
+        "npth": false,
+        "net": "/ASIC_VDD_CGEN",
+        "kind": "via",
+        "land": 0.26,
+        "laser": true
+      },
+      {
+        "x": 92.383,
+        "y": 112.068,
+        "ex": 92.383,
+        "ey": 112.068,
+        "tool": 0.15,
+        "start": 1,
+        "stop": 6,
+        "npth": false,
+        "net": "GND",
+        "kind": "via",
+        "land": 0.35,
+        "laser": false
+      }
+    ],
+    "different_net_via": [
+      0.3,
+      {
+        "x": 107.183,
+        "y": 111.8,
+        "ex": 107.183,
+        "ey": 111.8,
+        "tool": 0.1,
+        "start": 5,
+        "stop": 6,
+        "npth": false,
+        "net": "/ASIC1_DATA2",
+        "kind": "via",
+        "land": 0.26,
+        "laser": true
+      },
+      {
+        "x": 107.583,
+        "y": 111.8,
+        "ex": 107.583,
+        "ey": 111.8,
+        "tool": 0.1,
+        "start": 5,
+        "stop": 6,
+        "npth": false,
+        "net": "/ASIC1_DATA1",
+        "kind": "via",
+        "land": 0.26,
+        "laser": true
+      }
+    ],
+    "laser": [
+      0.19,
+      {
+        "x": 91.983,
+        "y": 121.74,
+        "ex": 91.983,
+        "ey": 121.74,
+        "tool": 0.1,
+        "start": 5,
+        "stop": 6,
+        "npth": false,
+        "net": "/ASIC_VDD_CGEN",
+        "kind": "via",
+        "land": 0.26,
+        "laser": true
+      },
+      {
+        "x": 91.983,
+        "y": 121.45,
+        "ex": 91.983,
+        "ey": 121.45,
+        "tool": 0.1,
+        "start": 5,
+        "stop": 6,
+        "npth": false,
+        "net": "/ASIC_VDD_CGEN",
+        "kind": "via",
+        "land": 0.26,
+        "laser": true
+      }
+    ]
+  },
+  "web_flags": [],
+  "stack_detail": [],
+  "source": "Option_B_Router_V3.kicad_pcb",
+  "sha256": "99fe4460398e1db1e6f90cb32d39f9edc562bcd03cdfb56803c4677c98c1ae00",
+  "layers": 6,
+  "minimum_track_width": 0.1,
+  "archives": [
+    {
+      "file": "Option_B_Router_V6_Gerbers.zip",
+      "sha256": "9cb2498db24a941ec1b05034dca258f9b82c9d6ffc54b1dd05962b7e77a9bcba",
+      "count": 396,
+      "delta": {
+        "only_CAD": [],
+        "only_ZIP": []
+      },
+      "max_axis_error_mm": 0.0,
+      "stacks": 0,
+      "conflicts": [],
+      "minima": {
+        "all": [
+          0.19,
+          {
+            "x": 91.983,
+            "y": 121.45,
+            "ex": 91.983,
+            "ey": 121.45,
+            "tool": 0.1,
+            "start": 5,
+            "stop": 6,
+            "npth": false,
+            "net": "/ASIC_VDD_CGEN",
+            "kind": "via",
+            "laser": true
+          },
+          {
+            "x": 91.983,
+            "y": 121.74,
+            "ex": 91.983,
+            "ey": 121.74,
+            "tool": 0.1,
+            "start": 5,
+            "stop": 6,
+            "npth": false,
+            "net": "/ASIC_VDD_CGEN",
+            "kind": "via",
+            "laser": true
+          }
+        ],
+        "same_net_via": [
+          0.19,
+          {
+            "x": 91.983,
+            "y": 121.45,
+            "ex": 91.983,
+            "ey": 121.45,
+            "tool": 0.1,
+            "start": 5,
+            "stop": 6,
+            "npth": false,
+            "net": "/ASIC_VDD_CGEN",
+            "kind": "via",
+            "laser": true
+          },
+          {
+            "x": 91.983,
+            "y": 121.74,
+            "ex": 91.983,
+            "ey": 121.74,
+            "tool": 0.1,
+            "start": 5,
+            "stop": 6,
+            "npth": false,
+            "net": "/ASIC_VDD_CGEN",
+            "kind": "via",
+            "laser": true
+          }
+        ],
+        "mechanical": [
+          0.25,
+          {
+            "x": 92.383,
+            "y": 112.068,
+            "ex": 92.383,
+            "ey": 112.068,
+            "tool": 0.15,
+            "start": 1,
+            "stop": 6,
+            "npth": false,
+            "net": "GND",
+            "kind": "via",
+            "laser": false
+          },
+          {
+            "x": 92.783,
+            "y": 112.068,
+            "ex": 92.783,
+            "ey": 112.068,
+            "tool": 0.15,
+            "start": 1,
+            "stop": 6,
+            "npth": false,
+            "net": "GND",
+            "kind": "via",
+            "laser": false
+          }
+        ],
+        "through_to_partial": [
+          0.3088479,
+          {
+            "x": 91.983,
+            "y": 111.9,
+            "ex": 91.983,
+            "ey": 111.9,
+            "tool": 0.1,
+            "start": 1,
+            "stop": 2,
+            "npth": false,
+            "net": "/ASIC_VDD_CGEN",
+            "kind": "via",
+            "laser": true
+          },
+          {
+            "x": 92.383,
+            "y": 112.068,
+            "ex": 92.383,
+            "ey": 112.068,
+            "tool": 0.15,
+            "start": 1,
+            "stop": 6,
+            "npth": false,
+            "net": "GND",
+            "kind": "via",
+            "laser": false
+          }
+        ],
+        "different_net_via": [
+          0.3,
+          {
+            "x": 107.183,
+            "y": 121.57,
+            "ex": 107.183,
+            "ey": 121.57,
+            "tool": 0.1,
+            "start": 5,
+            "stop": 6,
+            "npth": false,
+            "net": "/ASIC1_DATA2",
+            "kind": "via",
+            "laser": true
+          },
+          {
+            "x": 107.583,
+            "y": 121.57,
+            "ex": 107.583,
+            "ey": 121.57,
+            "tool": 0.1,
+            "start": 5,
+            "stop": 6,
+            "npth": false,
+            "net": "/ASIC1_DATA1",
+            "kind": "via",
+            "laser": true
+          }
+        ],
+        "laser": [
+          0.19,
+          {
+            "x": 91.983,
+            "y": 121.45,
+            "ex": 91.983,
+            "ey": 121.45,
+            "tool": 0.1,
+            "start": 5,
+            "stop": 6,
+            "npth": false,
+            "net": "/ASIC_VDD_CGEN",
+            "kind": "via",
+            "laser": true
+          },
+          {
+            "x": 91.983,
+            "y": 121.74,
+            "ex": 91.983,
+            "ey": 121.74,
+            "tool": 0.1,
+            "start": 5,
+            "stop": 6,
+            "npth": false,
+            "net": "/ASIC_VDD_CGEN",
+            "kind": "via",
+            "laser": true
+          }
+        ]
+      },
+      "web_flags": []
+    }
+  ]
+}

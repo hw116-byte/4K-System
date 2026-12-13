@@ -1,0 +1,17 @@
+Frontend 14L V27 DATA in Frame V16
+One board per intact 70 x 70 mm frame. No components on the frame.
+Both sides, 169 placements. Top 44, bottom 125. All 52 BOM lines required.
+Please place all specified parts. Ask before any omission, part change or pad change.
+
+Placement
+Use the attached pin 1 table with the CPL. Coordinates are in mm, absolute Gerber axes in top view. The bottom assembly PDF is mirrored for direct bottom viewing. The CPL includes JLC package offsets and a J3 placement origin adjustment.
+U1 ball A1 is in the upper left in top view at X109.420 Y-106.200. Check orientation in the placement preview before assembly. X-ray the BGA solder joints.
+U7 pin 1 is at X116.580 Y-105.425. USON-8 has eight signal lands only. No paste on the two center bars. Confirm clearance to the four nearby resistors and J3 shield.
+J3 shield tabs use four 0.65 x 1.70 mm plated slots with top paste. Please solder all four.
+Check close spacing at U5, U6 and their neighboring 0201 parts, and U1 clearance.
+J1 and J2 are 1.5 mm Hirose DF40C-70DS-0.4V(51) sockets, C294854. Both pin 1 locations are on the south end. Check seating and local flatness.
+Verify R9 and R54 are 22k C474416. Check R10, R11, R13, R14 and U15 before release. All are essential to the power circuit.
+
+Stencil
+Keep C4, C59 and C89 unpopulated. Mask these three footprints in the bottom stencil, since the inherited bottom paste plot includes the apertures. TP1 through TP56 are bare test points. Leave the nine south half holes free of paste.
+Keep the frame intact. Return the placement preview for review before assembly.

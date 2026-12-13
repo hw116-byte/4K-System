@@ -1,0 +1,2415 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-12T22:16:38",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        },
+        {
+            "description": "Footprint not found in libraries",
+            "key": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint doesn't match copy in library",
+            "key": "lib_footprint_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "schematic_parity": [],
+    "source": "Option_B_LDO_V3.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [AGND] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 98.41,
+                        "y": 156.6
+                    },
+                    "uuid": "42566068-69b0-4c1c-9995-7f45cd2815d0"
+                },
+                {
+                    "description": "Micro via [AGND] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 98.41,
+                        "y": 156.6
+                    },
+                    "uuid": "76adf77b-9315-424b-9ef7-08bd2f93e47e"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [AGND] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 96.2,
+                        "y": 156.48
+                    },
+                    "uuid": "475e7114-ffa2-438c-86c4-626426ab4b75"
+                },
+                {
+                    "description": "Micro via [AGND] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 96.2,
+                        "y": 156.48
+                    },
+                    "uuid": "9f94e1bb-841f-411e-b1a0-20202af65ae8"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [AGND] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 103.9,
+                        "y": 140.6
+                    },
+                    "uuid": "60433bff-1206-4a7c-9810-c0f50f96aa34"
+                },
+                {
+                    "description": "Buried via [AGND] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 103.9,
+                        "y": 140.6
+                    },
+                    "uuid": "708c38de-750e-4675-931a-1058c07ac0e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [AGND] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 100.6,
+                        "y": 148.9
+                    },
+                    "uuid": "673ff620-eef0-4d12-9b76-851dbf0bc765"
+                },
+                {
+                    "description": "Buried via [AGND] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 100.6,
+                        "y": 148.9
+                    },
+                    "uuid": "817ac2b0-e52c-45b7-af10-b324a15abca5"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [AGND] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 96.1,
+                        "y": 155.52
+                    },
+                    "uuid": "844ee6a3-fc37-4c43-9e78-1af68714ac76"
+                },
+                {
+                    "description": "Micro via [AGND] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 96.1,
+                        "y": 155.52
+                    },
+                    "uuid": "b3264197-6dfd-49b4-b638-94e844f05a0e"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [AGND] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 107.9,
+                        "y": 145.6
+                    },
+                    "uuid": "88d2d266-c1d3-4b2b-b314-5418c8cb6b73"
+                },
+                {
+                    "description": "Micro via [AGND] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 107.9,
+                        "y": 145.6
+                    },
+                    "uuid": "8d2f8268-e069-4894-917c-a0b015ec2b28"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [AGND] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 96.925,
+                        "y": 131.3
+                    },
+                    "uuid": "8eaa4040-ce7d-463a-83ed-959e7b39488f"
+                },
+                {
+                    "description": "Micro via [AGND] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 96.925,
+                        "y": 131.3
+                    },
+                    "uuid": "acd7b73a-5cd4-47f7-a594-e14e6072a02c"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [AGND] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 103.6,
+                        "y": 148.9
+                    },
+                    "uuid": "bfdb6f34-8866-4ab5-a7b2-7a7499ef8e49"
+                },
+                {
+                    "description": "Micro via [AGND] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 103.6,
+                        "y": 148.9
+                    },
+                    "uuid": "fcc0cb80-d945-4a89-ba65-becbfe9981b1"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [/Frontend_And_Regulators/VIN_3V3] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 98.975,
+                        "y": 132.889999
+                    },
+                    "uuid": "0cdda4f4-9a41-4707-ac9e-72b3f26df1f7"
+                },
+                {
+                    "description": "Micro via [/Frontend_And_Regulators/VIN_3V3] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 98.975,
+                        "y": 132.889999
+                    },
+                    "uuid": "7454bf34-60cf-43a8-b852-cba892bbe5a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [/Frontend_And_Regulators/VIN_3V3] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 109.3,
+                        "y": 144.65
+                    },
+                    "uuid": "0297f724-ab86-4ac5-8ac0-88ca0232e630"
+                },
+                {
+                    "description": "Buried via [/Frontend_And_Regulators/VIN_3V3] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 109.3,
+                        "y": 144.65
+                    },
+                    "uuid": "108cd651-e651-4910-909b-a43fec816e30"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [/Frontend_And_Regulators/VIN_3V3] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 108.9,
+                        "y": 144.4
+                    },
+                    "uuid": "2fb5f149-36f0-48e8-a606-84d7d9b2074d"
+                },
+                {
+                    "description": "Micro via [/Frontend_And_Regulators/VIN_3V3] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 108.9,
+                        "y": 144.4
+                    },
+                    "uuid": "d86a11a7-55e5-420a-86c7-361b380b165d"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [/Frontend_And_Regulators/VIN_3V3] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 110.22,
+                        "y": 144.61
+                    },
+                    "uuid": "4cb29c9e-9370-4f37-9f46-4c0b938ac7c3"
+                },
+                {
+                    "description": "Micro via [/Frontend_And_Regulators/VIN_3V3] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 110.22,
+                        "y": 144.61
+                    },
+                    "uuid": "afa33fbd-a550-42d7-8913-b25e3e819c7b"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [/Frontend_And_Regulators/VIN_3V3] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 107.25,
+                        "y": 144.21
+                    },
+                    "uuid": "6486fa80-08ef-4204-b8f2-22a4866422b0"
+                },
+                {
+                    "description": "Micro via [/Frontend_And_Regulators/VIN_3V3] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 107.25,
+                        "y": 144.21
+                    },
+                    "uuid": "dcc0e8a0-593a-4068-9453-81e5697e6fd1"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [/Frontend_And_Regulators/VIN_3V3] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 108.4,
+                        "y": 144.4
+                    },
+                    "uuid": "73ea366a-f2fa-447f-8ad1-b43af34e02ef"
+                },
+                {
+                    "description": "Micro via [/Frontend_And_Regulators/VIN_3V3] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 108.4,
+                        "y": 144.4
+                    },
+                    "uuid": "8f355e41-1107-46e1-b3db-6b7489c13bd8"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [/Frontend_And_Regulators/VIN_3V3] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 107.95,
+                        "y": 144.4
+                    },
+                    "uuid": "5c4d5214-e202-4df9-a145-cb66e382ab42"
+                },
+                {
+                    "description": "Buried via [/Frontend_And_Regulators/VIN_3V3] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 107.95,
+                        "y": 144.4
+                    },
+                    "uuid": "7b5a3f3c-1540-4745-a1ff-c03024c87a9f"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [/Frontend_And_Regulators/VIN_3V3] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 107.5,
+                        "y": 144.61
+                    },
+                    "uuid": "9d636ea3-6ca9-4244-932f-d0a5c171b25d"
+                },
+                {
+                    "description": "Micro via [/Frontend_And_Regulators/VIN_3V3] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 107.5,
+                        "y": 144.61
+                    },
+                    "uuid": "ccd7d3d7-d765-4964-9178-7d5b996c5e73"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [/Frontend_And_Regulators/VIN_3V3] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 100.7,
+                        "y": 157.44
+                    },
+                    "uuid": "b678308c-1422-4b6f-9a1b-9538a2ceee16"
+                },
+                {
+                    "description": "Micro via [/Frontend_And_Regulators/VIN_3V3] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 100.7,
+                        "y": 157.44
+                    },
+                    "uuid": "e2da8a9b-3994-4507-af89-2649173b1ee2"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [/Frontend_And_Regulators/VIN_3V3] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 100.85,
+                        "y": 156.1
+                    },
+                    "uuid": "6ce24eb8-01de-4493-b137-cf17201413e0"
+                },
+                {
+                    "description": "Buried via [/Frontend_And_Regulators/VIN_3V3] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 100.85,
+                        "y": 156.1
+                    },
+                    "uuid": "ba8d04ca-7b18-4970-8624-88e533ce2ceb"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [/Frontend_And_Regulators/VIN_3V3] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 103.075,
+                        "y": 132.889999
+                    },
+                    "uuid": "c4d52712-493e-4ac4-8b73-6c54e9fe016e"
+                },
+                {
+                    "description": "Micro via [/Frontend_And_Regulators/VIN_3V3] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 103.075,
+                        "y": 132.889999
+                    },
+                    "uuid": "e26d24e7-fc1d-4067-805a-10bf39b4e79b"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [GND] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 98.5,
+                        "y": 157.26
+                    },
+                    "uuid": "0058d883-e9fd-4234-ba51-65e43c8e55b1"
+                },
+                {
+                    "description": "Micro via [GND] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 98.5,
+                        "y": 157.26
+                    },
+                    "uuid": "59bed65e-22bb-4dfa-b28b-ec7fbfb6b6d8"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [GND] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 92.5,
+                        "y": 139.01
+                    },
+                    "uuid": "11a7e829-90f5-4690-b22d-b54ae2fdd2ea"
+                },
+                {
+                    "description": "Buried via [GND] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 92.5,
+                        "y": 139.01
+                    },
+                    "uuid": "190636fa-4738-4580-95a3-06d455f331f2"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [GND] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 92.383,
+                        "y": 122.58
+                    },
+                    "uuid": "2364a250-2137-4218-bdc7-c696c1c7f093"
+                },
+                {
+                    "description": "Micro via [GND] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 92.383,
+                        "y": 122.58
+                    },
+                    "uuid": "82256c24-1519-4b75-a964-cdded919f268"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [GND] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 109.98,
+                        "y": 133.81
+                    },
+                    "uuid": "2c731832-8922-4e9f-92a4-a94967db4a08"
+                },
+                {
+                    "description": "Micro via [GND] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 109.98,
+                        "y": 133.81
+                    },
+                    "uuid": "72a08480-066c-4b5e-a518-285858c4da80"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [GND] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 103.5,
+                        "y": 154.435
+                    },
+                    "uuid": "58941a70-e3cb-48ab-9bf8-25cf76334649"
+                },
+                {
+                    "description": "Buried via [GND] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 103.5,
+                        "y": 154.435
+                    },
+                    "uuid": "5fcba077-f38a-4b07-8974-e4a22de32847"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [GND] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 106.15,
+                        "y": 128.77
+                    },
+                    "uuid": "51b2b2e5-9a11-49ae-88b7-01e140a6207c"
+                },
+                {
+                    "description": "Buried via [GND] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 106.15,
+                        "y": 128.77
+                    },
+                    "uuid": "6102d512-52c6-4ecb-b596-376b9ef7b387"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [GND] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 92.76,
+                        "y": 136.21
+                    },
+                    "uuid": "622d0d72-f48b-46b0-86af-598278af26be"
+                },
+                {
+                    "description": "Micro via [GND] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 92.76,
+                        "y": 136.21
+                    },
+                    "uuid": "e5f1ee73-e2ba-4bb8-b595-64c0507f790b"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [GND] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 106.95,
+                        "y": 143.83
+                    },
+                    "uuid": "665f3f77-3908-420d-878c-d0c0b807b2ec"
+                },
+                {
+                    "description": "Micro via [GND] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 106.95,
+                        "y": 143.83
+                    },
+                    "uuid": "d167368c-38ff-4998-97d7-95d46be2e574"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [GND] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 104.2,
+                        "y": 154.435
+                    },
+                    "uuid": "746b5862-59ef-4a9d-8257-c72cd7e2a012"
+                },
+                {
+                    "description": "Micro via [GND] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 104.2,
+                        "y": 154.435
+                    },
+                    "uuid": "ef3883eb-4e37-41bc-91ca-f35b40dcede9"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [GND] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 92.783,
+                        "y": 122.85
+                    },
+                    "uuid": "746be92f-f3e0-4292-9010-a9be3daa471b"
+                },
+                {
+                    "description": "Micro via [GND] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 92.783,
+                        "y": 122.85
+                    },
+                    "uuid": "bc83aea9-779c-4ecc-8e70-9a1605789d75"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [GND] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 89.5,
+                        "y": 129.28
+                    },
+                    "uuid": "0ea87029-f6d2-496e-8d14-63d42dfaf4c0"
+                },
+                {
+                    "description": "Buried via [GND] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 89.5,
+                        "y": 129.28
+                    },
+                    "uuid": "7c5be094-5425-423a-9a81-a17d75fe3cc3"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [GND] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 100.36,
+                        "y": 153.77
+                    },
+                    "uuid": "4b92b120-b6c1-4c74-9c20-62e20eea3cba"
+                },
+                {
+                    "description": "Buried via [GND] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 100.36,
+                        "y": 153.77
+                    },
+                    "uuid": "c295ad36-2c8d-49da-bd42-615c3f284160"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [GND] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 107.5,
+                        "y": 143.81
+                    },
+                    "uuid": "d02302d5-882d-4e1b-921e-4dff4a483815"
+                },
+                {
+                    "description": "Micro via [GND] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 107.5,
+                        "y": 143.81
+                    },
+                    "uuid": "e19e6d05-a6dc-4a69-8ca7-20a9bb75b9d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [GND] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 105.9,
+                        "y": 128.419999
+                    },
+                    "uuid": "d06c84b4-7016-46df-af58-43f3ada60767"
+                },
+                {
+                    "description": "Buried via [GND] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 105.9,
+                        "y": 128.419999
+                    },
+                    "uuid": "d3684dfc-9e2a-4f2d-80ab-d355366b3134"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [GND] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 92.383,
+                        "y": 123.12
+                    },
+                    "uuid": "ccd702ae-879b-4328-a883-9217267d8fac"
+                },
+                {
+                    "description": "Buried via [GND] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 92.383,
+                        "y": 123.12
+                    },
+                    "uuid": "d8149916-b3d4-4dd3-9716-ff4ba868e2b0"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [GND] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 122.27
+                    },
+                    "uuid": "4a906d46-1943-4960-b120-3614e8401497"
+                },
+                {
+                    "description": "Buried via [GND] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 122.27
+                    },
+                    "uuid": "dd9113cd-a319-45d7-92c8-32c296f5bf97"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [GND] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 100.65,
+                        "y": 156.53
+                    },
+                    "uuid": "df75051b-dcbe-4733-b1e9-31f57302be99"
+                },
+                {
+                    "description": "Buried via [GND] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 100.65,
+                        "y": 156.53
+                    },
+                    "uuid": "e10a789b-3567-4dff-9550-263608aa6df9"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [GND] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 100.36,
+                        "y": 153.05
+                    },
+                    "uuid": "872b806b-8cc0-477b-b353-1e5251d46fc4"
+                },
+                {
+                    "description": "Buried via [GND] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 100.36,
+                        "y": 153.05
+                    },
+                    "uuid": "e17d0a84-6959-472c-b405-c2a40cb7e5ea"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [GND] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 101.08,
+                        "y": 157.01
+                    },
+                    "uuid": "de7a42f0-200b-4eb0-85f5-c0b406ff5e31"
+                },
+                {
+                    "description": "Buried via [GND] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 101.08,
+                        "y": 157.01
+                    },
+                    "uuid": "ef641414-8a8b-49f7-ab95-c239ffe1243c"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [GND] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 109.8,
+                        "y": 144.865
+                    },
+                    "uuid": "3d4c23ad-47d8-4495-95be-81b40dc261e9"
+                },
+                {
+                    "description": "Buried via [GND] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 109.8,
+                        "y": 144.865
+                    },
+                    "uuid": "faeda694-9646-427c-8283-10b01e7eee2c"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [/Frontend_And_Regulators/VIN_5V] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 90.02,
+                        "y": 137.01
+                    },
+                    "uuid": "489083e6-2913-4df1-86bc-caeb37b3b3fc"
+                },
+                {
+                    "description": "Buried via [/Frontend_And_Regulators/VIN_5V] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 90.02,
+                        "y": 137.01
+                    },
+                    "uuid": "bc311ec8-d567-4bc1-ad80-07c192c47a81"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [ASIC2_DATA8] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 93.983,
+                        "y": 121.675
+                    },
+                    "uuid": "6916ef9c-3588-4818-8154-5b46adf2adf7"
+                },
+                {
+                    "description": "Micro via [ASIC2_DATA8] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 93.983,
+                        "y": 121.675
+                    },
+                    "uuid": "ea1f775c-dd33-4332-8dd5-bb17972102b1"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [ASIC2_DATA8] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 89.76,
+                        "y": 138.21
+                    },
+                    "uuid": "c8905d48-fd56-48f6-bb86-42bb8414f961"
+                },
+                {
+                    "description": "Buried via [ASIC2_DATA8] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 89.76,
+                        "y": 138.21
+                    },
+                    "uuid": "fac79fb3-76b8-4b3d-9880-3d98b6ecd288"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [ASIC2_READ] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 90.02,
+                        "y": 138.61
+                    },
+                    "uuid": "43f46f37-8ac3-4edf-b6c8-58065d961ce2"
+                },
+                {
+                    "description": "Buried via [ASIC2_READ] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 90.02,
+                        "y": 138.61
+                    },
+                    "uuid": "7e8cfde9-9162-4f4d-9592-db0d1f0fc871"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [ASIC2_READ] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 93.583,
+                        "y": 121.435
+                    },
+                    "uuid": "14467c11-fdb7-485b-901e-f9753a55c28a"
+                },
+                {
+                    "description": "Buried via [ASIC2_READ] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 93.583,
+                        "y": 121.435
+                    },
+                    "uuid": "cea85eab-e9bd-4dfd-8102-f083f9cf05a9"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [BOARD1_CLK] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 93.183,
+                        "y": 121.675
+                    },
+                    "uuid": "39791f13-cb15-4b49-95df-89bc74bd97b6"
+                },
+                {
+                    "description": "Micro via [BOARD1_CLK] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 93.183,
+                        "y": 121.675
+                    },
+                    "uuid": "cd9918d1-2dd7-4188-9b66-8c4ef09f19f9"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [ASIC2_DATA2] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 92.655,
+                        "y": 141.01
+                    },
+                    "uuid": "82810340-8489-4971-a75b-81de3bc684be"
+                },
+                {
+                    "description": "Micro via [ASIC2_DATA2] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 92.655,
+                        "y": 141.01
+                    },
+                    "uuid": "d2e02321-c222-4c17-a10d-84ae70da4c1f"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [ASIC2_DATA2] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 97.983,
+                        "y": 121.675
+                    },
+                    "uuid": "7514ff18-d770-4dff-8a1a-eaf771e97083"
+                },
+                {
+                    "description": "Buried via [ASIC2_DATA2] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 97.983,
+                        "y": 121.675
+                    },
+                    "uuid": "ae378e90-511e-4e99-b92a-2f427ef67b23"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [ASIC2_DATA3] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 92.44,
+                        "y": 141.41
+                    },
+                    "uuid": "575e2e28-41fa-4661-affd-06c7109068f7"
+                },
+                {
+                    "description": "Micro via [ASIC2_DATA3] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 92.44,
+                        "y": 141.41
+                    },
+                    "uuid": "f7294ee4-7986-417d-b98e-3bf194e90968"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [ASIC2_DATA3] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 97.583,
+                        "y": 123.2
+                    },
+                    "uuid": "94715dfd-7bc8-43a2-9856-73a02aedd47a"
+                },
+                {
+                    "description": "Micro via [ASIC2_DATA3] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 97.583,
+                        "y": 123.2
+                    },
+                    "uuid": "eedefb62-93d6-4aef-a72c-0ed8d2e761f0"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [ASIC2_DATA4] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 97.183,
+                        "y": 122.955
+                    },
+                    "uuid": "07a76c4e-b6f6-48c0-be76-b15d033bb8ca"
+                },
+                {
+                    "description": "Micro via [ASIC2_DATA4] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 97.183,
+                        "y": 122.955
+                    },
+                    "uuid": "4e4d0dc6-8a32-4e50-b66e-d1875e911439"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [ASIC2_DATA4] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 92.655,
+                        "y": 141.81
+                    },
+                    "uuid": "89f64348-68bd-478e-9f6e-6a4274f61ae9"
+                },
+                {
+                    "description": "Buried via [ASIC2_DATA4] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 92.655,
+                        "y": 141.81
+                    },
+                    "uuid": "de042062-f4e5-4767-b638-0949be8def07"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [STIM_CHIP2_SPI_DL] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 92.44,
+                        "y": 142.21
+                    },
+                    "uuid": "c1127183-087f-417b-a265-39fe95dececb"
+                },
+                {
+                    "description": "Micro via [STIM_CHIP2_SPI_DL] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 92.44,
+                        "y": 142.21
+                    },
+                    "uuid": "f956be80-36f3-4b4f-a130-886b4b7f78ca"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [STIM_CHIP2_SPI_DL] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 96.783,
+                        "y": 123.2
+                    },
+                    "uuid": "b055a4ea-6293-42e7-aacb-808d51ecd1c3"
+                },
+                {
+                    "description": "Buried via [STIM_CHIP2_SPI_DL] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 96.783,
+                        "y": 123.2
+                    },
+                    "uuid": "cad1de67-5dc5-4c69-a84a-418de4336ab4"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [STIM_CHIP2_SPI_DR] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 96.383,
+                        "y": 121.675
+                    },
+                    "uuid": "88a670b0-f8b5-4b94-8226-b8ca981b7c13"
+                },
+                {
+                    "description": "Buried via [STIM_CHIP2_SPI_DR] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 96.383,
+                        "y": 121.675
+                    },
+                    "uuid": "9c7cf969-f8a3-4882-adac-be622bdf3143"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [STIM_CHIP2_SPI_DR] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 92.655,
+                        "y": 142.61
+                    },
+                    "uuid": "1f3b1052-1bd0-4e69-a56f-557d08d4562f"
+                },
+                {
+                    "description": "Buried via [STIM_CHIP2_SPI_DR] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 92.655,
+                        "y": 142.61
+                    },
+                    "uuid": "d906466a-4bfa-4ce5-9c4e-7741a86f1b85"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [ASIC2_SYNC] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 95.983,
+                        "y": 121.435
+                    },
+                    "uuid": "5c4108c8-bf13-49ff-9941-9c97b7389e21"
+                },
+                {
+                    "description": "Buried via [ASIC2_SYNC] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 95.983,
+                        "y": 121.435
+                    },
+                    "uuid": "75030378-11e1-4a67-9599-fd27d0f02e29"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [ASIC2_SYNC] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 92.44,
+                        "y": 143.01
+                    },
+                    "uuid": "a525e79a-48f7-4bce-8f3a-09583883a3d6"
+                },
+                {
+                    "description": "Micro via [ASIC2_SYNC] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 92.44,
+                        "y": 143.01
+                    },
+                    "uuid": "f3b0d25e-ff19-4dbe-b91f-8663dbf12922"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [ASIC2_CLK32MHz_Out] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 95.583,
+                        "y": 121.675
+                    },
+                    "uuid": "a2bf2840-0649-40c3-a525-8e83801b2814"
+                },
+                {
+                    "description": "Micro via [ASIC2_CLK32MHz_Out] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 95.583,
+                        "y": 121.675
+                    },
+                    "uuid": "e318e3c4-ec0a-48d6-847c-aa5d462ea3f7"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [ASIC2_CLK32MHz_Out] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 92.655,
+                        "y": 143.41
+                    },
+                    "uuid": "c1e262b5-8cc4-4693-88c5-fccbe1917031"
+                },
+                {
+                    "description": "Buried via [ASIC2_CLK32MHz_Out] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 92.655,
+                        "y": 143.41
+                    },
+                    "uuid": "f11cdfeb-6885-4b1c-a04f-2b5ba72ff5d6"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [ASIC2_DATA5] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 92.44,
+                        "y": 143.81
+                    },
+                    "uuid": "8f05560b-e420-4c01-8ada-3fce1b348859"
+                },
+                {
+                    "description": "Buried via [ASIC2_DATA5] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 92.44,
+                        "y": 143.81
+                    },
+                    "uuid": "ca21806c-94de-4aaf-b245-01e0d0dda3bb"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [ASIC2_DATA5] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 95.183,
+                        "y": 121.435
+                    },
+                    "uuid": "5ec977a1-68c8-4133-b0a9-6bc0829fac63"
+                },
+                {
+                    "description": "Buried via [ASIC2_DATA5] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 95.183,
+                        "y": 121.435
+                    },
+                    "uuid": "ec0b8ef1-1243-44f0-97e0-c09183b54e9d"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [ASIC2_DATA6] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 94.783,
+                        "y": 121.675
+                    },
+                    "uuid": "a71084f7-6582-411f-b73e-41f7cb8e9c1f"
+                },
+                {
+                    "description": "Micro via [ASIC2_DATA6] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 94.783,
+                        "y": 121.675
+                    },
+                    "uuid": "aee5aed9-99b0-4949-92ef-3ce02f26b7db"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [ASIC2_DATA6] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 92.655,
+                        "y": 144.21
+                    },
+                    "uuid": "4b5a5a1a-280e-4024-8bb7-19eb91dcfc95"
+                },
+                {
+                    "description": "Buried via [ASIC2_DATA6] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 92.655,
+                        "y": 144.21
+                    },
+                    "uuid": "b770c33e-fa69-44e2-bb47-0c6419418288"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [ASIC2_DATA7] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 94.383,
+                        "y": 121.435
+                    },
+                    "uuid": "0419fa48-3c7a-40ef-8ef7-83c2e48fa6b4"
+                },
+                {
+                    "description": "Buried via [ASIC2_DATA7] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 94.383,
+                        "y": 121.435
+                    },
+                    "uuid": "ae10ec25-e52e-495c-87eb-dad669bc97ef"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [ASIC2_DATA7] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 92.44,
+                        "y": 144.61
+                    },
+                    "uuid": "a7ad8732-e776-4cf3-9fc0-c42c8c903ce7"
+                },
+                {
+                    "description": "Buried via [ASIC2_DATA7] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 92.44,
+                        "y": 144.61
+                    },
+                    "uuid": "b8ac2200-8b61-4bba-9662-d9b44557e1b1"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [ASIC2_DATA1] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 92.68,
+                        "y": 122.1
+                    },
+                    "uuid": "15ec98a5-ccfb-40cc-a9b5-715ea4c94c9b"
+                },
+                {
+                    "description": "Buried via [ASIC2_DATA1] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 92.68,
+                        "y": 122.1
+                    },
+                    "uuid": "826325ad-0b63-41f5-a0fb-dbb9bdb13d6a"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [ASIC_VDD_CGEN] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 89.3,
+                        "y": 142.9
+                    },
+                    "uuid": "3697f8d5-92a8-45b3-9bc7-42681e68d987"
+                },
+                {
+                    "description": "Micro via [ASIC_VDD_CGEN] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 89.3,
+                        "y": 142.9
+                    },
+                    "uuid": "5db6561e-18a1-44b5-9a37-c69dac568519"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [ASIC_VDD_CGEN] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 96.925,
+                        "y": 137.45
+                    },
+                    "uuid": "75a987bb-2168-4a93-acce-bf6b62112dc2"
+                },
+                {
+                    "description": "Micro via [ASIC_VDD_CGEN] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 96.925,
+                        "y": 137.45
+                    },
+                    "uuid": "768d17d7-08f7-45ed-b0f5-57e750183118"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [ASIC_VDD_CGEN] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 91.983,
+                        "y": 122.3
+                    },
+                    "uuid": "e0ca0faf-1a8d-4320-a755-20077f265f19"
+                },
+                {
+                    "description": "Micro via [ASIC_VDD_CGEN] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 91.983,
+                        "y": 122.3
+                    },
+                    "uuid": "fb8ad8dd-f151-4de7-ab43-5c44bd40addd"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [ASIC_VDD_CGEN] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 91.983,
+                        "y": 122.85
+                    },
+                    "uuid": "e18a7637-2488-4cd9-be3e-744f7656701c"
+                },
+                {
+                    "description": "Micro via [ASIC_VDD_CGEN] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 91.983,
+                        "y": 122.85
+                    },
+                    "uuid": "f9d4c766-dd6f-4799-b27f-7849b6060b29"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [ASIC_VDD_CGEN] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 96.925,
+                        "y": 138.0
+                    },
+                    "uuid": "b07ac72a-5d8a-4d1a-98eb-2e12e43f0cdd"
+                },
+                {
+                    "description": "Buried via [ASIC_VDD_CGEN] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 96.925,
+                        "y": 138.0
+                    },
+                    "uuid": "e39a4ea8-22be-4c66-9555-068070f0f095"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [ASIC1_READ] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 110.22,
+                        "y": 140.61
+                    },
+                    "uuid": "ae2d1112-d1b9-4a68-8a12-85ec5df237f7"
+                },
+                {
+                    "description": "Micro via [ASIC1_READ] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 110.22,
+                        "y": 140.61
+                    },
+                    "uuid": "ceab07ac-66e1-42f0-a545-23354af5da55"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [ASIC1_DATA8] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 109.98,
+                        "y": 141.01
+                    },
+                    "uuid": "ad635653-e677-4b10-a71c-6140784b8b3b"
+                },
+                {
+                    "description": "Buried via [ASIC1_DATA8] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 109.98,
+                        "y": 141.01
+                    },
+                    "uuid": "c6797f90-ebed-4f0a-acfd-e0d4e66f21e1"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [ASIC_REF_VCM] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 97.69,
+                        "y": 138.52
+                    },
+                    "uuid": "6dfa01af-a1c0-4282-b01a-e76a3ebd672f"
+                },
+                {
+                    "description": "Micro via [ASIC_REF_VCM] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 97.69,
+                        "y": 138.52
+                    },
+                    "uuid": "7a537d35-f242-4c97-b650-f75511cd7b88"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [ASIC_REF_VCM] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 97.69,
+                        "y": 138.03
+                    },
+                    "uuid": "719f430b-db2f-42d9-9c59-272ec73eee91"
+                },
+                {
+                    "description": "Micro via [ASIC_REF_VCM] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 97.69,
+                        "y": 138.03
+                    },
+                    "uuid": "c052ddbe-39b4-4cff-901e-9b3603258458"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [ASIC_REF_VCM] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 98.21,
+                        "y": 138.52
+                    },
+                    "uuid": "879ee0a4-1d36-4203-ab17-b8fb727cbe41"
+                },
+                {
+                    "description": "Micro via [ASIC_REF_VCM] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 98.21,
+                        "y": 138.52
+                    },
+                    "uuid": "ea792ca4-6387-4eef-bdd3-9d14e3ad3b4e"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [ASIC_REF_VCM] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 98.21,
+                        "y": 138.03
+                    },
+                    "uuid": "912c76ff-2617-4a00-8f61-81a079f804c4"
+                },
+                {
+                    "description": "Buried via [ASIC_REF_VCM] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 98.21,
+                        "y": 138.03
+                    },
+                    "uuid": "ca1200b6-4ed2-489e-b6cd-6b72ff450bab"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [ASIC1_DATA7] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 110.22,
+                        "y": 141.41
+                    },
+                    "uuid": "80a0629a-39ef-427f-8a17-56e5e6e93fda"
+                },
+                {
+                    "description": "Buried via [ASIC1_DATA7] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 110.22,
+                        "y": 141.41
+                    },
+                    "uuid": "9d811295-65d2-4533-b12a-094908994a7b"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [ASIC1_DATA6] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 109.98,
+                        "y": 141.81
+                    },
+                    "uuid": "5c2ae3a8-3ff2-48ac-bfe7-5100619f1e1f"
+                },
+                {
+                    "description": "Micro via [ASIC1_DATA6] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 109.98,
+                        "y": 141.81
+                    },
+                    "uuid": "78643d11-a85c-4336-a204-171f3168987d"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [ASIC1_DATA5] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 110.22,
+                        "y": 142.21
+                    },
+                    "uuid": "2da3d974-e37d-4556-a231-04ddcb6885ae"
+                },
+                {
+                    "description": "Buried via [ASIC1_DATA5] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 110.22,
+                        "y": 142.21
+                    },
+                    "uuid": "884c0846-6992-4e48-94d7-44bc6c3962e3"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [ASIC1_CLK32MHz_Out] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 109.98,
+                        "y": 142.61
+                    },
+                    "uuid": "1ba03178-71a3-4ef7-8e95-e7e0165d9b79"
+                },
+                {
+                    "description": "Buried via [ASIC1_CLK32MHz_Out] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 109.98,
+                        "y": 142.61
+                    },
+                    "uuid": "92ffef44-8b1b-4d89-8194-367d9b56616f"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [ASIC1_SYNC] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 110.22,
+                        "y": 143.01
+                    },
+                    "uuid": "6bc5974f-85bd-4b9c-b8b0-281795324cb9"
+                },
+                {
+                    "description": "Buried via [ASIC1_SYNC] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 110.22,
+                        "y": 143.01
+                    },
+                    "uuid": "6d46d6f0-fbec-4742-bac5-7444c130c385"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [ASIC_VDD_FE] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 100.1,
+                        "y": 135.83
+                    },
+                    "uuid": "2fa33ff0-302a-4f38-8286-3468feeb411f"
+                },
+                {
+                    "description": "Micro via [ASIC_VDD_FE] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 100.1,
+                        "y": 135.83
+                    },
+                    "uuid": "7bc7e1cc-8aa5-4e92-a779-167cddf825da"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [ASIC_VDD_FE] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 100.1,
+                        "y": 136.33
+                    },
+                    "uuid": "87567d08-c708-4239-988c-ad37354edd0d"
+                },
+                {
+                    "description": "Micro via [ASIC_VDD_FE] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 100.1,
+                        "y": 136.33
+                    },
+                    "uuid": "d1e4b886-d278-4902-bdad-ddf5c1aa352f"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [ASIC_REF_VDD] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 102.21,
+                        "y": 143.79
+                    },
+                    "uuid": "123a2e91-74a3-42e0-ab4f-baf6d377a5a0"
+                },
+                {
+                    "description": "Buried via [ASIC_REF_VDD] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 102.21,
+                        "y": 143.79
+                    },
+                    "uuid": "72bafa2d-c6a5-4b0c-91b6-3f1577da1500"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [ASIC_REF_VDD] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 102.21,
+                        "y": 143.3
+                    },
+                    "uuid": "43a921f2-86c6-4617-accb-65db68d8e5e7"
+                },
+                {
+                    "description": "Buried via [ASIC_REF_VDD] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 102.21,
+                        "y": 143.3
+                    },
+                    "uuid": "7c5ff4b5-0a33-4aae-b78a-27183112b92a"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [ASIC_REF_VDD] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 101.69,
+                        "y": 143.3
+                    },
+                    "uuid": "7e9c63ae-aaef-4144-a935-b98333978e90"
+                },
+                {
+                    "description": "Micro via [ASIC_REF_VDD] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 101.69,
+                        "y": 143.3
+                    },
+                    "uuid": "c7e3d59f-9d6b-416b-89f9-6c8089c834c7"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [ASIC_REF_VDD] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 101.69,
+                        "y": 143.79
+                    },
+                    "uuid": "0668e2f7-9685-4c04-b623-9c966cb49436"
+                },
+                {
+                    "description": "Buried via [ASIC_REF_VDD] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 101.69,
+                        "y": 143.79
+                    },
+                    "uuid": "a221521e-a602-47c4-895e-105d063c2a77"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [ASIC_VSS10] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 104.55,
+                        "y": 131.3
+                    },
+                    "uuid": "2d988c7f-02f1-43ce-9d68-938e2d512662"
+                },
+                {
+                    "description": "Buried via [ASIC_VSS10] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 104.55,
+                        "y": 131.3
+                    },
+                    "uuid": "b1ce7330-09e5-43d7-9572-7d0bde9670b2"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [ASIC3_DATA6] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 105.43,
+                        "y": 139.01
+                    },
+                    "uuid": "35b20a54-565e-410a-8623-b6d7fe2809d3"
+                },
+                {
+                    "description": "Buried via [ASIC3_DATA6] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 105.43,
+                        "y": 139.01
+                    },
+                    "uuid": "7cfe5f74-cb80-443f-af38-de07e313eca0"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [STIM_CHIP1_SPI_DR] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 103.183,
+                        "y": 122.257
+                    },
+                    "uuid": "150a3e93-fe1b-43cb-8035-8908327650ca"
+                },
+                {
+                    "description": "Buried via [STIM_CHIP1_SPI_DR] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 103.183,
+                        "y": 122.257
+                    },
+                    "uuid": "2f6ed004-f7f1-4d26-b25a-047433e384ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [STIM_CHIP1_SPI_DL] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 103.583,
+                        "y": 121.675
+                    },
+                    "uuid": "5f82fa23-1f16-402d-9c88-17fd4dbad910"
+                },
+                {
+                    "description": "Micro via [STIM_CHIP1_SPI_DL] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 103.583,
+                        "y": 121.675
+                    },
+                    "uuid": "8aa2bf43-85fa-476f-9379-bd200da7f14a"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [BOARD1_SPI_LATCH] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 105.22,
+                        "y": 140.21
+                    },
+                    "uuid": "65f0278f-c05d-45a6-90e0-d68ee844a8cb"
+                },
+                {
+                    "description": "Buried via [BOARD1_SPI_LATCH] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 105.22,
+                        "y": 140.21
+                    },
+                    "uuid": "b398a495-166d-4b41-a3d0-88432455763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [BOARD1_SPI_LATCH] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 103.983,
+                        "y": 121.435
+                    },
+                    "uuid": "313db187-c00c-4ffe-8461-3e731e242b54"
+                },
+                {
+                    "description": "Buried via [BOARD1_SPI_LATCH] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 103.983,
+                        "y": 121.435
+                    },
+                    "uuid": "d1ff693e-5fa5-4dba-b8a0-d413d4d676e5"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [BOARD1_SPI_CLK] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 105.22,
+                        "y": 141.01
+                    },
+                    "uuid": "068a2448-732e-4d2b-bc66-cb71d7fc8c23"
+                },
+                {
+                    "description": "Buried via [BOARD1_SPI_CLK] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 105.22,
+                        "y": 141.01
+                    },
+                    "uuid": "21f582f4-96ae-4697-a902-dbaea9a5dd51"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [BOARD1_SPI_CLK] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 104.383,
+                        "y": 121.675
+                    },
+                    "uuid": "149b7bda-0a8f-4302-9392-e5cb48ade62e"
+                },
+                {
+                    "description": "Buried via [BOARD1_SPI_CLK] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 104.383,
+                        "y": 121.675
+                    },
+                    "uuid": "6500c3e8-7240-4303-a328-2436e972a668"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [FE_RESET_SHARED] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 105.43,
+                        "y": 141.41
+                    },
+                    "uuid": "7cf9e7f0-8b67-4689-99e7-6e6d0c858866"
+                },
+                {
+                    "description": "Buried via [FE_RESET_SHARED] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 105.43,
+                        "y": 141.41
+                    },
+                    "uuid": "ad35c1c0-a606-4fa1-8d2c-e5efd7572ebd"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [IMP_TST_SHARED] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 105.22,
+                        "y": 141.81
+                    },
+                    "uuid": "7161644e-c4ff-46d6-9040-22dd1fc041cc"
+                },
+                {
+                    "description": "Buried via [IMP_TST_SHARED] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 105.22,
+                        "y": 141.81
+                    },
+                    "uuid": "df7f20d8-c07e-4d99-9654-2b159dbcfaac"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [CHIP_RESET_SHARED] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 105.43,
+                        "y": 142.21
+                    },
+                    "uuid": "44597151-881f-4b7f-ad87-475736d40219"
+                },
+                {
+                    "description": "Buried via [CHIP_RESET_SHARED] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 105.43,
+                        "y": 142.21
+                    },
+                    "uuid": "ea17a9a1-6f01-41d7-b549-88682a831f57"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [ASIC1_DATA4] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 106.383,
+                        "y": 121.435
+                    },
+                    "uuid": "1701964f-5431-443a-b063-b8837ebc82e7"
+                },
+                {
+                    "description": "Micro via [ASIC1_DATA4] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 106.383,
+                        "y": 121.435
+                    },
+                    "uuid": "80791a88-257d-4835-b73e-815ab3740e10"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [ASIC1_DATA3] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 106.783,
+                        "y": 121.675
+                    },
+                    "uuid": "65c8af41-f40b-4b6c-ba44-a0b3d57cb0c4"
+                },
+                {
+                    "description": "Micro via [ASIC1_DATA3] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 106.783,
+                        "y": 121.675
+                    },
+                    "uuid": "84796f23-d356-425e-b4cb-064c1b26982c"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [ASIC1_DATA2] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 107.183,
+                        "y": 121.435
+                    },
+                    "uuid": "2ee2abe3-0b02-45c4-b856-380299490ce8"
+                },
+                {
+                    "description": "Micro via [ASIC1_DATA2] on L1_DATA_TOP_A - L2_DATA_TOP_B",
+                    "pos": {
+                        "x": 107.183,
+                        "y": 121.435
+                    },
+                    "uuid": "a3f031f1-a79b-4aa0-8ea3-560d1154210a"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [/Frontend_And_Regulators/STIM_PRE_NEG] on L2_DATA_TOP_B - L9_DATA_BOT_B",
+                    "pos": {
+                        "x": 109.37,
+                        "y": 146.95
+                    },
+                    "uuid": "01c0defa-aa4f-4b45-8456-df556d3fc1d2"
+                },
+                {
+                    "description": "Micro via [/Frontend_And_Regulators/STIM_PRE_NEG] on L9_DATA_BOT_B - L10_DATA_BOT_A",
+                    "pos": {
+                        "x": 109.37,
+                        "y": 146.95
+                    },
+                    "uuid": "20153fd9-1203-4b3a-ace6-4003ec17efa9"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        }
+    ]
+}

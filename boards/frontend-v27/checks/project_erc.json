@@ -1,0 +1,55 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-13T08:26:48",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/e23c2eb3-37e9-4a5e-a927-86e4885d6e2f",
+            "violations": [
+                {
+                    "comment": "V67 PG_AUX_1V8 joins U3 PG (pin 12), U4 EN (pin 4) and R66 (10k to VIN_3V3). The passive pull-up is not an ERC output. MPS MPM3833C Rev 1.0 p.12. Confirm startup sequencing on hardware.",
+                    "description": "Input pin not driven by any Output pins",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 4 [EN, Input, Line]",
+                            "pos": {
+                                "x": 15.05585,
+                                "y": 9.7282
+                            },
+                            "uuid": "888a7fce-4879-49c0-990c-717c6c1596af"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                }
+            ]
+        }
+    ],
+    "source": "Artix_Frontend_8L_V3.kicad_sch"
+}

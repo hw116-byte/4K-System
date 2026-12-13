@@ -1,0 +1,2392 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-13T08:26:47",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "schematic_parity": [],
+    "source": "Artix_Frontend_8L_V3.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [VCCAUX_1V8] on L14-Bottom, length 0.7000 mm",
+                    "pos": {
+                        "x": 116.22,
+                        "y": 110.3
+                    },
+                    "uuid": "c7db1120-f716-42a5-a214-da20486bc4c6"
+                },
+                {
+                    "description": "Micro via [VCCAUX_1V8] on L13-GND - L14-Bottom",
+                    "pos": {
+                        "x": 116.215,
+                        "y": 111.0
+                    },
+                    "uuid": "c989303c-37f1-46ab-9009-a35a87b83e57"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [GND] on L1-Top, length 1.4050 mm",
+                    "pos": {
+                        "x": 104.55,
+                        "y": 103.705
+                    },
+                    "uuid": "7c214536-af70-45fd-8d92-bb5efaea7ec2"
+                },
+                {
+                    "description": "Micro via [GND] on L1-Top - L2-GND",
+                    "pos": {
+                        "x": 104.535,
+                        "y": 103.5983
+                    },
+                    "uuid": "622fd170-fc5c-4f50-b4b3-1cca799f31f1"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [GND] on L1-Top, length 0.2970 mm",
+                    "pos": {
+                        "x": 104.76,
+                        "y": 103.915
+                    },
+                    "uuid": "b028a587-24fe-41a2-97de-7ccf77d911ee"
+                },
+                {
+                    "description": "Micro via [GND] on L1-Top - L2-GND",
+                    "pos": {
+                        "x": 104.535,
+                        "y": 103.5983
+                    },
+                    "uuid": "622fd170-fc5c-4f50-b4b3-1cca799f31f1"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [1V4_GTP_IN] on L14-Bottom, length 0.2828 mm",
+                    "pos": {
+                        "x": 108.12,
+                        "y": 119.9
+                    },
+                    "uuid": "c3274de3-3117-4fee-85ff-b3f50556ed6e"
+                },
+                {
+                    "description": "Micro via [1V4_GTP_IN] on L13-GND - L14-Bottom",
+                    "pos": {
+                        "x": 107.885,
+                        "y": 119.8
+                    },
+                    "uuid": "9ed3dc54-ba0c-4081-9869-59780d479d92"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [VIN_3V3] on L14-Bottom, length 0.7000 mm",
+                    "pos": {
+                        "x": 103.22,
+                        "y": 105.72
+                    },
+                    "uuid": "8af26e08-a920-4daf-bae0-3f4fdb4a73c1"
+                },
+                {
+                    "description": "Micro via [VIN_3V3] on L13-GND - L14-Bottom",
+                    "pos": {
+                        "x": 103.205,
+                        "y": 105.77
+                    },
+                    "uuid": "64ef4c80-43fa-4326-90a3-afc4e364151a"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [VIN_3V3] on L14-Bottom, length 1.0000 mm",
+                    "pos": {
+                        "x": 115.02,
+                        "y": 118.4
+                    },
+                    "uuid": "a91c3db6-afb8-4660-b477-ceca6109f317"
+                },
+                {
+                    "description": "Micro via [VIN_3V3] on L13-GND - L14-Bottom",
+                    "pos": {
+                        "x": 113.94,
+                        "y": 118.495
+                    },
+                    "uuid": "64dd147e-c074-45ea-a5e7-b9030cfb0437"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [VCCO_1V5] on L1-Top, length 1.2050 mm",
+                    "pos": {
+                        "x": 102.95,
+                        "y": 118.86
+                    },
+                    "uuid": "345d7849-c0cf-427c-9d06-131a92b61f18"
+                },
+                {
+                    "description": "Micro via [VCCO_1V5] on L1-Top - L2-GND",
+                    "pos": {
+                        "x": 102.95,
+                        "y": 118.935
+                    },
+                    "uuid": "97b29c01-9843-4003-97d7-51d9c3610647"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [VCCO_1V5] on L1-Top, length 0.6364 mm",
+                    "pos": {
+                        "x": 102.95,
+                        "y": 118.86
+                    },
+                    "uuid": "6fda803b-002f-4a0e-a3a3-abd12564c9d8"
+                },
+                {
+                    "description": "Micro via [VCCO_1V5] on L1-Top - L2-GND",
+                    "pos": {
+                        "x": 102.95,
+                        "y": 118.935
+                    },
+                    "uuid": "97b29c01-9843-4003-97d7-51d9c3610647"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [VCCO_1V5] on L1-Top, length 0.3041 mm",
+                    "pos": {
+                        "x": 103.165,
+                        "y": 120.28
+                    },
+                    "uuid": "d5a6b1cf-13b3-4706-ab5c-4154320788e9"
+                },
+                {
+                    "description": "Micro via [VCCO_1V5] on L1-Top - L2-GND",
+                    "pos": {
+                        "x": 102.94,
+                        "y": 119.9633
+                    },
+                    "uuid": "f6798e34-1142-4423-add4-3932830689e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [MGTAVCC_1V0] on L14-Bottom, length 0.7000 mm",
+                    "pos": {
+                        "x": 117.92,
+                        "y": 119.9
+                    },
+                    "uuid": "44254e6a-cad8-483d-8363-9d09662a16ec"
+                },
+                {
+                    "description": "Micro via [MGTAVCC_1V0] on L13-GND - L14-Bottom",
+                    "pos": {
+                        "x": 117.955,
+                        "y": 119.92
+                    },
+                    "uuid": "dd6b39e6-fe2a-400b-8fe7-87490f83928c"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [MGTAVCC_1V0] on L14-Bottom, length 0.5000 mm",
+                    "pos": {
+                        "x": 117.92,
+                        "y": 119.4
+                    },
+                    "uuid": "6ad9f36b-3ff7-4b6e-9e77-6f13a8d9c800"
+                },
+                {
+                    "description": "Micro via [MGTAVCC_1V0] on L13-GND - L14-Bottom",
+                    "pos": {
+                        "x": 117.955,
+                        "y": 119.92
+                    },
+                    "uuid": "dd6b39e6-fe2a-400b-8fe7-87490f83928c"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [MGTAVCC_1V0] on L14-Bottom, length 0.4243 mm",
+                    "pos": {
+                        "x": 118.62,
+                        "y": 119.9
+                    },
+                    "uuid": "7c1dc1e3-3497-42ed-8196-6f725b538a7c"
+                },
+                {
+                    "description": "Micro via [MGTAVCC_1V0] on L13-GND - L14-Bottom",
+                    "pos": {
+                        "x": 118.945,
+                        "y": 120.16
+                    },
+                    "uuid": "9db52884-939d-4311-a9ed-e9b81293a0b0"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [MGTAVCC_1V0] on L14-Bottom, length 0.6000 mm",
+                    "pos": {
+                        "x": 118.82,
+                        "y": 119.5
+                    },
+                    "uuid": "895322b6-1848-4b62-86cb-2045cd861c59"
+                },
+                {
+                    "description": "Micro via [MGTAVCC_1V0] on L13-GND - L14-Bottom",
+                    "pos": {
+                        "x": 118.785,
+                        "y": 119.455
+                    },
+                    "uuid": "743edaf0-0dea-4374-bf7c-2eab652e89a8"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [MGTAVCC_1V0] on L14-Bottom, length 0.1414 mm",
+                    "pos": {
+                        "x": 118.82,
+                        "y": 120.1
+                    },
+                    "uuid": "c4901ecf-989a-468c-8d5f-678ec067030e"
+                },
+                {
+                    "description": "Micro via [MGTAVCC_1V0] on L13-GND - L14-Bottom",
+                    "pos": {
+                        "x": 118.945,
+                        "y": 120.16
+                    },
+                    "uuid": "9db52884-939d-4311-a9ed-e9b81293a0b0"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [VCCINT_1V0] on L1-Top, length 1.1300 mm",
+                    "pos": {
+                        "x": 102.95,
+                        "y": 114.195
+                    },
+                    "uuid": "9b3b968f-d9bf-4bdc-9d87-79ce0cbb291c"
+                },
+                {
+                    "description": "Micro via [VCCINT_1V0] on L1-Top - L2-GND",
+                    "pos": {
+                        "x": 102.94,
+                        "y": 114.0933
+                    },
+                    "uuid": "e7f8bfda-feb1-4e3c-8afc-993b62ca394c"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [VCCINT_1V0] on L1-Top, length 0.3041 mm",
+                    "pos": {
+                        "x": 103.165,
+                        "y": 114.41
+                    },
+                    "uuid": "d5f01e8a-da99-4a2a-8d8b-f25fd091bfc5"
+                },
+                {
+                    "description": "Micro via [VCCINT_1V0] on L1-Top - L2-GND",
+                    "pos": {
+                        "x": 102.94,
+                        "y": 114.0933
+                    },
+                    "uuid": "e7f8bfda-feb1-4e3c-8afc-993b62ca394c"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [FPGA_QSPI_DQ0] on L14-Bottom, length 0.5000 mm",
+                    "pos": {
+                        "x": 113.72,
+                        "y": 105.4
+                    },
+                    "uuid": "477ca610-aa09-4251-8583-2611787ae18b"
+                },
+                {
+                    "description": "Micro via [FPGA_QSPI_DQ0] on L13-GND - L14-Bottom",
+                    "pos": {
+                        "x": 113.73,
+                        "y": 105.45
+                    },
+                    "uuid": "920a08b5-9b6d-4166-b95e-30071f7741e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [EN_GTPWR_1V5] on L14-Bottom, length 0.5657 mm",
+                    "pos": {
+                        "x": 117.52,
+                        "y": 115.6
+                    },
+                    "uuid": "9403cc0c-eb74-4a00-985e-77ad03e90359"
+                },
+                {
+                    "description": "Micro via [EN_GTPWR_1V5] on L13-GND - L14-Bottom",
+                    "pos": {
+                        "x": 117.55,
+                        "y": 115.575
+                    },
+                    "uuid": "4cdcf874-2f54-4ec2-9ea0-37c918cfe4fd"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [SWITCHED_3V3] on L14-Bottom, length 0.7071 mm",
+                    "pos": {
+                        "x": 114.12,
+                        "y": 114.7
+                    },
+                    "uuid": "22f3ae6a-efaa-4ad4-a34b-312b4a060b9d"
+                },
+                {
+                    "description": "Micro via [SWITCHED_3V3] on L13-GND - L14-Bottom",
+                    "pos": {
+                        "x": 114.625,
+                        "y": 114.2
+                    },
+                    "uuid": "99161856-705b-4ae3-a9fa-f5ca3686de1e"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [FLASH_READY_SENSE] on L14-Bottom, length 0.1414 mm",
+                    "pos": {
+                        "x": 109.92,
+                        "y": 103.7
+                    },
+                    "uuid": "7058c45d-548c-4989-92cc-45d8f65dae55"
+                },
+                {
+                    "description": "Micro via [FLASH_READY_SENSE] on L13-GND - L14-Bottom",
+                    "pos": {
+                        "x": 110.05,
+                        "y": 103.625
+                    },
+                    "uuid": "63cf1135-f046-437f-a47c-b54ec208a448"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [VCCAUX_1V8] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 116.4,
+                        "y": 114.4
+                    },
+                    "uuid": "006dd870-e584-5e70-b9ca-4d5ffb3361d2"
+                },
+                {
+                    "description": "Micro via [VCCAUX_1V8] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 116.4,
+                        "y": 114.4
+                    },
+                    "uuid": "c55a3c95-6db4-5e39-9645-90a0530d7729"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [VCCAUX_1V8] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 118.7,
+                        "y": 114.765
+                    },
+                    "uuid": "13c69006-16f1-5d24-b851-dd3c00684d10"
+                },
+                {
+                    "description": "Micro via [VCCAUX_1V8] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 118.7,
+                        "y": 114.765
+                    },
+                    "uuid": "4e144c2c-8c58-54d7-a5f7-24068f545846"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [VCCAUX_1V8] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 107.03,
+                        "y": 99.4
+                    },
+                    "uuid": "2494e61d-8c2c-4a3c-90f6-909fff36a628"
+                },
+                {
+                    "description": "Micro via [VCCAUX_1V8] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 107.03,
+                        "y": 99.4
+                    },
+                    "uuid": "d3160426-93b9-4ff0-9568-b893d238752f"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [VCCAUX_1V8] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 118.22,
+                        "y": 109.675
+                    },
+                    "uuid": "2aa2918a-b741-4cac-9fd5-5c0f4d300f8b"
+                },
+                {
+                    "description": "Micro via [VCCAUX_1V8] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 118.22,
+                        "y": 109.675
+                    },
+                    "uuid": "bc509f41-0182-4e3b-bab1-a8b0da5b595f"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [VCCAUX_1V8] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 116.9,
+                        "y": 101.825
+                    },
+                    "uuid": "2ee01fb4-bda1-4a11-a35f-866cd66a01e1"
+                },
+                {
+                    "description": "Micro via [VCCAUX_1V8] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 116.9,
+                        "y": 101.825
+                    },
+                    "uuid": "a0120c03-eade-4828-9fbf-ba15e9b2f644"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [VCCAUX_1V8] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 116.215,
+                        "y": 111.0
+                    },
+                    "uuid": "449ab713-c426-44a8-9e4d-adb2ee923b5c"
+                },
+                {
+                    "description": "Micro via [VCCAUX_1V8] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 116.215,
+                        "y": 111.0
+                    },
+                    "uuid": "ba32dc3f-5026-4cf3-a307-e6c84606a2ad"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [VCCAUX_1V8] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 109.17,
+                        "y": 104.71
+                    },
+                    "uuid": "89988e2c-abf5-4cd8-9f8f-e7f64d82ac73"
+                },
+                {
+                    "description": "Micro via [VCCAUX_1V8] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 109.17,
+                        "y": 104.71
+                    },
+                    "uuid": "f2488e23-4bf0-4d65-986e-5c3c0e1a4bb2"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [VCCAUX_1V8] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 117.635,
+                        "y": 114.25
+                    },
+                    "uuid": "b5d721f9-3de3-460c-9db6-4c4f9d6adb99"
+                },
+                {
+                    "description": "Micro via [VCCAUX_1V8] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 117.635,
+                        "y": 114.25
+                    },
+                    "uuid": "b9cbb2a5-8839-413f-a439-9ba2c4d2fa6b"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [VCCAUX_1V8] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 116.62,
+                        "y": 109.4
+                    },
+                    "uuid": "5669ddc1-b1e3-491a-a5bb-2e510860b62b"
+                },
+                {
+                    "description": "Buried via [VCCAUX_1V8] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 116.62,
+                        "y": 109.4
+                    },
+                    "uuid": "c137c136-c3fd-42d1-9d33-6bdd04947afc"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [VCCAUX_1V8] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 110.88,
+                        "y": 102.225
+                    },
+                    "uuid": "60db8955-acc8-4ebc-ad41-b9e3af0d9169"
+                },
+                {
+                    "description": "Buried via [VCCAUX_1V8] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 110.88,
+                        "y": 102.225
+                    },
+                    "uuid": "d6f8b681-d5e1-4eb9-a20c-036a075bd49d"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [VCCAUX_1V8] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 118.6,
+                        "y": 107.175
+                    },
+                    "uuid": "1546db24-b47f-4234-9630-49105ebd555e"
+                },
+                {
+                    "description": "Buried via [VCCAUX_1V8] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 118.6,
+                        "y": 107.175
+                    },
+                    "uuid": "e383f940-2136-4206-afa4-2a174d136f5c"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [VCCAUX_1V8] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 115.585,
+                        "y": 103.5
+                    },
+                    "uuid": "bd17a729-e56b-4e9f-9b86-c897e363b182"
+                },
+                {
+                    "description": "Buried via [VCCAUX_1V8] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 115.585,
+                        "y": 103.5
+                    },
+                    "uuid": "f423a85d-fe16-43ee-9002-2c69f5cd496b"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [GND] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 122.22,
+                        "y": 112.6
+                    },
+                    "uuid": "1fa41f55-1e7a-4cf0-820b-41bbeb651e06"
+                },
+                {
+                    "description": "Micro via [GND] on L3-Power - L4-Power",
+                    "pos": {
+                        "x": 122.22,
+                        "y": 112.6
+                    },
+                    "uuid": "a1f877d1-28e0-4d81-a3be-29939e800f7d"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [GND] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 122.22,
+                        "y": 112.6
+                    },
+                    "uuid": "1fa41f55-1e7a-4cf0-820b-41bbeb651e06"
+                },
+                {
+                    "description": "Micro via [GND] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 122.22,
+                        "y": 112.6
+                    },
+                    "uuid": "e842b242-cbf1-42f2-bc33-abdc8eb08bfe"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [GND] on L3-Power - L4-Power",
+                    "pos": {
+                        "x": 119.82,
+                        "y": 113.4
+                    },
+                    "uuid": "56ba0c09-68e5-421e-8676-893ea8f070a1"
+                },
+                {
+                    "description": "Buried via [GND] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 119.82,
+                        "y": 113.4
+                    },
+                    "uuid": "8f64817e-5483-4414-abad-81c447886dc9"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [GND] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 119.82,
+                        "y": 113.4
+                    },
+                    "uuid": "7011be75-5797-40e1-93ca-470197775389"
+                },
+                {
+                    "description": "Buried via [GND] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 119.82,
+                        "y": 113.4
+                    },
+                    "uuid": "8f64817e-5483-4414-abad-81c447886dc9"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [GND] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 118.89,
+                        "y": 117.02
+                    },
+                    "uuid": "9053d34c-0aca-4510-b02a-e3c5b34e8fe8"
+                },
+                {
+                    "description": "Micro via [GND] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 118.89,
+                        "y": 117.02
+                    },
+                    "uuid": "a2a59421-b4d6-4329-9c37-ca238a0b0810"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [GND] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 119.0,
+                        "y": 97.4
+                    },
+                    "uuid": "90d1fb5a-e39f-4f7d-a757-45851a4f0c0e"
+                },
+                {
+                    "description": "Micro via [GND] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 119.0,
+                        "y": 97.4
+                    },
+                    "uuid": "e7a50c29-397d-4b12-b13a-dfdaa89915bf"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [GND] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 98.4
+                    },
+                    "uuid": "a4a6913d-060a-4e0c-b0a3-5457ee1563f8"
+                },
+                {
+                    "description": "Buried via [GND] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 98.4
+                    },
+                    "uuid": "aa58202e-7f77-410b-aa31-0a0b40785809"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [GND] on L3-Power - L4-Power",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 112.4
+                    },
+                    "uuid": "3ffbdba8-6665-4194-92a9-8b604a95b11f"
+                },
+                {
+                    "description": "Buried via [GND] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 112.4
+                    },
+                    "uuid": "dd79d968-5194-4608-880c-5166b01d3514"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [GND] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 112.4
+                    },
+                    "uuid": "968d4814-df4b-4735-8980-5b321de2a256"
+                },
+                {
+                    "description": "Buried via [GND] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 112.4
+                    },
+                    "uuid": "dd79d968-5194-4608-880c-5166b01d3514"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [1V4_GTP_IN] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 114.655,
+                        "y": 119.57
+                    },
+                    "uuid": "0fafc84a-55e3-4edf-8207-a7e2908bce23"
+                },
+                {
+                    "description": "Buried via [1V4_GTP_IN] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 114.655,
+                        "y": 119.57
+                    },
+                    "uuid": "ff5f2af5-01ae-42bc-be8c-4b3bc218558a"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [VIN_3V3] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 120.31,
+                        "y": 100.825
+                    },
+                    "uuid": "03f39b79-d293-45d9-ab64-a55ebec73b15"
+                },
+                {
+                    "description": "Micro via [VIN_3V3] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 120.31,
+                        "y": 100.825
+                    },
+                    "uuid": "6e3d6245-f124-469b-b71b-222afa4e4243"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [VIN_3V3] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 105.62,
+                        "y": 105.02
+                    },
+                    "uuid": "12e7532f-df54-47ba-9688-b7da1da6d6ee"
+                },
+                {
+                    "description": "Micro via [VIN_3V3] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 105.62,
+                        "y": 105.02
+                    },
+                    "uuid": "3cbcc46f-1031-43fb-864a-2393ea0bbba0"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [VIN_3V3] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 105.32,
+                        "y": 121.0
+                    },
+                    "uuid": "3f7fec0a-bd17-41d9-b7cb-61b511169a04"
+                },
+                {
+                    "description": "Micro via [VIN_3V3] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 105.32,
+                        "y": 121.0
+                    },
+                    "uuid": "fb31b2e7-17df-4e6d-b31f-25f88d07f39d"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [VIN_3V3] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 103.205,
+                        "y": 105.77
+                    },
+                    "uuid": "6339991c-1cd4-4e7c-93c3-0e56429a7ed6"
+                },
+                {
+                    "description": "Micro via [VIN_3V3] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 103.205,
+                        "y": 105.77
+                    },
+                    "uuid": "9b37b64e-520b-4ef1-9df3-86981967899a"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [VIN_3V3] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 110.675,
+                        "y": 98.55
+                    },
+                    "uuid": "4765b701-c439-4082-b998-baaa47e32267"
+                },
+                {
+                    "description": "Buried via [VIN_3V3] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 110.675,
+                        "y": 98.55
+                    },
+                    "uuid": "8286ba63-4ee1-4b96-a282-ade6469a2c84"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [VIN_3V3] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 119.6,
+                        "y": 99.5
+                    },
+                    "uuid": "4f6339f8-56a1-4a47-ba9c-4f342e13a221"
+                },
+                {
+                    "description": "Buried via [VIN_3V3] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 119.6,
+                        "y": 99.5
+                    },
+                    "uuid": "8cb1cc70-245a-4bf3-be40-3f77a238c41e"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [VIN_3V3] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 113.0,
+                        "y": 97.4
+                    },
+                    "uuid": "d4ecb5a2-02e3-4428-953f-cd62ad3168c9"
+                },
+                {
+                    "description": "Buried via [VIN_3V3] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 113.0,
+                        "y": 97.4
+                    },
+                    "uuid": "d588bc5c-80b6-4135-97c3-a49f1868cf7f"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [VIN_3V3] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 103.22,
+                        "y": 105.02
+                    },
+                    "uuid": "5aa9b8ef-8af4-4e3d-8acf-4926fe9e9ea4"
+                },
+                {
+                    "description": "Buried via [VIN_3V3] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 103.22,
+                        "y": 105.02
+                    },
+                    "uuid": "d8da4b82-7ad3-44ff-baf3-41c219310adb"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [VIN_3V3] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 110.4,
+                        "y": 100.226
+                    },
+                    "uuid": "e8566c42-2d03-4c52-ac5a-f3957a059329"
+                },
+                {
+                    "description": "Buried via [VIN_3V3] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 110.4,
+                        "y": 100.226
+                    },
+                    "uuid": "fc6c1fdb-74c9-402c-a27d-8b8dc931594f"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [VIN_3V3] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 106.02,
+                        "y": 105.02
+                    },
+                    "uuid": "18290b9b-3267-44dc-aae1-d84fb7f1ba56"
+                },
+                {
+                    "description": "Buried via [VIN_3V3] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 106.02,
+                        "y": 105.02
+                    },
+                    "uuid": "fd339a56-a06b-498a-9805-1c7d888da6f9"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [VCCO_1V5] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 103.21,
+                        "y": 97.825
+                    },
+                    "uuid": "022c75c5-31f7-4caa-a9f4-37af45f4fe39"
+                },
+                {
+                    "description": "Micro via [VCCO_1V5] on L3-Power - L4-Power",
+                    "pos": {
+                        "x": 103.21,
+                        "y": 97.825
+                    },
+                    "uuid": "1c802283-fbb8-41f6-b722-0fc98a00cfe9"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [VCCO_1V5] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 103.21,
+                        "y": 97.825
+                    },
+                    "uuid": "022c75c5-31f7-4caa-a9f4-37af45f4fe39"
+                },
+                {
+                    "description": "Micro via [VCCO_1V5] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 103.21,
+                        "y": 97.825
+                    },
+                    "uuid": "7a48ed3d-3749-4932-a49c-23db8e790a45"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [VCCO_1V5] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 114.23,
+                        "y": 103.32
+                    },
+                    "uuid": "21d54ec8-37ea-4c73-b7b5-4d0d07d86fd7"
+                },
+                {
+                    "description": "Micro via [VCCO_1V5] on L3-Power - L4-Power",
+                    "pos": {
+                        "x": 114.23,
+                        "y": 103.32
+                    },
+                    "uuid": "5365ff54-ca0d-4d98-8ebb-4754e23641fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [VCCO_1V5] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 114.23,
+                        "y": 103.32
+                    },
+                    "uuid": "21d54ec8-37ea-4c73-b7b5-4d0d07d86fd7"
+                },
+                {
+                    "description": "Micro via [VCCO_1V5] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 114.23,
+                        "y": 103.32
+                    },
+                    "uuid": "b74df5f0-95c2-46be-8ace-2bdcdf23d5a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [VCCO_1V5] on L3-Power - L4-Power",
+                    "pos": {
+                        "x": 111.475,
+                        "y": 104.45
+                    },
+                    "uuid": "099f9b57-809d-4ad9-91d2-c8772739b405"
+                },
+                {
+                    "description": "Buried via [VCCO_1V5] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 111.475,
+                        "y": 104.45
+                    },
+                    "uuid": "55810e62-b02b-4df9-b3cf-242d86944fa2"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [VCCO_1V5] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 111.475,
+                        "y": 104.45
+                    },
+                    "uuid": "55810e62-b02b-4df9-b3cf-242d86944fa2"
+                },
+                {
+                    "description": "Micro via [VCCO_1V5] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 111.475,
+                        "y": 104.45
+                    },
+                    "uuid": "7ede51d3-df76-4721-9c57-ed085674ac31"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [VCCO_1V5] on L3-Power - L4-Power",
+                    "pos": {
+                        "x": 112.855,
+                        "y": 113.0
+                    },
+                    "uuid": "554e7575-8b1e-49d6-a004-24a40c8b60e0"
+                },
+                {
+                    "description": "Buried via [VCCO_1V5] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 112.855,
+                        "y": 113.0
+                    },
+                    "uuid": "644291bd-f838-4288-a35e-55f2f6cc1094"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [VCCO_1V5] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 112.855,
+                        "y": 113.0
+                    },
+                    "uuid": "037c7819-86f3-4544-9f90-f4ae08645a5a"
+                },
+                {
+                    "description": "Buried via [VCCO_1V5] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 112.855,
+                        "y": 113.0
+                    },
+                    "uuid": "644291bd-f838-4288-a35e-55f2f6cc1094"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [VCCO_1V5] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 119.77,
+                        "y": 108.6
+                    },
+                    "uuid": "4b295aac-5bbc-46d6-a617-abf4f4f0f3bd"
+                },
+                {
+                    "description": "Buried via [VCCO_1V5] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 119.77,
+                        "y": 108.6
+                    },
+                    "uuid": "7b03cd8e-9af6-4385-bac9-64d0332cad21"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [VCCO_1V5] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 106.75
+                    },
+                    "uuid": "7c303889-b697-46d6-a18a-fdd87f45f5e2"
+                },
+                {
+                    "description": "Micro via [VCCO_1V5] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 110.5,
+                        "y": 106.75
+                    },
+                    "uuid": "85e710de-5695-4c58-a74c-22758116fcbb"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [VCCO_1V5] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 114.62,
+                        "y": 117.2
+                    },
+                    "uuid": "94280c16-6c89-4c90-8fc2-45fd2ee3ea34"
+                },
+                {
+                    "description": "Micro via [VCCO_1V5] on L3-Power - L4-Power",
+                    "pos": {
+                        "x": 114.62,
+                        "y": 117.2
+                    },
+                    "uuid": "c324e150-3411-40cb-b62b-3f0ac626bac0"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [VCCO_1V5] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 114.62,
+                        "y": 117.2
+                    },
+                    "uuid": "5d73e3d3-10b7-4b6c-8430-e8311198d4ad"
+                },
+                {
+                    "description": "Buried via [VCCO_1V5] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 114.62,
+                        "y": 117.2
+                    },
+                    "uuid": "94280c16-6c89-4c90-8fc2-45fd2ee3ea34"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [FPGA_INIT_B] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 110.9,
+                        "y": 99.58
+                    },
+                    "uuid": "1b2c07e4-4a53-409d-8c63-f8e7a8f2bf38"
+                },
+                {
+                    "description": "Buried via [FPGA_INIT_B] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 110.9,
+                        "y": 99.58
+                    },
+                    "uuid": "90c64bdb-c9ec-4b2c-8ab1-cf231f0fe0de"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [MGTAVCC_1V0] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 118.945,
+                        "y": 120.16
+                    },
+                    "uuid": "04bd33ba-10dd-47b4-9a68-10e4e2a8067d"
+                },
+                {
+                    "description": "Buried via [MGTAVCC_1V0] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 118.945,
+                        "y": 120.16
+                    },
+                    "uuid": "dd7b188d-b082-4ffe-a131-08e97d918dc7"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [/ASIC4_DATA6] on L3-Power - L4-Power",
+                    "pos": {
+                        "x": 123.02,
+                        "y": 107.8
+                    },
+                    "uuid": "241c7370-0230-4ea6-af5d-966aaf873f96"
+                },
+                {
+                    "description": "Buried via [/ASIC4_DATA6] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 123.02,
+                        "y": 107.8
+                    },
+                    "uuid": "b84418e3-cad3-4b94-b7f4-a1831892de06"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [/ASIC4_DATA6] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 123.02,
+                        "y": 107.8
+                    },
+                    "uuid": "a355829b-fdb5-47ea-8f7e-05bd3a5757c6"
+                },
+                {
+                    "description": "Buried via [/ASIC4_DATA6] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 123.02,
+                        "y": 107.8
+                    },
+                    "uuid": "b84418e3-cad3-4b94-b7f4-a1831892de06"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [VCCINT_1V0] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 121.85,
+                        "y": 101.08
+                    },
+                    "uuid": "2b6fea8a-376c-4778-9085-060d46f82178"
+                },
+                {
+                    "description": "Buried via [VCCINT_1V0] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 121.85,
+                        "y": 101.08
+                    },
+                    "uuid": "450c5b25-65eb-437a-bf98-8e57710b97ee"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [VCCINT_1V0] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 121.594,
+                        "y": 100.785
+                    },
+                    "uuid": "c2f04204-db74-4105-a29e-b6c8732e6096"
+                },
+                {
+                    "description": "Micro via [VCCINT_1V0] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 121.594,
+                        "y": 100.785
+                    },
+                    "uuid": "cba8fd53-3efe-4fd9-9bff-7dc044bb35f0"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [/ASIC4_SPI_DL] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 123.02,
+                        "y": 110.2
+                    },
+                    "uuid": "4d821c7c-a97f-46b0-af42-1d14eb71e617"
+                },
+                {
+                    "description": "Buried via [/ASIC4_SPI_DL] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 123.02,
+                        "y": 110.2
+                    },
+                    "uuid": "c886ab9e-8644-42c4-939f-e448ac6921ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [/ASIC2_READ] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 123.02,
+                        "y": 111.8
+                    },
+                    "uuid": "0213bed6-1fbf-4d35-a9ed-378cb6db7e59"
+                },
+                {
+                    "description": "Micro via [/ASIC2_READ] on L3-Power - L4-Power",
+                    "pos": {
+                        "x": 123.02,
+                        "y": 111.8
+                    },
+                    "uuid": "5a930c41-cd39-435d-9482-98c03875aa49"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [/ASIC2_READ] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 123.02,
+                        "y": 111.8
+                    },
+                    "uuid": "0213bed6-1fbf-4d35-a9ed-378cb6db7e59"
+                },
+                {
+                    "description": "Micro via [/ASIC2_READ] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 123.02,
+                        "y": 111.8
+                    },
+                    "uuid": "caf06806-ca56-4d63-b1c9-35b8cad2739e"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [/ASIC1_READ] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 103.42,
+                        "y": 109.8
+                    },
+                    "uuid": "4db4ed78-d375-4149-ab2b-cd3ce1a0dcb7"
+                },
+                {
+                    "description": "Buried via [/ASIC1_READ] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 103.42,
+                        "y": 109.8
+                    },
+                    "uuid": "e585001f-6fda-44a6-9ca6-6d76fea200de"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [/ASIC3_SPI_DL] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 112.62,
+                        "y": 117.4
+                    },
+                    "uuid": "0ada9fd1-cb99-4bb9-aaed-72a244f8ee57"
+                },
+                {
+                    "description": "Micro via [/ASIC3_SPI_DL] on L3-Power - L4-Power",
+                    "pos": {
+                        "x": 112.62,
+                        "y": 117.4
+                    },
+                    "uuid": "30822c62-7691-4102-8173-dd34911ab459"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [/ASIC6_DATA5] on L3-Power - L4-Power",
+                    "pos": {
+                        "x": 123.02,
+                        "y": 117.4
+                    },
+                    "uuid": "a458a847-5be1-45d5-bbf8-8d14205ff3ef"
+                },
+                {
+                    "description": "Buried via [/ASIC6_DATA5] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 123.02,
+                        "y": 117.4
+                    },
+                    "uuid": "eb855b2c-b1d0-4eb3-895d-c752bb21935e"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [CLK25_PL] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 119.82,
+                        "y": 118.2
+                    },
+                    "uuid": "603ae69e-4789-49b0-aa3d-4b41ad8c03d2"
+                },
+                {
+                    "description": "Micro via [CLK25_PL] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 119.82,
+                        "y": 118.2
+                    },
+                    "uuid": "fc50c838-75e1-4ad4-ad7c-0db2661f4697"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [/STIM_CHIP3_SPI_DL] on L3-Power - L4-Power",
+                    "pos": {
+                        "x": 114.22,
+                        "y": 119.8
+                    },
+                    "uuid": "82c9483d-abfe-4ee3-98d2-474a2fda7210"
+                },
+                {
+                    "description": "Buried via [/STIM_CHIP3_SPI_DL] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 114.22,
+                        "y": 119.8
+                    },
+                    "uuid": "dc5b6e0f-d336-4c89-a695-2cf0d7ce34f3"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [SWITCHED_3V3] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 117.82,
+                        "y": 105.75
+                    },
+                    "uuid": "502bc58e-1677-4600-9bbf-3d5fedae875a"
+                },
+                {
+                    "description": "Micro via [SWITCHED_3V3] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 117.82,
+                        "y": 105.75
+                    },
+                    "uuid": "d7ed6252-7c5a-4379-82e9-58db0a60c3ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Buried via [SWITCHED_3V3] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 103.32,
+                        "y": 102.7
+                    },
+                    "uuid": "5c877116-06e9-43ae-8d7f-ef1e415338dd"
+                },
+                {
+                    "description": "Micro via [SWITCHED_3V3] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 103.32,
+                        "y": 102.7
+                    },
+                    "uuid": "6ae5624d-b27b-47a4-968a-4f94a01635f7"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Micro via [SWITCHED_3V3] on L11-GND - L12-Signal",
+                    "pos": {
+                        "x": 120.12,
+                        "y": 98.9
+                    },
+                    "uuid": "1c2b528d-9166-4bea-86bf-e89668611750"
+                },
+                {
+                    "description": "Buried via [SWITCHED_3V3] on L4-Power - L11-GND",
+                    "pos": {
+                        "x": 120.12,
+                        "y": 98.9
+                    },
+                    "uuid": "b147e123-68f6-443f-8570-fc93fe1dabbb"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint C15",
+                    "pos": {
+                        "x": 104.16,
+                        "y": 97.725
+                    },
+                    "uuid": "02ea7577-1708-4957-b41e-6acf1f0b59db"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'MPS_QFN-18_2.5x3.5mm_MPM3833C' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint U3",
+                    "pos": {
+                        "x": 104.3,
+                        "y": 100.8
+                    },
+                    "uuid": "06dcc67d-e2e1-4500-9f81-1ab0f6be8389"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'MPS_QFN-18_2.5x3.5mm_MPM3833C' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint U13",
+                    "pos": {
+                        "x": 104.3,
+                        "y": 106.55
+                    },
+                    "uuid": "3520fa2b-2f27-4970-a323-41a11a635b96"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Xilinx_CSG325' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 116.22,
+                        "y": 113.0
+                    },
+                    "uuid": "3ec07c5c-6917-45aa-a5d3-ce9bb774265c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint C12",
+                    "pos": {
+                        "x": 103.985,
+                        "y": 103.915
+                    },
+                    "uuid": "3f9271b2-95f1-4ae8-8542-1a8d9dcefcbd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint C206",
+                    "pos": {
+                        "x": 122.05,
+                        "y": 101.93
+                    },
+                    "uuid": "4b2e49f9-5645-47c9-b65a-8b0173fbadd5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint C2",
+                    "pos": {
+                        "x": 103.94,
+                        "y": 114.41
+                    },
+                    "uuid": "4b426940-a0cf-452b-9330-8b4d26fbaaec"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint C85",
+                    "pos": {
+                        "x": 107.45,
+                        "y": 107.1
+                    },
+                    "uuid": "54022eac-0e58-472d-a3af-39aa2bd5af7e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 107.45,
+                        "y": 112.34
+                    },
+                    "uuid": "714fc57a-f6ca-4ff2-b5e9-d07cbcbb25e3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint C208",
+                    "pos": {
+                        "x": 119.15,
+                        "y": 97.725
+                    },
+                    "uuid": "80d1c0ea-f523-4a84-bb89-e035462d9c24"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'MPS_QFN-18_2.5x3.5mm_MPM3833C' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 104.3,
+                        "y": 111.79
+                    },
+                    "uuid": "b2f17b88-6396-4502-8bd5-5bba88732ccf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'MPS_QFN-18_2.5x3.5mm_MPM3833C' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint U4",
+                    "pos": {
+                        "x": 104.3,
+                        "y": 117.66
+                    },
+                    "uuid": "be455cb4-810f-43ad-9e91-e639f9048ae2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint C21",
+                    "pos": {
+                        "x": 107.45,
+                        "y": 118.16
+                    },
+                    "uuid": "c8c2d409-5a07-486d-b06b-a733be8f6a19"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint C86",
+                    "pos": {
+                        "x": 103.94,
+                        "y": 109.17
+                    },
+                    "uuid": "cc488b28-05d5-4167-948b-a7e442f26346"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint C10",
+                    "pos": {
+                        "x": 118.68,
+                        "y": 104.36
+                    },
+                    "uuid": "cc9ee0fd-7bbb-445e-960d-2c8f7189f95d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint C104",
+                    "pos": {
+                        "x": 107.1,
+                        "y": 98.25
+                    },
+                    "uuid": "d2da073a-ada6-4c41-bd88-a3bb960fb128"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint C22",
+                    "pos": {
+                        "x": 103.94,
+                        "y": 120.28
+                    },
+                    "uuid": "dff9c1b6-6955-4621-91d3-dadede778b3b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint C207",
+                    "pos": {
+                        "x": 119.15,
+                        "y": 99.8
+                    },
+                    "uuid": "ece9eabe-2b75-48bc-960e-2cdf30637911"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'MPS_QFN-18_2.5x3.5mm_MPM3833C' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint U16",
+                    "pos": {
+                        "x": 122.74,
+                        "y": 98.55
+                    },
+                    "uuid": "ef290bb3-f641-4994-afda-e3f931c66bff"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Nexperia_SOT886_XSON6_1x1.45mm' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint U11",
+                    "pos": {
+                        "x": 111.4,
+                        "y": 99.92
+                    },
+                    "uuid": "0d042a6e-958d-44e9-88c8-3f141fcb27e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint C13",
+                    "pos": {
+                        "x": 104.3,
+                        "y": 99.87
+                    },
+                    "uuid": "19f9dd48-5de9-47ea-8dbf-e9dc77d792b9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint C89",
+                    "pos": {
+                        "x": 122.8,
+                        "y": 103.04
+                    },
+                    "uuid": "2467f51f-8e67-473e-a488-1712eb975bd8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint C76",
+                    "pos": {
+                        "x": 122.2,
+                        "y": 97.8
+                    },
+                    "uuid": "2d2280af-582f-444f-b5a7-ce198f307574"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'YXC_SMD2016-4P_2.0x1.6mm' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint Y2",
+                    "pos": {
+                        "x": 110.05,
+                        "y": 115.62
+                    },
+                    "uuid": "466e3b94-a3e2-4baa-9f42-7124560cc25d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'MPS_MP5077_QFN12_2x2mm_P0.4mm' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint U10",
+                    "pos": {
+                        "x": 119.0,
+                        "y": 98.55
+                    },
+                    "uuid": "5774a45c-ffeb-4823-b8aa-363883de0273"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint C59",
+                    "pos": {
+                        "x": 107.03,
+                        "y": 98.45
+                    },
+                    "uuid": "75163637-6667-4018-b4b0-abe65b2bc9a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint C42",
+                    "pos": {
+                        "x": 104.16,
+                        "y": 97.725
+                    },
+                    "uuid": "78d956b0-ece5-45ee-a4ce-4ea1e8e4a0e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint C102",
+                    "pos": {
+                        "x": 122.2,
+                        "y": 99.37
+                    },
+                    "uuid": "95f664ef-2862-41c3-8e12-22e6e86060ac"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint C4",
+                    "pos": {
+                        "x": 122.8,
+                        "y": 101.08
+                    },
+                    "uuid": "ae3d4cea-b2bf-43d6-89a5-ce63effc1054"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'VSON-10-1EP_3x3mm_P0.5mm_EP1.65x2.4mm' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint U6",
+                    "pos": {
+                        "x": 110.35,
+                        "y": 118.92
+                    },
+                    "uuid": "c7d3f3a4-f668-4ed0-a309-43a3947daba7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TI_DSE0006A_WSON6_1p5x1p5_P0p5_Manufacturer' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint U12",
+                    "pos": {
+                        "x": 113.5,
+                        "y": 98.0
+                    },
+                    "uuid": "d610dfe5-447c-4f40-8305-c0c35147d340"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'VSON-10-1EP_3x3mm_P0.5mm_EP1.65x2.4mm' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint U5",
+                    "pos": {
+                        "x": 116.48,
+                        "y": 118.92
+                    },
+                    "uuid": "daf2d5df-b7de-40c5-ac2f-7d49c841fffa"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'LearningFPGA'",
+            "items": [
+                {
+                    "description": "Footprint C75",
+                    "pos": {
+                        "x": 120.31,
+                        "y": 101.6
+                    },
+                    "uuid": "f7bec20c-c1f0-4b27-84fa-63a11f26a14b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        }
+    ]
+}
