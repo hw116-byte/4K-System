@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weekly Update 16 Dec</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css?v=d16-1">
+<link rel="stylesheet" href="deck.css?v=d16-1">
+<script defer src="app.js?v=d16-1"></script>
+</head>
+<body>
+<header class="bar">
+  <div class="brand">Weekly update · 16 December 2026<small id="version">V1 · edited 14 Dec 2026, 19:12 CST</small></div>
+  <nav aria-label="Presentation controls"><button id="notes" aria-pressed="false">Notes</button><button id="full">Fullscreen</button><button id="prev" aria-label="Previous slide">←</button><span id="counter">1 / 18</span><button id="next" aria-label="Next slide">→</button></nav>
+</header>
+<main>
+
+<!-- 1 · Cover -->
+<section class="slide cover active" data-notes="This week: stimulation every 20 milliseconds with the amplifier reset after each one, working on the real board. Gerald's automatic amplifier reset is built. The FPGA recorder now has a 1 GiB buffer, nothing lost in a 30 minute stream, and the spike detector runs on the FPGA itself. Lab Tools records NWB files and has a command line for AI agents. All the G-chip recordings are now on the lab server as NWB, and I proposed an analysis pipeline with Xiaorong. On the boards: Gerald's review is built in, four boards are at JLC and the ASIC boards are quoted at PCBWay. The Backend Box has print kits and a fit on a sheep skull, and the plasma cleaning test is done.">
+  <h1>Weekly update</h1>
+  <p class="date">16 December 2026</p>
+  <ul class="bullets">
+    <li><b>Stimulation every 20 ms</b> · amplifier reset after each one · works on the board</li>
+    <li><b>Automatic amplifier reset</b> · Gerald's idea · built</li>
+    <li><b>FPGA recorder</b> · 1 GiB buffer, nothing lost in 30 min · spike detection on the FPGA</li>
+    <li><b>Lab Tools</b> · records NWB · command line for AI agents</li>
+    <li><b>G-chip data</b> · all recordings on the lab server as NWB · analysis pipeline proposal</li>
+    <li><b>Boards</b> · Gerald's review built in · 4 boards at JLC · ASIC boards quoted at PCBWay</li>
+    <li><b>Backend Box</b> · V20 print kits · fit on a sheep skull</li>
+    <li><b>Plasma cleaning</b> · Dektak test done</li>
+  </ul>
+</section>
+
+<!-- 2 · Stimulation every 20 ms -->
+<section class="slide" data-notes="Howard asked for the stimulation every 20 milliseconds, and to change it from the app. The time between stimulations used to be fixed at 5.125 milliseconds; it is now a setting in a new FPGA design, with an Every ... ms box in Lab Tools, from 5.125 milliseconds to 2 seconds. Test on 14 December on the bench: a 1 kilohertz, 0.85 millivolt sine on the input, left stimulator 52 at 22.5 microamps, the stimulation clock at 128 kilohertz. The stimulations land exactly 20.000 milliseconds apart, 189 of 193 intervals; the other 4 are the first of each sequence. The amplifier reset Gerald asked for holds 3 milliseconds per stimulation, and between stimulations the sine comes back at full size, 102 percent of before. The trace settles to within about 130 microvolts by 0.5 milliseconds after the reset and about 20 microvolts after 3 milliseconds. The baseline moves about 0.8 millivolts during a long run and drifts back in a few seconds. 50 seconds, 512 channels, no sample lost. The tabs show a burst of 10, the recovery after each reset, the whole run, and everything in one figure.">
+  <h1>Stimulation every 20 ms</h1>
+  <div class="split rec">
+    <div class="specs">
+      <ul>
+        <li><b>Time between stimulations set in Lab Tools</b> · 5.125 ms to 2 s</li>
+        <li><b>Exactly 20.000 ms apart</b> · amplifier reset 3 ms after each</li>
+        <li><b>The sine comes back at full size</b> between stimulations</li>
+        <li><b>Settled within ~130 µV</b> 0.5 ms after the reset · ~20 µV after 3 ms</li>
+      </ul>
+    </div>
+    <figure class="pic vidbox">
+      <div class="vidtabs" role="group" aria-label="Figure"><button aria-pressed="true" data-src="assets/fig2_burst_20ms.png" data-cap="A burst of 10 at 20 ms · red = amplifier reset · right: one stimulation close up · bench, 14 Dec 15:53">Burst of 10</button><button aria-pressed="false" data-src="assets/fig3_recovery_20ms.png" data-cap="Spacing, reset length and how fast the trace settles after each reset (193 gaps) · 14 Dec">After the reset</button><button aria-pressed="false" data-src="assets/fig1_overview_20ms.png" data-cap="The whole 50 s run on one channel · red = stimulation · 1 kHz, 0.85 mV sine on the input · 0 samples lost">Whole run</button><button aria-pressed="false" data-src="assets/all_in_one_20ms.png" data-cap="Everything in one figure · left 52 at 22.5 µA · 512 channels · FPGA design 47435207">Everything</button></div>
+      <img data-zoom src="assets/fig2_burst_20ms.png" alt="A burst of 10 stimulations at 20 ms with the amplifier reset, and one stimulation close up"><figcaption class="cap">A burst of 10 at 20 ms · red = amplifier reset · right: one stimulation close up · bench, 14 Dec 15:53</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 3 · Automatic amplifier reset -->
+<section class="slide" data-notes="Gerald's idea: when a channel leaves its normal range, reset the amplifiers automatically. The FPGA watches all 512 channels; if a channel that was inside the range stays outside it for 1 millisecond, it resets all amplifiers for 3 milliseconds. The 1 millisecond wait matters: 126 channels drop to zero for up to 13 frames in our bench recording, so a 2-frame wait would have reset every 10 milliseconds, while 1 millisecond gave zero. On the real board with the 500 to 4000 range: zero false resets in 2.5 minutes, and the 20 millisecond stimulation is unchanged. When I narrowed the range on purpose it fired, which shows it works. In the evening Gerald asked for 800 to 3200, and only when stimulating. That design is built and simulated: it watches in a 10 millisecond window after each stimulation's own reset; the window length is my choice and Gerald should confirm it. All the time can still be selected. The board test of this version is next. In Lab Tools: Stimulate, Automatic amp reset.">
+  <h1>Automatic amplifier reset</h1>
+  <div class="split rec">
+    <div class="specs">
+      <ul>
+        <li><b>Gerald's idea</b> · when a channel leaves its range, reset the amplifiers</li>
+        <li><b>The FPGA watches all 512 channels</b> · resets when one stays out for 1 ms</li>
+        <li><b>On the board</b> · 0 false resets in 2.5 min · stimulation unchanged</li>
+        <li><b>Gerald: 800–3200, only after stimulation</b> · built and simulated · board test next</li>
+      </ul>
+    </div>
+    <figure class="pic vidbox">
+      <div class="vidtabs" role="group" aria-label="Figure"><button aria-pressed="true" data-src="assets/Auto_Reset_Board_Test_V1.png" data-cap="Real board, 14 Dec 17:20 · 0 resets at 500–4000 · 11 when the range is narrowed on purpose · 20 ms stimulation with no automatic reset">Board test</button><button aria-pressed="false" data-src="assets/Auto_Reset_Summary_V1.png" data-cap="Why 1 ms: the longest drop in a real recording is 0.42 ms · FPGA logic matches its Python model · all checks">Checks</button></div>
+      <img data-zoom src="assets/Auto_Reset_Board_Test_V1.png" alt="Automatic amplifier reset tested on the real board"><figcaption class="cap">Real board, 14 Dec 17:20 · 0 resets at 500–4000 · 11 when the range is narrowed on purpose · 20 ms stimulation with no automatic reset</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 4 · FPGA recorder -->
+<section class="slide" data-notes="The FPGA recorder. Chong said to use more buffer, so the XEM8305 now uses its DDR4 memory: a 1 GiB ring buffer between the chip and USB. A 30 minute stream from the real chip lost nothing. The Mac's USB reads sometimes pause for up to about 118 milliseconds; the buffer held up to 106 milliseconds of data during those pauses, so the 30 to 50 milliseconds we first discussed would have lost data. The buffer size adds no delay: Lab Tools now reads every 8 milliseconds, so the data reaches the Mac about 8 milliseconds old. Second, the spike detector now runs on the FPGA itself: I loaded it on the real board and every spike record it sent matched the detector's Python model. Lab Tools can't show those records yet; that is the next step. The buffer design is in Lab Tools release V0.12.11.26.">
+  <h1>FPGA recorder</h1>
+  <div class="split rec">
+    <div class="specs">
+      <ul>
+        <li><b>1 GiB DDR4 buffer</b> on the FPGA board</li>
+        <li><b>30 min real-chip stream</b> · 0 samples lost</li>
+        <li><b>Mac USB pauses up to ~118 ms</b> · absorbed by the buffer</li>
+        <li><b>Data reaches the Mac ~8 ms old</b></li>
+        <li><b>Spike detection on the FPGA</b> · matches its model on the real board</li>
+      </ul>
+    </div>
+    <figure class="pic">
+      <svg class="flow" viewBox="0 0 1000 360" role="img" aria-label="G-chip to FPGA board with spike detector and DDR4 buffer, then USB 3 to the Mac running Lab Tools">
+        <defs><marker id="ar4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#111" stroke-width="1.8"/></marker></defs>
+        <rect class="bx" x="10" y="120" width="170" height="120" rx="8"/><text class="t1" x="95" y="175">G-chip</text><text class="t2" x="95" y="203">512 channels</text>
+        <line class="ln" x1="180" y1="180" x2="236" y2="180" marker-end="url(#ar4)"/>
+        <rect class="bx outer" x="240" y="56" width="420" height="248" rx="12"/><text class="t3" x="450" y="92">FPGA board · XEM8305</text>
+        <rect class="bx" x="262" y="120" width="170" height="120" rx="8"/><text class="t1" x="347" y="175">Spike</text><text class="t1" x="347" y="203">detector</text>
+        <line class="ln" x1="432" y1="180" x2="464" y2="180" marker-end="url(#ar4)"/>
+        <rect class="bx" x="468" y="120" width="170" height="120" rx="8"/><text class="t1" x="553" y="175">DDR4</text><text class="t2" x="553" y="203">1 GiB buffer</text>
+        <line class="ln" x1="660" y1="180" x2="796" y2="180" marker-end="url(#ar4)"/><text class="t2" x="728" y="166">USB 3</text><text class="t2" x="728" y="206">every 8 ms</text>
+        <rect class="bx" x="800" y="120" width="190" height="120" rx="8"/><text class="t1" x="895" y="175">Mac</text><text class="t2" x="895" y="203">Lab Tools</text>
+      </svg>
+    </figure>
+  </div>
+</section>
+
+<!-- 5 · Lab Tools -->
+<section class="slide" data-notes="Lab Tools this week. Recordings can be saved as NWB, the format the lab's pipeline uses, in the pipeline's own layout; the file is about 40 percent of the raw .dat and is checked byte for byte before the .dat is removed. There is a command line so AI agents can drive the app: files, the FPGA board and the open window; real stimulation is refused unless the window's switch allows it and the command confirms it. There is also a Spikes only recording, 70 to 200 times smaller. The stimulation period box and the automatic amplifier reset are in the app now and go into the next release. Releases this week: V0.12.11.26 with the DDR4 buffer, then V0.12.11.26.3 with the command line, and V0.12.12.26 with NWB, all on the download page.">
+  <h1>Lab Tools</h1>
+  <div class="split lt">
+    <div class="specs">
+      <ul>
+        <li><b>Records NWB</b> · the lab pipeline's format · ~40 % of the .dat</li>
+        <li><b>Command line for AI agents</b> · stimulation only with permission</li>
+        <li><b>Spikes only recording</b> · 70–200× smaller</li>
+        <li><b>Stimulation period and automatic reset</b> · in the next release</li>
+      </ul>
+      <a class="open-link" href="https://hw116-byte.github.io/LabTool/" target="_blank" rel="noopener">Download V0.12.12.26 · hw116-byte.github.io/LabTool ↗</a>
+    </div>
+    <figure class="pic vidbox">
+      <div class="vidtabs" role="group" aria-label="Figure"><button aria-pressed="true" data-src="assets/record_tab_file_type_V1.png" data-cap="Record · file type .dat, NWB or both">Record</button><button aria-pressed="false" data-src="assets/live_find_a_setting_file_type_V1.png" data-cap="Live · the same file type choice">Live</button></div>
+      <img data-zoom src="assets/record_tab_file_type_V1.png" alt="Lab Tools Record tab with the NWB file type"><figcaption class="cap">Record · file type .dat, NWB or both</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 6 · G-chip data on the lab server -->
+<section class="slide" data-notes="All our G-chip recordings now live on lab server 1, in one place, with one naming rule. I copied Weinan's Box folder, 685 GiB, and the recordings in my Google Drive to the server. 29 recordings of 4 minutes or more are stored as NWB, about 200 GB, as the lab asked. Each one was checked: the original file is rebuilt from the NWB and must match byte for byte. The originals are kept in an incoming folder. With Xiaorong we agreed the naming: start time, animal, device, stimulation, experiment, system and run; for the old recordings there is no animal ID, so the chip ID stands in, for example 20261016_v2-b3-1. The upload tool, the naming rules and the catalog are in the GchipDataPipeline repository on GitHub. Two recordings from Drive are still refused by Google; whoever shared them needs to share them again.">
+  <h1>G-chip data on the lab server</h1>
+  <div class="split rec">
+    <div class="specs">
+      <ul>
+        <li><b>Weinan's Box (685 GiB) and Drive</b> copied to lab server 1</li>
+        <li><b>29 recordings as NWB</b> · ~200 GB · each checked byte for byte</li>
+        <li><b>One naming rule with Xiaorong</b> · chip ID for old recordings</li>
+        <li><b>Upload tool and catalog</b> · GchipDataPipeline on GitHub</li>
+      </ul>
+      <a class="open-link" href="https://github.com/HowardWHSrun/GchipDataPipeline" target="_blank" rel="noopener">GchipDataPipeline on GitHub ↗</a>
+    </div>
+    <figure class="pic">
+      <svg class="flow" viewBox="0 0 1000 420" role="img" aria-label="Box and Google Drive copied to lab server 1; code and catalog on GitHub">
+        <defs><marker id="ar6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#111" stroke-width="1.8"/></marker></defs>
+        <rect class="bx" x="10" y="60" width="210" height="110" rx="8"/><text class="t1" x="115" y="108">Weinan's Box</text><text class="t2" x="115" y="138">685 GiB</text>
+        <rect class="bx" x="10" y="250" width="210" height="110" rx="8"/><text class="t1" x="115" y="298">Google Drive</text><text class="t2" x="115" y="328">recordings</text>
+        <line class="ln" x1="220" y1="115" x2="356" y2="180" marker-end="url(#ar6)"/>
+        <line class="ln" x1="220" y1="305" x2="356" y2="240" marker-end="url(#ar6)"/>
+        <rect class="bx outer" x="360" y="40" width="380" height="340" rx="12"/><text class="t3" x="550" y="78">Lab server 1</text>
+        <text class="mono" x="392" y="128">xl_gchip/</text>
+        <text class="mono" x="412" y="164">raw/2026/</text>
+        <text class="mono" x="432" y="200">20261016_v2-b3-1/</text>
+        <text class="mono" x="452" y="236">…_r01.nwb</text>
+        <text class="mono" x="432" y="272">… 29 recordings, NWB</text>
+        <text class="mono" x="412" y="320">incoming/  originals</text>
+        <rect class="bx" x="800" y="150" width="190" height="120" rx="8"/><text class="t1" x="895" y="198">GitHub</text><text class="t2" x="895" y="228">names · catalog</text>
+        <line class="ln dash" x1="800" y1="210" x2="744" y2="210" marker-end="url(#ar6)"/>
+      </svg>
+    </figure>
+  </div>
+</section>
+
+<!-- 7 · Analysis pipeline -->
+<section class="slide pipe" data-notes="With Xiaorong I proposed one analysis pipeline, from the recording to sorted units: upload with the name and NWB, find and drop bad channels, sort with MountainSort 5, merge units that were split, label them single unit, multi unit or noise, an AI check of the unclear units, and a one page sign-off. The sorting step is Xiaorong's code, unchanged. I tested the lab's current pipeline on a recording with 24 known units injected: it finds 20 of 24, and the 4 it misses are the smallest, 46 to 71 microvolts. Its merge step depends on the order: in 2 of 8 runs it joined two different neurons. So the proposal uses a merge that gives 20 of 24 every time, plus 4 small rule fixes. It also catches all 9 known shorted channel pairs. It is pushed to GitHub as a proposal; it is not agreed with Xiaorong yet.">
+  <h1>Analysis pipeline · proposal</h1>
+  <figure class="pic strip"><img src="assets/overview.svg" alt="Pipeline: record, upload, bad channels, sort, merge, label, AI check, sign off"></figure>
+  <div class="stepimgs">
+    <figure class="pic"><img data-zoom src="assets/step_bad_channels.svg" alt="Bad channels found and dropped"><figcaption class="cap">Bad channels</figcaption></figure>
+    <figure class="pic"><img data-zoom src="assets/step_sort.svg" alt="Spikes sorted into units"><figcaption class="cap">Sort</figcaption></figure>
+    <figure class="pic"><img data-zoom src="assets/step_merge.svg" alt="Split units merged"><figcaption class="cap">Merge</figcaption></figure>
+    <figure class="pic"><img data-zoom src="assets/step_label.svg" alt="Units labelled SUA, MUA or noise"><figcaption class="cap">Label</figcaption></figure>
+  </div>
+  <ul class="bullets pipeb">
+    <li><b>Tested on 24 known units</b> · 20 found · the 4 missed are the smallest (46–71 µV)</li>
+    <li><b>The lab's merge joined two neurons in 2 of 8 runs</b> · proposal: a safe merge + 4 rule fixes</li>
+    <li><b>Draft</b> · to agree with Xiaorong</li>
+  </ul>
+</section>
+
+<!-- 8 · Boards -->
+<section class="slide" data-notes="The boards this week. Gerald reviewed the 4K boards, and his comments are built in. At JLC: the HDMI Extension Board V48, waiting for payment, 963 dollars; the Frontend V29 and the FPGA-LDO board V51 together, in file review, 2,959 dollars; and a new board, the 512 G-chip LDO daughterboard, ten assembled, in file review, 516 dollars. Before paying for that one, the negative rail must be checked: the circuit as drawn gives only about minus 0.9 volts from a minus 10 volt battery. At PCBWay: Gerald's ASIC Top and Bottom V17 and his PCB_512, 50 assembled boards each, quotes in review; the board prices total about 4,182 dollars before parts. The Option B router and LDO board and the 4K carrier are updated locally and on hold. Nothing is paid yet. The next slides show each board, schematic on the left and 3D on the right.">
+  <h1>Boards</h1>
+  <table class="status review9">
+    <thead><tr><th>Board</th><th>This week</th><th>Where</th></tr></thead>
+    <tbody>
+      <tr><td>HDMI Extension Board V48</td><td>Port enables from protected 5 V · connector positions fixed</td><td>JLC · waiting for payment · $963</td></tr>
+      <tr><td>Frontend FPGA Board V29</td><td>Gerald: second 3.3 V path · 5 V test pads moved</td><td>JLC · file review · $2,959 with the FPGA-LDO board</td></tr>
+      <tr><td>FPGA-LDO Board · Option A V51</td><td>Gerald: ground tie at the FPGA ground · analog ground layer · shorter data routes</td><td>JLC · file review · with the Frontend</td></tr>
+      <tr><td>512 G-chip LDO Daughterboard V1</td><td>New · ±10 V battery · 5 pins out of the edge</td><td>JLC · file review · $516 · check the −10 V rail first</td></tr>
+      <tr><td>ASIC Top and Bottom V17 · PCB_512</td><td>Gerald's reviewed files</td><td>PCBWay · 50 assembled each · quotes in review</td></tr>
+      <tr><td>Option B Router V6 · LDO Board V22</td><td>Option A's ground tie and supply changes · capacitors closer</td><td>Local · on hold</td></tr>
+      <tr><td>4K Direct LDO Carrier V17</td><td>12 V switch start-up reworked</td><td>Local · on hold</td></tr>
+    </tbody>
+  </table>
+  <a class="open-link" href="https://hw116-byte.github.io/4K-System/fab-review/" target="_blank" rel="noopener">Every board with schematic, layout, 3D, parts and order files · hw116-byte.github.io/4K-System/fab-review ↗</a>
+</section>
+
+<!-- 9 · Frontend V29 -->
+<section class="slide bslide" data-notes="The Frontend FPGA Board, 14 layers, V29, the one at JLC. From Gerald's review: a second 3.3 volt path on layer 12 to the FPGA, and the 3.3 volt run to U16 widened from 0.45 to 0.80 millimetres. The 5 volt test pads TP55 and TP56 moved to the north edge, onto the feed, so they can be reached with the cable removed. It keeps the original 1.5 millimetre connectors we already bought.">
+  <h1>Frontend FPGA Board</h1>
+  <p class="vstatus"><b>14 layers V29</b> · edited 13 Dec 2026, 10:12 CST · at JLC · Gerald: second 3.3 V path · 5 V test pads on the feed</p>
+  <div class="bv">
+    <div class="vf"><iframe data-src="assets/sch.html?b=frontend-v29" title="Frontend FPGA Board schematic"></iframe></div>
+    <div class="vf"><iframe data-src="assets/view3d.html?b=frontend-v29" title="Frontend FPGA Board in 3D"></iframe></div>
+  </div>
+</section>
+
+<!-- 10 · FPGA-LDO A V51 -->
+<section class="slide bslide" data-notes="The FPGA-LDO Board for Option A, layout V51, at JLC with the Frontend. Gerald's comments: the analog to digital ground tie NT1 moved right next to the FPGA ground pin, analog ground on layer 2, each regulator's enable tied locally to 3.3 volts, smaller HDI vias, shorter data routes from his data review, and the 3.3 volt copper on layer 1 cleaned up. Still 10 layers with the five clear power lanes on layer 7.">
+  <h1>FPGA-LDO Board · Option A</h1>
+  <p class="vstatus"><b>Layout V51</b> · edited 13 Dec 2026, 10:02 CST · at JLC · Gerald: ground tie at the FPGA ground · analog ground on layer 2 · shorter data routes</p>
+  <div class="bv">
+    <div class="vf"><iframe data-src="assets/sch.html?b=fpga-ldo-a-v51" title="FPGA-LDO Board schematic"></iframe></div>
+    <div class="vf"><iframe data-src="assets/view3d.html?b=fpga-ldo-a-v51" title="FPGA-LDO Board in 3D"></iframe></div>
+  </div>
+</section>
+
+<!-- 11 · HDMI V48 -->
+<section class="slide bslide" data-notes="The HDMI Extension Board V48. R703 now takes the eight port enables from the protected 5 volts, after the over-voltage cut-off Q3. The nine Micro-HDMI connector positions in the assembly file were corrected. Five assembled boards at JLC, waiting for payment, 963 dollars. Before release, JLC should confirm the finished thickness at the PCIe fingers: the nominal stack can come out below 1.44 millimetres.">
+  <h1>HDMI Extension Board</h1>
+  <p class="vstatus"><b>V48</b> · edited 12 Dec 2026, 09:27 CST · at JLC, waiting for payment · port enables from protected 5 V</p>
+  <div class="bv">
+    <div class="vf"><iframe data-src="assets/sch.html?b=hdmi-v48" title="HDMI Extension Board schematic"></iframe></div>
+    <div class="vf"><iframe data-src="assets/view3d.html?b=hdmi-v48" title="HDMI Extension Board in 3D"></iframe></div>
+  </div>
+</section>
+
+<!-- 12 · Option B -->
+<section class="slide bslide" data-notes="Option B, updated locally and on hold. The router, layout V6, routes the 160 contacts between the ASIC stack and either the LDO board or the 4K carrier. The LDO board, layout V22, takes the same ground tie and supply changes as the Option A board, and the remote 1 microfarad capacitors moved close to the supply contacts. Not ordered.">
+  <h1>Option B · Router and LDO Board</h1>
+  <div class="switch" role="tablist" aria-label="Board"><button role="tab" aria-selected="true" data-view="ob-router">Router</button><button role="tab" aria-selected="false" data-view="ob-ldo">LDO Board</button></div>
+  <div class="panel active" id="ob-router">
+    <p class="vstatus"><b>Layout V6</b> · edited 12 Dec 2026, 22:13 CST · local, on hold · 160 contacts</p>
+    <div class="bv">
+      <div class="vf"><iframe data-src="assets/sch.html?b=option-b-router-v6" title="Option B Router schematic"></iframe></div>
+      <div class="vf"><iframe data-src="assets/view3d.html?b=option-b-router-v6" title="Option B Router in 3D"></iframe></div>
+    </div>
+  </div>
+  <div class="panel" id="ob-ldo">
+    <p class="vstatus"><b>Layout V22</b> · edited 12 Dec 2026, 22:16 CST · local, on hold · Option A's ground tie and supply changes</p>
+    <div class="bv">
+      <div class="vf"><iframe data-src="assets/sch.html?b=option-b-ldo-v22&amp;s=1" title="Option B LDO Board schematic"></iframe></div>
+      <div class="vf"><iframe data-src="assets/view3d.html?b=option-b-ldo-v22" title="Option B LDO Board in 3D"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<!-- 13 · 4K carrier -->
+<section class="slide bslide" data-notes="The 4K Direct LDO Carrier, layout V17, local and on hold. The 12 volt switch start-up was reworked: R37 and C72 added and the Q1 gate rewired, R36 and C902 moved, and the J3 jack corrected. The power-up and shutdown still need a bench test before the XEM module goes on. The schematic has several sheets; the buttons above it switch between them.">
+  <h1>4K Direct LDO Carrier</h1>
+  <p class="vstatus"><b>Layout V17</b> · edited 12 Dec 2026, 22:15 CST · local, on hold · 12 V switch start-up reworked</p>
+  <div class="bv">
+    <div class="vf"><iframe data-src="assets/sch.html?b=4k-direct-ldo-v17&amp;s=1" title="4K Direct LDO Carrier schematic"></iframe></div>
+    <div class="vf"><iframe data-src="assets/view3d.html?b=4k-direct-ldo-v17" title="4K Direct LDO Carrier in 3D"></iframe></div>
+  </div>
+</section>
+
+<!-- 14 · Gerald's boards -->
+<section class="slide bslide" data-notes="Gerald's reviewed files: the ASIC Top and Bottom Boards V17 and his PCB_512. They are quoted at PCBWay, 50 assembled boards of each design with parts on both sides, quoted at 1.0 millimetre with a request for a thinner build. The board line prices total about 4,182 dollars before parts; the parts pricing, stack and proofs are still coming. For PCB_512 the assembly paste is removed from all 177 wire-bond lands. Nothing is paid.">
+  <h1>Gerald's boards · ASIC Top, Bottom and PCB_512</h1>
+  <div class="switch" role="tablist" aria-label="Board"><button role="tab" aria-selected="true" data-view="g-top">ASIC Top</button><button role="tab" aria-selected="false" data-view="g-bot">ASIC Bottom</button><button role="tab" aria-selected="false" data-view="g-512">PCB_512</button></div>
+  <div class="panel active" id="g-top">
+    <p class="vstatus"><b>V17 from Gerald</b> · edited 13 Dec 2026, 22:26 CST · PCBWay · 50 assembled · quote in review</p>
+    <div class="bv">
+      <div class="vf"><iframe data-src="assets/sch.html?b=asic-top-v17g" title="ASIC Top Board schematic"></iframe></div>
+      <div class="vf"><iframe data-src="assets/view3d.html?b=asic-top-v17g" title="ASIC Top Board in 3D"></iframe></div>
+    </div>
+  </div>
+  <div class="panel" id="g-bot">
+    <p class="vstatus"><b>V17 from Gerald</b> · edited 13 Dec 2026, 22:23 CST · PCBWay · 50 assembled · quote in review</p>
+    <div class="bv">
+      <div class="vf"><iframe data-src="assets/sch.html?b=asic-bottom-v17g" title="ASIC Bottom Board schematic"></iframe></div>
+      <div class="vf"><iframe data-src="assets/view3d.html?b=asic-bottom-v17g" title="ASIC Bottom Board in 3D"></iframe></div>
+    </div>
+  </div>
+  <div class="panel" id="g-512">
+    <p class="vstatus"><b>PCB_512 from Gerald</b> · edited 13 Dec 2026, 22:39 CST · PCBWay · 50 assembled · no paste on the 177 bond lands</p>
+    <div class="bv">
+      <div class="vf"><iframe data-src="assets/sch.html?b=pcb-512" title="PCB_512 schematic"></iframe></div>
+      <div class="vf"><iframe data-src="assets/view3d.html?b=pcb-512" title="PCB_512 in 3D"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<!-- 15 · LDO daughterboard -->
+<section class="slide bslide" data-notes="A new board this week: the 512 G-chip LDO daughterboard, for bench and battery tests. A battery gives plus and minus 10 volts relative to analog ground, the five pins stick out beyond the edge so they can be reached, and J2 is fitted if it is available. Ten assembled boards are at JLC in file review, 516 dollars, not paid. Before paying, the negative rail must be checked: the circuit we copied predicts only about minus 0.9 volts at VSS10 for a minus 10 volt input if U9 regulates, so the required ASIC rail and the parts on the working board need to be confirmed.">
+  <h1>512 G-chip LDO Daughterboard</h1>
+  <p class="vstatus"><b>V1</b> · edited 14 Dec 2026, 16:48 CST · at JLC, file review · ±10 V battery · 5 pins out of the edge · check the −10 V rail before paying</p>
+  <div class="bv">
+    <div class="vf"><iframe data-src="assets/sch.html?b=gchip-512-ldo-v1" title="512 G-chip LDO Daughterboard schematic"></iframe></div>
+    <div class="vf"><iframe data-src="assets/view3d.html?b=gchip-512-ldo-v1" title="512 G-chip LDO Daughterboard in 3D"></iframe></div>
+  </div>
+</section>
+
+<!-- 16 · Backend Box -->
+<section class="slide bslide" data-notes="The Backend Box, the enclosure for the 4K head stage, with Carter. V20 is a bench prototype in two ways to mount it on the skull: step down, sitting in a recess, or flat down on the original surface; both bring the probes out through one low opening at the nose and the main cable toward the body. The skull is a public sheep cranium scan from the RISD Nature Lab, exterior only, so bone thickness and fit are not known yet. The second tab is the newest print: a snap cap with four catches inside the walls, and slim dogbone strips through the body. All parts have Bambu X1 Carbon print files, about 2.5 hours for the full kit in PLA. Next is printing and a dry fit.">
+  <h1>Backend Box</h1>
+  <div class="switch" role="tablist" aria-label="View"><button role="tab" aria-selected="true" data-view="bx-skull">On a sheep skull</button><button role="tab" aria-selected="false" data-view="bx-cap">Snap cap · print kit</button></div>
+  <div class="panel active" id="bx-skull">
+    <p class="vstatus"><b>V20</b> · step down or flat down · probes out at the nose, cable toward the body · bench prototype</p>
+    <div class="vframe"><iframe data-src="assets/box/Backend_Box_V20_Skull.html#face=both" title="Backend Box V20 on a sheep skull scan"></iframe></div>
+  </div>
+  <div class="panel" id="bx-cap">
+    <p class="vstatus"><b>V20</b> · edited 14 Dec 2026, 17:13 CST · snap cap, four catches · slim dogbones · Bambu X1C kit, 2 h 32 min</p>
+    <div class="vframe"><iframe data-src="assets/box/Backend_Box_V20_Clearance.html" title="Backend Box V20 snap cap and print kit"></iframe></div>
+  </div>
+</section>
+
+<!-- 17 · Plasma cleaning -->
+<section class="slide" data-notes="Plasma cleaning before bonding. I treated a taped aluminium sample in argon plasma at 20 watts, 10 minutes per run, and scanned across it with the Dektak. No etch step is visible. But the sample itself is wavy by about 10 micrometres, which sets the noise floor at about half a micrometre, so a nanometre scale etch cannot be seen this way. The plan is to go ahead with 2 to 3 minutes of argon at 20 watts on this batch and then check the devices for damage.">
+  <h1>Plasma cleaning test</h1>
+  <div class="split rec">
+    <div class="specs">
+      <ul>
+        <li><b>Argon plasma, 20 W</b> · on a taped Al sample</li>
+        <li><b>Dektak scan across it</b> · no etch step visible</li>
+        <li><b>The sample's waviness hides steps under ~0.5 µm</b></li>
+        <li><b>Plan: 2–3 min at 20 W on this batch</b> · then check the devices</li>
+      </ul>
+    </div>
+    <figure class="pic"><img data-zoom src="assets/Plasma_Etch_Scan_V2.png" alt="Dektak scan across the plasma-treated aluminium sample"><figcaption class="cap">Dektak scan, 40 mm · top: surface · bottom: step search, ±0.55 µm noise band · 14 Dec</figcaption></figure>
+  </div>
+</section>
+
+<!-- 18 · Next steps -->
+<section class="slide" data-notes="Next steps. Test Gerald's 800 to 3200 automatic reset on the board, and confirm the 10 millisecond window with him. Pay the JLC orders once JLC's review passes: the HDMI board, the Frontend with the FPGA-LDO board, and the LDO daughterboard after the minus 10 volt check. Approve the PCBWay quotes for Gerald's boards when the parts pricing comes in. Agree the analysis pipeline with Xiaorong and get the last two Drive recordings shared again. Show the spike detector's records in Lab Tools. Print the Backend Box and dry fit it. And plasma clean this batch, 2 to 3 minutes at 20 watts.">
+  <h1>Next steps</h1>
+  <div class="center">
+    <ol class="steps">
+      <li>Test Gerald's 800–3200 automatic reset on the board</li>
+      <li>Pay the JLC orders after review · HDMI · Frontend + FPGA-LDO · LDO daughterboard after the −10 V check</li>
+      <li>Approve the PCBWay quotes for Gerald's boards</li>
+      <li>Agree the analysis pipeline with Xiaorong</li>
+      <li>Spike detector records in Lab Tools</li>
+      <li>Print and dry fit the Backend Box</li>
+      <li>Plasma clean this batch · 2–3 min at 20 W</li>
+    </ol>
+  </div>
+</section>
+
+</main>
+<aside id="speaker" hidden><strong>Speaker notes</strong><p></p></aside>
+</body></html>
