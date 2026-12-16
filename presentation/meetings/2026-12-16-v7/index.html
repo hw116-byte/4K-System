@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weekly update, 16 December 2026 (V7)</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css?v=d16-7">
+<link rel="stylesheet" href="deck.css?v=d16-7">
+<script defer src="app.js?v=d16-7"></script>
+<link rel="stylesheet" href="v7.css">
+<script defer src="v7.js"></script>
+</head>
+<body>
+<header class="bar">
+  <div class="brand">Weekly update · 16 December 2026<small id="version">V7</small></div>
+  <nav aria-label="Presentation controls"><button id="notes" aria-pressed="false">Notes</button><button id="full">Fullscreen</button><button id="prev" aria-label="Previous slide">←</button><span id="counter">1 / 8</span><button id="next" aria-label="Next slide">→</button></nav>
+</header>
+<main>
+
+<section class="slide cover active weekly16" data-notes="The FPGA now schedules the stimulation train and resets the amplifiers on every pulse. A second, conditional reset is ready for a bench check. The recorder passed a 30-minute run with zero missing frames. We’ll finish with the open SG recording issue and the bonds at the PCB pads.">
+  <h1>Weekly update</h1>
+  <p class="date">16 December 2026</p>
+  <ul class="bullets">
+    <li><a href="#slide-2"><b>Stimulation and automatic amplifier reset</b></a></li>
+    <li><a href="#slide-3"><b>FPGA recorder</b> · 30 min without loss</a></li>
+    <li><a href="#slide-4"><b>JLC and PCBWay orders</b></a></li>
+    <li><a href="#slide-5"><b>Backend Box V21</b></a></li>
+    <li><a href="#slide-6"><b>SpikeGadgets recording issue</b></a></li>
+    <li><a href="#slide-7"><b>Plasma cleaning</b></a></li>
+    <li><a href="#slide-8"><b>Wire bonding</b></a></li>
+  </ul>
+</section>
+
+<section class="slide teaching stim-v4 auto-v4 joined" data-notes="Stimulation at 50 Hz&#10;In Lab Tools, Send loads the pattern into the chip. Set Every to 20 ms. Fire starts a finite train and Always on repeats it. The FPGA starts one pulse every 20 ms. Its 128 kHz clock controls the steps within one pattern.&#10;&#10;The test used left stimulator 52 and a 1 kHz sine input. Code 15 requests ±22.5 µA. This plot shows the recorded input. We didn’t measure output current in this run. The FPGA asserts FE_RESET just before the trigger and releases it 3 ms after. It writes 2048 during reset and for two more frames, so the flat line is intentional.&#10;&#10;Of 193 intervals between blanking starts, 189 were 20.000 ms. The first in each train was 20.128 ms because the first reset starts earlier. A shorter reset follows the end of each train. The sine amplitude returned close to its starting value, with a median +0.80 mV shift in baseline.&#10;&#10;The 50.1 s test recorded 1,566,815 frames with no gaps.&#10;&#10;Source · Dec 14, cli_sine_test_left52_20261214_155321.dat, channel 270, frame 6,434,172. Design 47435207.&#10;&#10;Automatic amplifier reset&#10;The first reset always accompanies stimulation. This extra reset addresses a possible problem after it ends. If one amplifier stays near a limit, the signal can be hard to read. The FPGA looks at each channel’s raw 12-bit reading, from 0 to 4095. The acceptable band includes 800 and 3200.&#10;&#10;A channel qualifies after 31 consecutive valid readings in range, even before stimulation. The FPGA ignores the reset and two frames after it. During the watch window, an in-range reading clears that channel’s outside count. Thirty-two consecutive outside readings on one eligible channel request another 3 ms reset on the common FE_RESET pin. All channels then have to qualify again.&#10;&#10;The proposed 10 ms watch window and minimum gap each use 320 frames, or 10.24 ms here. Design 47435209 passed 99 simulation checks. The board test shown here used the earlier 47435208 logic with continuous monitoring.&#10;&#10;Sources · Dec 14, gchip_autoreset.v, RESULT_USB_AUTORESET_STIM_1214.txt and board_autoreset_test_20261214_171956.dat.">
+  <div class="bond-head"><h1>Stimulation and automatic reset</h1>
+    <div class="switch" role="tablist" aria-label="Stimulation and amplifier reset">
+      <button role="tab" aria-selected="true" data-view="cycle">Overview</button>
+      <button role="tab" aria-selected="false" data-view="rule">Reset rule</button>
+      <button role="tab" aria-selected="false" data-view="timing">Timing</button>
+      <button role="tab" aria-selected="false" data-view="burst">10 pulses</button>
+      <button role="tab" aria-selected="false" data-view="recovery">Recovery</button>
+      <button role="tab" aria-selected="false" data-view="earlier">Earlier test</button>
+    </div>
+  </div>
+  <div class="panel active" id="cycle">
+    <p class="intro">Pulses repeat every <b>20 ms (50 Hz)</b>. Just before each pulse, the FPGA resets all <b>512 amplifiers</b> for <b>3 ms</b>.</p>
+    <div class="cycle-body">
+    <figure class="trace">
+      <div id="trace-frame"><canvas id="trace" role="img" aria-label="A 20 millisecond recording from channel 270. The FPGA holds the data at 2048 for 97 frames, then the 1 kilohertz sine wave returns for the remaining 528 frames."></canvas></div>
+      <figcaption class="cap">Channel 270 · 1 kHz input · Blanked frames read 2048</figcaption>
+    </figure>
+      <div class="auto-summary">
+        <h2>When does it reset again?</h2>
+        <p>After reset, the FPGA monitors each qualified channel for <b>10 ms</b>.</p>
+        <p>If one stays outside <b>800–3200 ADC counts</b> for <b>32 readings</b> (≈1 ms), all 512 reset again.</p>
+      </div>
+    </div>
+    <p class="bottom-line"><b>Automatic reset</b> · 99 simulation checks passed. Board test pending.</p>
+  </div>
+  <div class="panel" id="rule">
+    <p class="intro">One channel can trigger an <b>extra 3 ms reset</b> of all <b>512 amplifiers</b>.</p>
+    <div class="rule-area">
+      <div class="steps-v4">
+        <p><b>Channel qualifies</b>31 consecutive readings within 800–3200 ADC counts.</p>
+        <p><b>Watch window</b>The FPGA watches each channel for 10 ms after reset.</p>
+        <p><b>Trigger</b>32 consecutive readings out of range (≈1 ms).</p>
+      </div>
+      <div class="demo">
+        <label for="samples"><b>Out-of-range readings</b></label>
+        <output id="measure" for="samples">13 readings (0.416 ms)</output>
+        <input type="range" id="samples" min="1" max="32" step="1" value="13" aria-label="Consecutive out-of-range readings">
+        <div class="example-controls"><button data-count="13" aria-pressed="true">Brief dip</button><button data-count="32" aria-pressed="false">Persistent offset</button></div>
+        <p id="result" aria-live="polite">No extra reset.</p>
+      </div>
+    </div>
+    <p class="bottom-line"><b>99 simulation checks passed.</b> Board test pending.</p>
+  </div>
+  <div class="panel" id="timing">
+    <p class="intro">Lab Tools loads the pattern once. The FPGA times each pulse.</p>
+    <table class="timing-table" aria-label="Control sequence for the December 14 bench test">
+      <thead><tr><th>When</th><th>What happens</th></tr></thead>
+      <tbody>
+        <tr><th>Setup</th><td><b>Send</b> loads left stimulator 52. <b>Every</b> sets 20 ms. <b>Fire</b> starts the train.</td></tr>
+        <tr><th>Before each pulse</th><td><b>FE_RESET</b> resets all 512 amplifiers to suppress the artifact.</td></tr>
+        <tr><th>0 ms</th><td><b>STIM_START</b> triggers the 64-step pattern (0.5 ms).</td></tr>
+        <tr><th>3 ms</th><td>Reset ends. The recorder blanks two more frames.</td></tr>
+        <tr><th>20 ms</th><td>The next pulse starts.</td></tr>
+</tbody>
+    </table>
+    <p class="bottom-line"><b>128 kHz</b> sets the pulse timing. <b>50 Hz</b> sets the repetition rate.</p>
+  </div>
+  <div class="panel" id="burst">
+    <p class="intro"><b>10 pulses</b> at 20 ms intervals on left stimulator 52.</p>
+    <figure class="pic evidence"><img data-zoom src="assets/fig2_burst_20ms.png" alt="Three recorded channels show a ten-pulse train and one pulse in detail."><figcaption class="cap">The narrow final band marks the end-of-train reset.</figcaption></figure>
+  </div>
+  <div class="panel" id="recovery">
+    <p class="intro">Sine amplitude recovered. The baseline shifted <b>+0.80 mV</b>.</p>
+    <figure class="pic evidence"><img data-zoom src="assets/fig3_recovery_20ms.png" alt="Bench measurements of reset spacing, blanking time and residual signal after each reset."><figcaption class="cap">189 of 193 intervals measured 20.000 ms. Each train started with one 20.128 ms interval.</figcaption></figure>
+  </div>
+  <div class="panel" id="earlier">
+    <p class="intro"><b>0 automatic resets</b> at 500–4000 counts, <b>11</b> at 2300–4000.</p>
+    <figure class="pic evidence"><img data-zoom src="assets/Auto_Reset_Board_Test_V1.png" alt="Bench test of the earlier continuous monitor. Eleven resets occur during the narrow-range test."><figcaption class="cap">December 14 · Continuous monitoring with the earlier thresholds</figcaption></figure>
+  </div>
+</section>
+
+<section class="slide teaching rec-v4" data-notes="The buffer uses 1 GiB of DDR4 on the XEM8305. FIFO means first in, first out. The FPGA keeps writing as long as there’s room, and USB reads the oldest frame first. The addresses wrap around so freed space can be reused. It can start reading immediately.&#10;&#10;One 512-channel stream writes 1,040 bytes per frame at 31,250 frames per second, about 32.5 MB/s. That gives about 33 seconds of storage from empty. After a pause the Mac has to read faster than the incoming stream to catch up.&#10;&#10;The 30-minute real-chip run delivered 56,250,000 frames without gaps. In a separate stress test using a test pattern, a 30-second pause lost nothing. At 40 seconds, the buffer filled and the FPGA counted 217,759 dropped frames.&#10;&#10;Sources · Dec 11, plain_stream_30min_ddr4_1211.stdout.txt, board_test_V1b_all.txt and gchip_ddr4_fifo.v.">
+  <h1>FPGA recorder</h1>
+  <div class="panel active" id="buffer">
+    <p class="intro">A <b>1 GiB circular buffer</b> holds about <b>33 seconds</b> of data during USB pauses.</p>
+    <figure class="pic evidence buffer-pic"><svg class="flow" viewBox="0 32 1000 296" role="img" aria-label="G-chip to FPGA board with 1 GiB DDR4 FIFO, then USB 3 to the Mac running Lab Tools">
+        <defs><marker id="ar4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#111" stroke-width="1.8"/></marker></defs>
+        <rect class="bx" x="10" y="120" width="170" height="120" rx="8"/><text class="t1" x="95" y="175">G-chip</text><text class="t2" x="95" y="203">512 channels</text>
+        <line class="ln" x1="180" y1="180" x2="236" y2="180" marker-end="url(#ar4)"/>
+        <rect class="bx outer" x="240" y="56" width="420" height="248" rx="12"/><text class="t3" x="450" y="92">FPGA board · XEM8305</text>
+        <rect class="bx" x="266" y="120" width="368" height="120" rx="8"/><text class="t1" x="450" y="174">1 GiB DDR4 FIFO</text><text class="t2" x="450" y="206">First in, first out</text>
+        <line class="ln" x1="660" y1="180" x2="796" y2="180" marker-end="url(#ar4)"/><text class="t2" x="728" y="164">USB 3</text>
+        <rect class="bx" x="800" y="120" width="190" height="120" rx="8"/><text class="t1" x="895" y="175">Mac</text><text class="t2" x="895" y="203">Lab Tools</text>
+      </svg>
+      <figcaption>The Mac reads the <b>oldest frames first</b>. The FPGA reuses the freed space.</figcaption>
+    </figure>
+    <p class="bottom-line"><b>30 minutes</b> · 56,250,000 frames · <b>zero gaps</b></p>
+  </div>
+</section>
+
+<section class="slide teaching supply" data-notes="The HDMI Extension Board V48 needs a response to JLC’s confirmation email. The other designs still have a file or an assembly review open. Verify the G-chip LDO negative rail before payment.&#10;JLC includes shipping, duties, taxes and fees. The JLC total covers four orders.&#10;&#10;PCBWay cleared the bare board files for payment. Each design has five panels of ten. The estimate covers the boards and assembly including parts once, before freight and taxes.&#10;ASIC Top V17 · $1,288.14&#10;ASIC Bottom V17 · $1,289.07&#10;PCB_512 · $1,034.11&#10;&#10;Source · JLC order list and PCBWay review cart as of December 15.">
+    <h1>Board orders</h1>
+    <div class="vendors">
+    <div class="supplier">
+    <div class="vendor-line"><h2>JLC <span>6 designs, 35 boards</span></h2><strong>$5,148.75</strong></div>
+    <table aria-label="JLC review status"><thead><tr><th>Design</th><th>Qty.</th><th>Bare boards</th><th>Assembly</th></tr></thead><tbody><tr><th scope="row">Frontend Breakout V5</th><td>5</td><td>Approved</td><td>In review</td></tr>
+<tr><th scope="row">Option B Router V6</th><td>5</td><td>In review</td><td>In review</td></tr>
+<tr><th scope="row">HDMI Extension Board V48</th><td>5</td><td><b>Reply needed</b></td><td>In review</td></tr>
+<tr><th scope="row">G-chip 512 LDO V1</th><td>10</td><td>Approved</td><td>In review</td></tr>
+<tr><th scope="row">FPGA-LDO Option A V51</th><td>5</td><td>In review</td><td>Approved</td></tr>
+<tr><th scope="row">Frontend V29</th><td>5</td><td>In review</td><td>Approved</td></tr>
+</tbody></table>
+    <p>Includes shipping, duties, taxes and fees.</p></div>
+    <div class="supplier">
+    <div class="vendor-line"><h2>PCBWay <span>3 designs, 150 boards</span></h2><strong>$3,611.32</strong></div>
+    <table aria-label="PCBWay review status"><thead><tr><th>Design</th><th>Qty.</th><th>Bare boards</th><th>Assembly</th></tr></thead><tbody><tr><th scope="row">ASIC Top V17</th><td>50</td><td>Awaiting payment</td><td>In review</td></tr>
+<tr><th scope="row">ASIC Bottom V17</th><td>50</td><td>Awaiting payment</td><td>In review</td></tr>
+<tr><th scope="row">PCB 512</th><td>50</td><td>Awaiting payment</td><td>In review</td></tr>
+</tbody></table>
+    <p>Includes assembly and parts. Excludes shipping and taxes.</p></div>
+    </div>
+</section>
+
+<section class="slide bslide teaching box-v4" data-notes="V21 keeps the step-down floor but fixes the roof to the body. The board slides in connector first. Two straight strips pass through the walls. Four rounded clips hold the removable probe-end lid. The floor closes the notch to form a 2 × 1 mm opening for eight ribbons.&#10;&#10;The assembly model assumes 7.5 mm more straight ribbon at the nose. Check the actual slack, clip retention and seal in a dry fit. At the previous model’s seated position, the rear strip intersects the scan. The orientation view lifts V21 above the simulated V20 recess to make that uncertainty clear. It does not establish a physical fit.&#10;&#10;Sources · Dec 15 V21 End Lid assembly and probe cable study. Exterior model adapted from RISD Nature Lab, Sheep Cranium 36.99 (2021), CC BY 4.0. Attribution in the scan view.">
+  <div class="bond-head"><h1>Backend Box V21</h1>
+    <div class="switch" role="tablist" aria-label="Step-down enclosure"><button role="tab" aria-selected="true" data-view="assembly">Step-down assembly</button><button role="tab" aria-selected="false" data-view="orientation">Skull view</button></div>
+  </div>
+  <div class="panel active" id="assembly">
+    <p class="vstatus">Fixed roof, stepped floor and a removable four-clip lid.</p>
+    <div class="vframe"><iframe data-src="assets/box/end.html#at=100&amp;view=iso" title="V21 step-down enclosure with a removable probe-end lid"></iframe></div>
+  </div>
+  <div class="panel" id="orientation">
+    <p class="vstatus">The rear strip overlaps the scan at the original depth. V21 is shown raised.</p>
+    <div class="vframe"><iframe data-src="assets/box/step.html#face=step&amp;view=whole" title="V21 step-down enclosure above the sheep cranium scan"></iframe></div>
+  </div>
+</section>
+
+<section class="slide bench sg" data-notes="We saw two symptoms in separate checks on December 15. At 11:42, 13,103 of 13,110 packets contained only zeros. They all carried the 0x40 flag. Only seven packets had even one nonzero channel. At 13:15, Trodes showed the warning in red. The screen showed a live stream with no recording file open. We still haven’t restored recording or isolated the cause. Can we repeat the test with a known working cable and then a known working headstage, changing one at a time?&#10;&#10;Sources&#10;Lab Tools diagnostic and packet metadata. Lab Tools bench checklist, section 3. Trodes 2.6.0 screen photo, December 15 at 13:15.">
+  <h1>SpikeGadgets recording</h1>
+  <div class="split bench-split">
+    <div class="specs">
+      <figure class="bench-detail">
+        <img data-zoom src="assets/bench/warning.jpg" alt="Trodes warning reads ERROR: Headstage unresponsive">
+        <figcaption class="cap">Trodes · Dec 15, 13:15</figcaption>
+      </figure>
+      <ul>
+        <li><b>Headstage unresponsive.</b> Recording blocked.</li>
+        <li>Lab Tools check<br><b>Zero packet gaps</b></li>
+        <li><b>99.95% of packets</b> had zeros on all 512 channels.</li>
+      </ul>
+    </div>
+    <figure class="pic bench-main">
+      <img data-zoom src="assets/bench/trodes.jpg" alt="Two banks of Trodes traces show brief aligned peaks on otherwise flat signals. The red warning appears at the upper right.">
+      <figcaption class="cap">Live view · Cause unknown</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="slide bench plasma" data-notes="We masked part of an aluminum sample and treated it in argon plasma at 20 W for 10 minutes per run. The Dektak scan ran 40 mm across the sample. The tape edge location was not logged. The sample itself varied in height by about 10 µm. With a noise band of about ±0.55 µm, a much smaller step could be hidden. This measurement alone cannot establish whether the treatment removed a thin surface layer or affected bonding.&#10;&#10;Source · December 14 Dektak scan, Plasma_Etch_Scan_V2.png.">
+  <h1>Plasma cleaning</h1>
+  <div class="split rec">
+    <div class="specs">
+      <ul>
+        <li><b>Argon plasma</b><br>20 W, 10 min per run</li>
+        <li><b>No visible etch step</b> on aluminum.</li>
+        <li>Waviness may hide steps below <b>~0.5 µm</b>.</li>
+      </ul>
+    </div>
+    <figure class="pic"><img data-zoom src="assets/Plasma_Etch_Scan_V2.png" alt="Dektak scan across the plasma-treated aluminum sample"><figcaption class="cap">Dektak scan · 40 mm</figcaption></figure>
+  </div>
+</section>
+
+<section class="slide bench bonder" data-notes="The ASIC side looks good. My concern is where the ball meets the PCB pad. It looks as though the ball may not be sticking. The second view shows the whole chip and the wire at the capillary tip.&#10;&#10;Sources&#10;December 15 bench observations and microscope photos. ASIC pads and full chip at 14:45, PCB fingers at 15:30 and capillary at 14:36.">
+  <div class="bond-head">
+    <h1>Wire bonding</h1>
+    <div class="switch" role="tablist" aria-label="Wire bonding views">
+      <button role="tab" aria-selected="true" data-view="bond-detail">Bond close-ups</button>
+      <button role="tab" aria-selected="false" data-view="bond-overview">Chip and wire tip</button>
+    </div>
+  </div>
+  <div class="panel active" id="bond-detail">
+    <div class="bond-pair">
+      <figure>
+        <figcaption><b>ASIC</b> bonds look good</figcaption>
+        <img data-zoom src="assets/bench/pads.jpg" alt="Gold wires meet two staggered rows of bond pads at the edge of the ASIC.">
+      </figure>
+      <figure>
+        <figcaption>Ball may not adhere to the <b>PCB pad</b></figcaption>
+        <img data-zoom src="assets/bench/fingers.jpg" alt="Close-up of the gold ball bonds on the long PCB pads, with wires running down to the die.">
+      </figure>
+    </div>
+  </div>
+  <div class="panel" id="bond-overview">
+    <div class="bond-pair">
+      <figure>
+        <figcaption><b>Full ASIC</b></figcaption>
+        <img data-zoom src="assets/bench/assembly.jpg" alt="Wire bonds along three edges of the ASIC on the green PCB.">
+      </figure>
+      <figure>
+        <figcaption><b>Capillary tip</b></figcaption>
+        <img data-zoom src="assets/bench/capillary.jpg" alt="Gold wire extending below the bonder capillary.">
+      </figure>
+    </div>
+  </div>
+</section>
+</main>
+<aside id="speaker" hidden><strong>Speaker notes</strong><p></p></aside>
+</body></html>
