@@ -4131,10 +4131,10 @@
 (effects (font (size 1.6 1.6) (bold yes)) (justify left bottom))
 (uuid "04053de7-3fc5-5a2c-bc68-4edf1be6a567")
 )
-(text_box "One plug per flex cable: J3 brain, J4 spine 1, J5 spine 2. Contacts 1 to 27 are signals and digital ground, 28 to 49 supplies. VDD_ADC leaves on 41, comes back from the cable on 39 and goes out again on 50: a plug that sits in only one of its two rows gets no VDD_ADC, and the lock in the cable keeps +/-9 V off the chip. REF_VDD (29) lies opposite GND (22): a cable plugged in here turned round shorts REF_VDD, and then +/-9 V cannot start (block E). A cable turned at the chip end is held off by its own lock, and M_LOW shows it (simulated)."
+(text_box "One plug per flex cable: J3 brain, J4 spine 1, J5 spine 2. Contacts 1 to 27 are signals and digital ground, 28 to 49 supplies. VDD_ADC leaves on 41, comes back from the cable on 39 and goes out again on 50: a plug that sits in only one of its two rows gets no VDD_ADC, and the lock in the cable keeps +/-9 V off the chip. REF_VDD (29) lies opposite GND (22): a cable plugged in here turned round shorts REF_VDD as long as contact 29 touches, and then +/-9 V does not start (simulated, block E). A cable turned at the chip end is held off by its own lock, and M_LOW shows it (simulated)."
 (exclude_from_sim no)
 (at 300 136 0)
-(size 340 14.3)
+(size 340 16.3)
 (margins 0.9525 0.9525 0.9525 0.9525)
 (stroke (width 0.254) (type solid))
 (fill (type none))
