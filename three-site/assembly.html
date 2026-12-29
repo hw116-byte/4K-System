@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Three-site G-chip assembly · V4</title><link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;display:flex;flex-direction:column;height:100dvh;color:#142f38;background:white;font:13px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+header,footer,.group{display:flex;align-items:center;gap:5px}
+header,footer{justify-content:space-between;flex-wrap:wrap;padding:8px;gap:5px 9px}
+header{border-bottom:1px solid #dbe4e7}
+button,header a{border:1px solid #cbdbdf;padding:6px 10px;font:550 12.5px/18px -apple-system,BlinkMacSystemFont,system-ui,sans-serif;color:inherit;cursor:pointer;border-radius:5px;background:white;min-height:32px}
+button:hover,header a:hover{background:#e6f4f4}button:focus-visible,a:focus-visible{outline:3px solid #218e90;outline-offset:1px}
+button[aria-pressed=true]{background:#086d70;color:white;border-color:#086d70}
+.zoom{font-size:17px;min-width:31px;padding:4px}
+a{color:#08696d;text-decoration:none;font-weight:600}footer a:hover{text-decoration:underline}
+footer{font-size:12px;color:#465f68;border-top:1px solid #dbe4e7;padding:7px 10px;gap:5px}
+#stage{position:relative;overflow:hidden;flex:1;min-height:0;background:radial-gradient(ellipse at center,#fff 12%,#eaf1f2 99%)}
+canvas{width:100%;height:100%;display:block;touch-action:none;outline-offset:-3px;cursor:grab}
+canvas:active{cursor:grabbing}
+#preview,#marks,#preview img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+#preview{background:#f4f7f8}#preview img{padding:4%}
+#status{position:absolute;bottom:10px;left:10px;background:#fffffff2;padding:6px 9px;border-radius:4px;font-size:12px}
+[hidden]{display:none!important}
+#marks{pointer-events:none}
+#marks a{position:absolute;pointer-events:auto;display:block;transform:translate(-50%,-50%);font-size:12px;line-height:1.25;white-space:nowrap;background:#fffffff5;box-shadow:0 1px 4px #15394817;border:1px solid #c7dcde;border-radius:5px;padding:5px 8px}
+#marks a:hover{color:white;background:#096a6e}
+@media(max-width:650px){header{justify-content:center;gap:6px}.group{gap:4px}button,header a{padding:5px 8px;font-size:12px}.zoom{min-width:28px}footer{font-size:11px}#marks a{font-size:11px;padding:4px 6px}.hint{display:none}}
+</style>
+<script type="importmap">{"imports":{"three":"../wireless/vendor/three.module.js"}}</script>
+</head><body>
+<header>
+<div class="group" role="group" aria-label="Camera angle"><button data-view="angled" aria-pressed="true">Angled</button><button data-view="top" aria-pressed="false">Top</button><button data-view="bottom" aria-pressed="false">Bottom</button></div>
+<div class="group"><button id="labels" aria-pressed="false">Labels</button><button id="separate" aria-pressed="false">Separate boards</button></div>
+<div class="group"><button class="zoom" id="plus" aria-label="Zoom in">+</button><button class="zoom" id="minus" aria-label="Zoom out">−</button><button id="fit">Fit view</button><a target="_top" href="./#boards">Board files (5)</a></div>
+</header>
+<div id="stage">
+<canvas id="surface" tabindex="0" aria-label="Three-site assembly. Drag to rotate, scroll to zoom. Arrow keys rotate the view."></canvas>
+<div id="marks" hidden></div>
+<div id="preview"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/system-tall.webp"><img src="img/system-wide.webp" alt="Two views of the LDO board and its three flex cables connected to three G-chip carriers"></picture><span id="status" role="status">Loading 3D model…</span></div>
+</div>
+<footer><span>V4 · One LDO board and three 100 mm flex connections<span class="hint"> · Illustrative bends</span></span><a target="_top" href="./#review">Fit and power ↗</a></footer>
+<script type="module">
+import * as THREE from 'three';
+import {GLTFLoader} from '../wireless/vendor/GLTFLoader.js';
+import {OrbitControls} from '../wireless/vendor/OrbitControls.js';
+const $=s=>document.getElementById(s),stage=$('stage'),canvas=$('surface');
+const V=(x,y,z)=>new THREE.Vector3(x,y,z);
+try{
+ const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});
+ renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+ renderer.outputColorSpace=THREE.SRGBColorSpace;
+ const scene=new THREE.Scene(), cam=new THREE.PerspectiveCamera(33,1,.1,2500);
+ const orbit=new OrbitControls(cam,canvas);
+ orbit.minDistance=7;orbit.maxDistance=520;orbit.zoomToCursor=true;orbit.zoomSpeed=1.6;
+ const fold=new THREE.Group();scene.add(fold);
+ scene.add(new THREE.HemisphereLight(0xffffff,0xe2eef0,1.94));
+ const key=new THREE.DirectionalLight(0xfffdf7,1.54);key.position.set(-40,95,40);scene.add(key);
+ const fill=new THREE.DirectionalLight(0xffffff,1.28);fill.position.set(24,-80,-40);scene.add(fill);
+ const gltf=await new GLTFLoader().loadAsync('assembly.glb?v=v4');
+ const pieces=gltf.scene.children.slice();
+ const meshes=[],pins=[],hull=[];
+ for(const node of pieces){
+    node.scale.multiplyScalar(1000);fold.add(node);
+    node.traverse(m=>{if(!m.isMesh)return; meshes.push(m);m.userData.group=node;
+      const a=m.geometry.attributes.position;
+      for(let i=0;i<a.count;i+=Math.max(1,Math.floor(a.count/90)))hull.push([node,V().fromBufferAttribute(a,i).multiplyScalar(1000)]);
+    });
+ }
+ const markData=[['ldo','LDO board','ldo',[-13,3,0]],['flex2','Direct flex','cable',[29,28.6,0]],['chip1','J3 · Brain','boards',[72,3.7,19]],['chip2','J4 · Spine 1','boards',[76.1,3.7,0]],['chip3','J5 · Spine 2','boards',[72,3.7,-19]]];
+ for(const [name,text,to,xyz] of markData){
+   const a=document.createElement('a');a.href='./#'+to;a.target='_top';a.textContent=text;
+   $('marks').appendChild(a);pins.push([a,fold.getObjectByName(name),V(...xyz)]);
+ }
+ const state={view:'angled',apart:false,labels:false};
+ const position=new THREE.Vector3();
+ function paint(){
+    renderer.render(scene,cam);
+    if(!state.labels)return;
+    const w=stage.clientWidth,h=stage.clientHeight,placed=[];
+    for(const [a,node,pos] of pins){
+       position.copy(pos).add(node.position).project(cam);
+       const x=(position.x+1)*w/2,y=(1-position.y)*h/2;
+       a.style.visibility=(x<0||x>w||y<0||y>h||Math.abs(position.z)>1)?'hidden':'visible';
+       if(a.style.visibility==='hidden')continue;
+       const px=Math.max(a.offsetWidth/2+3,Math.min(w-a.offsetWidth/2-3,x));
+       let py=Math.max(16,Math.min(h-16,y));
+       for(let i=0;i<10;i++){
+          const cy=py+(i%2?-1:1)*Math.ceil(i/2)*31;
+          if(cy<14||cy>h-14)continue;
+          if(placed.every(([xx,yy,ww])=>Math.abs(xx-px)>(ww+a.offsetWidth)/2+3||Math.abs(yy-cy)>29)){py=cy;break}
+       }
+       a.style.setProperty('left',px+'px');a.style.top=py+'px';placed.push([px,py,a.offsetWidth]);
+    }
+ }
+ orbit.addEventListener('change',paint);
+ function place(){
+   for(const piece of pieces){
+     const factor=state.apart?1:0;
+     if(piece.name==='ldo')piece.position.set(0,-11*factor,0);
+     else if(piece.name.startsWith('chip'))piece.position.set(0,13*factor,0);
+   }
+ }
+ function frame(){
+   const mobile=cam.aspect<1.06||stage.clientWidth<440, top=state.view==='top',bottom=state.view==='bottom';
+   const dir=(top?V(0,1,.0001):bottom?V(0,-1,.0001):mobile?V(.56,.785,.08):V(-.26,.76,.62)).normalize();
+   cam.up.copy(mobile?V(-1,0,0):(top||bottom)?V(0,0,-1):V(0,1,0));
+   const q=new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().lookAt(dir,V(0,0,0),cam.up));
+   const toCam=q.clone().invert(),box=new THREE.Box3(),points=[];
+   for(const [node,p] of hull){const v=p.clone().add(node.position).applyQuaternion(toCam);box.expandByPoint(v);points.push(v)}
+   const center=box.getCenter(V(0,0,0)),t=Math.tan(cam.fov*Math.PI/360);
+   let d=0;
+   for(const p of points){p.sub(center);d=Math.max(d,p.z+1.13*Math.max(Math.abs(p.y)/t,Math.abs(p.x)/(t*cam.aspect)))}
+   center.applyQuaternion(q);
+   cam.position.copy(center).addScaledVector(dir,d);
+   orbit.target.copy(center);orbit.update();paint();
+ }
+ function resize(){
+   const w=stage.clientWidth,h=stage.clientHeight;if(!w||!h)return;
+   renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();frame();
+ }
+ new ResizeObserver(resize).observe(stage);
+ function zoom(factor){const v=cam.position.clone().sub(orbit.target);cam.position.copy(orbit.target).addScaledVector(v,factor);orbit.update()}
+ $('plus').onclick=()=>zoom(.72);$('minus').onclick=()=>zoom(1/.72);$('fit').onclick=frame;
+ $('labels').onclick=()=>{state.labels=!state.labels;$('labels').setAttribute('aria-pressed',state.labels);$('marks').hidden=!state.labels;paint()};
+ $('separate').onclick=()=>{state.apart=!state.apart;$('separate').setAttribute('aria-pressed',state.apart);place();frame()};
+ for(const a of document.querySelectorAll('[data-view]'))a.onclick=()=>{
+   for(const b of document.querySelectorAll('[data-view]'))b.setAttribute('aria-pressed',b===a);
+   state.view=a.dataset.view;frame()
+ };
+ canvas.onkeydown=e=>{
+   if(e.key==='+'||e.key==='=')zoom(.72);else if(e.key==='-')zoom(1/.72);
+   else if(e.key==='Home')frame();
+   else if(e.key.startsWith('Arrow')){
+     const v=cam.position.clone().sub(orbit.target);
+     v.applyAxisAngle(e.key==='ArrowLeft'||e.key==='ArrowRight'?cam.up:V(1,0,0).applyQuaternion(cam.quaternion),(/Right|Up/.test(e.key)?1:-1)*.13);
+     cam.position.copy(orbit.target).add(v);orbit.update()
+   }else return;e.preventDefault();
+ };
+ canvas.ondblclick=e=>{
+   const r=canvas.getBoundingClientRect(),ray=new THREE.Raycaster();
+   ray.setFromCamera(new THREE.Vector2((e.clientX-r.x)/r.width*2-1,1-2*(e.clientY-r.top)/r.height),cam);
+   const hit=ray.intersectObjects(meshes,false)[0];if(hit){orbit.target.copy(hit.point);zoom(.55)}
+ };
+ place();resize();$('preview').hidden=true;document.body.dataset.ready='1'
+}catch(error){
+ $('status').textContent='Static view · Interactive 3D is unavailable';
+ for(const b of document.querySelectorAll('button'))b.disabled=true;
+ console.warn('3D is unavailable',error);
+}
+</script>
+</body></html>

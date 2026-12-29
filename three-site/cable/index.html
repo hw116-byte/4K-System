@@ -8,7 +8,22 @@
 @media(max-width:510px){#site-nav nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0;align-content:center;margin:4px auto 1px;overflow:visible}#site-nav nav a{height:31px;justify-content:center;font-size:12px;padding-top:2px;border-bottom-width:2px}}
 @media(max-width:360px){#site-nav nav a{font-size:11px}}
 .notbuilt{color:#874110;background:#fff2d9;border-radius:4px;padding:1px 7px;white-space:nowrap;display:inline-block}.filelist li a{overflow-wrap:anywhere}.bom td:nth-child(2){max-width:430px}
-@media(max-width:580px){.board-head h1{font-size:24px}.board-head .sub,.board-head .version{font-size:12px}.tabs{gap:0;justify-content:space-between}.tabs button{font-size:clamp(11px,3.2vw,13px);padding:8px clamp(2px,1vw,6px)}.filetools{gap:4px}.filetools input{flex:1;min-width:0}.filetools #file-count{font-size:12px}.downloads a{padding:5px 7px}.board-head{gap:6px}}@media(max-width:510px){#site-nav nav{grid-template-columns:repeat(4,minmax(0,1fr))}#site-nav nav a{font-size:clamp(10px,2.7vw,12px)}}.board-head .downloads{flex-wrap:wrap}.board-head .version{line-height:1.45}.notbuilt{font-weight:500}</style></head><body>
+@media(max-width:580px){.board-head h1{font-size:24px}.board-head .sub,.board-head .version{font-size:12px}.tabs{gap:0;justify-content:space-between}.tabs button{font-size:clamp(11px,3.2vw,13px);padding:8px clamp(2px,1vw,6px)}.filetools{gap:4px}.filetools input{flex:1;min-width:0}.filetools #file-count{font-size:12px}.downloads a{padding:5px 7px}.board-head{gap:6px}}.board-head .downloads{flex-wrap:wrap}.board-head .version{line-height:1.45}.notbuilt{font-weight:500}</style><style>
+.embedded #site-nav,.embedded .board-head{display:none}
+.embedded .board-page{min-height:0;height:100dvh;max-width:none;padding:0}
+.embedded .board-page .tabs{padding:7px 8px;margin:0;min-width:0;gap:5px;background:white}
+.embedded .tabs button{border:1px solid #cbdbdf;border-radius:5px;font:550 13px/18px var(--type);padding:6px 11px}
+.embedded .tabs button[aria-selected="true"]{background:#096b6e;color:white;border-color:#096b6e}
+.embedded .board-page .panel.active{flex:1;min-height:0;height:auto;max-height:none}
+.embedded .board-page .panel iframe,.embedded .board-page .host{border:0;border-radius:0}
+.embedded .board-page .panel.scroll{padding:15px;overflow:auto}
+.embedded .board-page .sheetbar,.embedded [data-panel="pdf"] .row{padding:8px;margin:0}
+.embedded .sheetbar .hint{display:none}
+.embedded .board-page .tabs:before{content:"Direct flex V4";padding-inline:4px;margin-right:auto;align-self:center;font-size:13px;font-weight:650}
+@media(max-width:620px){.embedded .board-page .tabs{justify-content:space-between;gap:3px;padding:6px 4px}.embedded .board-page .tabs:before{display:none}.embedded .tabs button{font-size:clamp(10px,3.25vw,12px);padding:6px 1.2vw}}
+</style>
+<script>if(new URLSearchParams(location.search).has('embed'))document.documentElement.classList.add('embedded')</script>
+<style>#sch-host kicanvas-embed[hidden]{display:none!important}</style></head><body>
 <header id="site-nav"><div class="nav-in"><a class="logo4" href="../../"><i>4K</i><span>Neural recording</span></a><nav aria-label="Project"><a href="../../">System</a><a href="../../fab-review/">Fab review</a><a href="../../routing-changes/">Routing changes</a><a href="../../fab-review/option-b/">Option B</a><a aria-current="page" href="../../three-site/">Three-site</a><a href="../../backend-box/">Backend Box</a><a href="../../datasheet/">Datasheet</a></nav><details><summary>Resources</summary><div>
 <a href="../../?approach=print">Print models · V9</a><a href="../../#comments/system">Board comments</a><a href="../../presentation/meetings/2026-12-23-v8/">Meeting · 23 Dec</a><a href="../../presentation/meetings/2026-11-11-v1/assets/reviews/index.html">Earlier design reviews</a><a href="../../direct-ldo/datasheet/">G-chip datasheet</a></div></details></div></header>
 <main class="board-page">
@@ -25,5 +40,120 @@
 <section class="panel scroll" data-panel="files" role="tabpanel" id="p-files" aria-labelledby="t-files"><div class="filetools"><input id="file-search" type="search" aria-label="Search files" placeholder="Search files"><span id="file-count" role="status"></span></div><h3>V4 design files for review</h3><p class="hint">The copper fills are simplified for display. Use the paired V4 files for design review only.</p><ul class="filelist"><li><a href="schematic.pdf" download>schematic.pdf</a><span>Schematic, all sheets · 262 KB</span></li><li><a href="parts.csv" download>parts.csv</a><span>Parts list · 1 KB</span></li><li><a href="files/v4/GChip_Direct_V4.kicad_pcb" download>GChip_Direct_V4.kicad_pcb</a><span>PCB layout, KiCad · 253 KB</span></li><li><a href="files/v4/GChip_Direct_V4.kicad_sch" download>GChip_Direct_V4.kicad_sch</a><span>Schematic sheet, KiCad · 2 KB</span></li><li><a href="files/v4/direct.kicad_sch" download>direct.kicad_sch</a><span>Schematic sheet, KiCad · 188 KB</span></li></ul></section>
 </main>
 <script>window.SHEETS=[{"name": "Overview", "src": "files/v4/GChip_Direct_V4.kicad_sch"}, {"name": "Direct", "src": "files/v4/direct.kicad_sch"}];window.KICANVAS='../../presentation/meetings/2026-11-11-v1/assets/layout-viewer/vendor/kicanvas/';</script>
-<script type="module" src="../../fab-review/assets/board.js?v=20261212-v3"></script>
-</body></html>
+<script type="module">
+// Board fab-review page: tabs, native KiCad schematic (KiCanvas), parts filter.
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const vendor = new URL(window.KICANVAS, location.href).href;
+let kicanvasReady = null;
+
+function loadKiCanvas() {
+  if (!kicanvasReady) {
+    const fonts = document.createElement('link');
+    fonts.rel = 'stylesheet'; fonts.href = vendor + 'fonts.css'; document.head.append(fonts);
+    kicanvasReady = import(vendor + 'kicanvas.js').then(() => {
+      customElements.get('kc-ui-icon').sprites_url = vendor + 'sprites.svg';
+    });
+  }
+  return kicanvasReady;
+}
+
+let ticket=0;
+async function showSheet(i) {
+  const request=++ticket;
+  const sheet = window.SHEETS[i];
+  for (const b of $$('[data-sheet]')) b.setAttribute('aria-pressed', String(b.dataset.sheet === String(i)));
+  await loadKiCanvas();
+  if(request!==ticket)return;
+  const host=$('#sch-host');
+  let selected;
+  for(const old of host.querySelectorAll('kicanvas-embed')){
+    const match=old.getAttribute('src')===sheet.src;
+    old.hidden=!match;
+    if(match)selected=old;
+  }
+  if(selected){window.dispatchEvent(new Event('resize'));return}
+  const embed = document.createElement('kicanvas-embed');
+  embed.setAttribute('src', sheet.src);
+  embed.setAttribute('controls', 'full');
+  embed.setAttribute('controlslist', 'nooverlay nodownload');
+  embed.setAttribute('theme', 'kicad');
+  // Use KiCad's own light schematic colours once the document has loaded.
+  embed.addEventListener('kicanvas:load', () => {
+    const v = inside(embed.shadowRoot, 'kc-schematic-viewer');
+    if (!v?.viewer) return;
+    v.theme = 'kicad'; v.update_theme(); v.viewer.paint(); v.viewer.draw();
+  });
+  host.querySelector('.wait')?.remove();host.appendChild(embed);
+}
+
+function inside(root, sel) {
+  const m = root?.querySelector(sel); if (m) return m;
+  for (const el of root?.querySelectorAll('*') || []) {
+    if (el.shadowRoot) { const f = inside(el.shadowRoot, sel); if (f) return f; }
+  }
+  return null;
+}
+
+function openTab(name, push = true) {
+  const tab = $(`[data-tab="${name}"]`) ? name : 'sch';
+  for (const b of $$('[data-tab]')) b.setAttribute('aria-selected', String(b.dataset.tab === tab));
+  for (const p of $$('[data-panel]')) {
+    const on = p.dataset.panel === tab;
+    p.classList.toggle('active', on);
+    const f = p.querySelector('iframe[data-src]');
+    if (on && f && !f.src) f.src = f.dataset.src;
+  }
+  for (const b of $$('[data-tab]')) b.tabIndex = b.dataset.tab===tab ? 0 : -1;
+  if(tab==='sch'&&!ticket)showSheet(0).catch(()=>{$('#sch-host').innerHTML='<p class="wait">Schematic unavailable. Open the PDF tab.</p>'})
+  if(push && (location.hash.slice(1)||'sch')!==tab)history.pushState(null,'',location.pathname+location.search+(tab==='sch'?'':'#'+tab));
+}
+
+for (const b of $$('[data-tab]')) b.onclick = () => openTab(b.dataset.tab);
+for (const b of $$('[data-sheet]')) b.onclick = () => showSheet(Number(b.dataset.sheet));
+openTab(location.hash.slice(1) || 'sch', false);
+window.addEventListener('hashchange', () => openTab(location.hash.slice(1) || 'sch', false));
+const filter = $('#bom-filter');
+if (filter) filter.oninput = () => {
+  const q = filter.value.trim().toLowerCase();
+  let n = 0;
+  for (const tr of $$('.bom tbody tr')) {
+    const show = !q || tr.textContent.toLowerCase().includes(q);
+    tr.hidden = !show; if (show) n++;
+  }
+  $('#bom-count').textContent = `${n} ${n===1?'line':'lines'}`;
+};
+$('.tabs').addEventListener('keydown',e=>{
+ const tabs=$$('[data-tab]'), i=tabs.indexOf(document.activeElement)
+ const idx={ArrowRight:(i+1)%tabs.length,ArrowLeft:(i-1+tabs.length)%tabs.length,Home:0,End:tabs.length-1}[e.key]
+ if(i>=0&&idx!=null){e.preventDefault();tabs[idx].click();tabs[idx].focus()}
+})
+const fileSearch=$('#file-search')
+if(fileSearch){
+ const lists=$$('.filelist')
+ const update=()=>{
+  let n=0;const terms=fileSearch.value.toLowerCase().trim().split(/\s+/)
+  for(const list of lists){
+   let any=false
+   const heading=list.previousElementSibling
+   for(const li of list.children){
+    const text=(li.textContent+' '+(heading?.textContent||'')).toLowerCase()
+    li.hidden=!terms.every(t=>text.includes(t))
+    if(!li.hidden){n++;any=true}
+   }
+   list.hidden=!any
+   if(heading?.tagName==='H3')heading.hidden=!any
+  }
+  $('#file-count').textContent=n===1?'1 file':n+' files'
+ }
+ fileSearch.oninput=update;update()
+}
+
+</script>
+<script>
+if(parent!==window&&document.documentElement.classList.contains('embedded')){
+ const notify=()=>parent.postMessage({board:'cable',tab:document.querySelector('[data-tab][aria-selected=true]')?.dataset.tab},location.origin);
+ const observer=new MutationObserver(notify);
+ observer.observe(document.querySelector('.tabs'),{attributes:true,subtree:true,attributeFilter:['aria-selected']});
+ addEventListener('load',notify);
+}
+</script></body></html>
