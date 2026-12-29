@@ -1,7 +1,7 @@
 {
- "title": "LDO board · Layout V3",
- "revision": "Layout V3",
- "sha256": "5286c109c1e72b10d2280ca1df85469aa354fcaeef429da33816017bf900362e",
+ "title": "LDO board \u00b7 Layout V4",
+ "revision": "Layout V4",
+ "sha256": "ec4da3b2232bcde7446f79b8e25b96ed506b356750f1e6969440b0d4025a233c",
  "defaults": [
   "F.Cu",
   "B.Cu"
@@ -9,8 +9,8 @@
  "expected": {
   "copperLayers": 8
  },
- "native": "../files/GChip_LDO_V3.kicad_pcb",
+ "native": "../files/v4/GChip_LDO_V4.kicad_pcb",
  "vendor": "../../../presentation/meetings/2026-11-11-v1/assets/layout-viewer/vendor/kicanvas/",
  "initialPlanes": false,
- "source_note": "Public copy of the KiCad board. Tracks, vias and pads are the same as in the design file; plane outlines are simplified by up to 0.002 mm."
+ "source_note": "Review copy. Tracks, vias and pads match the V4 design. Copper fills are simplified for display."
 }

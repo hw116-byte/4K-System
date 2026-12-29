@@ -1,7 +1,7 @@
 {
- "title": "Flex cable · Layout V3",
- "revision": "Layout V3",
- "sha256": "e9394e061255de748905547a78dd8f4bd4ef8c953b745a70a0e1d47d99e466a2",
+ "title": "Flex cable \u00b7 Layout V4",
+ "revision": "Layout V4",
+ "sha256": "f6ebc0c7247301f892d10b8e7a9b4202adaff57b8651aa389457c948f0be3198",
  "defaults": [
   "F.Cu",
   "B.Cu"
@@ -9,8 +9,8 @@
  "expected": {
   "copperLayers": 2
  },
- "native": "../files/GChip_Direct_V3.kicad_pcb",
+ "native": "../files/v4/GChip_Direct_V4.kicad_pcb",
  "vendor": "../../../presentation/meetings/2026-11-11-v1/assets/layout-viewer/vendor/kicanvas/",
  "initialPlanes": false,
- "source_note": "Public copy of the KiCad board. Tracks, vias and pads are the same as in the design file; plane outlines are simplified by up to 0.002 mm."
+ "source_note": "Review copy. Tracks, vias and pads match the V4 design. Copper fills are simplified for display."
 }

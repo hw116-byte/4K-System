@@ -1,54 +1,205 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Three-site boards · 4K System</title>
-<meta name="description" content="One LDO board, three flex cables and three G-chip boards for brain, spine 1 and spine 2. Design, not built yet.">
+<title>Three-site G-chip system · V4 hardware review</title>
+<meta name="description" content="Review the V4 board, flex cable and three 512-channel carriers. Explore the routing, power model and open bench tests.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23126a71'/%3E%3Ctext x='20' y='28' text-anchor='middle' fill='white' font-size='22' font-family='Arial'%3E4K%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="../fab-review/assets/fab.css?v=20261212-v3">
 <style>@media(min-width:926px) and (max-width:1080px){#site-nav .nav-in{gap:14px;padding-inline:16px}#site-nav nav{gap:14px;font-size:13px}}
 @media(max-width:510px){#site-nav nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0;align-content:center;margin:4px auto 1px;overflow:visible}#site-nav nav a{height:31px;justify-content:center;font-size:12px;padding-top:2px;border-bottom-width:2px}}
 @media(max-width:360px){#site-nav nav a{font-size:11px}}
-.three h1{font-size:clamp(27px,3.05vw,44px);line-height:1.12}.three .lead p{margin:12px 0 0;max-width:none}
-.state{display:inline-block;margin-right:8px;border-radius:6px;padding:3px 9px;background:#fff1dd;color:#894810;font-weight:640;font-size:14px;white-space:nowrap}
-.standin{border:1px solid #e5b98a;background:#fff6ea;color:#874110!important;border-radius:8px;padding:10px 14px}
-.system{position:relative;margin:6px 0 0;container-type:inline-size}.system img{display:block;width:100%;height:auto}.system .note{margin:0;font-size:13px}
-.lbs{position:absolute;inset:0;pointer-events:none}.lb{position:absolute;width:max-content;color:var(--muted);font-size:clamp(10.5px,1.1cqw,14px);line-height:1.3;white-space:nowrap}.lb b{display:block;color:var(--ink);font-size:clamp(12px,1.32cqw,17px);letter-spacing:-.2px}
+
+@media(max-width:510px){#site-nav nav{grid-template-columns:repeat(4,minmax(0,1fr))}#site-nav nav a{font-size:clamp(10px,2.7vw,12px)}}
+body{font-family:var(--type);color:#142f38;background:white;-webkit-font-smoothing:antialiased;--ink:#132f39;--muted:#48626b;--accent:#08696c;--line:#d9e5e7;--warm:#985021;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+main{margin:auto;max-width:none;padding:0}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:4px}
+p,figure,h1,h2,h3{margin:0}
+h1,h2,h3{color:var(--ink);font-weight:670;text-wrap:balance}
+main p{color:var(--muted);font-size:16px;line-height:1.59}
+.wrap{width:min(1296px,91%);margin:auto}
+.intro{background:#f4f7f8;border-bottom:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:37% 63%;align-items:center;padding:clamp(35px,3.9vw,60px) 0}
+.intro-copy{position:relative;z-index:1}
+.eyebrow,.topic{font:650 12px/1.4 var(--type);letter-spacing:1.1px;text-transform:uppercase;color:var(--accent)}
+.eyebrow{display:flex;gap:12px;align-items:center}
+.rev{display:inline-block;background:#096b6c;color:white;border-radius:4px;padding:4px 8px}
+.date{letter-spacing:.2px;color:var(--muted);font-weight:500;text-transform:none;padding-left:12px;border-left:1px solid #b3c5c8}
+h1{font-size:clamp(45px,4.4vw,68px);line-height:1.025;letter-spacing:-.057em;margin:20px 0}
+.dek{font-size:clamp(16px,1.28vw,19px);max-width:38ch;line-height:1.52;letter-spacing:-.012em}
+.dek strong{color:var(--ink);font-weight:630}
+.state{font-size:14px;line-height:1.48;margin-top:16px;display:flex;gap:9px;align-items:baseline;color:#75542c}
+.state::before{content:'';display:block;background:#ba701f;width:8px;height:8px;flex:none;border-radius:50%}
+.actions{margin-top:26px;display:flex;gap:12px 21px;align-items:center;flex-wrap:wrap}
+.actions a,.titleline a,.links a,footer a{font-size:14px;font-weight:620;text-decoration:none}
+.actions a{display:inline-flex;align-items:center;gap:9px}
+.actions span{font-size:18px;line-height:1}
+.primary{background:var(--accent);border-radius:7px;padding:14px 18px;color:white}
+.primary:hover{background:#064b52}
+.plain:hover,.titleline a:hover,.links a:hover,footer a:hover{text-decoration:underline}
+.system{position:relative;margin:0;container-type:inline-size}
+.pic{position:relative}
+.system img{width:100%;height:auto;display:block}
+.lbs{position:absolute;inset:0;pointer-events:none}
+.lb{position:absolute;width:max-content;color:var(--muted);font-size:clamp(11px,1.58cqw,14px);line-height:1.36;white-space:nowrap}
+.lb b{display:block;color:var(--ink);font-size:clamp(12px,1.83cqw,16px);letter-spacing:-.25px;font-weight:640}
 .lb.up{transform:translateY(-100%)}.lb.mid{transform:translateX(-50%);text-align:center}.lb.up.mid{transform:translate(-50%,-100%)}.lb.side{transform:translateY(-50%)}.lb.side.west{transform:translate(-100%,-50%);text-align:right}
-.lbs.tall{display:none}.pic{position:relative}
-.three .split{margin:34px 0 26px}.three .photo{height:322px;padding:42px 18px 14px;gap:16px;text-decoration:none}.three .photo .face{position:relative;display:block;width:100%}.three .photo .face small{display:block;text-align:center;color:#375760;font-size:12px;font-weight:570;margin-top:7px}
-.three .photo img{position:static;padding:0;width:auto;margin:auto;object-fit:contain;max-width:100%}.three .photo:hover img{transform:none}
-.three .photo.pair2{grid-template-columns:1fr 1fr}.three .photo.pair2 img{height:244px}.three .photo.rows{align-content:center;gap:26px}.three .photo.rows img{width:100%;height:auto}
-.cmp h2{font-size:24px}.cmp .ctl{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between;margin:14px 0 12px}.cmp .ctl div{display:flex;flex-wrap:wrap;gap:5px}.cmp button{padding:8px 11px;min-width:36px}.cmp button[aria-pressed=true]{background:#123f48;color:#fff;border-color:#123f48}
+.lbs.tall{display:none}
+.system figcaption{margin-top:19px;text-align:center;font-size:12.5px;color:#557079}
+.section{padding:44px 0 48px;border-bottom:1px solid var(--line);scroll-margin:0}
+.titleline,footer{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:10px}
+h2{font-size:clamp(27px,2.35vw,36px);letter-spacing:-.042em;line-height:1.17}
+h3{font-size:clamp(19px,1.55vw,24px);letter-spacing:-.028em;line-height:1.26}
+.introline{margin-top:11px;max-width:80ch}
+.questions{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:28px}
+.questions article:first-child{padding-right:clamp(28px,4vw,66px)}
+.questions article+article{border-left:1px solid var(--line);padding-left:clamp(28px,4vw,66px)}
+.questions h3{margin:10px 0 10px}
+.questions article>p{min-height:4.8em}
+.request{border-left:3px solid #459396;padding:15px 20px 17px;margin-top:19px;background:#f1f7f6}
+.request b,.plot figcaption{font-size:14px;color:#16575b;font-weight:650}
+.request p{font-size:15px;line-height:1.5;margin-top:5px;color:#314f56}
+.plot{margin:19px 0 0;max-width:650px;font-variant-numeric:tabular-nums}
+.plot figcaption{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;padding-bottom:5px}
+.plot figcaption span{font-weight:500;font-size:12px;color:#81521c;display:flex;align-items:center;gap:7px}
+.plot figcaption span:before{content:'';height:14px;border-left:2px dashed #946333}
+.barline{display:grid;grid-template-columns:114px 1fr 64px;align-items:center;gap:10px;font-size:13px;color:var(--muted);min-height:25px}
+.barline b{text-align:right;color:var(--ink);font-weight:640}
+.track{position:relative;background:#e8eef0;height:9px;border-radius:2px}
+.track i{background:#228480;border-radius:2px;display:block;height:100%}
+.track i.high{background:rgb(193,119,48)}
+.track:after{content:'';position:absolute;left:83.3333%;top:-8px;height:25px;border-left:2px dashed #74491b}
+main summary{cursor:pointer;list-style:none;color:var(--accent);font-weight:620;font-size:14px;display:flex;align-items:center;gap:10px}
+main summary::-webkit-details-marker{display:none}
+main summary:after{content:'';width:7px;height:7px;display:inline-block;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:translateY(-2px) rotate(45deg)}
+main details[open]>summary:after{transform:translateY(2px) rotate(225deg)}
+.questions details{margin-top:18px}
+.questions details p{margin-top:9px;font-size:14px}
+.pair{border:none;overflow:visible;box-shadow:none;border-radius:0;display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}
+.board{border:1px solid var(--line);border-radius:13px;overflow:hidden;display:flex;flex-direction:column}
+.faces{display:grid;position:relative;background:#f4f7f8;place-content:center;gap:22px;padding:20px;min-height:clamp(225px,21vw,304px);text-decoration:none}
+.faces.ldo{grid-template-columns:1fr 1fr;padding:18px 9%}
+.faces.cable{padding:24px 6%}
+.faces img{max-width:100%;display:block;margin:auto;object-fit:contain;transition:transform .2s}
+.faces:hover img{transform:scale(1.025)}
+.faces.ldo img{height:clamp(145px,15vw,210px)}
+.faces.cable img{width:100%}
+.faces small{display:block;font-size:12px;font-weight:570;color:var(--muted);margin-top:7px;text-align:center}
+.open3d{position:absolute;right:12px;top:10px;font-size:12px;font-weight:600}
+.info{padding:22px 25px;flex:1;display:flex;flex-direction:column}
+.info .data{font-size:14px;letter-spacing:.01em;margin:6px 0 10px}
+.info p{font-size:15px;margin-bottom:17px}
+.links{margin-top:auto;gap:6px 20px;flex-wrap:wrap}
+.links a{padding:4px 0;display:inline-block}
+.hardware{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.support>h3{font-size:19px;margin:31px 0 14px}
+.aux{background:#f4f7f8;border-radius:9px;padding:18px 20px}
+.aux h3{font-size:17px;letter-spacing:-.025em}
+.aux p{margin:4px 0 8px;font-size:14px}
+.aux .links{gap:5px 14px}.aux .links a{font-size:13px}
+.findings{margin-top:28px}
+.finding{display:grid;grid-template-columns:20fr 39fr 41fr;gap:34px;border-bottom:1px solid var(--line);padding:19px 0}
+.finding h3{font-size:17px;line-height:1.46}
+.finding p{font-size:15px;line-height:1.55}
+.headrow{font-size:13px;color:var(--accent);padding:0 0 10px}
+.caution{font-size:14px;color:var(--warm);margin-top:19px}
+.compare summary{justify-content:space-between}
+.compare summary:after{height:14px;width:14px;margin-right:8px}
+.cmp{margin:26px 0 0}
+.cmp .ctl{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between;margin:14px 0 12px}.cmp .ctl div{display:flex;flex-wrap:wrap;gap:5px}.cmp button{padding:9px 12px;min-width:36px;border-radius:5px;font-size:14px}.cmp button[aria-pressed=true]{background:#123f48;color:#fff;border-color:#123f48}
 .cmp .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.cmp figure{margin:0}.cmp figcaption{font-size:14px;margin:0 0 7px;display:flex;gap:6px;flex-wrap:wrap}.cmp figcaption span{margin-left:auto;color:var(--muted);font-variant-numeric:tabular-nums}
 .win{position:relative;overflow:hidden;aspect-ratio:23.44/26.27;background:#eaf1f3;border:1px solid var(--line);border-radius:8px;touch-action:pan-y;cursor:grab}.win.zoomed{touch-action:none}.win img{position:absolute;left:0;top:0;width:100%;height:100%;user-select:none;-webkit-user-drag:none}
-.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px!important;margin:12px 0 22px!important}.key span{display:inline-flex;align-items:center;gap:7px}.key i{width:16px;height:5px;border-radius:3px}
-.num{border-collapse:collapse;width:100%;max-width:760px;font-size:15px;font-variant-numeric:tabular-nums}.num th,.num td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}.num th:first-child{text-align:left;font-weight:500;white-space:normal}.num thead th{font-size:13px;color:var(--muted);font-weight:570}.num td:nth-child(3){font-weight:650}.num td:last-child{color:var(--accent)}
-@media(max-width:740px){.lbs.wide{display:none}.lbs.tall{display:block}.lb{font-size:clamp(9px,3.21cqw,13px);white-space:normal;max-width:51cqw}.lb b{font-size:clamp(10px,3.63cqw,15px)}.lb.mid,.lb.side.west{max-width:31.2cqw}.three .photo{height:auto}.three .photo.pair2 img{height:clamp(150px,43vw,244px)}.cmp .two{gap:18px}}
-@media(max-width:620px){.cmp .two{grid-template-columns:1fr}.num{font-size:14px}.num th,.num td{padding:8px 5px}}</style></head><body>
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;margin:12px 0 22px}.key span{display:inline-flex;align-items:center;gap:7px}.key i{width:16px;height:5px;border-radius:3px}
+.num{border-collapse:collapse;width:100%;max-width:850px;font-size:15px;font-variant-numeric:tabular-nums}.num th,.num td{padding:10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}.num th:first-child{text-align:left;font-weight:500;white-space:normal}.num thead th{font-size:13px;color:var(--muted);font-weight:570}.num td:nth-child(3){font-weight:650}
+footer{padding:28px 0 40px;color:var(--muted);font-size:13px}
+@media(max-width:1120px){.wrap{width:93%}.hero{grid-template-columns:38% 62%}.actions{gap:14px}.primary{padding:13px 14px}.questions article:first-child{padding-right:27px}.questions article+article{padding-left:27px}.aux{padding:16px}.hardware{gap:12px}.info{padding:18px}}
+@media(max-width:980px){.hero{grid-template-columns:1fr;gap:26px}.intro-copy{display:grid;grid-template-columns:1fr 1fr;gap:12px 24px}.eyebrow{grid-column:1/-1}.intro-copy h1{grid-row:2/4;margin:0}.state{margin:0}.dek{max-width:none}.actions{margin:0;grid-column:1/-1}.system{max-width:780px;width:100%;margin:auto}.system figcaption{margin-top:15px}.hardware{grid-template-columns:1fr}.aux{display:grid;grid-template-columns:40% auto;align-items:center}.aux p{grid-row:2;font-size:13px;margin:3px 0 0}.aux .links{grid-column:2;grid-row:1/3;margin:auto 0 auto auto}.questions h3{min-height:2.52em}.questions article>p{min-height:0}.pair{gap:15px}.info .links{gap:5px 15px}.finding{gap:21px}.barline{grid-template-columns:100px 1fr 63px;gap:8px}}
+@media(max-width:740px){.wrap{width:90%}.hero{padding:29px 0 26px;gap:24px}.intro-copy{display:block}.eyebrow{font-size:11px}.intro-copy h1{font-size:clamp(36px,8vw,48px);margin:15px 0 13px;line-height:1.06}.intro-copy h1 br{display:initial}.dek{font-size:16px}.state{font-size:13px;margin-top:12px}.actions{margin-top:18px}.actions a{font-size:13px;gap:5px}.primary{padding:12px 13px}.system{max-width:380px}.lbs.wide{display:none}.lbs.tall{display:block}.lb{font-size:clamp(10px,3.21cqw,13px);white-space:normal;max-width:51cqw}.lb b{font-size:clamp(11px,3.63cqw,15px)}.lb.mid,.lb.side.west{max-width:31.2cqw}.system figcaption{font-size:12px;line-height:1.4}.section{padding:30px 0 32px}.titleline{gap:10px}.questions,.pair,.hardware,.finding{grid-template-columns:1fr}.questions{gap:24px;margin-top:23px}.questions article:first-child{padding:0}.questions article+article{padding:24px 0 0;border-left:0;border-top:1px solid var(--line)}.questions h3{min-height:0}.introline,.questions p{font-size:15px}.faces.ldo img{height:clamp(122px,33vw,198px)}.faces{min-height:202px}.faces.cable{min-height:158px}.request{padding:15px}.aux{display:block}.aux .links{margin-top:10px}.aux .links a,.links a{padding:7px 0}.finding{gap:8px}.finding p:last-child::before{content:'Bench check · ';color:var(--accent);font-weight:650}.headrow{display:none}.findings{margin-top:0}.num th,.num td{padding:8px 4px}.num{font-size:13px}.num thead th{font-size:11px}.cmp .two{gap:10px}.cmp figcaption{font-size:12px}.cmp figcaption span{width:100%}.cmp button{padding:8px 10px}.compare h2{font-size:23px}.key{gap:5px 13px}.info p{margin-bottom:10px}footer{gap:15px}}
+@media(max-width:385px){.barline{font-size:12px;grid-template-columns:94px 1fr 56px;gap:4px}.actions a{font-size:12px}.primary{padding:12px 9px}.actions{gap:11px}.aux .links,.info .links{gap:4px 12px}.plot figcaption span{font-size:11px}.eyebrow{gap:8px}}
+@media print{#site-nav,.actions,.titleline a,.links,footer,.compare,.questions summary,.open3d,#before-after{display:none}body{print-color-adjust:exact}.wrap{width:100%}.hero{display:grid;grid-template-columns:36% 64%;padding:10px 0}.intro-copy{display:block}h1{font-size:30px!important;margin:12px 0!important}.dek,main p,.questions p,.finding p,.introline,.info p,.info .data{font-size:12px}.section{padding:18px 0}h2{font-size:23px}.hardware{grid-template-columns:repeat(3,1fr)}.aux{display:block}.questions,.pair{grid-template-columns:1fr 1fr}.questions{gap:15px}.questions article+article{border:none;padding:0}.questions h3{min-height:0}.finding,.board,.aux,.questions{break-inside:avoid}.barline{grid-template-columns:88px 1fr 48px;font-size:11px}.barline b{white-space:nowrap}.system figcaption{font-size:10px}#boards{break-before:page}.faces{min-height:135px}.faces.ldo img{height:110px}.faces.cable{gap:14px}.open3d,.support,.titleline a{display:none}.intro-copy .state{margin-top:10px}.questions article>p{min-height:0}.findings{margin-top:12px}.finding{gap:10px;padding:10px 0}.headrow{display:grid}.faces small{margin-top:1px}}
+</style></head><body>
 <header id="site-nav"><div class="nav-in"><a class="logo4" href="../"><i>4K</i><span>Neural recording</span></a><nav aria-label="Project"><a href="../">System</a><a href="../fab-review/">Fab review</a><a href="../routing-changes/">Routing changes</a><a href="../fab-review/option-b/">Option B</a><a aria-current="page" href="../three-site/">Three-site</a><a href="../backend-box/">Backend Box</a><a href="../datasheet/">Datasheet</a></nav><details><summary>Resources</summary><div>
 <a href="../?approach=print">Print models · V9</a><a href="../#comments/system">Board comments</a><a href="../presentation/meetings/2026-12-23-v8/">Meeting · 23 Dec</a><a href="../presentation/meetings/2026-11-11-v1/assets/reviews/index.html">Earlier design reviews</a><a href="../direct-ldo/datasheet/">G-chip datasheet</a></div></details></div></header>
-<main class="library three">
-<div class="lead"><div><h1>One LDO board, three flex cables, three G-chip boards</h1>
-<p><span class="state">Design, not built yet</span>The LDO board plugs into the FPGA board. One cable goes to each G-chip board: brain, spine 1, spine 2.</p></div></div>
-
-<figure class="system"><div class="pic"><picture><source media="(max-width:740px)" srcset="img/system-tall.webp?v=b74da146" width="1074" height="1770"><img src="img/system-wide.webp?v=b74da146" width="2472" height="1280" alt="The LDO board from the front, the same board from the back with three flex cables plugged in, and a G-chip board at the end of each cable."></picture><div class="lbs wide"><div class="lb up" style="left:6.73%;top:27.52%"><b>LDO board, front</b>J1 and J2 plug into the FPGA board</div><div class="lb " style="left:6.53%;top:92.19%"><b>LDO board, back</b>J3, J4 and J5 take the cables</div><div class="lb up mid" style="left:41.39%;top:8.62%"><b>Three flex cables</b>100 mm from plug to plug</div><div class="lb side" style="left:74.09%;top:22.99%"><b>Spine 2</b>G-chip board</div><div class="lb side" style="left:83.16%;top:35.12%"><b>Spine 1</b>G-chip board</div><div class="lb side" style="left:88.80%;top:52.20%"><b>Brain</b>G-chip board</div></div><div class="lbs tall"><div class="lb side" style="left:47.51%;top:8.80%;max-width:52.1cqw"><b>LDO board, front</b>J1 and J2 plug into the FPGA board</div><div class="lb side" style="left:65.61%;top:21.32%;max-width:34.0cqw"><b>LDO board, back</b>J3, J4 and J5 take the cables</div><div class="lb side west" style="left:30.70%;top:23.69%"><b>Three flex cables</b>100 mm from plug to plug</div><div class="lb mid" style="left:15.82%;top:93.71%"><b>Brain</b>G-chip board</div><div class="lb mid" style="left:47.78%;top:93.71%"><b>Spine 1</b>G-chip board</div><div class="lb mid" style="left:79.73%;top:93.71%"><b>Spine 2</b>G-chip board</div></div></div>
-<figcaption><p class="note">The LDO board is shown two times, front and back. All sizes are to scale.</p></figcaption></figure>
-<section class="split" aria-label="Boards">
-<article class="card" id="ldo"><a class="photo pair2" href="ldo/#3d" aria-label="LDO board in 3D"><span class="face"><img src="img/ldo-front.webp?v=b74da146" width="893" height="1000" alt="LDO board V3, front side" loading="lazy"><small>Front</small></span><span class="face"><img src="img/ldo-back.webp?v=b74da146" width="893" height="1000" alt="LDO board V3, back side" loading="lazy"><small>Back</small></span><span class="flag">V3</span><span class="inspect">3D ↗</span></a>
-<div class="info"><h2><a href="ldo/">LDO board <span>V3</span></a></h2><p class="metas">8 layers · 22.64 × 25.47 mm · 107 parts</p><p>Makes the seven chip supplies and ±9 V for the three G-chips. Plugs into the FPGA board (Frontend V29).</p>
-<nav class="rowlinks" aria-label="LDO board views"><a href="ldo/#pcb">PCB</a><a href="ldo/#3d">3D</a><a href="ldo/">Schematic</a><a href="ldo/#bom">Parts</a></nav></div></article>
-<article class="card" id="cable"><a class="photo rows" href="cable/#3d" aria-label="Flex cable in 3D"><span class="face"><img src="img/cable-front.webp?v=b74da146" width="2400" height="289" alt="Flex cable V3, front side" loading="lazy"><small>Front</small></span><span class="face"><img src="img/cable-back.webp?v=b74da146" width="2400" height="289" alt="Flex cable V3, back side" loading="lazy"><small>Back</small></span><span class="flag">V3</span><span class="inspect">3D ↗</span></a>
-<div class="info"><h2><a href="cable/">Flex cable <span>V3</span></a></h2><p class="metas">2 layers · 12.8 × 113.75 mm · 38 parts</p><p>Joins one G-chip board to the LDO board. 100 mm from plug to plug.</p>
-<nav class="rowlinks" aria-label="Flex cable views"><a href="cable/#pcb">PCB</a><a href="cable/#3d">3D</a><a href="cable/">Schematic</a><a href="cable/#bom">Parts</a></nav></div></article>
+<main id="top">
+<section class="intro" aria-labelledby="title">
+ <div class="wrap hero">
+  <div class="intro-copy">
+    <div class="eyebrow"><span class="rev">V4</span> Hardware review <span class="date">28 Dec 2026</span></div>
+    <h1 id="title">Three-site<br> G-chip system</h1>
+    <p class="dek">One FPGA frontend connects to three 512-channel boards. The goal is to record <strong>1,536 channels</strong> and supply stimulation power at one brain site and two spinal sites.</p>
+    <p class="state">Design files submitted for review. Bench tests pending.</p>
+    <div class="actions"><a class="primary" href="#review">Review questions <span aria-hidden="true">↓</span></a><a class="plain" href="#boards">Inspect the boards <span aria-hidden="true">↓</span></a></div>
+  </div>
+  <figure class="system"><div class="pic"><picture><source media="(max-width:740px)" srcset="img/system-tall.webp?v=ba34e8e3" width="1074" height="1770"><img src="img/system-wide.webp?v=ba34e8e3" width="2472" height="1280" alt="The LDO board from the front, the same board from the back with three flex cables plugged in, and a G-chip board at the end of each cable."></picture><div class="lbs wide"><div class="lb up" style="left:6.73%;top:27.52%"><b>LDO board, front</b>To Frontend V29</div><div class="lb " style="left:6.53%;top:92.19%"><b>LDO board, back</b>Three cable ports</div><div class="lb up mid" style="left:41.39%;top:8.62%"><b>Three flex cables</b>100 mm between plugs</div><div class="lb side" style="left:74.09%;top:22.99%"><b>Spine 2</b>J5 · 512 ch</div><div class="lb side" style="left:83.16%;top:35.12%"><b>Spine 1</b>J4 · 512 ch</div><div class="lb side" style="left:88.80%;top:52.20%"><b>Brain</b>J3 · 512 ch</div></div><div class="lbs tall"><div class="lb side" style="left:47.51%;top:8.80%;max-width:52.1cqw"><b>LDO board, front</b>To Frontend V29</div><div class="lb side" style="left:65.61%;top:21.32%;max-width:34.0cqw"><b>LDO board, back</b>Three cable ports</div><div class="lb side west" style="left:30.70%;top:23.69%"><b>Three flex cables</b>100 mm between plugs</div><div class="lb mid" style="left:15.82%;top:93.71%"><b>Brain</b>J3 · 512 ch</div><div class="lb mid" style="left:47.78%;top:93.71%"><b>Spine 1</b>J4 · 512 ch</div><div class="lb mid" style="left:79.73%;top:93.71%"><b>Spine 2</b>J5 · 512 ch</div></div></div>
+<figcaption>One LDO board shown from both sides. Connector bodies are simplified.</figcaption></figure>
+ </div>
 </section>
-<section class="summary cmp" id="before-after"><h2>LDO board: before and after</h2><p>Same scale. Every layer is seen from the front.</p>
-<div class="ctl"><div role="group" aria-label="Copper layer"><button data-l="all" aria-pressed="true">All tracks</button><button data-l="1" aria-pressed="false">1 front</button><button data-l="2" aria-pressed="false">2</button><button data-l="3" aria-pressed="false">3</button><button data-l="4" aria-pressed="false">4</button><button data-l="5" aria-pressed="false">5</button><button data-l="6" aria-pressed="false">6</button><button data-l="7" aria-pressed="false">7</button><button data-l="8" aria-pressed="false">8 back</button></div><div role="group" aria-label="Zoom"><button data-z="0.67" aria-label="Zoom out">−</button><button data-z="1.5" aria-label="Zoom in">+</button><button data-z="0">Fit</button></div></div>
-<div class="two"><figure><figcaption><b>Before</b> V2 · 178 parts<span data-mm="before">1612 mm of tracks</span></figcaption><div class="win"><img data-side="before" src="layers/before/all.svg?v=b74da146" alt="Before: copper tracks of the LDO board V2, seen from the front" draggable="false"></div></figure><figure><figcaption><b>After</b> V3 · 107 parts<span data-mm="after">1181 mm of tracks</span></figcaption><div class="win"><img data-side="after" src="layers/after/all.svg?v=b74da146" alt="After: copper tracks of the LDO board V3, seen from the front" draggable="false"></div></figure></div>
+<div class="wrap">
+<section class="section" id="review">
+ <div class="titleline"><h2>Questions before fabrication</h2><a href="#tests">See the bench plan ↓</a></div>
+ <div class="questions">
+  <article class="fit">
+   <div class="topic">01 &nbsp; / &nbsp; Mechanical fit</div>
+   <h3>Will the flex clear the existing carrier?</h3>
+   <p>The V4 cable has a stiffener at each connector. We need to confirm which side of the PCB_512 carries the socket and how much room is available for the cable to exit.</p>
+   <div class="request"><b>Most useful for review</b><p>A side view of an existing assembly with a ruler in frame would let us check the clearance before committing to the build.</p></div>
+   <details><summary>Clearance estimates</summary><p>For a socket on the underside, the design target is at least 5.5 mm behind the board. For a socket on top, it is 4 mm underneath. Confirm both the orientation and free space on the actual assembly.</p></details>
+  </article>
+  <article id="power">
+   <div class="topic">02 &nbsp; / &nbsp; Power budget</div>
+   <h3>Can the FPGA supply all three sites?</h3>
+   <p>The model puts steady demand 22 mA below our provisional 500 mA budget. Startup exceeds it. Can port P3 on the HDMI Extension Board handle that surge without a reset?</p>
+   <figure class="plot" aria-label="Modeled P3 current in milliamps">
+    <figcaption>Modeled input current <span>500 mA reference</span></figcaption>
+    <div class="barline"><span>Converter idle</span><span class="track"><i class="low" style="width:68.167%"></i></span><b>409 mA</b></div>
+<div class="barline"><span>Steady load</span><span class="track"><i class="low" style="width:79.667%"></i></span><b>478 mA</b></div>
+<div class="barline"><span>Startup · 10 ms</span><span class="track"><i class="high" style="width:90.000%"></i></span><b>540 mA</b></div>
+<div class="barline"><span>Startup · 1 ms</span><span class="track"><i class="high" style="width:95.667%"></i></span><b>574 mA</b></div>
+
+   </figure>
+   <details><summary>Model assumptions</summary><p>The nominal model assumes a 420 mA Frontend load on 3.3 V and estimates current at the 5 V P3 port. The steady case uses three dummy loads. Startup values are the largest averages over each time window. The 500 mA reference is a planning assumption. The actual trip point, rail droop and startup margin need measurement.</p></details>
+  </article>
+ </div>
+</section>
+<section id="boards" class="section">
+ <div class="titleline"><h2>Inspect the boards</h2><a href="#before-after">Compare V3 and V4 ↓</a></div>
+ <p class="introline">Use the V4 board and cable together. V3 has a different pin assignment.</p>
+ <div class="pair">
+ <article class="board" id="ldo"><a class="faces ldo" href="ldo/#3d" aria-label="View LDO board V4 in 3D"><span><img src="img/ldo-front.webp?v=ba34e8e3" loading="lazy" alt="LDO board V4, front"><small>Front</small></span><span><img src="img/ldo-back.webp?v=ba34e8e3" loading="lazy" alt="LDO board V4, back"><small>Back</small></span><span class="open3d">3D ↗</span></a><div class="info"><h3>LDO board V4</h3><p class="data">8 layers · 22.64 × 25.47 mm · 107 parts</p><p>Plugs into Frontend V29 and generates seven chip supplies plus the ±9 V stimulation rails shared by all three sites.</p><nav class="links" aria-label="LDO board V4 views"><a href="ldo/#pcb">PCB layers</a><a href="ldo/#3d">3D</a><a href="ldo/#sch">Schematic</a><a href="ldo/#pdf">PDF</a><a href="ldo/#bom">Parts</a></nav></div></article>
+<article class="board" id="cable"><a class="faces cable" href="cable/#3d" aria-label="View Direct flex V4 in 3D"><span><img src="img/cable-front.webp?v=ba34e8e3" loading="lazy" alt="Direct flex V4, front"><small>Front</small></span><span><img src="img/cable-back.webp?v=ba34e8e3" loading="lazy" alt="Direct flex V4, back"><small>Back</small></span><span class="open3d">3D ↗</span></a><div class="info"><h3>Direct flex V4</h3><p class="data">2 layers · 12.8 × 113.75 mm · 38 parts</p><p>Each cable joins one carrier to the LDO board. J3 serves the brain site, J4 the first spinal site and J5 the second.</p><nav class="links" aria-label="Direct flex V4 views"><a href="cable/#pcb">PCB layers</a><a href="cable/#3d">3D</a><a href="cable/#sch">Schematic</a><a href="cable/#pdf">PDF</a><a href="cable/#bom">Parts</a></nav></div></article>
+
+ </div>
+ <div class="support"><h3>Existing hardware</h3>
+ <div class="hardware">
+ <article class="aux"><h3>HDMI Extension Board V48</h3><p>P3 supplies power and data.</p><nav class="links" aria-label="HDMI Extension Board V48 views"><a href="../fab-review/hdmi-v48/#3d">3D</a><a href="../fab-review/hdmi-v48/#sch">Schematic</a><a href="img/hdmi-front.png">Front</a><a href="img/hdmi-back.png">Back</a></nav></article>
+<article class="aux"><h3>Frontend V29</h3><p>FPGA control and 3.3 V supply.</p><nav class="links" aria-label="Frontend V29 views"><a href="../presentation/meetings/2026-12-16-v1/assets/view3d.html?b=frontend-v29">3D</a><a href="../presentation/meetings/2026-12-16-v1/assets/sch.html?b=frontend-v29">Schematic</a><a href="img/frontend-front.png">Front</a><a href="img/frontend-back.png">Back</a></nav></article>
+<article class="aux"><h3>G-chip carrier</h3><p>One PCB_512 per site.</p><nav class="links" aria-label="G-chip carrier views"><a href="../presentation/meetings/2026-12-16-v1/assets/view3d.html?b=pcb-512">3D</a><a href="../presentation/meetings/2026-12-16-v1/assets/sch.html?b=pcb-512">Schematic</a><a href="img/chip-front.png">Front</a><a href="img/chip-back.png">Back</a></nav></article>
+
+ </div></div>
+</section>
+<section id="tests" class="section">
+ <div class="titleline"><h2>What the design checks show</h2></div>
+ <p class="introline">V4 firmware is still pending. Recording and stimulation both need bench verification.</p>
+ <div class="findings">
+  <div class="finding headrow"><b>Area</b><b>Design evidence</b><b>Next bench check</b></div>
+  <div class="finding"><h3>Recording</h3><p>All 66 signal paths map correctly in the design files. Each site has 11 signals in each direction.</p><p>Verify timing and recorded data on all three sites with a known pattern. Measure noise with the converter off, idle and under load.</p></div>
+  <div class="finding"><h3>Stimulation power</h3><p>A partial connection can interrupt one supply rail even when all 22 site signals and the cable interlock remain connected.</p><p>Measure both rails at each carrier and verify shutdown on an isolated dummy load if either rail fails. Check P3 current and voltage together at startup.</p></div>
+  <div class="finding"><h3>Connector orientation</h3><p>With the LDO end fully reversed and aligned, V4 routes the ±9 V pins to unused contacts. Other power pins can still be misconnected.</p><p>Check orientation and seating on an unpowered fixture. Verify clearance at Frontend V29 positions C4, C59 and C89.</p></div>
+ </div>
+ <p class="caution">Earlier FPGA images are incompatible with this pinout. Stimulation still requires bench validation.</p>
+</section>
+<section class="section" id="before-after">
+ <details class="compare"><summary><h2>Compare V3 and V4 routing</h2></summary>
+ <p class="introline">V4 adds alternate supply paths on the LDO board and changes the connector pinout. The board outline and component count stay the same. Both drawings use the same scale and front view.</p>
+ <div class="cmp"><div class="ctl"><div role="group" aria-label="Copper layer"><button data-l="all" aria-pressed="true">All tracks</button><button data-l="1" aria-pressed="false">1 front</button><button data-l="2" aria-pressed="false">2</button><button data-l="3" aria-pressed="false">3</button><button data-l="4" aria-pressed="false">4</button><button data-l="5" aria-pressed="false">5</button><button data-l="6" aria-pressed="false">6</button><button data-l="7" aria-pressed="false">7</button><button data-l="8" aria-pressed="false">8 back</button></div><div role="group" aria-label="Zoom"><button data-z="0.67" aria-label="Zoom out">−</button><button data-z="1.5" aria-label="Zoom in">+</button><button data-z="0">Fit</button></div></div>
+<div class="two"><figure><figcaption><b>Before</b> V3 · 107 parts<span data-mm="before">1181 mm of tracks</span></figcaption><div class="win"><img loading="lazy" data-side="before" src="layers/before/all.svg?v=ba34e8e3" alt="Before: copper tracks of the LDO board V3, seen from the front" draggable="false"></div></figure><figure><figcaption><b>After</b> V4 · 107 parts<span data-mm="after">1376 mm of tracks</span></figcaption><div class="win"><img loading="lazy" data-side="after" src="layers/after/all.svg?v=ba34e8e3" alt="After: copper tracks of the LDO board V4, seen from the front" draggable="false"></div></figure></div>
 <p class="key"><span><i style="background:#0072B2"></i>Brain</span><span><i style="background:#B8468C"></i>Spine 1</span><span><i style="background:#009E73"></i>Spine 2</span><span><i style="background:#E69F00"></i>Supplies</span><span><i style="background:#aab6bb"></i>Ground</span><span><i style="background:#7b8794"></i>Other</span></p>
-<table class="num"><thead><tr><th scope="col">Counted in the two board files</th><th scope="col">Before V2</th><th scope="col">After V3</th><th scope="col">Change</th></tr></thead><tbody><tr><th scope="row">Parts</th><td>178</td><td>107</td><td>−40 %</td></tr><tr><th scope="row">Vias, all</th><td>388</td><td>279</td><td>−28 %</td></tr><tr><th scope="row">Vias in the 66 chip signal lines</th><td>97</td><td>66</td><td>−32 %</td></tr><tr><th scope="row">Track pieces</th><td>2,633</td><td>947</td><td>−64 %</td></tr><tr><th scope="row">Track length, all</th><td>1,612 mm</td><td>1,181 mm</td><td>−27 %</td></tr><tr><th scope="row">Track length, 66 chip signal lines</th><td>519 mm</td><td>508 mm</td><td>−2 %</td></tr><tr><th scope="row">Copper areas (not in the track length)</th><td>102</td><td>44</td><td>−57 %</td></tr></tbody></table></section>
-<p class="endnote"><a href="system3d.html">Older 3D view of the whole setup →</a></p>
+<table class="num"><thead><tr><th scope="col">LDO board</th><th scope="col">V3</th><th scope="col">V4</th><th scope="col">Change</th></tr></thead><tbody><tr><th scope="row">Parts</th><td>107</td><td>107</td><td>same</td></tr><tr><th scope="row">Vias, all</th><td>279</td><td>367</td><td>+32 %</td></tr><tr><th scope="row">Vias in the 66 chip signal lines</th><td>66</td><td>66</td><td>same</td></tr><tr><th scope="row">Track pieces</th><td>947</td><td>1,458</td><td>+54 %</td></tr><tr><th scope="row">Track length, all</th><td>1,181 mm</td><td>1,376 mm</td><td>+17 %</td></tr><tr><th scope="row">Track length, 66 chip signal lines</th><td>508 mm</td><td>501 mm</td><td>−1 %</td></tr><tr><th scope="row">Copper areas</th><td>44</td><td>45</td><td>+2 %</td></tr></tbody></table></div>
+ </details>
+</section>
+<footer><span>Three-site G-chip system &nbsp; / &nbsp; V4 &nbsp; · &nbsp; Artwork V22</span><a href="#top">Back to top ↑</a></footer>
+</div>
 </main>
 <script>
-(()=>{const MM={"before": {"1": 437, "2": 0, "3": 215, "4": 56, "5": 61, "6": 390, "7": 0, "8": 455, "all": 1612}, "after": {"1": 349, "2": 0, "3": 105, "4": 0, "5": 175, "6": 168, "7": 0, "8": 384, "all": 1181}},V='?v=b74da146',$=s=>[...document.querySelectorAll(s)],im=$('.win img'),win=$('.win');let z=1,x=0,y=0,d=null;
+(()=>{const MM={"before": {"1": 349, "2": 0, "3": 105, "4": 0, "5": 175, "6": 168, "7": 0, "8": 384, "all": 1181}, "after": {"1": 384, "2": 0, "3": 131, "4": 0, "5": 215, "6": 218, "7": 0, "8": 428, "all": 1376}},V='?v=ba34e8e3',$=s=>[...document.querySelectorAll(s)],im=$('.win img'),win=$('.win');let z=1,x=0,y=0,d=null;
 const put=()=>{for(const i of im){const w=i.parentNode.clientWidth,h=i.parentNode.clientHeight;x=Math.min(0,Math.max(1-z,x));y=Math.min(0,Math.max(1-z,y));i.style.cssText=`width:${w*z}px;height:${h*z}px;left:${x*w}px;top:${y*h}px`}for(const w of win)w.classList.toggle('zoomed',z>1)};
 const zoom=(k,u=.5,v=.5)=>{const n=k?Math.min(12,Math.max(1,z*k)):1;x=u-(u-x)*n/z;y=v-(v-y)*n/z;z=n;put()};
 for(const b of $('[data-l]'))b.onclick=()=>{for(const o of $('[data-l]'))o.setAttribute('aria-pressed',String(o===b));const l=b.dataset.l;for(const i of im){const m=MM[i.dataset.side][l];i.src='layers/'+i.dataset.side+'/'+l+'.svg'+V;document.querySelector('[data-mm='+i.dataset.side+']').textContent=(m??0)+' mm of tracks'+(l==='all'?'':' on layer '+l)}};
@@ -56,6 +207,10 @@ for(const b of $('[data-z]'))b.onclick=()=>zoom(+b.dataset.z);
 for(const w of win){w.addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.metaKey)return;e.preventDefault();const r=w.getBoundingClientRect();zoom(Math.exp(-e.deltaY*.004),(e.clientX-r.x)/r.width,(e.clientY-r.y)/r.height)},{passive:false});
 w.addEventListener('dblclick',e=>{const r=w.getBoundingClientRect();zoom(2,(e.clientX-r.x)/r.width,(e.clientY-r.y)/r.height)});
 w.addEventListener('pointerdown',e=>{if(z>1){d=[e.clientX,e.clientY,x,y,w.clientWidth,w.clientHeight];w.setPointerCapture(e.pointerId)}});w.addEventListener('pointermove',e=>{if(d){x=d[2]+(e.clientX-d[0])/d[4];y=d[3]+(e.clientY-d[1])/d[5];put()}});for(const k of ['pointerup','pointercancel'])w.addEventListener(k,()=>d=null)}
-addEventListener('resize',put)})();
+const dcmp=document.querySelector('.compare');
+function openLinked(){if(location.hash==='#before-after'){dcmp.open=true;requestAnimationFrame(put)}}
+document.querySelectorAll('a[href="#before-after"]').forEach(a=>a.addEventListener('click',()=>{dcmp.open=true}));
+dcmp.addEventListener('toggle',()=>{if(dcmp.open)put()});
+addEventListener('hashchange',openLinked);openLinked();addEventListener('resize',put)})();
 </script>
 </body></html>
