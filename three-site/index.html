@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Three-site G-chip system · V4 hardware review</title>
-<meta name="description" content="Follow the HDMI Extension Board through Frontend V29 and the V4 LDO board to three 512-channel carriers. Explore the routing, power model and open bench tests.">
+<title>Three-site G-chip system · Board review</title>
+<meta name="description" content="One FPGA PCB and one HDMI Extension Board connect three G-chips for simultaneous brain and spinal cord recording. Review the five boards and the proposed V5 power routing.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23126a71'/%3E%3Ctext x='20' y='28' text-anchor='middle' fill='white' font-size='22' font-family='Arial'%3E4K%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" media="screen" href="../presentation/meetings/2026-11-11-v1/style.css?v=20261119-v39">
 <link rel="stylesheet" href="../fab-review/assets/nav.css?v=3">
@@ -266,17 +266,23 @@ body{margin:0}
 #reading #before-after{display:none!important}
 #reading .info .links a{margin-right:12px}
 }
+#reading .update5 h2{margin:5px 0 14px}#reading .update5 h3{margin:21px 0 8px}#reading .update5 p{margin:8px 0;line-height:1.5;max-width:80ch}
+#reading .update5 .photo5 img{width:100%;height:auto;max-width:900px;display:block;margin:16px auto 8px;border-radius:10px}
+#reading .quick{display:flex;flex-wrap:wrap;gap:8px 21px;margin:12px 0 14px}#reading .quick a,#reading .powerlink{font-size:14px;font-weight:600;color:#096568;text-decoration:none}#reading .quick a:hover,#reading .powerlink:hover{text-decoration:underline}
+@media(max-width:550px){.approach-switch{max-width:100%;flex-wrap:wrap}}
+@media screen and (max-width:620px){#view-overview .heading-row .approach-switch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;gap:5px}#view-overview .approach-switch button{min-width:0;width:100%;padding:7px 3px}}
 </style></head><body>
 <header id="site-nav"><div class="nav-in"><a class="logo4" href="../"><i>4K</i><span>Neural recording</span></a><nav aria-label="Project"><a href="../">System</a><a href="../fab-review/">Fab review</a><a href="../routing-changes/">Routing changes</a><a href="../fab-review/option-b/">Option B</a><a aria-current="page" href="../three-site/">Three-site</a><a href="../backend-box/">Backend Box</a><a href="../datasheet/">Datasheet</a></nav><details><summary>Resources</summary><div>
 <a href="../?approach=print">Print models · V9</a><a href="../#comments/system">Board comments</a><a href="../presentation/meetings/2026-12-23-v8/">Meeting · 23 Dec</a><a href="../presentation/meetings/2026-11-11-v1/assets/reviews/index.html">Earlier design reviews</a><a href="../direct-ldo/datasheet/">G-chip datasheet</a></div></details></div></header>
 <main>
 <section id="view-overview" class="slide view names-slide active">
 <div class="heading-row">
- <div class="title-link"><div class="eyebrow">G-CHIP V4 &nbsp; / &nbsp; 28 DEC 2026</div><h1>Three-site system</h1></div>
+ <div class="title-link"><div class="eyebrow">G-CHIP &nbsp; / &nbsp; LDO V5 &nbsp; / &nbsp; 30 DEC 2026</div><h1>Three-site system</h1></div>
  <div role="group" aria-label="System views" class="approach-switch">
   <button data-mode="overview" aria-pressed="true">Overview</button>
   <button data-mode="ldo" aria-pressed="false">LDO board</button>
   <button data-mode="cable" aria-pressed="false">Flex cable</button>
+  <button data-mode="update" aria-pressed="false">Update</button>
   <button data-mode="before-after" aria-pressed="false">Routing</button>
   <button data-mode="review" aria-pressed="false">Review</button>
  </div>
@@ -284,25 +290,39 @@ body{margin:0}
 <div class="overview">
  <div class="overview-3d" id="space">
  <a href="assembly.html" class="open-model" target="_blank" rel="noopener" id="full">Open full view ↗</a>
- <iframe id="overview-frame" title="HDMI Extension Board, FPGA and three-site V4 assembly" src="assembly.html?v=connected-v4b" allow="fullscreen"></iframe>
+ <iframe id="overview-frame" title="HDMI Extension Board, FPGA and three-site V5 assembly" src="assembly.html?v=connected-v5-96623f57" allow="fullscreen"></iframe>
  <iframe id="part-frame" hidden title="Board inspection" allow="fullscreen"></iframe>
  <div id="reading" hidden>
 <section class="intro" aria-labelledby="title">
  <div class="wrap hero">
   <div class="intro-copy">
-    <div class="eyebrow"><span class="rev">V4</span> Hardware review <span class="date">28 Dec 2026</span></div>
+    <div class="eyebrow"><span class="rev">V5</span> Hardware review <span class="date">30 Dec 2026</span></div>
     <h1 id="title">Three-site<br> G-chip system</h1>
-    <p class="dek">Micro-HDMI connects P3 (J612) on the HDMI Extension Board to J3 on Frontend V29. The LDO board plugs into J1 and J2 and feeds three 512-channel carriers. The goal is to record <strong>1,536 channels</strong> and supply stimulation power at one brain site and two spinal sites.</p>
-    <p class="state">Design files submitted for review. Bench tests pending.</p>
+    <p class="dek">Micro-HDMI connects P3 (J612) on the HDMI Extension Board to J3 on Frontend V29. The LDO board plugs into J1 and J2 and feeds three 512-channel carriers. The goal is to record <strong>1,536 channels</strong> simultaneously from the brain and two spinal cord sites. The FPGA PCB can be tested independently.</p>
+    <p class="state">The assembly shows the proposed V5 LDO with three Direct V4 flex cables. Bench tests are pending.</p>
     <div class="actions"><a class="primary" href="#review">Review questions <span aria-hidden="true">↓</span></a><a class="plain" href="#boards">Inspect the boards <span aria-hidden="true">↓</span></a></div>
   </div>
   <figure class="system">
-  <a href="assembly.html"><img src="img/connected-wide.webp" width="1730" height="976" alt="P3 on the HDMI Extension Board connects to J3 on the FPGA board. The LDO board distributes power to three G-chip carriers."></a>
+  <a href="assembly.html"><img src="img/connected-wide.webp?v=96623f57" width="1730" height="976" alt="P3 on the HDMI Extension Board connects to J3 on the FPGA board. The LDO board distributes power to three G-chip carriers."></a>
   <figcaption>Illustrative cable routing · <a href="assembly.html?view=link">Micro-HDMI ↗</a> · <a href="assembly.html?view=stack">FPGA stack ↗</a> · <a href="assembly.html?view=sites">Three sites ↗</a></figcaption>
 </figure>
  </div>
 </section>
 <div class="wrap">
+<section class="section update5" data-section="update">
+ <div class="topic">30 Dec 2026 &nbsp; / &nbsp; Design update</div>
+ <h2>One FPGA PCB, three recording sites</h2>
+ <p>We want to record from the brain and two sites along the spinal cord at the same time. Three 512-channel G-chips give us a target of 1,536 channels.</p>
+ <p>We can reuse the FPGA PCB and HDMI Extension Board. The FPGA PCB can be tested on its own before we connect the LDO board and all three carriers.</p>
+ <nav class="quick"><a href="#boards">Inspect all five boards →</a><a href="assembly.html">View the connected system ↗</a></nav>
+ <h3>What changed on the LDO board?</h3>
+ <p>The proposed V5 layout widens the 3.3 V feed and adds backup paths. Three parts moved. All five connectors and 66 signal routes stayed in place. The 3D assembly shows the proposed V5 layout with the original V4 flex cables. The previous V4 board completed file review.</p>
+ <a class="photo5" href="routing.html"><img src="img/v5-inlet.png" width="1600" alt="Layer 5 before and after widening the 3.3 V supply. Modeled drop at 270 mA falls from 2.43 to 0.41 mV."></a>
+ <nav class="quick"><a href="routing.html">Explore all eight layers →</a><a href="power.html">Check FPGA power →</a></nav>
+ <h3>Before we send the revision</h3>
+ <p>Does this match the approach we discussed? Please check the flex exit and connector orientation. The power model estimates 478 mA at steady load and 574 mA over 1 ms at startup. The provisional limit is 500 mA. Startup and simultaneous recording still need bench tests.</p>
+ <nav class="quick"><a href="#review">Fit and power questions →</a><a href="#tests">Bench plan</a><a href="#before-after">Compare V4 and V5 tracks</a></nav>
+</section>
 <section class="section" data-section="review">
  <div class="titleline"><h2>Questions before fabrication</h2><a href="#tests">Bench checks →</a></div>
  <div class="questions">
@@ -316,7 +336,7 @@ body{margin:0}
   <article id="power">
    <div class="topic">02 &nbsp; / &nbsp; Power budget</div>
    <h3>Can the FPGA supply all three sites?</h3>
-   <p>The model puts steady demand 22 mA below our provisional 500 mA budget. Startup exceeds it. Can port P3 on the HDMI Extension Board handle that surge without a reset?</p>
+   <p>The earlier V4 load estimate puts steady demand 22 mA below our provisional 500 mA budget. Startup exceeds it. Can port P3 on the HDMI Extension Board handle that surge without a reset?</p>
    <figure class="plot" aria-label="Modeled P3 current in milliamps">
     <figcaption>Modeled input current <span>500 mA reference</span></figcaption>
     <div class="barline"><span>Converter idle</span><span class="track"><i class="low" style="width:68.167%"></i></span><b>409 mA</b></div>
@@ -325,64 +345,65 @@ body{margin:0}
 <div class="barline"><span>Startup · 1 ms</span><span class="track"><i class="high" style="width:95.667%"></i></span><b>574 mA</b></div>
 
    </figure>
-   <details><summary>Model assumptions</summary><p>The nominal model assumes a 420 mA Frontend load on 3.3 V and estimates current at the 5 V P3 port. The steady case uses three dummy loads. Startup values are the largest averages over each time window. The 500 mA reference is a planning assumption. The actual trip point, rail droop and startup margin need measurement.</p></details>
+   <p><a class="powerlink" href="power.html">Check the FPGA power budget →</a></p>
+   <details><summary>Model assumptions</summary><p>The V5 board keeps the same circuit. Its startup waveform has not been measured. The nominal model assumes a 420 mA Frontend load on 3.3 V and estimates current at the 5 V P3 port. The steady case uses three dummy loads. Startup values are the largest averages over each time window. The 500 mA reference is a planning assumption. The actual trip point, rail droop and startup margin need measurement.</p></details>
   </article>
  </div>
 </section>
 <section data-section="boards" class="section">
- <div class="titleline"><h2>Inspect the boards</h2><a href="#before-after">Compare V3 and V4 →</a></div>
- <p class="introline">Use the V4 board and cable together. V3 has a different pin assignment.</p>
+ <div class="titleline"><h2>Inspect the five boards</h2><a href="routing.html">V4 and V5 power paths →</a></div>
+ <p class="introline">The proposed V5 LDO uses the existing V4 flex pinout. Inspect the layout, rotate the boards or open the schematic for each design.</p>
  <div class="pair">
- <article class="board" data-board="ldo"><a class="faces ldo" href="ldo/#3d" aria-label="View LDO board V4 in 3D"><span><img src="img/ldo-front.webp?v=ba34e8e3" loading="lazy" alt="LDO board V4, front"><small>Front</small></span><span><img src="img/ldo-back.webp?v=ba34e8e3" loading="lazy" alt="LDO board V4, back"><small>Back</small></span><span class="open3d">3D ↗</span></a><div class="info"><h3>LDO board V4</h3><p class="data">8 layers · 22.64 × 25.47 mm · 107 parts</p><p>Plugs into Frontend V29 and generates seven chip supplies plus the ±9 V stimulation rails shared by all three sites.</p><nav class="links" aria-label="LDO board V4 views"><a href="ldo/#pcb">PCB layers</a><a href="ldo/#3d">3D</a><a href="ldo/#sch">Schematic</a><a href="ldo/#pdf">PDF</a><a href="ldo/#bom">Parts</a></nav></div></article>
-<article class="board" data-board="cable"><a class="faces cable" href="cable/#3d" aria-label="View Direct flex V4 in 3D"><span><img src="img/cable-front.webp?v=ba34e8e3" loading="lazy" alt="Direct flex V4, front"><small>Front</small></span><span><img src="img/cable-back.webp?v=ba34e8e3" loading="lazy" alt="Direct flex V4, back"><small>Back</small></span><span class="open3d">3D ↗</span></a><div class="info"><h3>Direct flex V4</h3><p class="data">2 layers · 12.8 × 113.75 mm · 38 parts</p><p>Each cable joins one carrier to the LDO board. LDO J3 serves the brain site, J4 the first spinal site and J5 the second.</p><nav class="links" aria-label="Direct flex V4 views"><a href="cable/#pcb">PCB layers</a><a href="cable/#3d">3D</a><a href="cable/#sch">Schematic</a><a href="cable/#pdf">PDF</a><a href="cable/#bom">Parts</a></nav></div></article>
+ <article class="board" data-board="ldo"><a class="faces ldo" href="ldo/#3d" aria-label="View LDO board V5 in 3D"><span><img src="img/ldo-front.webp?v=b3a3005d" loading="lazy" alt="LDO board V5, front"><small>Front</small></span><span><img src="img/ldo-back.webp?v=b3a3005d" loading="lazy" alt="LDO board V5, back"><small>Back</small></span><span class="open3d">3D ↗</span></a><div class="info"><h3>LDO board V5</h3><p class="data">8 layers · 22.64 × 25.47 mm · 107 parts</p><p>Plugs into Frontend V29 and generates seven chip supplies plus the ±9 V stimulation rails shared by all three sites.</p><nav class="links" aria-label="LDO board V5 views"><a href="ldo/#pcb">PCB layers</a><a href="ldo/#3d">3D</a><a href="ldo/#sch">Schematic</a><a href="ldo/#pdf">PDF</a><a href="ldo/#bom">Parts</a></nav></div></article>
+<article class="board" data-board="cable"><a class="faces cable" href="cable/#3d" aria-label="View Direct flex V4 in 3D"><span><img src="img/cable-front.webp?v=b3a3005d" loading="lazy" alt="Direct flex V4, front"><small>Front</small></span><span><img src="img/cable-back.webp?v=b3a3005d" loading="lazy" alt="Direct flex V4, back"><small>Back</small></span><span class="open3d">3D ↗</span></a><div class="info"><h3>Direct flex V4</h3><p class="data">2 layers · 12.8 × 113.75 mm · 38 parts</p><p>Each cable joins one carrier to the LDO board. LDO J3 serves the brain site, J4 the first spinal site and J5 the second.</p><nav class="links" aria-label="Direct flex V4 views"><a href="cable/#pcb">PCB layers</a><a href="cable/#3d">3D</a><a href="cable/#sch">Schematic</a><a href="cable/#pdf">PDF</a><a href="cable/#bom">Parts</a></nav></div></article>
 
  </div>
  <div class="support"><h3>Existing hardware</h3>
  <div class="hardware">
  <article class="aux"><h3>HDMI Extension Board V48</h3><p>P3 (J612) carries power and data to Frontend J3 over Micro-HDMI.</p><nav class="links" aria-label="HDMI Extension Board V48 views"><a href="../fab-review/hdmi-v48/#3d">3D</a><a href="../fab-review/hdmi-v48/#sch">Schematic</a><a href="img/hdmi-front.png">Front</a><a href="img/hdmi-back.png">Back</a></nav></article>
-<article class="aux"><h3>Frontend V29</h3><p>J1 and J2 connect to the LDO board. The V4 assembly omits C4, C59 and C89 from the standalone model.</p><nav class="links" aria-label="Frontend V29 views"><a href="../presentation/meetings/2026-12-16-v1/assets/view3d.html?b=frontend-v29">3D</a><a href="../presentation/meetings/2026-12-16-v1/assets/sch.html?b=frontend-v29">Schematic</a><a href="img/frontend-front.png">Front</a><a href="img/frontend-back.png">Back</a></nav></article>
+<article class="aux"><h3>Frontend V29</h3><p>J1 and J2 connect to the LDO board. The V5 assembly omits C4, C59 and C89 from the standalone model.</p><nav class="links" aria-label="Frontend V29 views"><a href="../presentation/meetings/2026-12-16-v1/assets/view3d.html?b=frontend-v29">3D</a><a href="../presentation/meetings/2026-12-16-v1/assets/sch.html?b=frontend-v29">Schematic</a><a href="img/frontend-front.png">Front</a><a href="img/frontend-back.png">Back</a></nav></article>
 <article class="aux"><h3>G-chip carrier</h3><p>One PCB_512 per site.</p><nav class="links" aria-label="G-chip carrier views"><a href="../presentation/meetings/2026-12-16-v1/assets/view3d.html?b=pcb-512">3D</a><a href="../presentation/meetings/2026-12-16-v1/assets/sch.html?b=pcb-512">Schematic</a><a href="img/chip-front.png">Front</a><a href="img/chip-back.png">Back</a></nav></article>
 
  </div></div>
 </section>
 <section data-section="tests" class="section">
  <div class="titleline"><h2>What the design checks show</h2></div>
- <p class="introline">V4 firmware is still pending. Recording and stimulation both need bench verification.</p>
+ <p class="introline">Test the FPGA PCB on its own first. Then add the LDO and three flex cables and verify simultaneous recording, stimulation and recovery on an electronic dummy.</p>
  <div class="findings">
   <div class="finding headrow"><b>Area</b><b>Design evidence</b><b>Next bench check</b></div>
   <div class="finding"><h3>Recording</h3><p>All 66 signal paths map correctly in the design files. Each site has 11 signals in each direction.</p><p>Verify timing and recorded data on all three sites with a known pattern. Measure noise with the converter off, idle and under load.</p></div>
   <div class="finding"><h3>Stimulation power</h3><p>A partial connection can interrupt one supply rail even when all 22 site signals and the cable interlock remain connected.</p><p>Measure both rails at each carrier and verify shutdown on an isolated dummy load if either rail fails. Check P3 current and voltage together at startup.</p></div>
-  <div class="finding"><h3>Connector orientation</h3><p>With the LDO end fully reversed and aligned, V4 routes the ±9 V pins to unused contacts. Other power pins can still be misconnected.</p><p>Check orientation and seating on an unpowered fixture. Verify clearance at Frontend V29 positions C4, C59 and C89.</p></div>
+  <div class="finding"><h3>Connector orientation</h3><p>With the LDO end fully reversed and aligned, the V4 flex and V5 LDO route the ±9 V pins to unused contacts. Other power pins can still be misconnected.</p><p>Check orientation and seating on an unpowered fixture. Verify clearance at Frontend V29 positions C4, C59 and C89.</p></div>
  </div>
  <p class="caution">Earlier FPGA images are incompatible with this pinout. Stimulation still requires bench validation.</p>
 </section>
 <section class="section" data-section="before-after">
- <div class="compare"><div class="titleline"><h2>Compare V3 and V4 routing</h2></div>
- <p class="introline">V4 adds alternate supply paths on the LDO board and changes the connector pinout. The board outline and component count stay the same. Both drawings use the same scale and front view.</p>
+ <div class="compare"><div class="titleline"><h2>Compare V4 and V5 routing</h2></div>
+ <p class="introline">V5 uses wider copper for supply distribution. The 66 signal routes, board outline and connector pinout are unchanged. The drawings show tracks and pads at the same scale. <a class="powerlink" href="routing.html">See copper fills and current flow →</a></p>
  <div class="cmp"><div class="ctl"><div role="group" aria-label="Copper layer"><button data-l="all" aria-pressed="true">All tracks</button><button data-l="1" aria-pressed="false">1 front</button><button data-l="2" aria-pressed="false">2</button><button data-l="3" aria-pressed="false">3</button><button data-l="4" aria-pressed="false">4</button><button data-l="5" aria-pressed="false">5</button><button data-l="6" aria-pressed="false">6</button><button data-l="7" aria-pressed="false">7</button><button data-l="8" aria-pressed="false">8 back</button></div><div role="group" aria-label="Zoom"><button data-z="0.67" aria-label="Zoom out">−</button><button data-z="1.5" aria-label="Zoom in">+</button><button data-z="0">Fit</button></div></div>
-<div class="two"><figure><figcaption><b>Before</b> V3 · 107 parts<span data-mm="before">1181 mm of tracks</span></figcaption><div class="win"><img loading="lazy" data-side="before" src="layers/before/all.svg?v=ba34e8e3" alt="Before: copper tracks of the LDO board V3, seen from the front" draggable="false"></div></figure><figure><figcaption><b>After</b> V4 · 107 parts<span data-mm="after">1376 mm of tracks</span></figcaption><div class="win"><img loading="lazy" data-side="after" src="layers/after/all.svg?v=ba34e8e3" alt="After: copper tracks of the LDO board V4, seen from the front" draggable="false"></div></figure></div>
+<div class="two"><figure><figcaption><b>Before</b> V4 · 107 parts<span data-mm="before">1376 mm of tracks</span></figcaption><div class="win"><img loading="lazy" data-side="before" src="layers/before/all.svg?v=b3a3005d" alt="Before: copper tracks of the LDO board V4, seen from the front" draggable="false"></div></figure><figure><figcaption><b>After</b> V5 · 107 parts<span data-mm="after">1180 mm of tracks</span></figcaption><div class="win"><img loading="lazy" data-side="after" src="layers/after/all.svg?v=b3a3005d" alt="After: copper tracks of the LDO board V5, seen from the front" draggable="false"></div></figure></div>
 <p class="key"><span><i style="background:#0072B2"></i>Brain</span><span><i style="background:#B8468C"></i>Spine 1</span><span><i style="background:#009E73"></i>Spine 2</span><span><i style="background:#E69F00"></i>Supplies</span><span><i style="background:#aab6bb"></i>Ground</span><span><i style="background:#7b8794"></i>Other</span></p>
-<table class="num"><thead><tr><th scope="col">LDO board</th><th scope="col">V3</th><th scope="col">V4</th><th scope="col">Change</th></tr></thead><tbody><tr><th scope="row">Parts</th><td>107</td><td>107</td><td>same</td></tr><tr><th scope="row">Vias, all</th><td>279</td><td>367</td><td>+32 %</td></tr><tr><th scope="row">Vias in the 66 chip signal lines</th><td>66</td><td>66</td><td>same</td></tr><tr><th scope="row">Track pieces</th><td>947</td><td>1,458</td><td>+54 %</td></tr><tr><th scope="row">Track length, all</th><td>1,181 mm</td><td>1,376 mm</td><td>+17 %</td></tr><tr><th scope="row">Track length, 66 chip signal lines</th><td>508 mm</td><td>501 mm</td><td>−1 %</td></tr><tr><th scope="row">Copper areas</th><td>44</td><td>45</td><td>+2 %</td></tr></tbody></table></div>
+<table class="num"><thead><tr><th scope="col">LDO board</th><th scope="col">V4</th><th scope="col">V5</th><th scope="col">Change</th></tr></thead><tbody><tr><th scope="row">Parts</th><td>107</td><td>107</td><td>same</td></tr><tr><th scope="row">Vias, all</th><td>367</td><td>386</td><td>+5 %</td></tr><tr><th scope="row">Vias in the 66 chip signal lines</th><td>66</td><td>66</td><td>same</td></tr><tr><th scope="row">Track pieces</th><td>1,458</td><td>1,286</td><td>−12 %</td></tr><tr><th scope="row">Track length, all</th><td>1,376 mm</td><td>1,180 mm</td><td>−14 %</td></tr><tr><th scope="row">Track length, 66 chip signal lines</th><td>501 mm</td><td>501 mm</td><td>same</td></tr><tr><th scope="row">Copper areas</th><td>45</td><td>85</td><td>+89 %</td></tr></tbody></table></div>
  </div>
 </section>
-<footer><span>Three-site G-chip system &nbsp; / &nbsp; V4 &nbsp; · &nbsp; Artwork V22</span><a href="#top">Back to top ↑</a></footer>
+<footer><span>Three-site G-chip system &nbsp; / &nbsp; LDO V5 &nbsp; · &nbsp; Direct V4</span><a href="#top">Back to top ↑</a></footer>
 </div>
 </div>
  </div>
  <aside class="name-list" aria-label="System boards">
   <div class="hub"><a href="#boards">Browse all 5 boards →</a><a href="#tests">Checks</a></div>
   <div class="board-card box-link">
-   <button data-key="review"><strong>Three-site recording</strong><small>One brain site and two spinal sites. The target is 1,536 channels. Cable fit and startup power still need verification.</small></button>
-   <div class="board-actions"><a href="#review">Review questions →</a><a href="#tests">Bench plan</a></div>
+   <button data-key="review"><strong>Three-site recording</strong><small>Designed to record from the brain and two spinal cord sites at the same time. We can reuse both the FPGA PCB and HDMI Extension Board and test the FPGA PCB independently.</small></button>
+   <div class="board-actions"><a href="#update">Latest changes →</a><a href="#review">Fit and power</a><a href="#tests">Bench plan</a></div>
   </div>
   <div class="board-card" data-card="ldo">
-   <button data-key="ldo"><strong>LDO board</strong><small>Plugs into Frontend V29 at J1 and J2. Supplies all three sites, including the ±9 V stimulation rails.</small></button>
-   <p class="version">V4 · 8 layers · 22.64 × 25.47 mm</p>
-   <div class="board-actions"><a href="#ldo/pcb">PCB layers</a><a href="#ldo/3d">3D</a><a href="#ldo/sch">Schematic</a></div>
-   <details class="fold"><summary>Files and references</summary><div class="files"><a href="ldo/schematic.pdf">PDF</a><a href="#ldo/bom">Parts</a><a href="#ldo/files">KiCad files</a><a href="#before-after">V3 vs V4</a></div></details>
+   <button data-key="ldo"><strong>LDO board V5</strong><small>V5 widens the power paths and keeps all five connectors in place. It plugs into Frontend V29 and feeds the three sites.</small></button>
+   <p class="version">V5 · 8 layers · 22.64 × 25.47 mm</p>
+   <div class="board-actions"><a href="#ldo/pcb">PCB layers</a><a href="#ldo/3d">3D</a><a href="routing.html">Current</a><a href="#ldo/sch">Schematic</a></div>
+   <details class="fold"><summary>Files and references</summary><div class="files"><a href="ldo/schematic.pdf">PDF</a><a href="#ldo/bom">Parts</a><a href="#ldo/files">KiCad files</a><a href="#before-after">V4 vs V5</a></div></details>
   </div>
   <div class="board-card" data-card="cable">
-   <button data-key="cable"><strong>Direct flex cable</strong><small>LDO J3 connects to the brain, J4 to spine 1 and J5 to spine 2.</small></button>
+   <button data-key="cable"><strong>Direct flex cable V4</strong><small>Three V4 cables connect J3 to the brain site and J4 and J5 to the two spinal cord sites.</small></button>
    <p class="version">V4 · 2 layers · 100 mm between plugs</p>
    <div class="board-actions"><a href="#cable/pcb">PCB layers</a><a href="#cable/3d">3D</a><a href="#cable/sch">Schematic</a></div>
    <details class="fold"><summary>Files and references</summary><div class="files"><a href="cable/schematic.pdf">PDF</a><a href="#cable/bom">Parts</a><a href="#cable/files">KiCad files</a></div></details>
@@ -392,7 +413,7 @@ body{margin:0}
 <div class="board-actions"><a href="../presentation/meetings/2026-12-16-v1/assets/view3d.html?b=pcb-512">3D</a><a href="../presentation/meetings/2026-12-16-v1/assets/sch.html?b=pcb-512">Schematic</a><a href="img/chip-front.png">Front</a><a href="img/chip-back.png">Back</a></div>
 </div>
 <div class="board-card">
-<a class="view-model" href="../presentation/meetings/2026-12-16-v1/assets/view3d.html?b=frontend-v29"><strong>Frontend FPGA Board</strong><small>V29 · J3 receives power and data. J1 and J2 connect to the LDO board.</small></a>
+<a class="view-model" href="../presentation/meetings/2026-12-16-v1/assets/view3d.html?b=frontend-v29"><strong>Frontend FPGA PCB</strong><small>V29 · J3 receives power and data. J1 and J2 connect to the LDO board.</small></a>
 <div class="board-actions"><a href="../presentation/meetings/2026-12-16-v1/assets/view3d.html?b=frontend-v29">3D</a><a href="../presentation/meetings/2026-12-16-v1/assets/sch.html?b=frontend-v29">Schematic</a><a href="img/frontend-front.png">Front</a><a href="img/frontend-back.png">Back</a></div>
 </div>
 <div class="board-card">
@@ -405,7 +426,7 @@ body{margin:0}
 </section>
 </main>
 <script>
-(()=>{const MM={"before": {"1": 349, "2": 0, "3": 105, "4": 0, "5": 175, "6": 168, "7": 0, "8": 384, "all": 1181}, "after": {"1": 384, "2": 0, "3": 131, "4": 0, "5": 215, "6": 218, "7": 0, "8": 428, "all": 1376}},V='?v=ba34e8e3',$=s=>[...document.querySelectorAll(s)],im=$('.win img'),win=$('.win');let z=1,x=0,y=0,d=null;
+(()=>{const MM={"before": {"1": 384, "2": 0, "3": 131, "4": 0, "5": 215, "6": 218, "7": 0, "8": 428, "all": 1376}, "after": {"1": 374, "2": 0, "3": 97, "4": 0, "5": 89, "6": 169, "7": 0, "8": 449, "all": 1180}},V='?v=b3a3005d',$=s=>[...document.querySelectorAll(s)],im=$('.win img'),win=$('.win');let z=1,x=0,y=0,d=null;
 const put=()=>{for(const i of im){const w=i.parentNode.clientWidth,h=i.parentNode.clientHeight;x=Math.min(0,Math.max(1-z,x));y=Math.min(0,Math.max(1-z,y));i.style.cssText=`width:${w*z}px;height:${h*z}px;left:${x*w}px;top:${y*h}px`}for(const w of win)w.classList.toggle('zoomed',z>1)};
 const zoom=(k,u=.5,v=.5)=>{const n=k?Math.min(12,Math.max(1,z*k)):1;x=u-(u-x)*n/z;y=v-(v-y)*n/z;z=n;put()};
 for(const b of $('[data-l]'))b.onclick=()=>{for(const o of $('[data-l]'))o.setAttribute('aria-pressed',String(o===b));const l=b.dataset.l;for(const i of im){const m=MM[i.dataset.side][l];i.src='layers/'+i.dataset.side+'/'+l+'.svg'+V;document.querySelector('[data-mm='+i.dataset.side+']').textContent=(m??0)+' mm of tracks'+(l==='all'?'':' on layer '+l)}};
@@ -436,7 +457,7 @@ addEventListener('afterprint',()=>questions.forEach((el,i)=>el.open=opened[i]));
    if(!assembly.hidden&&!wide)$('full').href=fullAssembly;
  });
  const defaultTitle=document.title;
- const titles={overview:'Overview',ldo:'LDO board V4',cable:'Direct flex V4',boards:'All five boards',review:'Fit and power',tests:'Bench checks','before-after':'Routing comparison'};
+ const titles={update:'V5 routing',overview:'Overview',ldo:'LDO board V5',cable:'Direct flex V4',boards:'All five boards',review:'Fit and power',tests:'Bench checks','before-after':'Routing comparison'};
  function show(){
   let [page,tab]=location.hash.slice(1).split('/');
   if(page==='power')page='review';
@@ -455,7 +476,7 @@ addEventListener('afterprint',()=>questions.forEach((el,i)=>el.open=opened[i]));
   $('full').target=wide?'_self':'_blank';
   $('full').href=wide?'./#'+page:board?page+'/#'+tab:text?'?wide=1#'+page:fullAssembly;
   if(board){
-    const src=page+'/?embed=1#'+tab;
+    const src=page+'/?embed=1&v=96623f57#'+tab;
     if(part.contentWindow?.location.href!==new URL(src,location.href).href){
        if(part.getAttribute('src')?.split('#')[0]===src.split('#')[0] && part.contentDocument?.querySelector('[data-tab]')){
          part.contentWindow.location.replace(new URL(src,location.href).href);

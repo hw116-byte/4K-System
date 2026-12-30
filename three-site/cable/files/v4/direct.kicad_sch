@@ -1632,7 +1632,7 @@
 (effects (font (size 1.5 1.5)) (justify left bottom))
 (uuid "2d105542-c7aa-5398-a6b8-b6f5b7bada47")
 )
-(text_box "Function\nJ1 on the back connects to the bare PCB_512. J2 mates with a V4 LDO output. VDD_ADC returns from J2 pin 41 through pin 39 before reaching pin 50.\n\nSource / changes\nV4 changes the V3 pin order at J2. Use only the V4 board and cable together. A shifted plug can route a supply to a signal. Fit still needs checking."
+(text_box "Function\nJ1 on the back connects to the bare PCB_512. J2 mates with a V5 LDO output. VDD_ADC returns from J2 pin 41 through pin 39 before reaching pin 50.\n\nSource / changes\nV4 changes the V3 pin order at J2. V5 LDO retains this pinout. A shifted plug can route a supply to a signal. Fit still needs checking."
 (exclude_from_sim no)
 (at 22 132 0)
 (size 250 22.2)

@@ -57,9 +57,9 @@ canvas:active{cursor:grabbing}
 <button data-focus="sites" aria-pressed="false">Three sites</button>
 </div></nav>
 <div id="stage">
-<canvas id="surface" tabindex="0" aria-label="HDMI Extension Board V48, Frontend V29, LDO V4 and three G-chip carriers. Drag to rotate, scroll to zoom. Arrow keys rotate the view."></canvas>
+<canvas id="surface" tabindex="0" aria-label="HDMI Extension Board V48, Frontend V29, LDO V5 and three G-chip carriers. Drag to rotate, scroll to zoom. Arrow keys rotate the view."></canvas>
 <div id="marks"><svg aria-hidden="true" id="leaders"></svg></div>
-<div id="preview"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/connected-tall.webp"><img src="img/connected-wide.webp" alt="HDMI Extension Board P3 connects to Frontend J3 by Micro-HDMI. Frontend mates to the LDO board via J1 and J2. Three flex cables connect to G-chip carriers."></picture><span id="status" role="status">Loading 3D model…</span></div>
+<div id="preview"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/connected-tall.webp?v=96623f57"><img src="img/connected-wide.webp?v=96623f57" alt="HDMI Extension Board P3 connects to Frontend J3 by Micro-HDMI. Frontend mates to the LDO board via J1 and J2. Three flex cables connect to G-chip carriers."></picture><span id="status" role="status">Loading 3D model…</span></div>
 </div>
 <footer><span id="caption" aria-live="polite">V48 P3 → FPGA J3 → LDO → 3 sites · Illustrative cable routing</span><a target="_top" href="./#review">Fit and power ↗</a></footer>
 <script type="module">
@@ -80,7 +80,7 @@ try{
  const key=new THREE.DirectionalLight(0xfffdf7,1.54);key.position.set(-40,95,40);scene.add(key);
  const fill=new THREE.DirectionalLight(0xffffff,1.28);fill.position.set(24,-80,-40);scene.add(fill);
  const loader=new GLTFLoader();
- const [assembly,frontend,extension]=await Promise.all(['assembly.glb?v=v4','frontend-v29.glb','extension-v48.glb'].map(url=>loader.loadAsync(url)));
+ const [assembly,frontend,extension]=await Promise.all(['assembly.glb?v=v5-96623f57','frontend-v29.glb','extension-v48.glb'].map(url=>loader.loadAsync(url)));
  const pieces=assembly.scene.children.slice(),meshes=[],hull=[];
  const register=(node,section)=>{
    fold.add(node);
@@ -149,7 +149,7 @@ function makePlug(){
  const captions={
    system:'P3 → Frontend J3 · J1 and J2 → LDO → 3 sites · Illustrative cable routing',
    link:'Micro-HDMI Type D · Power and data from P3 (J612) to Frontend J3 · Illustrative routing',
-   stack:'Frontend J1 and J2 mate with LDO J1 and J2. V4 leaves C4, C59 and C89 empty.',
+   stack:'Frontend J1 and J2 mate with LDO J1 and J2. The stack leaves C4, C59 and C89 empty.',
    sites:'LDO J3 → Brain · J4 → Spine 1 · J5 → Spine 2 · Illustrative flex bends'
  };
  const ldo=fold.getObjectByName('ldo'),site=i=>fold.getObjectByName('chip'+i);
@@ -207,7 +207,7 @@ function makePlug(){
      add('P3 · J612',p3,'link',75,-48,76,16);
      add('Micro-HDMI',mid,'link',-47,60,-73,-6);
      add('FPGA V29 · J3',j3,'stack',-18,80,-74,19);
-     add('LDO V4',board,'stack',42,-84,64,-22);
+     add('LDO V5',board,'stack',42,-84,64,-22);
      add('3 G-chip carriers',V(76.1,3.7,0).add(site(2).position),'sites',-39,-134,58,44);
    }else if(state.focus==='link'){
      add('V48 · P3 (J612)',p3,'hdmi',34,-88,68,42);
@@ -217,7 +217,7 @@ function makePlug(){
    }else if(state.focus==='stack'){
      side=stackSide();
      if(side!=='top')add('Frontend V29',pcb,'fpga',-46,66);
-     if(side!=='bottom')add('LDO V4',board,'ldo',-55,-69);
+     if(side!=='bottom')add('LDO V5',board,'ldo',-55,-69);
      if(side==='bottom')add('FPGA',mouth(fpga,116.22,2.949,113),'fpga',56,-80);
      add('J3 · Micro-HDMI',side==='top'?j3.clone().add(V(-6,0,0)):j3,'link',-88,-66);
      if(side==='edge'&&state.apart){
@@ -228,7 +228,7 @@ function makePlug(){
        state.apart?captions.stack:'J1 and J2 sit between the boards. Select Separate boards to see both connectors.';
      if(side!=='bottom')add('3 flex cables',V(5,7,1),'sites',67,-45);
    }else{
-     add('LDO V4',board,'ldo',-21,-70,-82,14);
+     add('LDO V5',board,'ldo',-21,-70,-82,14);
      add('Direct flex',V(29,28.6,0),'cable',-75,-109,-98,-4);
      for(const [i,name,x,z] of [[1,'J3 · Brain',72,19],[2,'J4 · Spine 1',76.1,0],[3,'J5 · Spine 2',72,-19]])
         add(name,V(x,3.7,z).add(site(i).position),'chip',60,i===1?67:-53,(i-2)*43,47);

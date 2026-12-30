@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>LDO board V4 in 3D</title><link rel="icon" href="data:,">
+<title>LDO board V5 in 3D</title><link rel="icon" href="data:,">
 <style>
 /* look copied from the 4K-System site (overview-3d viewer, Simulator Carrier 3D page) */
 *{box-sizing:border-box}html,body{min-height:100%}body{margin:0;color:#172a32;background:#fff;font:13px Arial,Helvetica,sans-serif}button{font:inherit;cursor:pointer;background:#fff;color:#172a32;border:1px solid #c8d3d6;border-radius:3px;padding:6px 10px}button.active,button[aria-pressed=true],button:hover{border-color:#126a71;color:#126a71}
@@ -14,17 +14,17 @@
 <script>if(new URLSearchParams(location.search).get('embed'))document.documentElement.classList.add('embed')</script>
 <style>.embed .bar{display:none}.embed body{display:flex;flex-direction:column;height:100vh}.embed #stage{flex:1;height:auto;min-height:0}</style>
 <script type="importmap">{"imports":{"three":"../../../wireless/vendor/three.module.js"}}</script></head><body>
-<header class="bar"><a class="brand" href="../">4K neural recording · LDO board V4 in 3D</a><span>Bench verification pending</span></header>
+<header class="bar"><a class="brand" href="../">4K neural recording · LDO board V5 in 3D</a><span>Bench verification pending</span></header>
 <div class="controls"><div class="approach" role="group" aria-label="View"><button data-view="iso" aria-pressed="true">Angled</button><button data-view="top" aria-pressed="false">Top</button><button data-view="bottom" aria-pressed="false">Bottom</button><button data-view="edge" aria-pressed="false">Edge</button></div><div class="tools"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="fit">Fit view</button></div></div>
-<div id="stage"><canvas id="canvas" aria-label="Interactive 3D view of the LDO board V4. Drag to rotate, scroll to zoom."></canvas><div id="loading">Loading board (1.2 MB)…</div>
+<div id="stage"><canvas id="canvas" aria-label="Interactive 3D view of the LDO board V5. Drag to rotate, scroll to zoom."></canvas><div id="loading">Loading board (1.3 MB)…</div>
 <aside id="card"><button id="card-close" aria-label="Close">×</button><span id="card-kicker"></span><strong id="card-name"></strong><p id="card-role"></p></aside></div>
-<div class="caption">LDO board V4, made from the KiCad board. Bench verification pending. Drag to turn, scroll to zoom, double-click to go closer.</div>
+<div class="caption">LDO board V5, made from the KiCad board. Bench verification pending. Drag to turn, scroll to zoom, double-click to go closer.</div>
 <script type="module">
 import * as THREE from 'three';
 import {GLTFLoader} from '../../../wireless/vendor/GLTFLoader.js';
 import {OrbitControls} from '../../../wireless/vendor/OrbitControls.js';
 import {mergeGeometries} from '../../../wireless/vendor/BufferGeometryUtils.js';
-const INFO={"name": "LDO board V4", "kicker": "Bench verification pending", "role": "Front: J1 and J2 plug into the FPGA board. Back: J3 brain, J4 spine 1, J5 spine 2."};
+const INFO={"name": "LDO board V5", "kicker": "Bench verification pending", "role": "Front: J1 and J2 plug into the FPGA board. Back: J3 brain, J4 spine 1, J5 spine 2."};
 const $=id=>document.getElementById(id),stage=$('stage'),canvas=$('canvas');
 const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(35,1,.1,4000);
 const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.5));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=.95;
@@ -49,6 +49,6 @@ $('card-close').onclick=()=>{$('card').hidden=true};$('zin').onclick=()=>zoomBy(
 document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>show(b.dataset.view));
 window.boardViewer={show,state:()=>({ready:!!board,view,calls:renderer.info.render.calls,tris:renderer.info.render.triangles}),box:()=>{const b=new THREE.Box3().setFromObject(root);return [b.min.toArray().map(v=>+v.toFixed(2)),b.max.toArray().map(v=>+v.toFixed(2))]}};
 resize();showCard();if(innerWidth<700)$("card").hidden=true;
-try{const g=await new GLTFLoader().loadAsync('models/board.glb?v=ba34e8e3');board=compact(g.scene);board.scale.setScalar(1000);root.add(board);$('loading').hidden=true;document.body.dataset.ready='1';show('iso',false)}catch(err){console.error(err);$('loading').textContent='Unable to load the model: '+err.message}
+try{const g=await new GLTFLoader().loadAsync('models/board.glb?v=b3a3005d');board=compact(g.scene);board.scale.setScalar(1000);root.add(board);$('loading').hidden=true;document.body.dataset.ready='1';show('iso',false)}catch(err){console.error(err);$('loading').textContent='Unable to load the model: '+err.message}
 </script>
 </body></html>

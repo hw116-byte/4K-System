@@ -49,6 +49,6 @@ $('card-close').onclick=()=>{$('card').hidden=true};$('zin').onclick=()=>zoomBy(
 document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>show(b.dataset.view));
 window.boardViewer={show,state:()=>({ready:!!board,view,calls:renderer.info.render.calls,tris:renderer.info.render.triangles}),box:()=>{const b=new THREE.Box3().setFromObject(root);return [b.min.toArray().map(v=>+v.toFixed(2)),b.max.toArray().map(v=>+v.toFixed(2))]}};
 resize();showCard();if(innerWidth<700)$("card").hidden=true;
-try{const g=await new GLTFLoader().loadAsync('models/board.glb?v=ba34e8e3');board=compact(g.scene);board.scale.setScalar(1000);root.add(board);$('loading').hidden=true;document.body.dataset.ready='1';show('iso',false)}catch(err){console.error(err);$('loading').textContent='Unable to load the model: '+err.message}
+try{const g=await new GLTFLoader().loadAsync('models/board.glb?v=b3a3005d');board=compact(g.scene);board.scale.setScalar(1000);root.add(board);$('loading').hidden=true;document.body.dataset.ready='1';show('iso',false)}catch(err){console.error(err);$('loading').textContent='Unable to load the model: '+err.message}
 </script>
 </body></html>

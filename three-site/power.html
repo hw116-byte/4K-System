@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FPGA power margin · Three-site G-chip</title><meta name="referrer" content="no-referrer">
+<style>
+*{box-sizing:border-box}body,h1,h2,p{margin:0}body{--ink:#142f38;--dim:#49656c;--teal:#08696c;--line:#d6e2e4;--warn:#a04420;--soft:#f3f7f7;font:16px/1.48 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+.wrap{width:min(1150px,92%);margin:auto}header{border-bottom:1px solid var(--line)}.bar,.mark,.row,.barhead{display:flex;align-items:center;justify-content:space-between;gap:10px}.bar{min-height:60px;font-size:14px;color:var(--dim)}.mark{font-size:17px;color:var(--ink);font-weight:670;letter-spacing:-.4px}.mark svg{color:var(--teal)}
+main{padding:38px 0 56px}.kicker{font-size:12px;text-transform:uppercase;letter-spacing:1.6px;color:var(--teal);font-weight:700}h1{font-size:clamp(34px,4vw,51px);line-height:1.13;letter-spacing:-.048em;margin:7px 0 12px}p{color:var(--dim)}.intro{max-width:830px;font-size:17px}.layout{display:grid;grid-template-columns:minmax(245px,29%) 1fr;gap:clamp(25px,4vw,60px);margin:34px 0 29px}.side{padding:21px;background:var(--soft);border:1px solid var(--line);border-radius:13px;align-self:start}h2{font-size:20px;line-height:1.3;letter-spacing:-.5px}.row{font-size:14px}label{font-size:14px;font-weight:600;display:block}.side>label,.field{margin-top:19px}input,button,select{font:inherit;accent-color:var(--teal);color:var(--ink)}button,select,summary,input[type=range]{cursor:pointer}button{background:none;border:0;font-size:13px;color:var(--teal);padding:4px;text-decoration:underline;text-underline-offset:3px}select,input[type=number]{border:1px solid #bdced1;background:#fff;border-radius:6px;font-size:14px;padding:9px}select{margin-top:6px;width:100%;height:40px}input[type=number]{width:74px;text-align:right;padding:7px 3px}input[type=range]{width:100%;margin:11px 0 2px}.small,.ends{font-size:13px;line-height:1.48;color:var(--dim)}.ends{display:flex;justify-content:space-between}.small{margin-top:10px}
+.numbers{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:24px;gap:14px}.numbers>div+div{border-left:1px solid var(--line);padding-left:24px}.numbers span,.numbers p{font-size:14px;color:var(--dim)}.numbers b{font-size:clamp(28px,3.4vw,40px);line-height:1.2;display:block;margin:5px 0;color:var(--teal);letter-spacing:-.04em}.bad,.numbers b.bad{color:var(--warn)}.barhead{flex-wrap:wrap}.key{color:var(--dim);font-size:13px}.key i{display:inline-block;height:12px;vertical-align:-2px;border-left:2px solid var(--ink);margin-right:6px}
+table{width:100%;border-collapse:collapse;margin-top:16px;text-align:right;font-size:15px}th,td{padding:12px 6px;border-bottom:1px solid var(--line)}th{font-size:13px;color:var(--dim);font-weight:500;vertical-align:bottom}th:first-child,td:first-child{text-align:left;padding-left:0}td:last-child,th:last-child{padding-right:0}td:first-child{font-weight:560}.level{width:31%;padding-inline:16px}.track{position:relative;background:#eff3f4;height:11px;border-radius:2px}.track i{position:absolute;inset:0 auto 0 0;border-radius:2px;background:var(--teal)}tr.bad .track i{background:#bf623d}.track b{position:absolute;top:-4px;bottom:-4px;border-left:2px solid var(--ink)}.note{margin-top:20px;padding-left:14px;border-left:3px solid var(--teal);font-size:15px}.note strong{color:var(--ink)}details{border-top:1px solid var(--line)}summary{padding:15px 0;font-weight:600}details p{font-size:14px;margin:0 0 11px;max-width:950px}input:focus-visible,select:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid #2d8286;outline-offset:3px}
+@media(max-width:915px){.level{display:none}.key{display:none}.layout{gap:22px}.numbers>div+div{padding-left:15px}.side{padding:16px}}
+@media(max-width:740px){main{padding-top:25px}.bar{min-height:52px}.layout{grid-template-columns:1fr;margin-top:22px;gap:25px}.numbers{padding-bottom:15px;margin-bottom:19px}.intro{font-size:15px}.side{display:grid;grid-template-columns:1fr 1fr;gap:13px}.side>*{min-width:0}.side>.row,#srcSummary{grid-column:1/-1}.side>label,.field,#srcSummary{margin-top:0}.field .row{align-items:start;flex-direction:column;gap:4px}.field input[type=number]{width:100%;text-align:left;padding:6px}.side>label,.side label{font-size:13px}input[type=range]{margin:8px 0 0}select{font-size:13px;padding:6px}.bar .mark{font-size:15px}.bar{font-size:12px}.numbers span,.numbers p{font-size:13px}th,td{font-size:13px;padding:10px 3px}.note{font-size:14px}}
+@media(max-width:440px){.bar>span:last-child{font-size:11px}.side{padding:12px}.side>label{grid-column:1/-1}.numbers{gap:10px}.numbers>div+div{padding-left:11px}h2{font-size:18px}.numbers b{font-size:25px}td:first-child{max-width:75px}th,td{font-size:12.5px}.mark{gap:6px}.mark svg{width:23px}.numbers span{display:block;min-height:38px}.bar .mark{white-space:nowrap}.bar{gap:4px}.numbers b{font-size:clamp(21px,7vw,25px)}}
+</style></head>
+<body><header><div class="wrap bar"><a class="mark" href="./" style="color:inherit;text-decoration:none"><svg viewBox="0 0 32 32" width="28" height="28"><path d="M3 7h12l6 6h8M3 16h10l6 6h10M3 25h8" fill="none" stroke="currentColor" stroke-width="2.4"/><g fill="currentColor"><circle cx="3" cy="7" r="2.3"/><circle cx="3" cy="16" r="2.3"/><circle cx="3" cy="25" r="2.3"/></g></svg>Three-site G-chip</a><a href="./#review" style="color:#08696c;text-decoration:none">← Review</a></div></header>
+<main class="wrap">
+<div class="kicker">FPGA PCB &nbsp;/&nbsp; HDMI Extension Board &nbsp;/&nbsp; P3</div>
+<h1>Power margin at startup</h1>
+<p class="intro">Enter the Frontend V29 current measured on its 3.3 V rail with the LDO board disconnected. The estimate uses the earlier V4 load model. V5 has the same circuit and still needs a bench measurement.</p>
+<div class="layout">
+<section class="side" aria-label="Model controls">
+<div class="row"><h2>Conditions</h2><button id="reset">Reset</button></div>
+<div class="field"><div class="row"><label for="fe">Frontend only, mA</label><input id="fe" type="number" value="420" min="0" max="600" step="any" inputmode="decimal"></div><input id="feSlip" type="range" aria-label="Frontend current in milliamps" value="420" min="0" max="600" step="1"><div class="ends"><span>0 mA</span><span>600 mA</span></div></div>
+<div class="field"><div class="row"><label for="loop">External loop, Ω</label><input id="loop" type="number" value="0.50" min="0" max="2" step="any" inputmode="decimal"></div><input id="loopSlip" type="range" aria-label="Supply and return resistance in ohms" value="0.50" min="0" max="2" step=".01"><div class="ends"><span>0 Ω</span><span>2 Ω</span></div></div>
+<label for="card">LDO load model<select id="card"><option value="fit">Fitted</option><option value="replay">Extra switching</option><option value="stress">Heavy switching</option><option value="fixed">Fixed C82</option><option value="stress_fixed">Heavy + fixed C82</option></select></label>
+<label for="supply">Supply assumptions<select id="supply"><option value="nom">Nominal</option><option value="stack">Stacked losses</option></select></label>
+<p id="srcSummary" class="small"></p>
+</section>
+<section aria-label="Estimated results">
+<div class="numbers" aria-live="polite"><div><span>P3 at 1 ms startup</span><b id="peak"></b><p id="delta"></p></div><div><span>Frontend budget, 1 ms</span><b id="budget"></b><p id="headroom"></p></div></div>
+<div class="barhead"><h2>Estimates by operating state</h2><span class="key"><i></i>500 mA reference</span></div>
+<table aria-label="Port current and Frontend input voltage"><thead><tr><th>State</th><th class="level">P3 current</th><th>P3<br>mA</th><th>U16 in<br>V</th><th>Frontend limit<br>mA</th><th>Screen</th></tr></thead><tbody id="values"></tbody></table>
+<p class="small">Provisional screen of ≤500 mA at P3 and ≥4.0 V at TP14. The Frontend limit is the largest Frontend-only current meeting both conditions. A dash indicates no real solution to the assumed power balance.</p>
+<p class="note"><strong>What to measure.</strong> Log P3 current, TP14, the J2 feed and both stimulation rails together. Check for retries and short peaks on an electronic dummy. These window averages cannot verify the protection trip point or certify operation.</p>
+</section></div>
+<details><summary>How the estimates are calculated</summary>
+<p>The HDMI Extension Board V48 delivers power through P3 and the cable to Frontend V29. Its U16 regulator supplies the Frontend and the three-site LDO board. External loop resistance includes supply and return. Enter the 3.3 V Frontend-only draw, excluding the LDO, flex and chip carriers. Keep the separate 5 V P3 measurement for comparison.</p>
+<p>Each row treats the 3.3 V load as constant over its window. Required input power equals (Frontend current + modeled card current) × U16 output voltage ÷ efficiency. For the low-current solution, P3 current × (source voltage − P3 current × total resistance) equals that power. The available Frontend budget subtracts the card load after applying both provisional limits. A negative value means the modeled card already exceeds the budget. The supply cases hold the card waveform fixed.</p>
+<p>Source data come from the archived V4 averaged converter study. Startup rows use the highest 1 ms and 10 ms sliding averages within 150 ms of boost enable. Loaded means 8.64 mA per polarity across three electronic dummies. Idle keeps the high-voltage supplies enabled. The extra-switching case adds 13.13 mA. The heavy case adds 28.48 mA and uses 65% boost efficiency. Fixed C82 assumes 24.2 µF. The fitted case uses an imposed 7 ms target ramp and 80% boost efficiency.</p>
+<p id="loads"></p><p>The 585 mA LDO routing stress test forces current only through the input copper. It is excluded from this calculator. The model omits foldback, thermal protection, ripple, unmodeled startup peaks and biological loads.</p></details>
+</main>
+<script>
+'use strict';
+const cardModel={"fit": {"start1": 264.6935192268902, "start10": 227.77225960018643, "idle": 79.28206027723144, "dummy": 157.88068895564973}, "replay": {"start1": 277.84836213783046, "start10": 240.92268470818667, "idle": 92.41475123742707, "dummy": 171.02275346268974}, "stress": {"start1": 346.0247761169546, "start10": 300.53431737071514, "idle": 117.63305374321072, "dummy": 214.42812296026807}, "fixed": {"start1": 383.7434766860374, "start10": 267.7964265244455, "idle": 79.2820563286656, "dummy": 157.88068802398007}, "stress_fixed": {"start1": 492.7641151939717, "start10": 349.86292913579854, "idle": 117.63305539125747, "dummy": 214.42812359444466}},sourceModel={"nom": [5.02, 3.3149321266968323, 0.85, 0.1373155145], "stack": [4.844056, 3.476029, 0.75, 0.201509975922]};
+const $=id=>document.getElementById(id);
+const states=[['idle','Idle'],['dummy','Loaded'],['start10','Start 10 ms'],['start1','Start 1 ms']];
+function estimate(fe,loop,caseId,src,mode){
+ const [vs,v3,eta,fixed]=sourceModel[src],r=loop+fixed,card=cardModel[caseId][mode];
+ const power=(fe+card)*v3/1000/eta,d=vs*vs-4*r*power;
+ const lim=Math.min(.5,(vs-4)/r),budget=1000*lim*(vs-lim*r)*eta/v3-card;
+ if(d<0)return {ma:null,vin:null,budget,ok:false};
+ const ma=2000*power/(vs+Math.sqrt(d)),vin=vs-r*ma/1000;
+ return {ma,vin,budget,ok:ma<=500&&vin>=4};
+}
+function draw(){
+ const fe=$('fe').valueAsNumber,loop=$('loop').valueAsNumber,c=$('card').value,s=$('supply').value;
+ const [vs,v3,eta,fixed]=sourceModel[s];
+ $('srcSummary').textContent=vs.toFixed(3)+' V source · '+fixed.toFixed(3)+' Ω fixed path · '+v3.toFixed(3)+' V output · '+Math.round(eta*100)+'% U16 efficiency';
+ $('loads').textContent='Modeled card demand on the U16 output rail in mA — '+states.map(([m,t])=>t.toLowerCase()+' '+cardModel[c][m].toFixed(2)).join(' · ')+'.';
+ if(!Number.isFinite(fe)||!Number.isFinite(loop)||!$('fe').validity.valid||!$('loop').validity.valid){
+   $('peak').textContent=$('budget').textContent='—';$('delta').textContent='Use 0–600 mA and 0–2 Ω.';$('headroom').textContent='';$('values').replaceChildren();return;
+ }
+ const rows=states.map(([m,t])=>({...estimate(fe,loop,c,s,m),m,t})),top=rows[3],scale=Math.max(700,...rows.map(a=>a.ma||0));
+ $('peak').textContent=top.ma===null?'—':top.ma.toFixed(1)+' mA';
+ $('peak').classList.toggle('bad',!top.ok);$('budget').textContent=top.budget.toFixed(1)+' mA';
+ $('budget').classList.toggle('bad',top.budget<0);
+ $('delta').textContent=top.ma===null?'No power balance':top.vin<4?'Below the 4 V floor':Math.abs(top.ma-500).toFixed(1)+' mA '+(top.ma>500?'above':'below')+' 500 mA';
+ $('headroom').textContent=top.budget<0?'Card exceeds budget':Math.abs(top.budget-fe).toFixed(1)+' mA '+(top.budget<fe?'over budget':'available');
+ $('values').innerHTML=rows.map(a=>'<tr class="'+(a.ok?'':'bad')+'"><td>'+a.t+'</td><td class="level"><div class="track"><i style="width:'+100*(a.ma||0)/scale+'%"></i><b style="left:'+50000/scale+'%"></b></div></td><td>'+(a.ma===null?'—':a.ma.toFixed(1))+'</td><td>'+(a.vin===null?'—':a.vin.toFixed(3))+'</td><td>'+a.budget.toFixed(1)+'</td><td>'+(a.ok?'Within':a.ma===null?'No solution':a.vin<4&&a.ma>500?'Both':a.vin<4?'Low V':'High mA')+'</td></tr>').join('');
+}
+for(const id of ['fe','loop']){
+ $(id).oninput=()=>{if($(id).value!==''&&$(id).validity.valid)$(id+'Slip').value=$(id).value;draw()};
+ $(id+'Slip').oninput=()=>{$(id).value=$(id+'Slip').value;draw()};
+}
+$('card').onchange=$('supply').onchange=draw;
+$('reset').onclick=()=>{$('card').value='fit';$('supply').value='nom';$('fe').value=$('feSlip').value='420';$('loopSlip').value='0.5';$('loop').value='0.50';draw()};
+draw();
+</script></body></html>
