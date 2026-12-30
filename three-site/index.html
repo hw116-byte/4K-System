@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Three-site G-chip system · V4 hardware review</title>
-<meta name="description" content="Review the V4 board, flex cable and three 512-channel carriers. Explore the routing, power model and open bench tests.">
+<meta name="description" content="Follow the HDMI Extension Board through Frontend V29 and the V4 LDO board to three 512-channel carriers. Explore the routing, power model and open bench tests.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23126a71'/%3E%3Ctext x='20' y='28' text-anchor='middle' fill='white' font-size='22' font-family='Arial'%3E4K%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" media="screen" href="../presentation/meetings/2026-11-11-v1/style.css?v=20261119-v39">
 <link rel="stylesheet" href="../fab-review/assets/nav.css?v=3">
@@ -284,7 +284,7 @@ body{margin:0}
 <div class="overview">
  <div class="overview-3d" id="space">
  <a href="assembly.html" class="open-model" target="_blank" rel="noopener" id="full">Open full view ↗</a>
- <iframe id="overview-frame" title="Three-site G-chip V4 assembly" src="assembly.html?v=v4" allow="fullscreen"></iframe>
+ <iframe id="overview-frame" title="HDMI Extension Board, FPGA and three-site V4 assembly" src="assembly.html?v=connected-v4" allow="fullscreen"></iframe>
  <iframe id="part-frame" hidden title="Board inspection" allow="fullscreen"></iframe>
  <div id="reading" hidden>
 <section class="intro" aria-labelledby="title">
@@ -292,12 +292,14 @@ body{margin:0}
   <div class="intro-copy">
     <div class="eyebrow"><span class="rev">V4</span> Hardware review <span class="date">28 Dec 2026</span></div>
     <h1 id="title">Three-site<br> G-chip system</h1>
-    <p class="dek">One FPGA frontend connects to three 512-channel boards. The goal is to record <strong>1,536 channels</strong> and supply stimulation power at one brain site and two spinal sites.</p>
+    <p class="dek">Micro-HDMI connects P3 (J612) on the HDMI Extension Board to J3 on Frontend V29. The LDO board plugs into J1 and J2 and feeds three 512-channel carriers. The goal is to record <strong>1,536 channels</strong> and supply stimulation power at one brain site and two spinal sites.</p>
     <p class="state">Design files submitted for review. Bench tests pending.</p>
     <div class="actions"><a class="primary" href="#review">Review questions <span aria-hidden="true">↓</span></a><a class="plain" href="#boards">Inspect the boards <span aria-hidden="true">↓</span></a></div>
   </div>
-  <figure class="system"><div class="pic"><picture><source media="screen and (max-width:740px)" srcset="img/system-tall.webp?v=ba34e8e3" width="1074" height="1770"><img src="img/system-wide.webp?v=ba34e8e3" width="2472" height="1280" alt="The LDO board from the front, the same board from the back with three flex cables plugged in, and a G-chip board at the end of each cable."></picture><div class="lbs wide"><div class="lb up" style="left:6.73%;top:27.52%"><b>LDO board, front</b>To Frontend V29</div><div class="lb " style="left:6.53%;top:92.19%"><b>LDO board, back</b>Three cable ports</div><div class="lb up mid" style="left:41.39%;top:8.62%"><b>Three flex cables</b>100 mm between plugs</div><div class="lb side" style="left:74.09%;top:22.99%"><b>Spine 2</b>J5 · 512 ch</div><div class="lb side" style="left:83.16%;top:35.12%"><b>Spine 1</b>J4 · 512 ch</div><div class="lb side" style="left:88.80%;top:52.20%"><b>Brain</b>J3 · 512 ch</div></div><div class="lbs tall"><div class="lb side" style="left:47.51%;top:8.80%;max-width:52.1cqw"><b>LDO board, front</b>To Frontend V29</div><div class="lb side" style="left:65.61%;top:21.32%;max-width:34.0cqw"><b>LDO board, back</b>Three cable ports</div><div class="lb side west" style="left:30.70%;top:23.69%"><b>Three flex cables</b>100 mm between plugs</div><div class="lb mid" style="left:15.82%;top:93.71%"><b>Brain</b>J3 · 512 ch</div><div class="lb mid" style="left:47.78%;top:93.71%"><b>Spine 1</b>J4 · 512 ch</div><div class="lb mid" style="left:79.73%;top:93.71%"><b>Spine 2</b>J5 · 512 ch</div></div></div>
-<figcaption>One LDO board shown from both sides. Connector bodies are simplified.</figcaption></figure>
+  <figure class="system">
+  <a href="assembly.html"><img src="img/connected-wide.webp" width="1730" height="976" alt="P3 on the HDMI Extension Board connects to J3 on the FPGA board. The LDO board distributes power to three G-chip carriers."></a>
+  <figcaption>Illustrative cable routing · <a href="assembly.html?view=link">Micro-HDMI ↗</a> · <a href="assembly.html?view=stack">FPGA stack ↗</a> · <a href="assembly.html?view=sites">Three sites ↗</a></figcaption>
+</figure>
  </div>
 </section>
 <div class="wrap">
@@ -332,13 +334,13 @@ body{margin:0}
  <p class="introline">Use the V4 board and cable together. V3 has a different pin assignment.</p>
  <div class="pair">
  <article class="board" data-board="ldo"><a class="faces ldo" href="ldo/#3d" aria-label="View LDO board V4 in 3D"><span><img src="img/ldo-front.webp?v=ba34e8e3" loading="lazy" alt="LDO board V4, front"><small>Front</small></span><span><img src="img/ldo-back.webp?v=ba34e8e3" loading="lazy" alt="LDO board V4, back"><small>Back</small></span><span class="open3d">3D ↗</span></a><div class="info"><h3>LDO board V4</h3><p class="data">8 layers · 22.64 × 25.47 mm · 107 parts</p><p>Plugs into Frontend V29 and generates seven chip supplies plus the ±9 V stimulation rails shared by all three sites.</p><nav class="links" aria-label="LDO board V4 views"><a href="ldo/#pcb">PCB layers</a><a href="ldo/#3d">3D</a><a href="ldo/#sch">Schematic</a><a href="ldo/#pdf">PDF</a><a href="ldo/#bom">Parts</a></nav></div></article>
-<article class="board" data-board="cable"><a class="faces cable" href="cable/#3d" aria-label="View Direct flex V4 in 3D"><span><img src="img/cable-front.webp?v=ba34e8e3" loading="lazy" alt="Direct flex V4, front"><small>Front</small></span><span><img src="img/cable-back.webp?v=ba34e8e3" loading="lazy" alt="Direct flex V4, back"><small>Back</small></span><span class="open3d">3D ↗</span></a><div class="info"><h3>Direct flex V4</h3><p class="data">2 layers · 12.8 × 113.75 mm · 38 parts</p><p>Each cable joins one carrier to the LDO board. J3 serves the brain site, J4 the first spinal site and J5 the second.</p><nav class="links" aria-label="Direct flex V4 views"><a href="cable/#pcb">PCB layers</a><a href="cable/#3d">3D</a><a href="cable/#sch">Schematic</a><a href="cable/#pdf">PDF</a><a href="cable/#bom">Parts</a></nav></div></article>
+<article class="board" data-board="cable"><a class="faces cable" href="cable/#3d" aria-label="View Direct flex V4 in 3D"><span><img src="img/cable-front.webp?v=ba34e8e3" loading="lazy" alt="Direct flex V4, front"><small>Front</small></span><span><img src="img/cable-back.webp?v=ba34e8e3" loading="lazy" alt="Direct flex V4, back"><small>Back</small></span><span class="open3d">3D ↗</span></a><div class="info"><h3>Direct flex V4</h3><p class="data">2 layers · 12.8 × 113.75 mm · 38 parts</p><p>Each cable joins one carrier to the LDO board. LDO J3 serves the brain site, J4 the first spinal site and J5 the second.</p><nav class="links" aria-label="Direct flex V4 views"><a href="cable/#pcb">PCB layers</a><a href="cable/#3d">3D</a><a href="cable/#sch">Schematic</a><a href="cable/#pdf">PDF</a><a href="cable/#bom">Parts</a></nav></div></article>
 
  </div>
  <div class="support"><h3>Existing hardware</h3>
  <div class="hardware">
- <article class="aux"><h3>HDMI Extension Board V48</h3><p>P3 supplies power and data.</p><nav class="links" aria-label="HDMI Extension Board V48 views"><a href="../fab-review/hdmi-v48/#3d">3D</a><a href="../fab-review/hdmi-v48/#sch">Schematic</a><a href="img/hdmi-front.png">Front</a><a href="img/hdmi-back.png">Back</a></nav></article>
-<article class="aux"><h3>Frontend V29</h3><p>FPGA control and 3.3 V supply.</p><nav class="links" aria-label="Frontend V29 views"><a href="../presentation/meetings/2026-12-16-v1/assets/view3d.html?b=frontend-v29">3D</a><a href="../presentation/meetings/2026-12-16-v1/assets/sch.html?b=frontend-v29">Schematic</a><a href="img/frontend-front.png">Front</a><a href="img/frontend-back.png">Back</a></nav></article>
+ <article class="aux"><h3>HDMI Extension Board V48</h3><p>P3 (J612) carries power and data to Frontend J3 over Micro-HDMI.</p><nav class="links" aria-label="HDMI Extension Board V48 views"><a href="../fab-review/hdmi-v48/#3d">3D</a><a href="../fab-review/hdmi-v48/#sch">Schematic</a><a href="img/hdmi-front.png">Front</a><a href="img/hdmi-back.png">Back</a></nav></article>
+<article class="aux"><h3>Frontend V29</h3><p>J1 and J2 connect to the LDO board. The V4 assembly omits C4, C59 and C89 from the standalone model.</p><nav class="links" aria-label="Frontend V29 views"><a href="../presentation/meetings/2026-12-16-v1/assets/view3d.html?b=frontend-v29">3D</a><a href="../presentation/meetings/2026-12-16-v1/assets/sch.html?b=frontend-v29">Schematic</a><a href="img/frontend-front.png">Front</a><a href="img/frontend-back.png">Back</a></nav></article>
 <article class="aux"><h3>G-chip carrier</h3><p>One PCB_512 per site.</p><nav class="links" aria-label="G-chip carrier views"><a href="../presentation/meetings/2026-12-16-v1/assets/view3d.html?b=pcb-512">3D</a><a href="../presentation/meetings/2026-12-16-v1/assets/sch.html?b=pcb-512">Schematic</a><a href="img/chip-front.png">Front</a><a href="img/chip-back.png">Back</a></nav></article>
 
  </div></div>
@@ -374,13 +376,13 @@ body{margin:0}
    <div class="board-actions"><a href="#review">Review questions →</a><a href="#tests">Bench plan</a></div>
   </div>
   <div class="board-card" data-card="ldo">
-   <button data-key="ldo"><strong>LDO board</strong><small>Plugs into Frontend V29 and supplies all three sites, including the ±9 V stimulation rails.</small></button>
+   <button data-key="ldo"><strong>LDO board</strong><small>Plugs into Frontend V29 at J1 and J2. Supplies all three sites, including the ±9 V stimulation rails.</small></button>
    <p class="version">V4 · 8 layers · 22.64 × 25.47 mm</p>
    <div class="board-actions"><a href="#ldo/pcb">PCB layers</a><a href="#ldo/3d">3D</a><a href="#ldo/sch">Schematic</a></div>
    <details class="fold"><summary>Files and references</summary><div class="files"><a href="ldo/schematic.pdf">PDF</a><a href="#ldo/bom">Parts</a><a href="#ldo/files">KiCad files</a><a href="#before-after">V3 vs V4</a></div></details>
   </div>
   <div class="board-card" data-card="cable">
-   <button data-key="cable"><strong>Direct flex cable</strong><small>One cable per site. J3 connects to the brain, J4 to spine 1 and J5 to spine 2.</small></button>
+   <button data-key="cable"><strong>Direct flex cable</strong><small>LDO J3 connects to the brain, J4 to spine 1 and J5 to spine 2.</small></button>
    <p class="version">V4 · 2 layers · 100 mm between plugs</p>
    <div class="board-actions"><a href="#cable/pcb">PCB layers</a><a href="#cable/3d">3D</a><a href="#cable/sch">Schematic</a></div>
    <details class="fold"><summary>Files and references</summary><div class="files"><a href="cable/schematic.pdf">PDF</a><a href="#cable/bom">Parts</a><a href="#cable/files">KiCad files</a></div></details>
@@ -390,11 +392,11 @@ body{margin:0}
 <div class="board-actions"><a href="../presentation/meetings/2026-12-16-v1/assets/view3d.html?b=pcb-512">3D</a><a href="../presentation/meetings/2026-12-16-v1/assets/sch.html?b=pcb-512">Schematic</a><a href="img/chip-front.png">Front</a><a href="img/chip-back.png">Back</a></div>
 </div>
 <div class="board-card">
-<a class="view-model" href="../presentation/meetings/2026-12-16-v1/assets/view3d.html?b=frontend-v29"><strong>Frontend FPGA Board</strong><small>V29 · FPGA control and 3.3 V supply</small></a>
+<a class="view-model" href="../presentation/meetings/2026-12-16-v1/assets/view3d.html?b=frontend-v29"><strong>Frontend FPGA Board</strong><small>V29 · J3 receives power and data. J1 and J2 connect to the LDO board.</small></a>
 <div class="board-actions"><a href="../presentation/meetings/2026-12-16-v1/assets/view3d.html?b=frontend-v29">3D</a><a href="../presentation/meetings/2026-12-16-v1/assets/sch.html?b=frontend-v29">Schematic</a><a href="img/frontend-front.png">Front</a><a href="img/frontend-back.png">Back</a></div>
 </div>
 <div class="board-card">
-<a class="view-model" href="../fab-review/hdmi-v48/#3d"><strong>HDMI Extension Board</strong><small>V48 · P3 power and data connection</small></a>
+<a class="view-model" href="../fab-review/hdmi-v48/#3d"><strong>HDMI Extension Board</strong><small>V48 · P3 (J612) connects to Frontend J3 over Micro-HDMI.</small></a>
 <div class="board-actions"><a href="../fab-review/hdmi-v48/#3d">3D</a><a href="../fab-review/hdmi-v48/#sch">Schematic</a><a href="img/hdmi-front.png">Front</a><a href="img/hdmi-back.png">Back</a></div>
 </div>
 
@@ -425,6 +427,14 @@ addEventListener('afterprint',()=>questions.forEach((el,i)=>el.open=opened[i]));
  const tabs=['pcb','3d','sch','pdf','bom','files'];
  const wide=new URLSearchParams(location.search).has('wide');
  document.documentElement.classList.toggle('wide',wide);
+ let fullAssembly='assembly.html';
+ addEventListener('message',e=>{
+   if(e.origin!==location.origin||e.source!==assembly.contentWindow)return;
+   const view=e.data?.assemblyView;
+   if(!['system','stack','sites','link'].includes(view))return;
+   fullAssembly='assembly.html'+(view==='system'?'':'?view='+view);
+   if(!assembly.hidden&&!wide)$('full').href=fullAssembly;
+ });
  const defaultTitle=document.title;
  const titles={overview:'Overview',ldo:'LDO board V4',cable:'Direct flex V4',boards:'All five boards',review:'Fit and power',tests:'Bench checks','before-after':'Routing comparison'};
  function show(){
@@ -443,7 +453,7 @@ addEventListener('afterprint',()=>questions.forEach((el,i)=>el.open=opened[i]));
   assembly.hidden=page!=='overview';part.hidden=!board;
   $('full').textContent=wide?'← Back to system':'Open full view ↗';
   $('full').target=wide?'_self':'_blank';
-  $('full').href=wide?'./#'+page:board?page+'/#'+tab:text?'?wide=1#'+page:'assembly.html';
+  $('full').href=wide?'./#'+page:board?page+'/#'+tab:text?'?wide=1#'+page:fullAssembly;
   if(board){
     const src=page+'/?embed=1#'+tab;
     if(part.contentWindow?.location.href!==new URL(src,location.href).href){

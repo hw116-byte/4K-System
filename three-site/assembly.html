@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Three-site G-chip assembly · V4</title><link rel="icon" href="data:,">
+<title>Three-site system · HDMI Extension Board to G-chip</title><link rel="icon" href="data:,">
 <style>
 *{box-sizing:border-box}body{margin:0;display:flex;flex-direction:column;height:100dvh;color:#142f38;background:white;font:13px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
 header,footer,.group{display:flex;align-items:center;gap:5px}
@@ -24,20 +24,44 @@ canvas:active{cursor:grabbing}
 #marks a{position:absolute;pointer-events:auto;display:block;transform:translate(-50%,-50%);font-size:12px;line-height:1.25;white-space:nowrap;background:#fffffff5;box-shadow:0 1px 4px #15394817;border:1px solid #c7dcde;border-radius:5px;padding:5px 8px}
 #marks a:hover{color:white;background:#096a6e}
 @media(max-width:650px){header{justify-content:center;gap:6px}.group{gap:4px}button,header a{padding:5px 8px;font-size:12px}.zoom{min-width:28px}footer{font-size:11px}#marks a{font-size:11px;padding:4px 6px}.hint{display:none}}
+#marks svg{width:100%;height:100%;position:absolute;inset:0;overflow:hidden}
+#marks line{stroke:#26757c;stroke-width:1.35}
+#marks circle{fill:#00767b;stroke:white;stroke-width:1.5}
+#marks a{box-shadow:0 2px 6px #13343f14;border-color:#aacacb}
+#selector{display:flex;align-items:center;justify-content:center;background:#eaf1f2;padding:10px 4px 0}
+#selector .group{border:1px solid #c5d6da;background:white;border-radius:8px;padding:3px;gap:1px}
+#selector button{border:0;min-height:30px;padding:5px clamp(7px,1.65vw,19px)}
+#selector button[aria-pressed=true]{background:#103e49}
+#caption{flex:1;min-width:165px}
+@media(max-width:520px){
+ header{padding:6px 4px;gap:4px 9px}
+ #selector{padding-top:7px}
+ #selector button{font-size:clamp(10px,2.94vw,12px);padding:4px 1.7vw}
+ #marks a{font-size:10.5px;padding:4px 5px}
+ footer{padding:5px 7px}
+ button,header a{padding:4px 6px;min-height:28px}
+}
+@media(max-width:340px){header{gap:3px}.group{gap:2px}button,header a{font-size:11px;padding:3px 4px}}
 </style>
 <script type="importmap">{"imports":{"three":"../wireless/vendor/three.module.js"}}</script>
 </head><body>
 <header>
 <div class="group" role="group" aria-label="Camera angle"><button data-view="angled" aria-pressed="true">Angled</button><button data-view="top" aria-pressed="false">Top</button><button data-view="bottom" aria-pressed="false">Bottom</button></div>
-<div class="group"><button id="labels" aria-pressed="false">Labels</button><button id="separate" aria-pressed="false">Separate boards</button></div>
+<div class="group"><button id="labels" aria-pressed="true">Labels</button><button id="separate" aria-pressed="false">Separate boards</button></div>
 <div class="group"><button class="zoom" id="plus" aria-label="Zoom in">+</button><button class="zoom" id="minus" aria-label="Zoom out">−</button><button id="fit">Fit view</button><a target="_top" href="./#boards">Board files (5)</a></div>
 </header>
+<nav id="selector" aria-label="Assembly details"><div class="group">
+<button data-focus="system" aria-pressed="true">Full system</button>
+<button data-focus="link" aria-pressed="false">Micro-HDMI</button>
+<button data-focus="stack" aria-pressed="false">FPGA stack</button>
+<button data-focus="sites" aria-pressed="false">Three sites</button>
+</div></nav>
 <div id="stage">
-<canvas id="surface" tabindex="0" aria-label="Three-site assembly. Drag to rotate, scroll to zoom. Arrow keys rotate the view."></canvas>
-<div id="marks" hidden></div>
-<div id="preview"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/system-tall.webp"><img src="img/system-wide.webp" alt="Two views of the LDO board and its three flex cables connected to three G-chip carriers"></picture><span id="status" role="status">Loading 3D model…</span></div>
+<canvas id="surface" tabindex="0" aria-label="HDMI Extension Board V48, Frontend V29, LDO V4 and three G-chip carriers. Drag to rotate, scroll to zoom. Arrow keys rotate the view."></canvas>
+<div id="marks"><svg aria-hidden="true" id="leaders"></svg></div>
+<div id="preview"><picture><source media="(max-aspect-ratio:4/5)" srcset="img/connected-tall.webp"><img src="img/connected-wide.webp" alt="HDMI Extension Board P3 connects to Frontend J3 by Micro-HDMI. Frontend mates to the LDO board via J1 and J2. Three flex cables connect to G-chip carriers."></picture><span id="status" role="status">Loading 3D model…</span></div>
 </div>
-<footer><span>V4 · One LDO board and three 100 mm flex connections<span class="hint"> · Illustrative bends</span></span><a target="_top" href="./#review">Fit and power ↗</a></footer>
+<footer><span id="caption" aria-live="polite">V48 P3 → FPGA J3 → LDO → 3 sites · Illustrative cable routing</span><a target="_top" href="./#review">Fit and power ↗</a></footer>
 <script type="module">
 import * as THREE from 'three';
 import {GLTFLoader} from '../wireless/vendor/GLTFLoader.js';
@@ -50,65 +74,213 @@ try{
  renderer.outputColorSpace=THREE.SRGBColorSpace;
  const scene=new THREE.Scene(), cam=new THREE.PerspectiveCamera(33,1,.1,2500);
  const orbit=new OrbitControls(cam,canvas);
- orbit.minDistance=7;orbit.maxDistance=520;orbit.zoomToCursor=true;orbit.zoomSpeed=1.6;
+ orbit.minDistance=7;orbit.maxDistance=2200;orbit.zoomToCursor=true;orbit.zoomSpeed=1.6;
  const fold=new THREE.Group();scene.add(fold);
  scene.add(new THREE.HemisphereLight(0xffffff,0xe2eef0,1.94));
  const key=new THREE.DirectionalLight(0xfffdf7,1.54);key.position.set(-40,95,40);scene.add(key);
  const fill=new THREE.DirectionalLight(0xffffff,1.28);fill.position.set(24,-80,-40);scene.add(fill);
- const gltf=await new GLTFLoader().loadAsync('assembly.glb?v=v4');
- const pieces=gltf.scene.children.slice();
- const meshes=[],pins=[],hull=[];
+ const loader=new GLTFLoader();
+ const [assembly,frontend,extension]=await Promise.all(['assembly.glb?v=v4','frontend-v29.glb','extension-v48.glb'].map(url=>loader.loadAsync(url)));
+ const pieces=assembly.scene.children.slice(),meshes=[],hull=[];
+ const register=(node,section)=>{
+   fold.add(node);
+   node.updateMatrixWorld(true);
+   node.traverse(m=>{
+     if(!m.isMesh)return;
+     meshes.push(m);
+     const p=m.geometry.attributes.position;
+     for(let i=0;i<p.count;i+=Math.max(1,Math.floor(p.count/90))){
+       const point=V().fromBufferAttribute(p,i).applyMatrix4(m.matrixWorld);
+       hull.push({section,node,offset:point.sub(node.position)});
+     }
+   });
+ };
  for(const node of pieces){
-    node.scale.multiplyScalar(1000);fold.add(node);
-    node.traverse(m=>{if(!m.isMesh)return; meshes.push(m);m.userData.group=node;
-      const a=m.geometry.attributes.position;
-      for(let i=0;i<a.count;i+=Math.max(1,Math.floor(a.count/90)))hull.push([node,V().fromBufferAttribute(a,i).multiplyScalar(1000)]);
-    });
+   node.scale.multiplyScalar(1000);register(node,'sites');
  }
- const markData=[['ldo','LDO board','ldo',[-13,3,0]],['flex2','Direct flex','cable',[29,28.6,0]],['chip1','J3 · Brain','boards',[72,3.7,19]],['chip2','J4 · Spine 1','boards',[76.1,3.7,0]],['chip3','J5 · Spine 2','boards',[72,3.7,-19]]];
- for(const [name,text,to,xyz] of markData){
-   const a=document.createElement('a');a.href='./#'+to;a.target='_top';a.textContent=text;
-   $('marks').appendChild(a);pins.push([a,fold.getObjectByName(name),V(...xyz)]);
+ // World coordinates in mm. The two connector pairs share the same XZ coordinates in plan.
+ const fpga=frontend.scene, hdmi=extension.scene;
+ fpga.scale.setScalar(1000);
+ fpga.quaternion.set(Math.SQRT1_2,0,Math.SQRT1_2,0);
+ fpga.position.set(-121.965,-.177,-113.5);
+ register(fpga,'stack');
+ const source=V(-124,-3.216,-52);
+ hdmi.scale.setScalar(1000);
+ hdmi.rotation.y=Math.PI;
+ hdmi.position.set(source.x+64.68,source.y-3.0594,source.z+119.1);
+ register(hdmi,'link');
+ const mouth=(node,x,y,z)=>V(x,y,z).multiplyScalar(.001).applyMatrix4(node.matrix);
+ const p3=mouth(hdmi,64.68,3.0594,119.1);
+ const shellMat=new THREE.MeshStandardMaterial({color:0xd0d3da,metalness:.4,roughness:.35}),
+ holeMat=new THREE.MeshStandardMaterial({color:0x172026}),
+ moldMat=new THREE.MeshStandardMaterial({color:0x23343f,roughness:.68}),
+ gripMat=new THREE.MeshStandardMaterial({color:0x3f545f,roughness:.58});
+ const MH={W:5.83,T:2.2,L:6,gap:6-4.05,ow:10.5,ot:5.5,ol:15,rl:8,cr:2.1,pull:22,h:1.45};MH.out=MH.gap+MH.ol+MH.rl;// mouth → cable exit
+function rrect(w,h,r){const s=new THREE.Shape(),x=w/2,y=h/2;s.moveTo(-x+r,-y);s.lineTo(x-r,-y);s.quadraticCurveTo(x,-y,x,-y+r);s.lineTo(x,y-r);s.quadraticCurveTo(x,y,x-r,y);s.lineTo(-x+r,y);s.quadraticCurveTo(-x,y,-x,y-r);s.lineTo(-x,-y+r);s.quadraticCurveTo(-x,-y,-x+r,-y);return s}
+function plugShape(inset=0){const x=MH.W/2-inset,y=MH.T/2-inset,c=.85-inset*.4,r=.25,s=new THREE.Shape();s.moveTo(-x+c,-y);s.lineTo(x-c,-y);s.lineTo(x,-y+c);s.lineTo(x,y-r);s.quadraticCurveTo(x,y,x-r,y);s.lineTo(-x+r,y);s.quadraticCurveTo(-x,y,-x,y-r);s.lineTo(-x,-y+c);s.closePath();return s}
+let plugProto=null;
+function makePlug(){
+ if(!plugProto){const g=new THREE.Group();
+  const shell=new THREE.ExtrudeGeometry(plugShape(),{depth:MH.L,bevelEnabled:false});shell.translate(0,0,-MH.L);g.add(new THREE.Mesh(shell,shellMat));
+  const face=new THREE.ShapeGeometry(plugShape(.18));face.rotateY(Math.PI);face.translate(0,0,-MH.L-.01);g.add(new THREE.Mesh(face,holeMat));
+  for(const x of [-1.45,1.45]){const d=new THREE.Mesh(new THREE.BoxGeometry(.75,.04,.75),holeMat);d.position.set(x,MH.T/2+.01,-MH.L+1.9);g.add(d)}
+  const b=.55,mold=new THREE.ExtrudeGeometry(rrect(MH.ow-2*b,MH.ot-2*b,1.1),{depth:MH.ol-2*b,bevelEnabled:true,bevelThickness:b,bevelSize:b,bevelSegments:3,curveSegments:6});mold.translate(0,0,b);g.add(new THREE.Mesh(mold,moldMat));
+  for(const z of [4.2,6.7,9.2])for(const y of [1,-1]){const o=new THREE.Mesh(new THREE.CylinderGeometry(1,1,.06,20),gripMat);o.scale.set(2.6,1,.6);o.position.set(0,y*(MH.ot/2+.02),z);g.add(o)}
+  const relief=new THREE.CylinderGeometry(MH.cr*1.18,MH.cr*1.5,MH.rl,24,1,false);relief.rotateX(Math.PI/2);relief.translate(0,0,MH.ol+MH.rl/2);g.add(new THREE.Mesh(relief,moldMat));
+  for(const k of [1,2,3]){const t=new THREE.Mesh(new THREE.TorusGeometry(MH.cr*(1.5-.32*k/4)+.02,.22,8,24),moldMat);t.position.z=MH.ol+k*MH.rl/4;g.add(t)}
+  plugProto=g}
+ return plugProto.clone()}
+ const lead=new THREE.Group(),cord=new THREE.Mesh(new THREE.BufferGeometry(),moldMat);
+ const atP3=makePlug(),atJ3=makePlug(),j3=V(),mid=V();
+ lead.add(atP3,atJ3,cord);fold.add(lead);
+ lead.traverse(m=>{if(m.isMesh)meshes.push(m)});
+ function seat(plug,port,sign){
+   const out=V(sign,0,0),up=V(0,sign,0);
+   plug.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(V().crossVectors(up,out),up,out));
+   plug.position.copy(port).addScaledVector(out,MH.gap);
+   return port.clone().addScaledVector(out,MH.out);
  }
- const state={view:'angled',apart:false,labels:false};
- const position=new THREE.Vector3();
- function paint(){
-    renderer.render(scene,cam);
-    if(!state.labels)return;
-    const w=stage.clientWidth,h=stage.clientHeight,placed=[];
-    for(const [a,node,pos] of pins){
-       position.copy(pos).add(node.position).project(cam);
-       const x=(position.x+1)*w/2,y=(1-position.y)*h/2;
-       a.style.visibility=(x<0||x>w||y<0||y>h||Math.abs(position.z)>1)?'hidden':'visible';
-       if(a.style.visibility==='hidden')continue;
-       const px=Math.max(a.offsetWidth/2+3,Math.min(w-a.offsetWidth/2-3,x));
-       let py=Math.max(16,Math.min(h-16,y));
-       for(let i=0;i<10;i++){
-          const cy=py+(i%2?-1:1)*Math.ceil(i/2)*31;
-          if(cy<14||cy>h-14)continue;
-          if(placed.every(([xx,yy,ww])=>Math.abs(xx-px)>(ww+a.offsetWidth)/2+3||Math.abs(yy-cy)>29)){py=cy;break}
-       }
-       a.style.setProperty('left',px+'px');a.style.top=py+'px';placed.push([px,py,a.offsetWidth]);
-    }
- }
- orbit.addEventListener('change',paint);
+ const paired=[V(-9.395,0,8.745),V(-9.395,0,-8.755)];
+ const guides=paired.map(()=>{
+   const line=new THREE.Line(new THREE.BufferGeometry(),new THREE.LineDashedMaterial({color:0x106e74,dashSize:1.25,gapSize:.75}));
+   fold.add(line);return line;
+ });
+ const state={focus:new URLSearchParams(location.search).get('view')||'system',apart:false,labels:true,view:'angled'};
+ const captions={
+   system:'P3 → Frontend J3 · J1 and J2 → LDO → 3 sites · Illustrative cable routing',
+   link:'Micro-HDMI Type D · Power and data from P3 (J612) to Frontend J3 · Illustrative routing',
+   stack:'Frontend J1 and J2 mate with LDO J1 and J2. V4 leaves C4, C59 and C89 empty.',
+   sites:'LDO J3 → Brain · J4 → Spine 1 · J5 → Spine 2 · Illustrative flex bends'
+ };
+ const ldo=fold.getObjectByName('ldo'),site=i=>fold.getObjectByName('chip'+i);
+ let drop=0;
  function place(){
-   for(const piece of pieces){
-     const factor=state.apart?1:0;
-     if(piece.name==='ldo')piece.position.set(0,-11*factor,0);
-     else if(piece.name.startsWith('chip'))piece.position.set(0,13*factor,0);
+   drop=state.apart?27:0;
+   fpga.position.y=-.177-drop;
+   fpga.updateMatrix();
+   j3.copy(mouth(fpga,112.5,3.039,95.88));
+   const a=seat(atP3,p3,1),b=seat(atJ3,j3,-1);
+   const curve=new THREE.CubicBezierCurve3(a,a.clone().add(V(26,0,0)),b.clone().add(V(-26,0,0)),b);
+   mid.copy(curve.getPoint(.5));
+   cord.geometry.dispose();
+   cord.geometry=new THREE.TubeGeometry(curve,80,MH.cr,20,false);
+   ldo.position.y=state.apart?-11:0;
+   for(let i=1;i<=3;i++)site(i).position.y=state.apart?13:0;
+   guides.forEach((line,i)=>{
+     const a=paired[i].clone(),b=a.clone();
+     a.y=ldo.position.y+1.35;b.y=-.15-drop;
+     line.geometry.dispose();
+     line.geometry=new THREE.BufferGeometry().setFromPoints([a,b]);
+     line.computeLineDistances();line.visible=state.apart;
+   });
+   marks();
+ }
+ const details={
+   hdmi:'../fab-review/hdmi-v48/#3d',
+   fpga:'../presentation/meetings/2026-12-16-v1/assets/view3d.html?b=frontend-v29',
+   chip:'../presentation/meetings/2026-12-16-v1/assets/view3d.html?b=pcb-512',
+   ldo:'./#ldo/3d',cable:'./#cable/3d'
+ };
+ const svg=tag=>document.createElementNS('http://www.w3.org/2000/svg',tag);
+ let pins=[];
+ function marks(){
+   for(const pin of pins)pin.tag.remove();
+   pins=[];$('leaders').replaceChildren();
+   function add(label,p,to,dx,dy,mx=dx,my=dy){
+      const tag=document.createElement('a'),line=svg('line'),dot=svg('circle');
+      tag.textContent=label;tag.target='_top';
+      if(Object.hasOwn(details,to))tag.href=details[to];
+      else{
+        tag.href='assembly.html?view='+to;
+        tag.onclick=e=>{if(!e.metaKey&&!e.ctrlKey){e.preventDefault();choose(to)}};
+      }
+      $('marks').appendChild(tag);$('leaders').append(line,dot);dot.setAttribute('r',3.6);
+      pins.push({tag,line,dot,p,dx,dy,mx,my});
+   }
+   const pcb=V(-20,-1.5-drop,8),board=V(-20,2.35+ldo.position.y,-6);
+   if(state.focus==='system'){
+     add('HDMI Extension Board V48',V(-214,0,-55),'hdmi',-24,-108,-28,-66);
+     add('P3 · J612',p3,'link',75,-48,76,16);
+     add('Micro-HDMI',mid,'link',-47,60,-73,-6);
+     add('FPGA V29 · J3',j3,'stack',-18,80,-74,19);
+     add('LDO V4',board,'stack',42,-84,64,-22);
+     add('3 G-chip carriers',V(76.1,3.7,0).add(site(2).position),'sites',-39,-134,58,44);
+   }else if(state.focus==='link'){
+     add('V48 · P3 (J612)',p3,'hdmi',34,-88,68,42);
+     add('Micro-HDMI · Type D',mid,'system',-28,72,-73,-24);
+     add('Frontend V29 · J3',j3,'stack',-59,-99,-79,-40);
+     add('FPGA + LDO',V(-12,0,10),'stack',-3,67,105,6);
+   }else if(state.focus==='stack'){
+     add('Frontend V29',pcb,'fpga',-46,66);
+     add('LDO V4',board,'ldo',-55,-69);
+     add('J3 · Micro-HDMI',j3,'link',-88,-66);
+     paired.forEach((p,i)=>add('J'+(i+1),p.clone().add(V(0,1.3-drop,0)),'ldo',i?-108:102,i?-20:24));
+     add('3 flex cables',V(5,7,1),'sites',67,-45);
+   }else{
+     add('LDO V4',board,'ldo',-21,-70,-82,14);
+     add('Direct flex',V(29,28.6,0),'cable',-75,-109,-98,-4);
+     for(const [i,name,x,z] of [[1,'J3 · Brain',72,19],[2,'J4 · Spine 1',76.1,0],[3,'J5 · Spine 2',72,-19]])
+        add(name,V(x,3.7,z).add(site(i).position),'chip',60,i===1?67:-53,(i-2)*43,47);
    }
  }
+ let mobile=false;
+ function paint(){
+   renderer.render(scene,cam);
+   if(!state.labels)return;
+   const w=stage.clientWidth,h=stage.clientHeight,placed=[];
+   const clamp=(x,min,max)=>Math.max(min,Math.min(max,x));
+   const scale=mobile?clamp(w/345,.94,1.65):clamp(Math.min(w,h)/550,.64,1.6);
+   for(const {tag,line,dot,p,dx,dy,mx,my} of pins){
+     const v=p.clone().applyMatrix4(fold.matrixWorld).project(cam),x=(v.x+1)*w/2,y=(1-v.y)*h/2;
+     const visible=x>=0&&x<=w&&y>=0&&y<=h&&Math.abs(v.z)<=1;
+     for(const el of [tag,line,dot])el.style.visibility=visible?'visible':'hidden';
+     if(!visible)continue;
+     const half=tag.offsetWidth/2+5,ys=tag.offsetHeight/2+5;
+     const tx=(mobile?mx:dx)*scale,ty=(mobile?my:dy)*scale;
+     let px,py,score=Infinity;
+     for(let k=0;k<16;k++){
+       const angle=Math.PI*k/8;
+       const cx=clamp(x+(tx*Math.cos(angle)-ty*Math.sin(angle)),half,w-half);
+       const cy=clamp(y+(ty*Math.cos(angle)+tx*Math.sin(angle)),ys,h-ys);
+       const cost=Math.hypot(cx-x-tx,cy-y-ty)+(Math.abs(cx-x)<half+2&&Math.abs(cy-y)<ys+2?300:0)+
+          (placed.some(([u,v,a,b])=>Math.abs(cx-u)<half+a&&Math.abs(cy-v)<ys+b)?900:0);
+       if(cost<score){score=cost;px=cx;py=cy}
+       if(score<.01)break;
+     }
+     placed.push([px,py,half,ys]);
+     tag.style.setProperty('left',px+'px');tag.style.top=py+'px';
+     for(const [k,n] of Object.entries({x1:x,y1:y,x2:px,y2:py}))line.setAttribute(k,n);
+     dot.setAttribute('cx',x);dot.setAttribute('cy',y);
+   }
+ }
+ orbit.addEventListener('change',paint);
  function frame(){
-   const mobile=cam.aspect<1.06||stage.clientWidth<440, top=state.view==='top',bottom=state.view==='bottom';
-   const dir=(top?V(0,1,.0001):bottom?V(0,-1,.0001):mobile?V(.56,.785,.08):V(-.26,.76,.62)).normalize();
-   cam.up.copy(mobile?V(-1,0,0):(top||bottom)?V(0,0,-1):V(0,1,0));
-   const q=new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().lookAt(dir,V(0,0,0),cam.up));
+   const top=state.view==='top',bottom=state.view==='bottom',focus=state.focus;
+   mobile=(cam.aspect<1.02||stage.clientWidth<440)&&focus!=='stack';
+   fold.rotation.y=mobile?-Math.PI/2:0;
+   fold.updateMatrixWorld(true);
+   const dir=(top?V(0,1,.0001):bottom?V(0,-1,.0001):
+     focus==='stack'?V(-.75,.36,.92):mobile?(focus==='system'?V(-.30,.95,.52):V(-.06,.94,.42)):
+     focus==='sites'?V(-.26,.76,.62):focus==='link'?V(-.21,.42,.75):V(.23,.83,.62)).normalize();
+   const q=new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().lookAt(dir,V(),cam.up));
    const toCam=q.clone().invert(),box=new THREE.Box3(),points=[];
-   for(const [node,p] of hull){const v=p.clone().add(node.position).applyQuaternion(toCam);box.expandByPoint(v);points.push(v)}
-   const center=box.getCenter(V(0,0,0)),t=Math.tan(cam.fov*Math.PI/360);
+   function include(p){
+     p.applyMatrix4(fold.matrixWorld).applyQuaternion(toCam);
+     box.expandByPoint(p);points.push(p);
+   }
+   if(focus==='stack'||focus==='link'){
+     const close=focus==='stack';
+     for(const x of close?[-34,6]:[p3.x-13,1])
+       for(const y of [-6-drop,close?7:10])
+         for(const z of close?[-12,12]:[p3.z-14,14])include(V(x,y,z));
+   }else{
+     for(const {section,node,offset} of hull)if(focus==='system'||section==='sites')include(offset.clone().add(node.position));
+     if(focus==='sites')include(V(-25,-5-drop,0));
+   }
+   const center=box.getCenter(V()),t=Math.tan(cam.fov*Math.PI/360);
+   const margin=focus==='system'?(mobile?1.22:1.115):focus==='sites'?(mobile?1.28:1.15):focus==='stack'?1.12:1.04;
    let d=0;
-   for(const p of points){p.sub(center);d=Math.max(d,p.z+1.13*Math.max(Math.abs(p.y)/t,Math.abs(p.x)/(t*cam.aspect)))}
+   for(const p of points){p.sub(center);d=Math.max(d,p.z+margin*Math.max(Math.abs(p.y)/t,Math.abs(p.x)/(t*cam.aspect)))}
    center.applyQuaternion(q);
    cam.position.copy(center).addScaledVector(dir,d);
    orbit.target.copy(center);orbit.update();paint();
@@ -121,11 +293,29 @@ try{
  function zoom(factor){const v=cam.position.clone().sub(orbit.target);cam.position.copy(orbit.target).addScaledVector(v,factor);orbit.update()}
  $('plus').onclick=()=>zoom(.72);$('minus').onclick=()=>zoom(1/.72);$('fit').onclick=frame;
  $('labels').onclick=()=>{state.labels=!state.labels;$('labels').setAttribute('aria-pressed',state.labels);$('marks').hidden=!state.labels;paint()};
- $('separate').onclick=()=>{state.apart=!state.apart;$('separate').setAttribute('aria-pressed',state.apart);place();frame()};
- for(const a of document.querySelectorAll('[data-view]'))a.onclick=()=>{
-   for(const b of document.querySelectorAll('[data-view]'))b.setAttribute('aria-pressed',b===a);
-   state.view=a.dataset.view;frame()
- };
+ function separate(apart){
+   state.apart=apart;$('separate').setAttribute('aria-pressed',apart);place();frame();
+ }
+ $('separate').onclick=()=>separate(!state.apart);
+ function angle(view){
+   state.view=view;
+   for(const b of document.querySelectorAll('[data-view]'))b.setAttribute('aria-pressed',b.dataset.view===view);
+ }
+ function choose(focus){
+   if(!Object.hasOwn(captions,focus))focus='system';
+   state.focus=focus;
+   for(const b of document.querySelectorAll('[data-focus]'))b.setAttribute('aria-pressed',b.dataset.focus===focus);
+   $('caption').textContent=captions[focus];
+   angle('angled');separate(focus==='stack');
+   if(window===parent){
+     const url=new URL(location.href);
+     if(focus==='system')url.searchParams.delete('view');else url.searchParams.set('view',focus);
+     history.replaceState(null,'',url);
+   }else parent.postMessage({assemblyView:focus},location.origin);
+ }
+ for(const b of document.querySelectorAll('[data-focus]'))b.onclick=()=>choose(b.dataset.focus);
+ for(const b of document.querySelectorAll('[data-view]'))b.onclick=()=>{angle(b.dataset.view);frame()};
+
  canvas.onkeydown=e=>{
    if(e.key==='+'||e.key==='=')zoom(.72);else if(e.key==='-')zoom(1/.72);
    else if(e.key==='Home')frame();
@@ -138,9 +328,9 @@ try{
  canvas.ondblclick=e=>{
    const r=canvas.getBoundingClientRect(),ray=new THREE.Raycaster();
    ray.setFromCamera(new THREE.Vector2((e.clientX-r.x)/r.width*2-1,1-2*(e.clientY-r.top)/r.height),cam);
-   const hit=ray.intersectObjects(meshes,false)[0];if(hit){orbit.target.copy(hit.point);zoom(.55)}
+   const hit=ray.intersectObjects(meshes.filter(m=>m.visible),false)[0];if(hit){orbit.target.copy(hit.point);zoom(.55)}
  };
- place();resize();$('preview').hidden=true;document.body.dataset.ready='1'
+ resize();choose(state.focus);$('preview').hidden=true;document.body.dataset.ready='1'
 }catch(error){
  $('status').textContent='Static view · Interactive 3D is unavailable';
  for(const b of document.querySelectorAll('button'))b.disabled=true;
