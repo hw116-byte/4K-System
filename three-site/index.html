@@ -288,8 +288,8 @@ body{margin:0}
 </div>
 <div class="overview">
  <div class="overview-3d" id="space">
- <a href="assembly.html" class="open-model" target="_blank" rel="noopener" id="full">Open full view ↗</a>
- <iframe id="overview-frame" title="HDMI Extension Board, FPGA and three-site V5 assembly" src="assembly.html?v=connected-v5-96623f57" allow="fullscreen"></iframe>
+ <a href="../systems/three-site/3d/" class="open-model" target="_blank" rel="noopener" id="full">Open full view ↗</a>
+ <iframe id="overview-frame" title="HDMI Extension Board, FPGA and three-site V5 assembly" src="../systems/three-site/3d/?embed=1" allow="fullscreen"></iframe>
  <iframe id="part-frame" hidden title="Board inspection" allow="fullscreen"></iframe>
  <div id="reading" hidden>
 <section class="intro" aria-labelledby="title">
@@ -302,8 +302,8 @@ body{margin:0}
     <div class="actions"><a class="primary" href="#review">Review questions <span aria-hidden="true">↓</span></a><a class="plain" href="#boards">Inspect the boards <span aria-hidden="true">↓</span></a></div>
   </div>
   <figure class="system">
-  <a href="assembly.html"><img src="img/connected-wide.webp?v=96623f57" width="1730" height="976" alt="P3 on the HDMI Extension Board connects to J3 on the FPGA board. The LDO board distributes power to three G-chip carriers."></a>
-  <figcaption>Illustrative cable routing · <a href="assembly.html?view=link">Micro-HDMI ↗</a> · <a href="assembly.html?view=stack">FPGA stack ↗</a> · <a href="assembly.html?view=sites">Three sites ↗</a></figcaption>
+  <a href="../systems/three-site/3d/"><img src="img/connected-wide.webp?v=96623f57" width="1730" height="976" alt="P3 on the HDMI Extension Board connects to J3 on the FPGA board. The LDO board distributes power to three G-chip carriers."></a>
+  <figcaption>Illustrative cable routing · <a href="../systems/three-site/3d/?view=link">Micro-HDMI ↗</a> · <a href="../systems/three-site/3d/?view=stack">FPGA stack ↗</a> · <a href="../systems/three-site/3d/?view=sites">Three sites ↗</a></figcaption>
 </figure>
  </div>
 </section>
@@ -313,7 +313,7 @@ body{margin:0}
  <h2>One FPGA PCB, three recording sites</h2>
  <p>We want to record from the brain and two sites along the spinal cord at the same time. Three 512-channel G-chips give us a target of 1,536 channels.</p>
  <p>We can reuse the FPGA PCB and HDMI Extension Board. The new First Run kit checks the XEM8310 alone, then identifies the V29 Frontend and tests the forward cable link. Leave the LDO and all three carriers disconnected. The Frontend image is experimental and still needs a hardware test.</p>
- <nav class="quick"><a href="#boards">Inspect all five boards →</a><a href="assembly.html">View the connected system ↗</a><a href="../reference/first-run/">FPGA first run →</a><a href="../reference/files/Hardware-Handbook-V2.pdf">Download the handbook ↓</a></nav>
+ <nav class="quick"><a href="#boards">Inspect all five boards →</a><a href="../systems/three-site/3d/">View the connected system ↗</a><a href="../reference/first-run/">FPGA first run →</a><a href="../reference/files/Hardware-Handbook-V2.pdf">Download the handbook ↓</a></nav>
  <h3>What changed on the LDO board?</h3>
  <p>The proposed V5 layout widens the 3.3 V feed and adds backup paths. Three parts moved. All five connectors and 66 signal routes stayed in place. The 3D assembly shows the proposed V5 layout with the original V4 flex cables. The previous V4 board completed file review.</p>
  <a class="photo5" href="routing.html"><img src="img/v5-inlet.png" width="1600" alt="Layer 5 before and after widening the 3.3 V supply. Modeled drop at 270 mA falls from 2.43 to 0.41 mV."></a>
@@ -447,12 +447,12 @@ addEventListener('afterprint',()=>questions.forEach((el,i)=>el.open=opened[i]));
  const tabs=['pcb','3d','sch','pdf','bom','files'];
  const wide=new URLSearchParams(location.search).has('wide');
  document.documentElement.classList.toggle('wide',wide);
- let fullAssembly='assembly.html';
+ let fullAssembly='../systems/three-site/3d/';
  addEventListener('message',e=>{
    if(e.origin!==location.origin||e.source!==assembly.contentWindow)return;
    const view=e.data?.assemblyView;
-   if(!['system','stack','sites','link'].includes(view))return;
-   fullAssembly='assembly.html'+(view==='system'?'':'?view='+view);
+   if(!['system','stack','sites','link','host','head'].includes(view))return;
+   fullAssembly='../systems/three-site/3d/'+(view==='system'?'':'?view='+view)+(Number.isInteger(e.data.spread)&&e.data.spread>0&&e.data.spread<=100?(view==='system'?'?':'&')+'spread='+e.data.spread:'');
    if(!assembly.hidden&&!wide)$('full').href=fullAssembly;
  });
  const defaultTitle=document.title;

@@ -19,6 +19,16 @@
 
 The three 4K G-chip configurations each use four dual-chip ASIC boards. Channel counts describe the designs. Confirm the revision on each board and use the linked evidence to distinguish CAD inspection from bench validation.
 
+### Inspect a connected system in 3D
+
+[4K Headstage A](https://hw116-byte.github.io/4K-System/systems/4k-a/3d/) · [4K Headstage B](https://hw116-byte.github.io/4K-System/systems/4k-b/3d/) · [Three-site](https://hw116-byte.github.io/4K-System/systems/three-site/3d/)
+
+Follow the XEM8310 and HDMI Extension Board V48 from P3 (J612) through the dedicated Type D cable to J3 on Frontend FPGA V29. Choose **Headstage** and **Separate** to reveal the inner PCBs. Select a board in the model or the list to see its revision, mating connectors and documentation. Each custom PCB also has front, back and interactive copper views. The copy button shares a link to the selected view.
+
+The XEM8310 model is simplified. The cable path, flex bends and exploded spacing are illustrative. The models omit the bonded G-chips and probes. Use the drawings and bench measurements for fit and electrical checks.
+
+### Further review
+
 - [Three sites](https://hw116-byte.github.io/4K-System/three-site/) pairs the Frontend V29 with three single-chip carriers. V5 is a proposed LDO layout. The [power estimate](https://hw116-byte.github.io/4K-System/three-site/power.html) still needs bench measurements.
 - [Connector lookup](https://hw116-byte.github.io/4K-System/reference/pins/) compares pin assignments between heads. The [offline library](https://hw116-byte.github.io/4K-System/reference/files/Hardware-Library-V2.zip) includes the handbook, individual sheets, searchable tables and a fillable bench record.
 - [Backend Box V21](https://hw116-byte.github.io/4K-System/reference/case/?face=3d&split=1) shows six separate parts. Its PCB is a fit mockup. Confirm the enclosure against a physical assembly before use.
