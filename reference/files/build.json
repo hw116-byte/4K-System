@@ -1,0 +1,43 @@
+{
+  "version": "V1",
+  "date": "2026-12-31",
+  "qualification": "No physical loads, hardware or recordings tested.",
+  "images": {
+    "xem_solo": {
+      "target": "xcau25p-ffvb676-2-e",
+      "build": "Vivado 2026.1",
+      "routed_nets": 43,
+      "route_errors": 0,
+      "DRC_findings": 0,
+      "setup_slack_ns": 8.89,
+      "hold_slack_ns": 0.054,
+      "limits": "Human LED outputs excluded from synchronous timing.",
+      "sha256": "2c8c727f292912ca4bcb6f676fd95ba20493db683b0b781345fdb66b8d73aef5"
+    },
+    "xem_p3": {
+      "target": "xcau25p-ffvb676-2-e",
+      "build": "Vivado 2026.1",
+      "routed_nets": 110,
+      "route_errors": 0,
+      "DRC_findings": 0,
+      "setup_slack_ns": 5.886,
+      "hold_slack_ns": 0.049,
+      "limits": "Trial +/-1 ns external budget. MMCM LOC advisory CLKC-56. D4 intentionally constant low. Does not establish a cable margin.",
+      "sha256": "be4db58835a397f52502992c931a95a27bcda4e0c8fc5d505caa8ae6c0cbed22"
+    },
+    "fe_check": {
+      "target": "xc7a35tcsg325-2",
+      "build": "Yosys 0.69+24 and openXC7 2026-12-30",
+      "status": "experimental",
+      "configuration_frames_round_trip": "match",
+      "limits": "Three fallback clock warnings. 50 MHz default internal target only. No vendor timing, DRC, I/O or board qualification. Encoder and decoder share a device database.",
+      "sha256": "675c4731b7d73b734ff9589a3337a4a49cd30be8188d270e4cf26ac133f0143f"
+    }
+  },
+  "checks": {
+    "RTL": "7 checks with functional models including a real-length 100 ms frequency window",
+    "host": "12 tests with simulated devices",
+    "JTAG": "8 mock Tcl flows and parse check without opening an adapter",
+    "pins": "32 differential pair positions on 8 ports with JTAG and 5 V contacts cross-checked against V48 and V29 PCB pads."
+  }
+}

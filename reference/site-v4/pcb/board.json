@@ -1,0 +1,15 @@
+{
+ "title": "Three-site LDO V4",
+ "revision": "Three-site LDO V4",
+ "sha256": "ec4da3b2232bcde7446f79b8e25b96ed506b356750f1e6969440b0d4025a233c",
+ "defaults": [
+  "F.Cu",
+  "B.Cu"
+ ],
+ "initialPlanes": false,
+ "expected": {
+  "copperLayers": 8
+ },
+ "native": "../../../three-site/ldo/files/v4/GChip_LDO_V4.kicad_pcb",
+ "vendor": "../../../presentation/meetings/2026-11-11-v1/assets/layout-viewer/vendor/kicanvas/"
+}

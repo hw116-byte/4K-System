@@ -115,3 +115,12 @@ fab-review/**/*.pdf binary
 
 # Preserve the original KiCad whitespace in archived 9 December drawings.
 presentation/meetings/2026-12-09-v1/assets/history/*.kicad_sch -text -whitespace
+# Match the checksums in the hardware reference across supported platforms.
+reference/**/*.csv -text -whitespace
+reference/**/*.kicad_pcb -text -whitespace
+reference/**/*.kicad_sch -text -whitespace
+reference/**/*.step -text -whitespace
+reference/**/*.dxf -text -whitespace
+reference/**/*.glb binary
+reference/**/*.webp binary
+reference/files/case/V21-offline.html -text -whitespace

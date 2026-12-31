@@ -1,0 +1,15 @@
+{
+ "title": "Frontend FPGA V29",
+ "revision": "Frontend FPGA V29",
+ "sha256": "db24d91a759ab788dfae4ba3a4501e0579a3d27a37a72ab3f704c99ac8c5277d",
+ "defaults": [
+  "F.Cu",
+  "B.Cu"
+ ],
+ "initialPlanes": false,
+ "expected": {
+  "copperLayers": 14
+ },
+ "native": "review.kicad_pcb",
+ "vendor": "../../../presentation/meetings/2026-11-11-v1/assets/layout-viewer/vendor/kicanvas/"
+}

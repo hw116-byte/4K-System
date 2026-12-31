@@ -1,8 +1,22 @@
-# 4K neural recording system · 13 December 2026
+# 4K System
 
-[System](https://hw116-byte.github.io/4K-System/) · [Board library](https://hw116-byte.github.io/4K-System/fab-review/) · [Engineering review](https://hw116-byte.github.io/4K-System/fab-review/checks/) · [121-signal lookup](https://hw116-byte.github.io/4K-System/fab-review/checks/#signals) · [Datasheet](https://hw116-byte.github.io/4K-System/datasheet/) · [Download manifest](boards/Review_V4/packages.csv)
+[Explore the system](https://hw116-byte.github.io/4K-System/) · [Hardware library](https://hw116-byte.github.io/4K-System/reference/) · [Handbook PDF](https://hw116-byte.github.io/4K-System/reference/files/Hardware-Handbook-V1.pdf) · [Downloads](https://hw116-byte.github.io/4K-System/reference/downloads/)
 
-**Engineering review only.** Verify the stack, stencil, placement and powered behavior before release. The current packages are listed below. Earlier versioned directories preserve prior work.
+## Hardware guide V1 · 31 December 2026
+
+The hardware library covers 37 designs and revisions, from chips and the SC512 probe to PCBs and enclosures. Select a system on the [connection diagram](https://hw116-byte.github.io/4K-System/#systems), then select a board for its datasheet, inspection views, connector assignments and files. Use the revision marked on the board. Drawings describe the designs. They cannot establish assembly quality or electrical performance.
+
+- [Three sites](https://hw116-byte.github.io/4K-System/three-site/) pairs the Frontend V29 with three single-chip carriers. V5 is a proposed LDO layout. The [power estimate](https://hw116-byte.github.io/4K-System/three-site/power.html) still needs bench measurements.
+- [Connector lookup](https://hw116-byte.github.io/4K-System/reference/pins/) compares pin assignments between heads. The [offline library](https://hw116-byte.github.io/4K-System/reference/files/Hardware-Library-V1.zip) includes the handbook, individual sheets, searchable tables and a fillable bench record.
+- [Backend Box V21](https://hw116-byte.github.io/4K-System/reference/case/?face=3d&split=1) shows six separate parts. Its PCB is a fit mockup. Confirm the enclosure against a physical assembly before use.
+- [FPGA first run](https://hw116-byte.github.io/4K-System/reference/first-run/) starts with an offline check, then the bare XEM8310-AU25P. Keep the LDO, chip boards and loads disconnected. The V29 receiver image is experimental. No hardware validation, acquisition or stimulation is included in the diagnostic kit.
+- [Earlier designs](https://hw116-byte.github.io/4K-System/reference/archive/) preserves the engineering reviews, original drawings and system viewer. Older packages apply only to their named revisions.
+
+## Archived review · 13 December 2026
+
+[System viewer](https://hw116-byte.github.io/4K-System/system.html) · [Board library](https://hw116-byte.github.io/4K-System/fab-review/) · [Engineering review](https://hw116-byte.github.io/4K-System/fab-review/checks/) · [121-signal lookup](https://hw116-byte.github.io/4K-System/fab-review/checks/#signals) · [Datasheet](https://hw116-byte.github.io/4K-System/datasheet/) · [Download manifest](boards/Review_V4/packages.csv)
+
+**Engineering review only.** Verify the stack, stencil, placement and powered behavior before release. The table below lists the packages as of 13 December. Follow the hardware guide above for later revisions.
 
 - HDMI Extension Board V48 uses order set V11. Use the new placement file and the [77 pin checks](boards/1_HDMI_Extension_Board_V48/order_V11/HDMI_Extension_Board_V48_Pin1_Table.csv). [Nine connector origins](boards/Review_V4/HDMI_V11_changes.csv) changed. The PCB, Gerbers, BOM and all rotations are unchanged.
 - [Frontend V27 / Frame V16 and Option A V50 / Frame V19](https://hw116-byte.github.io/4K-System/routing-changes/) use the [V50 assignment table](boards/frontend-v27/pinout_V50_V27.csv) for Option A only.

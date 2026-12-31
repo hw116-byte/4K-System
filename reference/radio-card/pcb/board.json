@@ -1,0 +1,15 @@
+{
+ "title": "Wireless 2K chip card V1",
+ "revision": "Wireless 2K chip card V1",
+ "sha256": "bbe16dda25ce78472ce141d1e436755b64bad9b816eede56b145f18ac2ebfaeb",
+ "defaults": [
+  "F.Cu",
+  "B.Cu"
+ ],
+ "initialPlanes": false,
+ "expected": {
+  "copperLayers": 10
+ },
+ "native": "review.kicad_pcb",
+ "vendor": "../../../presentation/meetings/2026-11-11-v1/assets/layout-viewer/vendor/kicanvas/"
+}

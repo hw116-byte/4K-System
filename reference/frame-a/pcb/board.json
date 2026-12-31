@@ -1,0 +1,15 @@
+{
+ "title": "LDO A V51 Frame V20",
+ "revision": "LDO A V51 Frame V20",
+ "sha256": "a66fc3c09882931ab5d055883764e484b9578ea6cae04d365b7af0172649874a",
+ "defaults": [
+  "F.Cu",
+  "B.Cu"
+ ],
+ "initialPlanes": false,
+ "expected": {
+  "copperLayers": 10
+ },
+ "native": "review.kicad_pcb",
+ "vendor": "../../../presentation/meetings/2026-11-11-v1/assets/layout-viewer/vendor/kicanvas/"
+}

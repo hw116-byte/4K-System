@@ -1,0 +1,15 @@
+{
+ "title": "Option A LDO V51",
+ "revision": "Option A LDO V51",
+ "sha256": "97fe0ac01880a51215db125e4731438e51bf735d3b5fdd98f339241274c6bcd7",
+ "defaults": [
+  "F.Cu",
+  "B.Cu"
+ ],
+ "initialPlanes": false,
+ "expected": {
+  "copperLayers": 10
+ },
+ "native": "review.kicad_pcb",
+ "vendor": "../../../presentation/meetings/2026-11-11-v1/assets/layout-viewer/vendor/kicanvas/"
+}

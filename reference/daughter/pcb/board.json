@@ -1,0 +1,15 @@
+{
+ "title": "G-chip 512 LDO V2",
+ "revision": "G-chip 512 LDO V2",
+ "sha256": "4afa820885ad1d7d672d24e4ae9546f1fc5cab94d81f190a5fcd0942b3728131",
+ "defaults": [
+  "F.Cu",
+  "B.Cu"
+ ],
+ "initialPlanes": false,
+ "expected": {
+  "copperLayers": 6
+ },
+ "native": "review.kicad_pcb",
+ "vendor": "../../../presentation/meetings/2026-11-11-v1/assets/layout-viewer/vendor/kicanvas/"
+}

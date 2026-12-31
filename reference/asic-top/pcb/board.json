@@ -1,0 +1,15 @@
+{
+ "title": "ASIC Top V17 (14 Dec)",
+ "revision": "ASIC Top V17 (14 Dec)",
+ "sha256": "a63c12ab385ab9e5ac672874084ea3506fbfb2fc6d435aa955f91e15db2b534d",
+ "defaults": [
+  "F.Cu",
+  "B.Cu"
+ ],
+ "initialPlanes": false,
+ "expected": {
+  "copperLayers": 10
+ },
+ "native": "review.kicad_pcb",
+ "vendor": "../../../presentation/meetings/2026-11-11-v1/assets/layout-viewer/vendor/kicanvas/"
+}

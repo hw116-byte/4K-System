@@ -1,0 +1,15 @@
+{
+ "title": "PCB 512",
+ "revision": "PCB 512",
+ "sha256": "652f69e51804af7748bbd58c3cd614d3a43a5247d0f4e528ebe99aac3bac71c1",
+ "defaults": [
+  "F.Cu",
+  "B.Cu"
+ ],
+ "initialPlanes": false,
+ "expected": {
+  "copperLayers": 10
+ },
+ "native": "review.kicad_pcb",
+ "vendor": "../../../presentation/meetings/2026-11-11-v1/assets/layout-viewer/vendor/kicanvas/"
+}
