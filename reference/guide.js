@@ -1,5 +1,7 @@
 'use strict';
 (()=>{
+ // WebKit can cancel the document before inserting a body on legacy deep links.
+ if(!document.body)return;
 const $=(s,p=document)=>p.querySelector(s), $$=(s,p=document)=>[...p.querySelectorAll(s)];
 const base=new URL(document.body.dataset.base||'./',location.href);
 const addr=p=>new URL(p,base).href;

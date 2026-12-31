@@ -1,13 +1,26 @@
-# 4K System
+# Neural Hardware
 
-[Explore the system](https://hw116-byte.github.io/4K-System/) · [Hardware library](https://hw116-byte.github.io/4K-System/reference/) · [Handbook PDF](https://hw116-byte.github.io/4K-System/reference/files/Hardware-Handbook-V1.pdf) · [Downloads](https://hw116-byte.github.io/4K-System/reference/downloads/)
+[Explore the system](https://hw116-byte.github.io/4K-System/) · [Hardware library](https://hw116-byte.github.io/4K-System/reference/) · [Handbook PDF](https://hw116-byte.github.io/4K-System/reference/files/Hardware-Handbook-V2.pdf) · [Downloads](https://hw116-byte.github.io/4K-System/reference/downloads/)
 
-## Hardware guide V1 · 31 December 2026
+## Hardware guide V2 · 31 December 2026
 
-The hardware library covers 37 designs and revisions, from chips and the SC512 probe to PCBs and enclosures. Select a system on the [connection diagram](https://hw116-byte.github.io/4K-System/#systems), then select a board for its datasheet, inspection views, connector assignments and files. Use the revision marked on the board. Drawings describe the designs. They cannot establish assembly quality or electrical performance.
+[Compare eight designs](https://hw116-byte.github.io/4K-System/systems/) or open the [connection guide](https://hw116-byte.github.io/4K-System/reference/pins/). Each design has separate views for the assembly, connections, specifications and downloads. A two-page PDF describes each design. The 62-page handbook includes 37 individual hardware sheets and a fillable bench record.
+
+| Design | Capacity | What distinguishes it |
+| --- | --- | --- |
+| [4K Headstage A](https://hw116-byte.github.io/4K-System/systems/4k-a/) | 4,096 channels | Integrated V51 power and routing |
+| [4K Headstage B](https://hw116-byte.github.io/4K-System/systems/4k-b/) | 4,096 channels | V22 power board with V6 router |
+| [Three-site](https://hw116-byte.github.io/4K-System/systems/three-site/) | 1,536 channels | Three V4 flex branches with one PCB 512 each |
+| [Direct 512](https://hw116-byte.github.io/4K-System/systems/direct-512/) | 512 channels | One G-chip on the XEM8305 bench platform |
+| [Direct 4K](https://hw116-byte.github.io/4K-System/systems/direct-4k/) | 4,096 channels | XEM8305, V18 carrier and V6 router |
+| [Wireless 2K](https://hw116-byte.github.io/4K-System/systems/wireless-2k/) | 2,048 channels | Two chip cards. Logic board routing remains open |
+| [4K Backpack](https://hw116-byte.github.io/4K-System/systems/4k-backpack/) | Accessory | Alternative link to a separate head |
+| [NR22](https://hw116-byte.github.io/4K-System/systems/nr22/) | 4,096 inputs | Four recorder dies and one digital processor |
+
+The three 4K G-chip configurations each use four dual-chip ASIC boards. Channel counts describe the designs. Confirm the revision on each board and use the linked evidence to distinguish CAD inspection from bench validation.
 
 - [Three sites](https://hw116-byte.github.io/4K-System/three-site/) pairs the Frontend V29 with three single-chip carriers. V5 is a proposed LDO layout. The [power estimate](https://hw116-byte.github.io/4K-System/three-site/power.html) still needs bench measurements.
-- [Connector lookup](https://hw116-byte.github.io/4K-System/reference/pins/) compares pin assignments between heads. The [offline library](https://hw116-byte.github.io/4K-System/reference/files/Hardware-Library-V1.zip) includes the handbook, individual sheets, searchable tables and a fillable bench record.
+- [Connector lookup](https://hw116-byte.github.io/4K-System/reference/pins/) compares pin assignments between heads. The [offline library](https://hw116-byte.github.io/4K-System/reference/files/Hardware-Library-V2.zip) includes the handbook, individual sheets, searchable tables and a fillable bench record.
 - [Backend Box V21](https://hw116-byte.github.io/4K-System/reference/case/?face=3d&split=1) shows six separate parts. Its PCB is a fit mockup. Confirm the enclosure against a physical assembly before use.
 - [FPGA first run](https://hw116-byte.github.io/4K-System/reference/first-run/) starts with an offline check, then the bare XEM8310-AU25P. Keep the LDO, chip boards and loads disconnected. The V29 receiver image is experimental. No hardware validation, acquisition or stimulation is included in the diagnostic kit.
 - [Earlier designs](https://hw116-byte.github.io/4K-System/reference/archive/) preserves the engineering reviews, original drawings and system viewer. Older packages apply only to their named revisions.

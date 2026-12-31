@@ -1,39 +1,93 @@
 ﻿Hardware,Revision,File,Scope,Link,Bytes,SHA-256
-System,V1,Complete handbook,design,https://hw116-byte.github.io/4K-System/reference/files/Hardware-Handbook-V1.pdf,6870567,ecfe45dfa68ff01b9719c9ff626f0bb5315ead5a3ecdc9b78d15dad2fb6c5d0d
-System,V1,Offline library,design,https://hw116-byte.github.io/4K-System/reference/files/Hardware-Library-V1.zip,17627392,94076df529a20c98cfab0d70d98c58036fbd4cdb12dc75c8701c240e81f921c5
-System,V1,FPGA First Run V1,design,https://hw116-byte.github.io/4K-System/reference/files/FPGA-First-Run-V1.zip,314858,263f983f1e232d6d2d5748bdd2dd861a0cbff656d6e0d617906db08bb97ff139
-System,V1,Backend Box V21 kit,design,https://hw116-byte.github.io/4K-System/reference/files/Backend-Box-V21.zip,4906908,2acbcdcf86f5f17c1b6b2592165e3ce21b584d953b252d3d6738330446fa7cea
-System,V1,Bench quick sheet,design,https://hw116-byte.github.io/4K-System/reference/docs/first-run.pdf,144619,074ddb82d872c816d3774e948dbecefc878effe3f943183e357c033a383d702a
-System,V1,Connector quick sheet,design,https://hw116-byte.github.io/4K-System/reference/docs/pin-guide.pdf,145049,d9c5f7b9dc276bcd8acc7950d7fa802ea340eaa7055d4bae3da490da162bc20b
-System,V1,All contact rows,design,https://hw116-byte.github.io/4K-System/reference/files/all-contacts.csv,372087,790d0c6f24a382d03b322cedbb9f266dbc0e5fe247d5ebe2f0e1f943eea5b751
-System,V1,All component references,design,https://hw116-byte.github.io/4K-System/reference/files/all-components.csv,191823,3f5aad650207fa284628f9808b82dfbe79e45a46287f45fcbe67ce8e94be9076
-System,V1,Eight-port link map,design,https://hw116-byte.github.io/4K-System/reference/files/link.csv,4519,e74c13119d8e04b861bff6ef29d469e6608f871afcf3ea6926c1e0002a79f83e
-System,V1,Hardware index,design,https://hw116-byte.github.io/4K-System/reference/files/catalog.csv,13657,a324f2c0cb1d7fde9ed6ff5e8d60e79e65faaf48217fd4defb05fe4d90a894b2
-System,V1,Fillable bench record,design,https://hw116-byte.github.io/4K-System/reference/docs/arrival.pdf,120872,68ab26a1f81c379e83149dea752681960d92daf099e178715da236952bcca889
-System,V1,Three-site power estimate,design,https://hw116-byte.github.io/4K-System/reference/docs/power-guide.pdf,145439,6cf72ffda45de785eb00a8e843f46a85d91665d63fb7f29d1c04077598b01398
-System,V1,Three sites and 4K,design,https://hw116-byte.github.io/4K-System/reference/docs/systems.pdf,534319,8e09b94f161360a08e2202ea10f3d3dab69d8bfe836b9ef973f16cb7d739f8dd
-System,V1,"Direct, wireless and NR22",design,https://hw116-byte.github.io/4K-System/reference/docs/alternate.pdf,516782,3c3dc6c10ada36a1c5649ab030d01ffdc74102506a867b2783233ceede2c8752
-System,V1,Offline bench lookup,design,https://hw116-byte.github.io/4K-System/reference/files/Bench-Lookup.html,1068537,b8fa3f69769ecb33cb1331e1bb9693f91b0fb533911b180dff2135e2819d909a
-G-chip,512 channels,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/gchip.pdf,252825,75b29ded32e86f7bdc9eae681aa4d54c5a4ad57b8a6f72f68471fcdb2b84a989
+System,V2,Complete handbook,design,https://hw116-byte.github.io/4K-System/reference/files/Hardware-Handbook-V2.pdf,8291980,89a46440840b88816cb933d71a5b679b246ffbc873a281f321a3665925a67533
+System,V2,Offline library,design,https://hw116-byte.github.io/4K-System/reference/files/Hardware-Library-V2.zip,21662498,2ce26beb6e1aebd57c153c9c8a525336de0e6e8532012fd212fc9605cf5f4e9c
+System,V2,FPGA First Run V1,design,https://hw116-byte.github.io/4K-System/reference/files/FPGA-First-Run-V1.zip,314858,263f983f1e232d6d2d5748bdd2dd861a0cbff656d6e0d617906db08bb97ff139
+System,V2,Backend Box V21 kit,design,https://hw116-byte.github.io/4K-System/reference/files/Backend-Box-V21.zip,4906908,2acbcdcf86f5f17c1b6b2592165e3ce21b584d953b252d3d6738330446fa7cea
+System,V2,Bench quick sheet,design,https://hw116-byte.github.io/4K-System/reference/docs/first-run.pdf,142881,928d5c7cb1bb9583b6ddf2de1ccbf768d00458447298d2d33d4ed5f3e0c3bd01
+System,V2,Connector quick sheet,design,https://hw116-byte.github.io/4K-System/reference/docs/pin-guide.pdf,154111,2114e14e839ec459d26a588339ba87c316e32482710048d63a07d828800679b4
+System,V2,All contact rows,design,https://hw116-byte.github.io/4K-System/reference/files/all-contacts.csv,372087,790d0c6f24a382d03b322cedbb9f266dbc0e5fe247d5ebe2f0e1f943eea5b751
+System,V2,All component references,design,https://hw116-byte.github.io/4K-System/reference/files/all-components.csv,191823,3f5aad650207fa284628f9808b82dfbe79e45a46287f45fcbe67ce8e94be9076
+System,V2,Eight-port link map,design,https://hw116-byte.github.io/4K-System/reference/files/link.csv,4519,e74c13119d8e04b861bff6ef29d469e6608f871afcf3ea6926c1e0002a79f83e
+System,V2,Hardware index,design,https://hw116-byte.github.io/4K-System/reference/files/catalog.csv,13657,a324f2c0cb1d7fde9ed6ff5e8d60e79e65faaf48217fd4defb05fe4d90a894b2
+System,V2,Fillable bench record,design,https://hw116-byte.github.io/4K-System/reference/docs/arrival.pdf,128805,39dcc4973dce76adf5f0c748535ee1c13f38d230efdd9e0a580832d1f9cc916a
+System,V2,Three-site power estimate,design,https://hw116-byte.github.io/4K-System/reference/docs/power-guide.pdf,154522,eaf43effd98cf16b8a19e4ea657f350b458337f586ac3a0713df39651013c63e
+System,V2,Three sites and 4K,design,https://hw116-byte.github.io/4K-System/reference/docs/systems.pdf,302826,d61c3de6ca6cf2300305c706e8accb33fe8ab583563580d01fd02e30c50d2a22
+System,V2,"Direct, wireless and NR22",design,https://hw116-byte.github.io/4K-System/reference/docs/alternate.pdf,325616,d037de3297f0cd46d3da963bbbc3666dd8609d7ad2b7f3c35c3b98876ab013ff
+System,V2,Offline bench lookup,design,https://hw116-byte.github.io/4K-System/reference/files/Bench-Lookup.html,1294463,582da1953b1563bda121091ad9e655cbb1103cd9d2dc2c0f0b846d7e583b7b34
+4K Headstage A,V2,Design sheet,system,https://hw116-byte.github.io/4K-System/reference/docs/system-4k-a.pdf,350102,c57ab02978c0cce01087f96171ba9e7ffff466c1d753550ee6cf3eb4c96db3cf
+4K Headstage A,V2,Review pack,system,https://hw116-byte.github.io/4K-System/reference/files/4k-a-V2.zip,2205539,7254f49c0c5b98b4c9e93e72bdbedd6481bf642556d38ac400fb5c7a36c45cd1
+4K Headstage A,V2,Frontend contacts,system,https://hw116-byte.github.io/4K-System/reference/ldo-a/frontend-map.csv,6565,6beff2ab12ce6953c1bc91717fe479e9f7b8f771b36961b1598b225486c0739a
+4K Headstage A,V2,Paired connector contacts,system,https://hw116-byte.github.io/4K-System/reference/files/interfaces/4k-a.csv,108120,c446d068cbb5fa62d9230c98eec728a487db4cf4d5c70907871519b33ae8b639
+4K Headstage A,V2,P3 cable pairs,system,https://hw116-byte.github.io/4K-System/reference/files/link.csv,4519,e74c13119d8e04b861bff6ef29d469e6608f871afcf3ea6926c1e0002a79f83e
+4K Headstage A,V2,Stack illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/four-a.webp,246000,bb20df0e7ad2a53c97351bcfefd3621588d427898252eae801f23a5771ac614a
+4K Headstage A,V2,Exploded illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/four-a-parts.webp,279520,0ff2db5e517966ab1d314608687fe47cca3a6601c43f91c53e49cf9c056c86b0
+4K Headstage A,V2,With FPGA illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/four-a-link.webp,241828,f7f1dc0158e6b73bae419e1dce1e3c6c1a476fe380ebb65b6f5f0a98d5a8e720
+4K Headstage B,V2,Design sheet,system,https://hw116-byte.github.io/4K-System/reference/docs/system-4k-b.pdf,349379,d7b904eb7824929f8e29ea13331952804c83ce2bde69274872fa83d62dc0c61c
+4K Headstage B,V2,Review pack,system,https://hw116-byte.github.io/4K-System/reference/files/4k-b-V2.zip,2523221,782f9fb887738a1d173590fe86b1ae1cd38f7689aafcf68f3edd6296e7eab53a
+4K Headstage B,V2,Frontend contacts,system,https://hw116-byte.github.io/4K-System/reference/ldo-b/frontend-map.csv,6575,cbbbb35c97b781fc79ead8d2bbd499b4be3fb985eb82d5772599c522735349c2
+4K Headstage B,V2,Paired connector contacts,system,https://hw116-byte.github.io/4K-System/reference/files/interfaces/4k-b.csv,149544,b14f97afaf4fd6e0db82828bd840efa50f47ffb99db040efbc1334c538429ab8
+4K Headstage B,V2,P3 cable pairs,system,https://hw116-byte.github.io/4K-System/reference/files/link.csv,4519,e74c13119d8e04b861bff6ef29d469e6608f871afcf3ea6926c1e0002a79f83e
+4K Headstage B,V2,Router contacts,system,https://hw116-byte.github.io/4K-System/boards/Review_V4/Router_160_contacts.csv,12370,1e1a57cb847a863f224900650644fc538c72e9f8baef14e7a9d39465a78d0dbb
+4K Headstage B,V2,Stack illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/four-b.webp,216330,4b91afa53c1854e2bc34dab88db69fa1d7f3feff7187275b7c149f3cf54431be
+4K Headstage B,V2,Exploded illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/four-b-parts.webp,211662,cfe45d1d0b2300c835242665da8494a286c00f175bb99bb4b39d313cc0839d16
+4K Headstage B,V2,With FPGA illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/four-b-link.webp,237176,e98b87666bd695bc543856da82ccb69cbdee6e8529ae6a1583eeef7a0ba8795e
+Three-site,V2,Design sheet,system,https://hw116-byte.github.io/4K-System/reference/docs/system-three-site.pdf,353857,f087d38c5afe61902717d92fca4223f2a99014239251df7afac8b97128eba45c
+Three-site,V2,Review pack,system,https://hw116-byte.github.io/4K-System/reference/files/three-site-V2.zip,2168015,20eb142383219c61122eed8d55f94d29c528171789116949b63175139ca0ff25
+Three-site,V2,Frontend contacts,system,https://hw116-byte.github.io/4K-System/reference/site-ldo/frontend-map.csv,5124,f54704fd8ad539bf090ed7e61606c58fe96f2f1a674b126230b25240d488ac5b
+Three-site,V2,Paired connector contacts,system,https://hw116-byte.github.io/4K-System/reference/files/interfaces/three-site.csv,103060,2896f2c8f6be919d2b535e760e198939c891ee1e3e579d63c2ba24f89a0a8010
+Three-site,V2,P3 cable pairs,system,https://hw116-byte.github.io/4K-System/reference/files/link.csv,4519,e74c13119d8e04b861bff6ef29d469e6608f871afcf3ea6926c1e0002a79f83e
+Three-site,V2,LDO to flex,system,https://hw116-byte.github.io/4K-System/reference/files/ldo-flex.csv,4270,5cceda8951b6f03226731874a05a1d7fc85edbbc552b786f522513aceae127ad
+Three-site,V2,Flex to carrier,system,https://hw116-byte.github.io/4K-System/reference/files/flex-chip.csv,1332,ab7be299baa7f48793405ec9da4bc7fdd9a978994d7b3971194ab11f798970b1
+Three-site,V2,Three sites illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/three-head.webp,403880,0c1ae574f91fe2e40253bf3d25d804798eb3dc81fb785902bda131329dfe098d
+Three-site,V2,With FPGA illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/three-link.webp,248352,36ba1218cc80e2a6397f137bfac95ee016227c421cea9db97e0175069f9c922c
+Three-site,V2,Power stack illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/studio-split.webp,462292,cf5a837b9c9e67925e9f2d4440e6c036fb22ba67d36913a4481f367fd46bd0a0
+Direct 512,V2,Design sheet,system,https://hw116-byte.github.io/4K-System/reference/docs/system-direct-512.pdf,396758,c96bacc862d6813a936de8567b81a3461c93f415357fe89521f5a0859b83ff3f
+Direct 512,V2,Review pack,system,https://hw116-byte.github.io/4K-System/reference/files/direct-512-V2.zip,1589895,3db28cca0eafee2300b3c612b9ac3043431442bf55f6319354d9f2c5e23d195e
+Direct 512,V2,Paired connector contacts,system,https://hw116-byte.github.io/4K-System/reference/files/interfaces/direct-512.csv,32417,ab48cf93d94f0d205ea493d1ab4d7c4e232e0145f25f7ebb7167d950dbc309fc
+Direct 512,V2,Stack illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/single-carrier.webp,245436,f3d9560126966fe4d4c42287a12c825a59475a8946762601c6fac6faa2acdb73
+Direct 512,V2,Exploded illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/single-lift.webp,213642,cd229067a5f46a98c2fdd459c7a242320bb0298d09a29a690ba49a6479ff09e7
+Direct 512,V2,Boards illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/direct-one.webp,289506,8c3b4952e9f029a199da4cda47129cbbeec87bf5e90814fedbc0831b5d70382e
+Direct 4K,V2,Design sheet,system,https://hw116-byte.github.io/4K-System/reference/docs/system-direct-4k.pdf,327818,9692304f1884f782957a37ebf3f5b02efd9d2ba93dc8e9c747c91354f3b2df5c
+Direct 4K,V2,Review pack,system,https://hw116-byte.github.io/4K-System/reference/files/direct-4k-V2.zip,1972306,936a3df7b3c0ccaa844e862d208abaee1106e2e65c9f641e4bf47e5cd834174f
+Direct 4K,V2,Paired connector contacts,system,https://hw116-byte.github.io/4K-System/reference/files/interfaces/direct-4k.csv,120823,92760bd7a6b5093b36d0f7465edf8e223535f1d7f039caac818c6d72c5601015
+Direct 4K,V2,Router contacts,system,https://hw116-byte.github.io/4K-System/boards/Review_V4/Router_160_contacts.csv,12370,1e1a57cb847a863f224900650644fc538c72e9f8baef14e7a9d39465a78d0dbb
+Direct 4K,V2,Stack illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/direct-four.webp,212178,08098c892b52b5a762c09f65e2c94bd141ec31ecb893e26730c6840530a55e26
+Direct 4K,V2,Exploded illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/direct-four-parts.webp,210980,68a446d150f328977105fd6bb3dd1b222a2420d88ce992ea0b03f7e6fb8f3e0b
+Direct 4K,V2,Carrier illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/direct-4k.webp,362174,3e2681c937bcb85360dfaa0d99c0f461f89118e5b2026cfe8c67181261a9521f
+Wireless 2K,V2,Design sheet,system,https://hw116-byte.github.io/4K-System/reference/docs/system-wireless-2k.pdf,395919,6d4c0117ec5aad58fcce247030d4a872acbdee689265f61c4ab73bcc4ab201e7
+Wireless 2K,V2,Review pack,system,https://hw116-byte.github.io/4K-System/reference/files/wireless-2k-V2.zip,1331233,92bc6b3337c6fac809902e1aedcfcefbf2119502efb50346b81996e7643f0194
+Wireless 2K,V2,Paired connector contacts,system,https://hw116-byte.github.io/4K-System/reference/files/interfaces/wireless-2k.csv,33961,3409969c4f8d64efc7509e57dd90e013a25bee9d060da0020190160119117292
+Wireless 2K,V2,Stack illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/twin-logic.webp,193738,d54ffc84c2c88dd21515fbfef5e6c900b8469583f49c2918a9c895e69c8d48eb
+Wireless 2K,V2,Exploded illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/twin-parts.webp,207802,5b4adaaa5115c6ba86d7cfcb6b3aad7c41c1ebc5116d018a355e1f9b75e62581
+Wireless 2K,V2,Logic board illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/radio-logic.webp,276748,3c40709fff72265d3764b1aa6b9d3b25070f4bb2d18f3b321bb2feced1615272
+4K Backpack,V2,Design sheet,system,https://hw116-byte.github.io/4K-System/reference/docs/system-4k-backpack.pdf,372660,e7c71f80347a318f8d6f9a479db52e21af90a333b1085bd3d8d3760f1489b2c8
+4K Backpack,V2,Review pack,system,https://hw116-byte.github.io/4K-System/reference/files/4k-backpack-V2.zip,785610,44b851a9acf4e3fe174a94ceeeded7f639e2874d68d657f4efbe9c82466bb988
+4K Backpack,V2,Backpack illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/wireless.webp,276432,75883a8700060cbbeef7a2fb081a85d44118b5a95e13cf71944bbf4934aa2995
+4K Backpack,V2,Frontend illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/frontend.webp,390628,2e259c0e66eee1a8cd878d4b3aaad3576654ba5c332e8bd4089abc58dc61a056
+NR22,V2,Design sheet,system,https://hw116-byte.github.io/4K-System/reference/docs/system-nr22.pdf,406824,fe8b87df981608fcd501c0d777c4acb648edc673cdc431e953e2222a36532a0a
+NR22,V2,Review pack,system,https://hw116-byte.github.io/4K-System/reference/files/nr22-V2.zip,719562,598e5d969c0aed88ff643bebb7deab6dd61bd37db8dcf685424026b2346f3108
+NR22,V2,Processing illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/nr22.svg,4020,b2d79f121aae41f52f87a3b0f8756de49d90e10e8f625defab6eaf2ff01bae5a
+NR22,V2,Carrier illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/nr-carrier.svg,9719,ef90d5796329ef781b8cb9b1d10531c28fb70b002b8aec3f9efef44d6e22674f
+G-chip,512 channels,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/gchip.pdf,259776,741833030455a544e093ef04badea33f336f3f0c4af88b280c89ea7942831106
 G-chip,512 channels,Functional illustration,views,https://hw116-byte.github.io/4K-System/reference/assets/gchip.svg,39055,6550bdbde6afcaa577bdca7a3a0c82308ff77a148e419132fff078612b23edb5
 G-chip,512 channels,Chip on carrier · illustration,views,https://hw116-byte.github.io/4K-System/reference/assets/studio-silicon.webp,277204,a71b383fd01172bb280dd19926077b14bf02b1b08ad45681dcff11fd5db7dbc0
-SC512 probe,4 × 128,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/probe.pdf,234886,10353b6ad5054a7d32d010bbeb3476786da338c401e28a8c5e5eda5967e2927d
+SC512 probe,4 × 128,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/probe.pdf,242282,37c12e805974e62aa1b045497275f8e141533a314bc9b9c0ffa6e8cbc0bd4fcc
 SC512 probe,4 × 128,Contact and channel index,data,https://hw116-byte.github.io/4K-System/reference/probe/contacts.csv,12279,90822e82e2b1568b88e4155174e9aff7c5f9654becd4d87712cba7bd9665354b
 SC512 probe,4 × 128,Contact coordinates,design,https://hw116-byte.github.io/4K-System/presentation/library/sc512-probe/downloads/NET-EBL-4-512.json,268459,5ec2c5fc9b65db00cee1d6d52b04cfaad68cbba61c38694c33e65de0f81952aa
 SC512 probe,4 × 128,Probe drawing · OASIS,design,https://hw116-byte.github.io/4K-System/presentation/library/sc512-probe/downloads/SC512_device.oas,298535,c5defd915611868f82e39b8995e8d0ede8a3020f858f9eec5f24a559a1abfabd
 SC512 probe,4 × 128,Holder drawing,design,https://hw116-byte.github.io/4K-System/presentation/library/sc512-probe/downloads/SC_chip_WB_holder_manufacture.pdf,80095,4e59237b48f3b2a440e003bcdbda0a36c675a8a4d221f48328ec321a8e2f0c0f
 SC512 probe,4 × 128,Functional illustration,views,https://hw116-byte.github.io/4K-System/reference/assets/probe.svg,29910,7e606eeccbf0e7d2fbeee130e2c0f83f3a37e3986f4ae0906fa515590b6553a5
-NR22 digital chip,SPU4K · V2,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/nr22.pdf,257577,5d37bbe2c33567f13ab628c1432f70313487ca7a2148d394d76c83c626f80f37
+NR22 digital chip,SPU4K · V2,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/nr22.pdf,265014,c239c38fcac8ea4fc445237dcda4a83bbdbe4154898e909dd4c0ba8374587dcb
 NR22 digital chip,SPU4K · V2,Functional illustration,views,https://hw116-byte.github.io/4K-System/reference/assets/nr22.svg,4020,b2d79f121aae41f52f87a3b0f8756de49d90e10e8f625defab6eaf2ff01bae5a
-NR22 carrier,V5 study,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/nr-carrier.pdf,229923,a8556d880d648088d11ec8af60dcfa685bfc8ec05c7a0e86f7dc7c38b937a081
+NR22 carrier,V5 study,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/nr-carrier.pdf,237989,667d87a8d74fc6e4f7dda3e425e1571aa70057b1d995b214877d48887bcd4dac
 NR22 carrier,V5 study,Functional illustration,views,https://hw116-byte.github.io/4K-System/reference/assets/nr-carrier.svg,9719,ef90d5796329ef781b8cb9b1d10531c28fb70b002b8aec3f9efef44d6e22674f
-XEM8310,AU25P,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/xem8310.pdf,163227,89f3d18319878345b2e45d4ba154764eea26c14d91254eb4b895a9388b0be722
+XEM8310,AU25P,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/xem8310.pdf,170179,28675582155b275c2025de94fa016773c7fce94f485194e6631bc5835efba5fb
 XEM8310,AU25P,3D model,views,https://hw116-byte.github.io/4K-System/presentation/meetings/2026-11-11-v1/assets/overview-3d/assets/xem8310.glb,7626096,3c5bda6609a4cf7941208713eaf9e8c21d65ad7fe47b30dca89da2c871205bf8
 XEM8310,AU25P,FPGA First Run V1,bench,https://hw116-byte.github.io/4K-System/reference/files/FPGA-First-Run-V1.zip,314858,263f983f1e232d6d2d5748bdd2dd861a0cbff656d6e0d617906db08bb97ff139
 XEM8310,AU25P,Eight-port link map,data,https://hw116-byte.github.io/4K-System/reference/files/link.csv,4519,e74c13119d8e04b861bff6ef29d469e6608f871afcf3ea6926c1e0002a79f83e
 XEM8310,AU25P,Build checks,bench,https://hw116-byte.github.io/4K-System/reference/files/build.json,1803,0bb0301a3f47cde5f29591dd68033ce687d9d24b03ebab8a14382606e73e1b83
 XEM8310,AU25P,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/xem8310.webp,260816,8bbf4cf96d4ba2aca54fb4a3f2564f418e2b8e566a431d6d2da4b83fd3e5d42e
-HDMI Extension Board,V48,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/hdmi.pdf,333779,241fe6b554004b2298e7bf6593d37cb6addbde78f3207268534fa61eeb02f161
+HDMI Extension Board,V48,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/hdmi.pdf,340763,9d97965269c84ba44203833d25af4349e68543340c768b4ccaf597b57d66864a
 HDMI Extension Board,V48,3D model,views,https://hw116-byte.github.io/4K-System/three-site/extension-v48.glb,6537996,463771174ec865bd65a2571f527d683afe81a973ba51c942641cc72a61ab8bba
 HDMI Extension Board,V48,Front view,views,https://hw116-byte.github.io/4K-System/reference/hdmi/top.webp,290274,f3c278f2be42f9d06e8704cc6c5e20bec18282d12644e9d00651761a230de393
 HDMI Extension Board,V48,Back view,views,https://hw116-byte.github.io/4K-System/reference/hdmi/bottom.webp,354796,0575edc8d753098d650f7d38883ddbf0cb2aa2f84c02b6fb863a8bc70a94eaf1
@@ -50,8 +104,8 @@ HDMI Extension Board,V48,FPGA First Run V1,bench,https://hw116-byte.github.io/4K
 HDMI Extension Board,V48,Eight-port link map,data,https://hw116-byte.github.io/4K-System/reference/files/link.csv,4519,e74c13119d8e04b861bff6ef29d469e6608f871afcf3ea6926c1e0002a79f83e
 HDMI Extension Board,V48,Build checks,bench,https://hw116-byte.github.io/4K-System/reference/files/build.json,1803,0bb0301a3f47cde5f29591dd68033ce687d9d24b03ebab8a14382606e73e1b83
 HDMI Extension Board,V48,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/hdmi.webp,431662,fdf6bf7818822380c377c50f31eb8a4e074bef4f65c2a851815e6f1cffab4ad5
-HDMI Extension Board,V48,Complete cable path,views,https://hw116-byte.github.io/4K-System/reference/assets/studio-link.webp,470880,19a22d3ef53e3a6c7f3c704a65ab6e10fd5afa96f19cdb5d00d90c2edec2db5c
-Frontend FPGA,V29,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/frontend.pdf,237595,93723313eb4bd9d75ff74752e71cdfe13e084c059f3ad7f73cc201f4bd24b31b
+HDMI Extension Board,V48,Three-site tether,views,https://hw116-byte.github.io/4K-System/reference/assets/studio-link.webp,470880,19a22d3ef53e3a6c7f3c704a65ab6e10fd5afa96f19cdb5d00d90c2edec2db5c
+Frontend FPGA,V29,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/frontend.pdf,244593,69cb61a2267b0d275563689924ed1f80c27cd725d69295493bd74f9484a6f2d0
 Frontend FPGA,V29,3D model,views,https://hw116-byte.github.io/4K-System/three-site/frontend-v29.glb,1732444,805a0719226df123556d20c532b6dd8429a46f27e8770d1475e0e54df38b832b
 Frontend FPGA,V29,Front view,views,https://hw116-byte.github.io/4K-System/reference/frontend/top.webp,86770,94d1932077fc9bd3cb7920e5bea3f9033cb20bef41dea99b7bf335d6d990e1a3
 Frontend FPGA,V29,Back view,views,https://hw116-byte.github.io/4K-System/reference/frontend/bottom.webp,161516,b5293ca10852aaed04f72e597bc5b97250723088db6c5901eff058d500875e50
@@ -64,9 +118,9 @@ Frontend FPGA,V29,Eight-port link map,data,https://hw116-byte.github.io/4K-Syste
 Frontend FPGA,V29,Build checks,bench,https://hw116-byte.github.io/4K-System/reference/files/build.json,1803,0bb0301a3f47cde5f29591dd68033ce687d9d24b03ebab8a14382606e73e1b83
 Frontend FPGA,V29,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/frontend.webp,390628,2e259c0e66eee1a8cd878d4b3aaad3576654ba5c332e8bd4089abc58dc61a056
 Frontend FPGA,V29,Two-board stack,views,https://hw116-byte.github.io/4K-System/reference/assets/studio-split.webp,462292,cf5a837b9c9e67925e9f2d4440e6c036fb22ba67d36913a4481f367fd46bd0a0
-XEM8305,AU15P,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/xem8305.pdf,232325,fe12e38404175019773d6394c17ce13ef788daca47b7bee89df9a2e457da5866
+XEM8305,AU15P,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/xem8305.pdf,240491,85c4da4fc523fea96c22faafd1d8ca04e652858ab05cd0d9b6d51314825d4ffc
 XEM8305,AU15P,Functional illustration,views,https://hw116-byte.github.io/4K-System/reference/assets/xem8305.svg,5216,7126a355f0476d9ab12b42cfa07f464e9d12a22bbef2810ac2e9f0e0878dc415
-Three-site LDO,V5 proposal,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/site-ldo.pdf,270722,cd6a873c4afd0e7fb5f41b520a29212d9216f9c8ba9129187dd3eac8783feced
+Three-site LDO,V5 proposal,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/site-ldo.pdf,277824,1fb0b4d471f3b73736eb0c48afee19fe47c10cc16decf2e4898b9875531b10cd
 Three-site LDO,V5 proposal,3D model,views,https://hw116-byte.github.io/4K-System/three-site/ldo/3d/models/board.glb,1245704,3e10faaa9d1c2bca01cc59be51baf703b25b696524007df43a315116c4bd5540
 Three-site LDO,V5 proposal,Front view,views,https://hw116-byte.github.io/4K-System/reference/site-ldo/top.webp,278794,cd3c6a3d82c877c8364e99452faa9bafe6e3c28c2e9352689d97d2ca8fb0588c
 Three-site LDO,V5 proposal,Back view,views,https://hw116-byte.github.io/4K-System/reference/site-ldo/bottom.webp,258248,e065dbd08a099e59d0cb5656de7136078faadb1124474f08e3b847b16b09fce7
@@ -79,7 +133,7 @@ Three-site LDO,V5 proposal,Grouped parts,data,https://hw116-byte.github.io/4K-Sy
 Three-site LDO,V5 proposal,LDO to flex · 3 ports,data,https://hw116-byte.github.io/4K-System/reference/files/ldo-flex.csv,4270,5cceda8951b6f03226731874a05a1d7fc85edbbc552b786f522513aceae127ad
 Three-site LDO,V5 proposal,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/site-ldo.webp,359024,29dcf18453162e1f2ae969d61e0d9aaf05f859c416a3b54984e399cb0e2e9472
 Three-site LDO,V5 proposal,Three-site assembly,views,https://hw116-byte.github.io/4K-System/reference/assets/studio-main.webp,618016,cfb44b8f2e4b13646961e38921e48b517cc0202db7533fdd69aa7b992dac15bd
-Direct flex,V4,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/site-flex.pdf,222971,e6b92beac035a3d312c1e93884bd83d52813f59be4f8d64b4f5d6cf89a22219d
+Direct flex,V4,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/site-flex.pdf,230094,b1fdc0b2358d2ba3fcbaa2d39862e0cb66cf3f7d4d6965d13cd31083e483ec83
 Direct flex,V4,3D model,views,https://hw116-byte.github.io/4K-System/three-site/cable/3d/models/board.glb,503200,280ea7a337d66f930adb30ea98532f867e5ab88092cd2d3043cf4661333dab7a
 Direct flex,V4,Front view,views,https://hw116-byte.github.io/4K-System/reference/site-flex/top.webp,36090,691a8d8e736e5a54665735e5223865f9965dc03063d9128a7afcc235daf15833
 Direct flex,V4,Back view,views,https://hw116-byte.github.io/4K-System/reference/site-flex/bottom.webp,29132,b201514167f503044e6ba9e38576909103c2295a2beea4b1535adb98a59f0dac
@@ -91,7 +145,7 @@ Direct flex,V4,Grouped parts,data,https://hw116-byte.github.io/4K-System/three-s
 Direct flex,V4,LDO to flex · 3 ports,data,https://hw116-byte.github.io/4K-System/reference/files/ldo-flex.csv,4270,5cceda8951b6f03226731874a05a1d7fc85edbbc552b786f522513aceae127ad
 Direct flex,V4,Flex to PCB 512,data,https://hw116-byte.github.io/4K-System/reference/files/flex-chip.csv,1332,ab7be299baa7f48793405ec9da4bc7fdd9a978994d7b3971194ab11f798970b1
 Direct flex,V4,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/site-flex.webp,180388,99ea965938487ad71a1ddc9dcb1b2a0326e97fb4110f2d198635314c94507dcb
-PCB 512,Single-chip carrier,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/pcb512.pdf,240218,5c91ad693fb0da0630843798f00a2d89d5d83a9dd435bb43c5c4f87285be630e
+PCB 512,Single-chip carrier,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/pcb512.pdf,247299,1f3fcef6b13d0c3a33e83d81814ee367cd771918dc149248568defc92f20a8fd
 PCB 512,Single-chip carrier,3D model,views,https://hw116-byte.github.io/4K-System/presentation/meetings/2026-12-16-v1/assets/models/pcb-512.glb,1009140,23b065fb3e4a90f5323f7a07785faacc954e86b77f8283cb9321919d5a4eae44
 PCB 512,Single-chip carrier,Front view,views,https://hw116-byte.github.io/4K-System/reference/pcb512/top.webp,239940,3db2da84ed4b1a351226a510e6b78a40f54353f2b0a9ba2389575440dee21043
 PCB 512,Single-chip carrier,Back view,views,https://hw116-byte.github.io/4K-System/reference/pcb512/bottom.webp,171484,3349023f0522aa22de096a11dddbfaa05f06a79694424b32c156ef2ff0e160e1
@@ -101,7 +155,7 @@ PCB 512,Single-chip carrier,Schematic,design,https://hw116-byte.github.io/4K-Sys
 PCB 512,Single-chip carrier,KiCad review copy,design,https://hw116-byte.github.io/4K-System/reference/pcb512/pcb512-review.zip,465904,2867c814057b5943550170b2f8bc1678b9dcda8ab0029ca8e91a8faa0e305a4e
 PCB 512,Single-chip carrier,Flex to PCB 512,data,https://hw116-byte.github.io/4K-System/reference/files/flex-chip.csv,1332,ab7be299baa7f48793405ec9da4bc7fdd9a978994d7b3971194ab11f798970b1
 PCB 512,Single-chip carrier,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/pcb512.webp,243314,e63d552f4eead768efd31317afd69f0588b7aa312d91acf7361054cc74c497d5
-Option A LDO,V51,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/ldo-a.pdf,229492,ca03695eb7686738ea81ae3cf375e240ce4f0df105a730ea8aab0330891a8057
+Option A LDO,V51,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/ldo-a.pdf,236566,1cdb13e1854f165cc28171171eada3962fadc32709624ebc3af43816c61996a3
 Option A LDO,V51,3D model,views,https://hw116-byte.github.io/4K-System/presentation/meetings/2026-12-16-v1/assets/models/fpga-ldo-a-v51.glb,4809708,cc66b6f7b19abf58d41424bb838e1aba268c853bcb7a05956db01e329b3dc832
 Option A LDO,V51,Front view,views,https://hw116-byte.github.io/4K-System/reference/ldo-a/top.webp,171974,9657bf2855100370053a84bdf08f57a1acec2d244ecea3a0951aaed2c8698451
 Option A LDO,V51,Back view,views,https://hw116-byte.github.io/4K-System/reference/ldo-a/bottom.webp,137484,aca282b2c473180e4b8a7c43c0b20d808d77cbe10d334cde17171556236b659a
@@ -111,7 +165,7 @@ Option A LDO,V51,140 Frontend contacts,data,https://hw116-byte.github.io/4K-Syst
 Option A LDO,V51,Schematic,design,https://hw116-byte.github.io/4K-System/reference/ldo-a/schematic.pdf,271145,5a7f25767f7e2e311dd828747003d5a4b0f8cfc881b0490e4cea19c85248b6cd
 Option A LDO,V51,KiCad review copy,design,https://hw116-byte.github.io/4K-System/reference/ldo-a/ldo-a-review.zip,537909,5198ecf76cbb1fa4d6b33e1d6c850aa55ee5ef8a3ade8bb017aaeaa619ce57b0
 Option A LDO,V51,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/ldo-a.webp,314506,d812b5a1e6d3a7c9881104d7edcda5d34b4279c020706bf17ddaa9f07e7fd48d
-Option B LDO,V22,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/ldo-b.pdf,268493,33c16335b7274d9e958ad1e92ad0bbb6420b454c6cb310f7438bcb52fed3e4b8
+Option B LDO,V22,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/ldo-b.pdf,276041,55066cad34426d338eee11eaafa6bce8f27eacf9b9df81ce594ade24b6a449e6
 Option B LDO,V22,3D model,views,https://hw116-byte.github.io/4K-System/fab-review/option-b-ldo-v22/3d/models/option-b-ldo-v22.glb,5145308,4a7c1fca8b2ec6d65e8f3f7c83c25b8a2a0d1120bf2229818b656593f0bd98b1
 Option B LDO,V22,Front view,views,https://hw116-byte.github.io/4K-System/reference/ldo-b/top.webp,191264,da1397354d3a28ba04c20ba8c622458bf44379f4d0b3f767a52761b0f51df9bf
 Option B LDO,V22,Back view,views,https://hw116-byte.github.io/4K-System/reference/ldo-b/bottom.webp,171948,b4e4ec6417ee54afc9e62272087881b45563dfe1aecb49b7e792f34e14c77b0a
@@ -126,7 +180,7 @@ Option B LDO,V22,Placement coordinates,package,https://hw116-byte.github.io/4K-S
 Option B LDO,V22,Pin 1 checks,package,https://hw116-byte.github.io/4K-System/boards/option-b-ldo-v22/Fab_review/Option_B_LDO_V22_Pin1_Table.csv,1763,88662c526e7563d9c2ff585338469678d65e53382847b8d23e5cb5849dfabc4a
 Option B LDO,V22,Schematic,design,https://hw116-byte.github.io/4K-System/fab-review/option-b-ldo-v22/schematic.pdf,284185,a00cb0b41f28ef33260874523206d3a4f65d6fd7549472da4471d93459d92fc7
 Option B LDO,V22,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/ldo-b.webp,323998,fe59d06f1199c2550c5e51a3edc0e66f2352e638b1d19db92b3f2d1014ec27cb
-Option B router,V6,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/router.pdf,295981,224371c14acef4977cfcf5bdf11c47f63cee573d0c2a65c27d500fbfb29e64b2
+Option B router,V6,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/router.pdf,303489,86a0477a63f6edec0bb0713b4d3910ae85de0cbf0f90d45956159924e11c33e2
 Option B router,V6,3D model,views,https://hw116-byte.github.io/4K-System/fab-review/option-b-router-v6/3d/models/option-b-router-v6.glb,2803628,9f7c9c7946d0b9d7358f3175b358fd508a7f0337dff0e91e395e6ce2856f25fd
 Option B router,V6,Front view,views,https://hw116-byte.github.io/4K-System/reference/router/top.webp,118762,651fe3f8dda7b5c2b6451c24f64a26403790e22c8c3bde7855330c9fd95777dc
 Option B router,V6,Back view,views,https://hw116-byte.github.io/4K-System/reference/router/bottom.webp,114442,f808d5bcd1e7845dd1e06525011c0fdf04bed0d34681551471150f008c7480b2
@@ -141,7 +195,7 @@ Option B router,V6,Pin 1 checks,package,https://hw116-byte.github.io/4K-System/b
 Option B router,V6,Schematic,design,https://hw116-byte.github.io/4K-System/fab-review/option-b-router-v6/schematic.pdf,157777,cb959ee079d723e565acaf573981c561c853842c357971aee7c611cf6ed1c797
 Option B router,V6,Published 160 contacts,data,https://hw116-byte.github.io/4K-System/boards/Review_V4/Router_160_contacts.csv,12370,1e1a57cb847a863f224900650644fc538c72e9f8baef14e7a9d39465a78d0dbb
 Option B router,V6,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/router.webp,246002,a426029cff3f8b62763b1173d8d1a765523d7c28fbf6e5387c57f8b31758d3de
-ASIC Top Board,V17 · 14 Dec,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/asic-top.pdf,265929,5208dac2812a57abbcd600e26652b45c8313a11f6774e606da49e7f141bcffdd
+ASIC Top Board,V17 · 14 Dec,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/asic-top.pdf,273043,a560ad63c41a69304d5ac73728ca38ac0af568f45ad74192b3510a6f8bee00d5
 ASIC Top Board,V17 · 14 Dec,3D model,views,https://hw116-byte.github.io/4K-System/presentation/meetings/2026-12-16-v1/assets/models/asic-top-v17g.glb,1940072,409d0dbddd6c3ee9677f6c224de17f9d553db2b1965d0c3b34ac9744b6a73373
 ASIC Top Board,V17 · 14 Dec,Front view,views,https://hw116-byte.github.io/4K-System/reference/asic-top/top.webp,165274,8301b3ee7ab5faec3edc23279eb3c28525b228d3e67dfa963bf2faa1c0073ca3
 ASIC Top Board,V17 · 14 Dec,Back view,views,https://hw116-byte.github.io/4K-System/reference/asic-top/bottom.webp,123976,21476d994111ec9e25b9fe85eda675f67c47e2ebd587ebadf74676eb9f0f6728
@@ -150,7 +204,7 @@ ASIC Top Board,V17 · 14 Dec,Component references,data,https://hw116-byte.github
 ASIC Top Board,V17 · 14 Dec,Schematic,design,https://hw116-byte.github.io/4K-System/reference/asic-top/schematic.pdf,112102,b5eefa3db9530b3dacd64daec1daefe7160c96d398cd36c2bd9df305113d3ac9
 ASIC Top Board,V17 · 14 Dec,KiCad review copy,design,https://hw116-byte.github.io/4K-System/reference/asic-top/asic-top-review.zip,1061161,cdcb8cd11130da6a368dbef6d3550e2cb0e8317f5949eaec82061ff3a682b1b1
 ASIC Top Board,V17 · 14 Dec,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/asic-top.webp,262886,5c3b33b2a9a24132ee998c87cfc981cf9ec46c7b7c5f645284d175dd9d77145c
-ASIC Bottom Board,V17 · 14 Dec,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/asic-bottom.pdf,269685,e663468e96fc6f7c0b7ffa92c11993b3637e16fbfc659b0522a05c50769fa7fe
+ASIC Bottom Board,V17 · 14 Dec,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/asic-bottom.pdf,276781,04f437ad6e4fb90f784b061292cfba8861cc1b4d0d6fdbd2ac9333b520622855
 ASIC Bottom Board,V17 · 14 Dec,3D model,views,https://hw116-byte.github.io/4K-System/presentation/meetings/2026-12-16-v1/assets/models/asic-bottom-v17g.glb,1914640,4a6e286dae2b18fd318079c46f0db956828f8e754dbe34be0b7faf0890c93e3f
 ASIC Bottom Board,V17 · 14 Dec,Front view,views,https://hw116-byte.github.io/4K-System/reference/asic-bottom/top.webp,163958,9d08c32afd2b1fc57141dd0a13508df9876d0b2cecd062d1eb38d8e59cb10b33
 ASIC Bottom Board,V17 · 14 Dec,Back view,views,https://hw116-byte.github.io/4K-System/reference/asic-bottom/bottom.webp,134894,02296ff22d6aee7850ee4ddf9494124062e5cc2490a4e6cf3bb8fa3ab2232488
@@ -159,7 +213,7 @@ ASIC Bottom Board,V17 · 14 Dec,Component references,data,https://hw116-byte.git
 ASIC Bottom Board,V17 · 14 Dec,Schematic,design,https://hw116-byte.github.io/4K-System/reference/asic-bottom/schematic.pdf,119228,d9bf164cfb8e9199fcffe3af51903c3d506bfccdc9eea27ee3f6b7e2e19adf67
 ASIC Bottom Board,V17 · 14 Dec,KiCad review copy,design,https://hw116-byte.github.io/4K-System/reference/asic-bottom/asic-bottom-review.zip,1039170,ee6f2333068018361207bd9b62e8c2332e37f3fe200aeaf6b9f178f959b4f3dd
 ASIC Bottom Board,V17 · 14 Dec,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/asic-bottom.webp,245536,12bcda20119bc302f88cbecfca428776fbae7460cb96a564efbb9136607559ad
-Frontend frame,V18 · FPGA V29,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/frame-fe.pdf,268445,d4c505b361b545eb807107f3a85bd4d81c19e5517574bd23cac39d3ceebb6649
+Frontend frame,V18 · FPGA V29,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/frame-fe.pdf,276078,f47a7f0960d9eb4e8c0f3751664c26ecfcb80827c641456b2af8d70bdd7cc9d9
 Frontend frame,V18 · FPGA V29,3D model,views,https://hw116-byte.github.io/4K-System/reference/assets/frame-fe.glb,7013112,2d5f40b3e4de4a0d13dfa058bac6ca54bd3a388171cfa2ee9758ee3e25ef54cf
 Frontend frame,V18 · FPGA V29,Front view,views,https://hw116-byte.github.io/4K-System/reference/frame-fe/top.webp,118514,b4c7cb3e941d00aeda197b73641543d9e9bd46b8665cc727614a971443fc9406
 Frontend frame,V18 · FPGA V29,Back view,views,https://hw116-byte.github.io/4K-System/reference/frame-fe/bottom.webp,91196,84c0e93bb1d3d99b85e66f7bd0bd3c8235253e330a29f36b82db6b59226b9b11
@@ -168,7 +222,7 @@ Frontend frame,V18 · FPGA V29,Component references,data,https://hw116-byte.gith
 Frontend frame,V18 · FPGA V29,Bare V29 schematic,design,https://hw116-byte.github.io/4K-System/reference/frame-fe/schematic.pdf,455797,9088f7b7875d2bf451a01ad401c7a9dd5bbd3a917e751a6a28537f252668dabd
 Frontend frame,V18 · FPGA V29,KiCad review copy,design,https://hw116-byte.github.io/4K-System/reference/frame-fe/frame-fe-review.zip,923001,619c59653992603d9fa00c4880897eb26387ed3f8e10ead45637eb438b78356d
 Frontend frame,V18 · FPGA V29,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/frame-fe.webp,220272,889779ecef6dc68b28b228d074e007ac9dc688e7cc859ecbc326b115d7f361a5
-Option A frame,V20 · LDO V51,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/frame-a.pdf,272285,4a021c1cb797e8454a57131ce097a82a1a1b660e7ef9494ebb239d8955e343c5
+Option A frame,V20 · LDO V51,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/frame-a.pdf,279846,2902ba06f8cbf5c4e6c961385a534c926f090831838f2f763469a74d9334730c
 Option A frame,V20 · LDO V51,3D model,views,https://hw116-byte.github.io/4K-System/reference/assets/frame-a.glb,4725920,fa09714f66877f205323070d762bf58e87532fd608dc63fa4584d82231874068
 Option A frame,V20 · LDO V51,Front view,views,https://hw116-byte.github.io/4K-System/reference/frame-a/top.webp,154360,65572bfe22b224306863f00632417201048c974d1f4104237a122ceb9d69bfd9
 Option A frame,V20 · LDO V51,Back view,views,https://hw116-byte.github.io/4K-System/reference/frame-a/bottom.webp,95684,447d412f59f8a9cca618aa49f9dac5db9bc5619dca092979eeb01f3db9e4a283
@@ -177,7 +231,7 @@ Option A frame,V20 · LDO V51,Component references,data,https://hw116-byte.githu
 Option A frame,V20 · LDO V51,Schematic,design,https://hw116-byte.github.io/4K-System/reference/frame-a/schematic.pdf,271092,1880793747de27d5f50f0dba5f8f82c84a92bae4eaf3d3c9267b95400f7e6f1c
 Option A frame,V20 · LDO V51,KiCad review copy,design,https://hw116-byte.github.io/4K-System/reference/frame-a/frame-a-review.zip,542336,73d7c7add0232f63bec4758560f6d4761e2789ebc1402ac6695f812338f8b560
 Option A frame,V20 · LDO V51,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/frame-a.webp,254096,b35500aec6db9146eeb6dc84151ef8456776be9daf4211f123b3bcb726c02036
-G-chip Direct LDO Carrier,V6,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/direct-g.pdf,202025,8cb69d512c45972829419fe14ad4d85d8983af18003980478ee6e07e21b12cdd
+G-chip Direct LDO Carrier,V6,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/direct-g.pdf,209116,72f8ac1fc6b63e1c18ed56771ae1ba10319cb57595675c9327ed2687f4769195
 G-chip Direct LDO Carrier,V6,3D model,views,https://hw116-byte.github.io/4K-System/fab-review/g-chip-direct-ldo-v6/3d/models/g-chip-carrier-v6.glb,5931856,552dae5c039cda0cee50e2bcf8d17cadc083f9262d30347914a2d1b4517f9794
 G-chip Direct LDO Carrier,V6,Front view,views,https://hw116-byte.github.io/4K-System/reference/direct-g/top.webp,118640,62960f51ed595014eaad76ed67f5b07957abc5b14264d3885849f7b7c9bd1429
 G-chip Direct LDO Carrier,V6,Back view,views,https://hw116-byte.github.io/4K-System/reference/direct-g/bottom.webp,167322,6c1f643a828be20866df074b40286a4ba5a894813def003d736595445a4c6aad
@@ -189,7 +243,7 @@ G-chip Direct LDO Carrier,V6,Assembly BOM,package,https://hw116-byte.github.io/4
 G-chip Direct LDO Carrier,V6,Placement coordinates,package,https://hw116-byte.github.io/4K-System/boards/5_Direct_LDO_Carrier_V6/uploads/Carrier_V6_JLC_CPL.csv,3545,70e6c0b18763469342abedb519ada0965af563ae633f84e8f9009d8ab248adaa
 G-chip Direct LDO Carrier,V6,Schematic,design,https://hw116-byte.github.io/4K-System/fab-review/g-chip-direct-ldo-v6/schematic.pdf,599992,350d9ac3c046578a166c21f99ef4d0ec5d23cd684cc0ebe31b85c9ea64c3340d
 G-chip Direct LDO Carrier,V6,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/direct-g.webp,289208,758e14208ff0cf90a0c975c68f6ca2be7d81d56de5ae93f358121234c1c68985
-G-chip 512 LDO,PCB V1 · assembly V2,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/daughter.pdf,209494,57fb30910a0ae04ab790b59519e9acf7326c5bb7cb978a3ec717d48bb15eb92b
+G-chip 512 LDO,PCB V1 · assembly V2,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/daughter.pdf,189180,aef9c8539c6f4a80eb4a983cd061a23699ae08ca45958c6f7338a83ae43697c5
 G-chip 512 LDO,PCB V1 · assembly V2,3D model,views,https://hw116-byte.github.io/4K-System/reference/assets/daughter.glb,1777828,5330399d4ed05a0c7666d3dee5fb96450c8bc1ccf96c44aa755074e22acf26db
 G-chip 512 LDO,PCB V1 · assembly V2,Front view,views,https://hw116-byte.github.io/4K-System/reference/daughter/top.webp,112104,656a1f8d4d3b08bbc8d93cb3e60bfd43737f96c8d8496b700d8a0e5ac3ddc8ba
 G-chip 512 LDO,PCB V1 · assembly V2,Back view,views,https://hw116-byte.github.io/4K-System/reference/daughter/bottom.webp,94290,c05e42435c2223ea909cda287f220ab6bb719cce7230734aa514837fc8031402
@@ -198,7 +252,7 @@ G-chip 512 LDO,PCB V1 · assembly V2,Component references,data,https://hw116-byt
 G-chip 512 LDO,PCB V1 · assembly V2,Schematic,design,https://hw116-byte.github.io/4K-System/reference/daughter/schematic.pdf,241330,84d965831d97fe6ed204ab7931fe0bcac2a294b2a6d42bc936bb346531e6edac
 G-chip 512 LDO,PCB V1 · assembly V2,KiCad review copy,design,https://hw116-byte.github.io/4K-System/reference/daughter/daughter-review.zip,470871,73cb6a62206cabf5444664885a3920da442650c2999b2b645f9ea055ef942f03
 G-chip 512 LDO,PCB V1 · assembly V2,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/daughter.webp,272182,b1b2c37a1b971a5b674a6fc3cf4f4f14995606ddab2bcd7f505dc2ec28d88b2c
-4K Direct LDO Carrier,V18,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/direct-4k.pdf,260037,9dbb3e418fd5a0042404a095bd22352766b25b1bcfc4a03f52dd33e5c31c8972
+4K Direct LDO Carrier,V18,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/direct-4k.pdf,267591,1ea4b7f1b2208741f7dfc0e6f2909c9bc92d8c3c1d54fc44cf2b67a28f6012f2
 4K Direct LDO Carrier,V18,3D model,views,https://hw116-byte.github.io/4K-System/reference/assets/direct-v18.glb,5045976,6b0623f3ad6881c7864d6210df68321dd68e1d046ee93e8d0ef12753e7b1117b
 4K Direct LDO Carrier,V18,Front view,views,https://hw116-byte.github.io/4K-System/reference/direct-4k/top.webp,164394,84fce5ffc13d43e5fec188b6d0bb16f472e10fbf9586d44501f56cf62fa638dd
 4K Direct LDO Carrier,V18,Back view,views,https://hw116-byte.github.io/4K-System/reference/direct-4k/bottom.webp,247870,f13d3e52f64e900f0c9e703a93c6fb92a24f19f5213d90b7c8d345581a17f2f4
@@ -207,7 +261,7 @@ G-chip 512 LDO,PCB V1 · assembly V2,CAD rendering,views,https://hw116-byte.gith
 4K Direct LDO Carrier,V18,Schematic,design,https://hw116-byte.github.io/4K-System/reference/direct-4k/schematic.pdf,490310,73aecdfc023b6f219f7e7fe2d610cf8d029e5d194588b84825732ac3d806ae45
 4K Direct LDO Carrier,V18,KiCad review copy,design,https://hw116-byte.github.io/4K-System/reference/direct-4k/direct-4k-review.zip,1119592,84094c55f7494be44c6f800767b43ee8b6a150ea1220cc9d8af793e0c4204257
 4K Direct LDO Carrier,V18,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/direct-4k.webp,362174,3e2681c937bcb85360dfaa0d99c0f461f89118e5b2026cfe8c67181261a9521f
-Frontend breakout,V5,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/breakout.pdf,300314,7850bf9fd287dcc20652b65dd815c62974bf7144b775c0337c4b8a4fb9bad320
+Frontend breakout,V5,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/breakout.pdf,307883,41641861f1beaf838ad02628d492b6ad402b966dd210458253479fb6fd2f8e2a
 Frontend breakout,V5,3D model,views,https://hw116-byte.github.io/4K-System/fab-review/frontend-breakout-v5/3d/models/breakout-v5.glb,5869124,1844df3e2091a4a213eac67beb88c9f1619f69556367b0f8dc7119e14b0083a1
 Frontend breakout,V5,Front view,views,https://hw116-byte.github.io/4K-System/reference/breakout/top.webp,306820,aff452db3b31494face736d72abb5b17d17962f367fc156541a90d49471b11ea
 Frontend breakout,V5,Back view,views,https://hw116-byte.github.io/4K-System/reference/breakout/bottom.webp,181226,f0ddfb3bc01fa6d324b64b535357dc73aef7c012a2be3aed157dde553e24b787
@@ -219,7 +273,7 @@ Frontend breakout,V5,Assembly BOM,package,https://hw116-byte.github.io/4K-System
 Frontend breakout,V5,Placement coordinates,package,https://hw116-byte.github.io/4K-System/boards/8_Frontend_Breakout_Board_V5/order_V6/Frontend_Breakout_V5_CPL_JLC.csv,712,cad5feb19bee79d8e30ca053d846178bfaa9f2940cdfdc89bfee020f88f13230
 Frontend breakout,V5,Schematic,design,https://hw116-byte.github.io/4K-System/fab-review/frontend-breakout-v5/schematic.pdf,334516,35b35217b68424c852225fbd9d0eb550d6b94b442f7d08ab63aea64d0e992dc8
 Frontend breakout,V5,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/breakout.webp,319604,9d8493fca16d31877cae780bad2dd96a44cdd2a389e14e5f1fc393295de2ba36
-4K simulator carrier,V2,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/sim-carrier.pdf,216677,89583711b25df4e01b569e5cabb8e054ce151d3e069e9fa4f63fbf6fb1db7f86
+4K simulator carrier,V2,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/sim-carrier.pdf,223806,97d8a3daa2ca76b37bbe782598e6ca2a4e75a283655cea0bed0d1617e43cf51b
 4K simulator carrier,V2,3D model,views,https://hw116-byte.github.io/4K-System/fab-review/4k-simulator-carrier-v2/3d/models/sim-carrier-v2.glb,7435380,5af08575d29b14ab8444698846029f1240a87f584932731a0df5ee4abd887e68
 4K simulator carrier,V2,Front view,views,https://hw116-byte.github.io/4K-System/reference/sim-carrier/top.webp,161050,de3a05b9b3f7d852ca0bcade6de4d72e161af5ceed5de1d6e75e5584314b63af
 4K simulator carrier,V2,Back view,views,https://hw116-byte.github.io/4K-System/reference/sim-carrier/bottom.webp,191582,a32de784668a1a003999a05d123a6bb5f18ebe2d5567f883d8fe30d4cb959a97
@@ -233,7 +287,7 @@ Frontend breakout,V5,CAD rendering,views,https://hw116-byte.github.io/4K-System/
 4K simulator carrier,V2,Pin 1 checks,package,https://hw116-byte.github.io/4K-System/boards/9_4K_Simulator_Carrier_V2/order_V1/Sim_Carrier_V2_Layout_V2_Pin1_Table.csv,7585,72d0396b84b0d9a10061be9c410b7e50633b93b84921dce7a0ca82fff9f05b7a
 4K simulator carrier,V2,Legacy link map V1,package,https://hw116-byte.github.io/4K-System/boards/9_4K_Simulator_Carrier_V2/pins/Sim_Carrier_V1_link_map_V1.csv,7013,22200fdf2fcc8bb520f013cc6b3e0a0e6e9ee9a1bda0bd42509cf6a9dfd3ed8d
 4K simulator carrier,V2,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/sim-carrier.webp,298142,d0f67f6d99ca3cd3387419d53623bcc54489a182ae39f144ec44c350947b0aa8
-Simulator routing board,V2,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/sim-routing.pdf,346893,be25796bd5c3bfb063162c6c8eb4bf860948b6581a3ab86b6d442f5dadd4fe52
+Simulator routing board,V2,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/sim-routing.pdf,354549,a334d36523db1db7d59672ab60c7abf2edc32df0828946fe8f8af5b6d618164a
 Simulator routing board,V2,3D model,views,https://hw116-byte.github.io/4K-System/fab-review/simulator-routing-board-v2/3d/models/sim-routing-v2.glb,3828980,60cf6fdc110b7e7bfb53d23c0f2047c474c3b5621d28b4c9dc748771f660e8d3
 Simulator routing board,V2,Front view,views,https://hw116-byte.github.io/4K-System/reference/sim-routing/top.webp,85798,291018ac3b85eb10debdbc359b52cb78bcb451c5c5ee87d7992e70773fdbc2e7
 Simulator routing board,V2,Back view,views,https://hw116-byte.github.io/4K-System/reference/sim-routing/bottom.webp,86220,33044c2ed100ae07e0895fbb42ad873ba9640d855ab1179d5fbbb1b4f307bd08
@@ -246,7 +300,7 @@ Simulator routing board,V2,Placement coordinates,package,https://hw116-byte.gith
 Simulator routing board,V2,Schematic,design,https://hw116-byte.github.io/4K-System/fab-review/simulator-routing-board-v2/schematic.pdf,297818,ae34a95a0408bee546bc2fd195cf92b1e03c33f59556c001afb1dc6f7f623a6b
 Simulator routing board,V2,Fixture contact paths,data,https://hw116-byte.github.io/4K-System/reference/files/simulator.csv,11699,1fcd83c1feaec2bb8208821eb27d3b16e351027bfd3b5b5a2d23f75a6c39a748
 Simulator routing board,V2,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/sim-routing.webp,268026,fac1d74f2a4fe1ff9580af8c88f361954798e7278dd4358c4b4611acd6280ecc
-Wireless backpack,V1,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/wireless.pdf,215633,dfe4828f707173b54b9c3e1082ac11b1925e5b073876d07c3c80a7beb5991113
+Wireless backpack,V1,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/wireless.pdf,223183,5f85c9e8e3304b380b911b4800c9b6be75551c9167d2539c3a5140e75f9d936f
 Wireless backpack,V1,3D model,views,https://hw116-byte.github.io/4K-System/wireless/models/backpack-v1.glb,8362124,69fccb721e9fc9f7d6c3ba065ba33bb773951a77d0dec212cebb747af847d27d
 Wireless backpack,V1,Front view,views,https://hw116-byte.github.io/4K-System/reference/wireless/top.webp,136884,a85cf560f3cc464b448e8ac50beb93c9733c5944edbc956538488d9c59037e11
 Wireless backpack,V1,Back view,views,https://hw116-byte.github.io/4K-System/reference/wireless/bottom.webp,62784,de9eb24665db12f6541035e3c62284f3c71aad49177f714765a1024f52028eb3
@@ -256,7 +310,7 @@ Wireless backpack,V1,Schematic,design,https://hw116-byte.github.io/4K-System/wir
 Wireless backpack,V1,KiCad project,design,https://hw116-byte.github.io/4K-System/wireless/Wireless_Backpack_V1_KiCad.zip,436083,ac16804aff5b22652475eb63a1a0270b1f233751208fbc18e7e7c04bb47c53a5
 Wireless backpack,V1,Assembly BOM,package,https://hw116-byte.github.io/4K-System/wireless/Wireless_Backpack_V1_BOM.csv,2478,0ddf96fad1c582bc8748d4583e603df56f5499cc11cd7e4f201f17a394cd5a4a
 Wireless backpack,V1,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/wireless.webp,276432,75883a8700060cbbeef7a2fb081a85d44118b5a95e13cf71944bbf4934aa2995
-Wireless 2K chip card,V1,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/radio-card.pdf,314901,7a2ba55b9c13f7680b8fc33da38025522ec989bb427b90449620a9d65acf8e46
+Wireless 2K chip card,V1,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/radio-card.pdf,322514,9a2d79c2fb282af3dfd37d116130de67c488815174b92fd65aaafdc1576169b6
 Wireless 2K chip card,V1,3D model,views,https://hw116-byte.github.io/4K-System/reference/assets/radio-card.glb,1323732,90d8a6b720dbac416b8029580afcab6f9a13bebe3cccd400e2cc7b2edefd0866
 Wireless 2K chip card,V1,Front view,views,https://hw116-byte.github.io/4K-System/reference/radio-card/top.webp,196292,d9deed01523d857ba4a5a06eafffd34c175432d346781380351893e78a146ed0
 Wireless 2K chip card,V1,Back view,views,https://hw116-byte.github.io/4K-System/reference/radio-card/bottom.webp,156004,7b9e4dd17bf1cc81b8dde3afa5526dca123a983734afe16b58cf0a229ca80036
@@ -265,7 +319,7 @@ Wireless 2K chip card,V1,Component references,data,https://hw116-byte.github.io/
 Wireless 2K chip card,V1,Schematic,design,https://hw116-byte.github.io/4K-System/reference/radio-card/schematic.pdf,246157,7a1a9094089c5b19126765a33cd7cb00c24f20c8d5534ff50c8d5ba3dcd7b31e
 Wireless 2K chip card,V1,KiCad review copy,design,https://hw116-byte.github.io/4K-System/reference/radio-card/radio-card-review.zip,981826,a043d0f1818b51786e59f13c3ced060a982aa697b45aa50257610ce0d3cc4270
 Wireless 2K chip card,V1,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/radio-card.webp,253938,872596f7bce1e0bcf0eb826c32802ab68f59697aa6287d0ad4fa68ca764e2edb
-Wireless 2K logic board,V1,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/radio-logic.pdf,236414,52d9c0954631c38560001cc096894ff965d357840d2e05127467b94aff190f4b
+Wireless 2K logic board,V1,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/radio-logic.pdf,243533,343bcf790aa1cb0ed81edaf3dd50bb4f063babaacd8fe0f49923bc0bf78c154c
 Wireless 2K logic board,V1,3D model,views,https://hw116-byte.github.io/4K-System/reference/assets/radio-logic.glb,5567412,86e6b16c208800fc7be1fd31ce52515dcc80f167463927f53a9afed564499d45
 Wireless 2K logic board,V1,Front view,views,https://hw116-byte.github.io/4K-System/reference/radio-logic/top.webp,182140,fd81cb4ada0412bacf099d06a9fc454effd3c124e8aa1efa6e4079c9e02f3be7
 Wireless 2K logic board,V1,Back view,views,https://hw116-byte.github.io/4K-System/reference/radio-logic/bottom.webp,162560,22f6cd390fb1bd6a004b186a3f2b82aa058dab82349e6400382499babed2c9e2
@@ -274,7 +328,7 @@ Wireless 2K logic board,V1,Component references,data,https://hw116-byte.github.i
 Wireless 2K logic board,V1,Schematic,design,https://hw116-byte.github.io/4K-System/reference/radio-logic/schematic.pdf,453633,e5cd4f7414de5903b0ac5d170fd7844db0b7c594d974dd3183edf3448b6f1243
 Wireless 2K logic board,V1,KiCad review copy,design,https://hw116-byte.github.io/4K-System/reference/radio-logic/radio-logic-review.zip,793345,358720a8bae5887d3c5eba164a078e735a7e87170591da323fcb84b11fcf7f11
 Wireless 2K logic board,V1,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/radio-logic.webp,276748,3c40709fff72265d3764b1aa6b9d3b25070f4bb2d18f3b321bb2feced1615272
-Backend Box,V21 · rounded floor,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/case.pdf,159426,d68be41a0a308e6c81fd5636add4515a4a18fe8a7317858036e44a44578d0f5d
+Backend Box,V21 · rounded floor,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/case.pdf,166569,5deade361c8e50dc45f970496e17562fe16892428300ee9de01a8577162a2463
 Backend Box,V21 · rounded floor,3D model,views,https://hw116-byte.github.io/4K-System/reference/assets/case-v21.glb,1202356,78eea8c838c50da42569c987ad760bb16ea9b515eb0dcded3e4d8091871616ce
 Backend Box,V21 · rounded floor,Complete bench kit,design,https://hw116-byte.github.io/4K-System/reference/files/Backend-Box-V21.zip,4906908,2acbcdcf86f5f17c1b6b2592165e3ce21b584d953b252d3d6738330446fa7cea
 Backend Box,V21 · rounded floor,Seated assembly,design,https://hw116-byte.github.io/4K-System/reference/files/case/V21-assembly.step,1742758,e5c1d2cb51334954f4588b2121bbafa616b3b6329622631f584ca99609d832dc
@@ -285,18 +339,18 @@ Backend Box,V21 · rounded floor,Section drawing,design,https://hw116-byte.githu
 Backend Box,V21 · rounded floor,Offline slide viewer,design,https://hw116-byte.github.io/4K-System/reference/files/case/V21-offline.html,4242921,d3d57cbec34165cb84bbb488ba970595ab4eb0600fbca157e9bc92c68e14abbd
 Backend Box,V21 · rounded floor,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/case.webp,265586,6f55a7c0e6586de61bf52c5980744964ad317221343a84776c55daab6dc25cee
 Backend Box,V21 · rounded floor,Six-part assembly,views,https://hw116-byte.github.io/4K-System/reference/assets/studio-open2.webp,285280,7af39e4b1806d339a17c5e30a1cfbfc0a585f7318e244cd80ac51a3fff119675
-Backend Box,V20 · flush snap,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/case-v20.pdf,177699,39a1ecdd6eeda5dbac58275630ecec97fb0c6d6ce82e698caf09434ad270bd47
+Backend Box,V20 · flush snap,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/case-v20.pdf,185316,548e1caf758b031bf955bb888dc48e547722fa68a65573b3a5f19c0bff3b25a0
 Backend Box,V20 · flush snap,3D model,views,https://hw116-byte.github.io/4K-System/reference/assets/case-v20.glb,434832,3fa630c4b9b65e8a32bde9bc523d0fd573f24112399b0001fcfb2976feebc3bd
 Backend Box,V20 · flush snap,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/case-v20.webp,258700,d9e01ce376e143271623fa6bc5417d89decda68b65ec9da0375f119735543840
-Backend Box,V19,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/case-v19.pdf,174789,40d4754dc68cec9525bc3cafa38ba8d9978120e27385b0a93e16948647c56625
+Backend Box,V19,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/case-v19.pdf,183136,32d74099703547bea83c372a235fe0f4d971d725696a06963258b7523c52f806
 Backend Box,V19,3D model,views,https://hw116-byte.github.io/4K-System/presentation/meetings/2026-11-11-v1/assets/overview-3d/assets/backend-box-v19.glb,280980,c2e25df6a6becc4e09d52d20831168b1609237cf789bb97f59e2f9e74051d7f2
 Backend Box,V19,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/case-v19.webp,236622,3ee98b1205e7a58f1ac32eb74f2b0021042d3cf7d97361034c389317864a02d5
-Backend Box,V10 concept,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/case-v10.pdf,157569,b51ec24299c3521de4503760737757a851df966508405fdb564296808325d084
+Backend Box,V10 concept,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/case-v10.pdf,165887,9ee302869554bf274e0b1c0eb009041eeb7c9b21a256025f74ceb61c37a6690b
 Backend Box,V10 concept,3D model,views,https://hw116-byte.github.io/4K-System/enclosure/backend-box-v10-pocket-cable-end.glb,3601020,e2f460167ab1cad4c751814e173c577adc86459279f922ff8aa8e1286157fd5c
 Backend Box,V10 concept,Original V10 CAD set,design,https://hw116-byte.github.io/4K-System/enclosure/downloads/Backend_Box_V10_3D.zip,5589285,92abd360138d8546c4196b6c2ced2aec13ccfdcc97de302343212e317826f773
 Backend Box,V10 concept,Cable-end assembly,design,https://hw116-byte.github.io/4K-System/enclosure/downloads/Backend_Box_V10_pocket_cable_end_assembled.step,970272,15b1614f2b1cdeac005e25f17063f61aaef5554f419a3cabc0805a6247818065
 Backend Box,V10 concept,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/case-v10.webp,168090,84074de1304b16f00eaf594ec5dc9c1651004b635f7806dcf8e606e747d2ae12
-Three-site LDO,V4,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/site-v4.pdf,329729,bf3292d681888fcfe7bc8f058a9bae2a88d1ccaae4137485344b83ca6712f1bc
+Three-site LDO,V4,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/site-v4.pdf,338098,35b19cc11382ede9ba2e135f1afed63f88ad7288cf24c5974a475e456dea6d77
 Three-site LDO,V4,3D model,views,https://hw116-byte.github.io/4K-System/reference/assets/site-v4.glb,1228064,ac82ee878b9e4a4bc8a28b218b3183d337b0cd7e01e0700e5a98ff44cc54b10c
 Three-site LDO,V4,Front view,views,https://hw116-byte.github.io/4K-System/reference/site-v4/top.webp,272184,3075eb823412fdd56bdd7eea1a1727fac2a6ad414db717ea37b4c8547be6f9cb
 Three-site LDO,V4,Back view,views,https://hw116-byte.github.io/4K-System/reference/site-v4/bottom.webp,252104,43ff1a486e23f2204a21f3d128c2dd85d0c927c106a8b01aaeda98bcc7b41c8a
@@ -307,7 +361,7 @@ Three-site LDO,V4,Schematic,design,https://hw116-byte.github.io/4K-System/refere
 Three-site LDO,V4,KiCad review copy,design,https://hw116-byte.github.io/4K-System/reference/site-v4/site-v4-review.zip,436730,e01fde43ec69b6e49911e4750464a5a950b649b9656c86ca8dc3785fdb6d07c9
 Three-site LDO,V4,LDO to flex · 3 ports,data,https://hw116-byte.github.io/4K-System/reference/files/ldo-flex.csv,4270,5cceda8951b6f03226731874a05a1d7fc85edbbc552b786f522513aceae127ad
 Three-site LDO,V4,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/site-v4.webp,315956,3711ccd3a64c88b262b9feba2da45dfcfbd374b952efd3a77aa2845b57be5296
-Frontend FPGA,V27 · Frame V16,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/frontend27.pdf,338645,27d3a5b78e2977239a954ae3aeabf7e3c5eb09fad98bf013271a04ae2c22b1be
+Frontend FPGA,V27 · Frame V16,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/frontend27.pdf,346701,3b86064f0c88abd7fec7007b6856f3335ac49d124ce245a049544019367b0098
 Frontend FPGA,V27 · Frame V16,3D model,views,https://hw116-byte.github.io/4K-System/fab-review/frontend-v27/3d/models/frontend-v27.glb,12765776,031963d24589c7d1efdde4acef968ffcebb72f0329f36ecc00a00ff9efae89c1
 Frontend FPGA,V27 · Frame V16,Front view,views,https://hw116-byte.github.io/4K-System/reference/frontend27/top.webp,237936,46638f11e2b7432703f5758ee64319044b2adce81ebd9628febc547aa1e6258a
 Frontend FPGA,V27 · Frame V16,Back view,views,https://hw116-byte.github.io/4K-System/reference/frontend27/bottom.webp,183474,455ac8d8da09528bd856c5621f3af1fca6812ef1a32cc927c7758884df5158cc
@@ -322,7 +376,7 @@ Frontend FPGA,V27 · Frame V16,Placement coordinates,package,https://hw116-byte.
 Frontend FPGA,V27 · Frame V16,Pin 1 checks,package,https://hw116-byte.github.io/4K-System/boards/frontend-v27/order_frame_V16/Frontend_14L_V27_Frame_V16_Pin1_Table.csv,1146,d96f6173bc6e650ef616835f8093c4e5032d706eb382e649f367e639ce4ef594
 Frontend FPGA,V27 · Frame V16,Schematic,design,https://hw116-byte.github.io/4K-System/fab-review/frontend-v27/schematic.pdf,1144246,30cbae5d7e1f4792833c06eccf17a93509299d8493531a9ea2209d2a4e5d6b51
 Frontend FPGA,V27 · Frame V16,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/frontend27.webp,301554,4d3bdaea61b03562f73f0c272e48cf033b20b4d0389b613b1d9867c225792121
-Option A LDO,V50 · Frame V19,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/ldo-a50.pdf,268953,674331825ccb6c73e17efa2622d8acfd24a98bcad09b39ac43e531fc62ebd372
+Option A LDO,V50 · Frame V19,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/ldo-a50.pdf,277033,40d8595f5f3765c5b4ac398434817fdda8b44bd5f679728006924003465b667d
 Option A LDO,V50 · Frame V19,3D model,views,https://hw116-byte.github.io/4K-System/fab-review/fpga-ldo-a-v50/3d/models/fpga-ldo-a-v50.glb,4809368,d5a064e0648b211e94b522b5290dd7f4a9cbc45f6e14cd01c4299585a336db4f
 Option A LDO,V50 · Frame V19,Front view,views,https://hw116-byte.github.io/4K-System/reference/ldo-a50/top.webp,164750,fdb4fc93d4a2bfe0ce4c6b29cce3c458969aed91a80e49d9d660a42ae122cd87
 Option A LDO,V50 · Frame V19,Back view,views,https://hw116-byte.github.io/4K-System/reference/ldo-a50/bottom.webp,139812,a091524a84cbbf610ea537da5b12d5991b87627254b6464518dc29d1261d98e9
@@ -336,7 +390,7 @@ Option A LDO,V50 · Frame V19,Assembly BOM,package,https://hw116-byte.github.io/
 Option A LDO,V50 · Frame V19,Placement coordinates,package,https://hw116-byte.github.io/4K-System/boards/3_FPGA_LDO_Option_A_V50/Test_Pad_Plan_B_Layout_V50_Frame_V19/order_frame_V19_Plan_B/FPGA_LDO_A_V50_Frame_V19_CPL_JLC.csv,3255,a94882cc1c329f203cb692c6fef065e6dc9b85617a2838f9e410639bd4115647
 Option A LDO,V50 · Frame V19,Schematic,design,https://hw116-byte.github.io/4K-System/fab-review/fpga-ldo-a-v50/schematic.pdf,270206,aa261b7c9b1356ff53831e3542a908066e5965805da0d844a7abc28ff4aca921
 Option A LDO,V50 · Frame V19,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/ldo-a50.webp,301546,8d44b6b51334a7de85111f9c2b5c3acf899faa0f72c7c26d27735b9982ed7c31
-ASIC Top Board,V17 · 13 Dec,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/asic-top-ref.pdf,314559,6cb144ea56a89c523ad41320b8a00b0080ed2d54e8af52a86f4a005cb87e4aaf
+ASIC Top Board,V17 · 13 Dec,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/asic-top-ref.pdf,322655,58d79adc7cdb3a89d66df03a8b140d4611e64fe30adea57cce0ba18c56179533
 ASIC Top Board,V17 · 13 Dec,3D model,views,https://hw116-byte.github.io/4K-System/fab-review/asic-top-v17/3d/models/asic-top-v17.glb,1935196,6ac8ef32e9e0abcef7290b8f54320792bceeffaa76a39968a1434bb670dd43ef
 ASIC Top Board,V17 · 13 Dec,Front view,views,https://hw116-byte.github.io/4K-System/reference/asic-top-ref/top.webp,156548,f1da9b3565cc9f8a277c075ed19b5b4f1ae8e10dea2a24b4b7736dfbb68552be
 ASIC Top Board,V17 · 13 Dec,Back view,views,https://hw116-byte.github.io/4K-System/reference/asic-top-ref/bottom.webp,125284,8bd5e53c693fe9a6227cab5f2c74e7bce2b4fb05d816ebb9722488e3d9b35c8d
@@ -348,7 +402,7 @@ ASIC Top Board,V17 · 13 Dec,Assembly BOM,package,https://hw116-byte.github.io/4
 ASIC Top Board,V17 · 13 Dec,Placement coordinates,package,https://hw116-byte.github.io/4K-System/boards/4_ASIC_Boards_V17/fab_HOLD/ASIC_Top_Board_V17_CPL.csv,1570,29bb1a7144d604b648d90711e740add7af94815741262ad14aeaeff5a067954e
 ASIC Top Board,V17 · 13 Dec,Schematic,design,https://hw116-byte.github.io/4K-System/fab-review/asic-top-v17/schematic.pdf,413721,1b88917592095f886bd6c67b1fdec7dc9969554fa0965d8c82f19b5a0ab2c37c
 ASIC Top Board,V17 · 13 Dec,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/asic-top-ref.webp,262266,b08ded67cc6177e04216fc3fcdde354bfeb4a986c14516603f85bf69bffdc55a
-ASIC Bottom Board,V17 · 13 Dec,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/asic-bottom-ref.pdf,324097,3578bfa5b4a61d9d024d82b2ef0120b949d91e637d06da32064c60ef7f6aa7b9
+ASIC Bottom Board,V17 · 13 Dec,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/asic-bottom-ref.pdf,332184,b990efc0c478e1f3890af451f2227c09fd31b34a8c537ea98e01ae7e15678190
 ASIC Bottom Board,V17 · 13 Dec,3D model,views,https://hw116-byte.github.io/4K-System/fab-review/asic-bottom-v17/3d/models/asic-bottom-v17.glb,1909760,e09fb2cd4ab1d96b1c328f0c74720d1b103320833c2f38e575c905debf0a399c
 ASIC Bottom Board,V17 · 13 Dec,Front view,views,https://hw116-byte.github.io/4K-System/reference/asic-bottom-ref/top.webp,159312,f8dbbaec11084c5054fc448796f91793118fbb800fc1e383907d7dc286e6fc0d
 ASIC Bottom Board,V17 · 13 Dec,Back view,views,https://hw116-byte.github.io/4K-System/reference/asic-bottom-ref/bottom.webp,138516,6661a30006acbb2abe9fa27c55576a7d7ab3cb294b493b82a6375cf235a09a34
@@ -360,7 +414,7 @@ ASIC Bottom Board,V17 · 13 Dec,Assembly BOM,package,https://hw116-byte.github.i
 ASIC Bottom Board,V17 · 13 Dec,Placement coordinates,package,https://hw116-byte.github.io/4K-System/boards/4_ASIC_Boards_V17/fab_HOLD/ASIC_Bottom_Board_V17_CPL.csv,1570,d50f760aa08a920acb600798e30bed4d9e13b36bd86501622a6591bd0b275421
 ASIC Bottom Board,V17 · 13 Dec,Schematic,design,https://hw116-byte.github.io/4K-System/fab-review/asic-bottom-v17/schematic.pdf,420587,a8370778e59c0a273fcbe1819e43d3f76b3f9a6bcf2fbaea15949ed44b345ddc
 ASIC Bottom Board,V17 · 13 Dec,CAD rendering,views,https://hw116-byte.github.io/4K-System/reference/assets/asic-bottom-ref.webp,244140,a83eb4b11368e86d8926e52d65d4f4069fce5780cbfab24f345e79d37dab2e64
-4K Direct LDO Carrier,V17,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/direct17.pdf,270704,80af9c290103d7cb4db958e86a0cf58ef4a579c385a71494e7de832ee07cfe7e
+4K Direct LDO Carrier,V17,Datasheet,sheet,https://hw116-byte.github.io/4K-System/reference/docs/direct17.pdf,278805,063ea93b94502becc0e9f1b41b10a6f7fb801a8199f7050ab15d171320ab470f
 4K Direct LDO Carrier,V17,3D model,views,https://hw116-byte.github.io/4K-System/fab-review/4k-direct-ldo-v17/3d/models/4k-direct-ldo-v17.glb,9511944,d2c9872a6090d3fbb448459b321507610d8c54d310061be4a33b64fae04fd2e8
 4K Direct LDO Carrier,V17,Front view,views,https://hw116-byte.github.io/4K-System/reference/direct17/top.webp,163904,3f2fced829669bbe268d42d82cfcd99cfd7aa02b07f2cb6814ff4593ea96145a
 4K Direct LDO Carrier,V17,Back view,views,https://hw116-byte.github.io/4K-System/reference/direct17/bottom.webp,248160,35d407d41fb9b9d9c34f0b59293279e049d5f5d651fda8d071d20ff4a3f0e5c8

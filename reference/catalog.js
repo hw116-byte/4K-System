@@ -1,5 +1,7 @@
 'use strict';
 (()=>{
+ // WebKit can cancel the document before inserting a body on legacy deep links.
+ if(!document.body)return;
  const one=s=>document.querySelector(s),list=s=>[...document.querySelectorAll(s)];
  const base=new URL(one('#finder')?.dataset.base||document.body.dataset.base||'./',location.href);
  const route=dest=>new URL(dest,base);

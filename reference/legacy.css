@@ -71,3 +71,16 @@ body:has(#finder[open]){overflow:hidden}
  dialog#finder{inset:12px auto auto 50%;width:95vw}
 }
 @media print{#site-nav,#finder{display:none!important}}
+@media screen{
+ #site-nav .logo4{gap:8px;white-space:nowrap;font-size:17px}
+ #site-nav .logo4 i{display:flex;align-items:center;justify-content:center;width:24px;height:24px;line-height:1}
+ #site-nav .logo4 i img{display:block;width:24px;height:24px}
+ #site-nav .nav-in{max-width:1160px}
+ #site-nav details>div{max-height:78dvh;overflow:auto}
+}
+@media screen and (max-width:960px){
+ #site-nav #quickopen{margin-left:auto}
+ #site-nav details.more{margin-left:0}
+ #site-nav nav{display:none}
+ #site-nav .compact{display:block}
+}
