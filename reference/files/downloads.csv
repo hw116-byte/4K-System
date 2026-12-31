@@ -1,6 +1,6 @@
 ﻿Hardware,Revision,File,Scope,Link,Bytes,SHA-256
 System,V2,Complete handbook,design,https://hw116-byte.github.io/4K-System/reference/files/Hardware-Handbook-V2.pdf,8291980,89a46440840b88816cb933d71a5b679b246ffbc873a281f321a3665925a67533
-System,V2,Offline library,design,https://hw116-byte.github.io/4K-System/reference/files/Hardware-Library-V2.zip,21662498,2ce26beb6e1aebd57c153c9c8a525336de0e6e8532012fd212fc9605cf5f4e9c
+System,V2,Offline library,design,https://hw116-byte.github.io/4K-System/reference/files/Hardware-Library-V2.zip,21684163,e2ccfd6429d87afe7643a9d23259e6a597984af4ac9850a4d4a1edeba0d54931
 System,V2,FPGA First Run V1,design,https://hw116-byte.github.io/4K-System/reference/files/FPGA-First-Run-V1.zip,314858,263f983f1e232d6d2d5748bdd2dd861a0cbff656d6e0d617906db08bb97ff139
 System,V2,Backend Box V21 kit,design,https://hw116-byte.github.io/4K-System/reference/files/Backend-Box-V21.zip,4906908,2acbcdcf86f5f17c1b6b2592165e3ce21b584d953b252d3d6738330446fa7cea
 System,V2,Bench quick sheet,design,https://hw116-byte.github.io/4K-System/reference/docs/first-run.pdf,142881,928d5c7cb1bb9583b6ddf2de1ccbf768d00458447298d2d33d4ed5f3e0c3bd01
@@ -13,28 +13,31 @@ System,V2,Fillable bench record,design,https://hw116-byte.github.io/4K-System/re
 System,V2,Three-site power estimate,design,https://hw116-byte.github.io/4K-System/reference/docs/power-guide.pdf,154522,eaf43effd98cf16b8a19e4ea657f350b458337f586ac3a0713df39651013c63e
 System,V2,Three sites and 4K,design,https://hw116-byte.github.io/4K-System/reference/docs/systems.pdf,302826,d61c3de6ca6cf2300305c706e8accb33fe8ab583563580d01fd02e30c50d2a22
 System,V2,"Direct, wireless and NR22",design,https://hw116-byte.github.io/4K-System/reference/docs/alternate.pdf,325616,d037de3297f0cd46d3da963bbbc3666dd8609d7ad2b7f3c35c3b98876ab013ff
-System,V2,Offline bench lookup,design,https://hw116-byte.github.io/4K-System/reference/files/Bench-Lookup.html,1294463,582da1953b1563bda121091ad9e655cbb1103cd9d2dc2c0f0b846d7e583b7b34
+System,V2,Offline bench lookup,design,https://hw116-byte.github.io/4K-System/reference/files/Bench-Lookup.html,1392508,ec4e4704b72ece4ffc15a64aa7bd1bd24a0acff337a4e4a973ec172292372854
 4K Headstage A,V2,Design sheet,system,https://hw116-byte.github.io/4K-System/reference/docs/system-4k-a.pdf,350102,c57ab02978c0cce01087f96171ba9e7ffff466c1d753550ee6cf3eb4c96db3cf
-4K Headstage A,V2,Review pack,system,https://hw116-byte.github.io/4K-System/reference/files/4k-a-V2.zip,2205539,7254f49c0c5b98b4c9e93e72bdbedd6481bf642556d38ac400fb5c7a36c45cd1
+4K Headstage A,V2,Review pack,system,https://hw116-byte.github.io/4K-System/reference/files/4k-a-V2.zip,2208407,749aacd55f69f9f7774ea2394820fcf0b9cdaad7d982c742b2a9c828f13f6194
 4K Headstage A,V2,Frontend contacts,system,https://hw116-byte.github.io/4K-System/reference/ldo-a/frontend-map.csv,6565,6beff2ab12ce6953c1bc91717fe479e9f7b8f771b36961b1598b225486c0739a
 4K Headstage A,V2,Paired connector contacts,system,https://hw116-byte.github.io/4K-System/reference/files/interfaces/4k-a.csv,108120,c446d068cbb5fa62d9230c98eec728a487db4cf4d5c70907871519b33ae8b639
+4K Headstage A,V2,D1–D8 and READ paths,system,https://hw116-byte.github.io/4K-System/reference/files/signals/4k-a.csv,49002,981447d697dd84ea62d720854503e93046da00cde72091a341b7446493217443
 4K Headstage A,V2,P3 cable pairs,system,https://hw116-byte.github.io/4K-System/reference/files/link.csv,4519,e74c13119d8e04b861bff6ef29d469e6608f871afcf3ea6926c1e0002a79f83e
 4K Headstage A,V2,Stack illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/four-a.webp,246000,bb20df0e7ad2a53c97351bcfefd3621588d427898252eae801f23a5771ac614a
 4K Headstage A,V2,Exploded illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/four-a-parts.webp,279520,0ff2db5e517966ab1d314608687fe47cca3a6601c43f91c53e49cf9c056c86b0
 4K Headstage A,V2,With FPGA illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/four-a-link.webp,241828,f7f1dc0158e6b73bae419e1dce1e3c6c1a476fe380ebb65b6f5f0a98d5a8e720
 4K Headstage B,V2,Design sheet,system,https://hw116-byte.github.io/4K-System/reference/docs/system-4k-b.pdf,349379,d7b904eb7824929f8e29ea13331952804c83ce2bde69274872fa83d62dc0c61c
-4K Headstage B,V2,Review pack,system,https://hw116-byte.github.io/4K-System/reference/files/4k-b-V2.zip,2523221,782f9fb887738a1d173590fe86b1ae1cd38f7689aafcf68f3edd6296e7eab53a
+4K Headstage B,V2,Review pack,system,https://hw116-byte.github.io/4K-System/reference/files/4k-b-V2.zip,2526668,3a3210c60f458c0cded20d1d6ac6e49b14c7c5dfbc71050efce1b4ef34a54a4a
 4K Headstage B,V2,Frontend contacts,system,https://hw116-byte.github.io/4K-System/reference/ldo-b/frontend-map.csv,6575,cbbbb35c97b781fc79ead8d2bbd499b4be3fb985eb82d5772599c522735349c2
 4K Headstage B,V2,Paired connector contacts,system,https://hw116-byte.github.io/4K-System/reference/files/interfaces/4k-b.csv,149544,b14f97afaf4fd6e0db82828bd840efa50f47ffb99db040efbc1334c538429ab8
+4K Headstage B,V2,D1–D8 and READ paths,system,https://hw116-byte.github.io/4K-System/reference/files/signals/4k-b.csv,63858,749dfe48e6cd4c414b2156fc955acecdd1a8dcad8bfc6479aa035870c814a94b
 4K Headstage B,V2,P3 cable pairs,system,https://hw116-byte.github.io/4K-System/reference/files/link.csv,4519,e74c13119d8e04b861bff6ef29d469e6608f871afcf3ea6926c1e0002a79f83e
 4K Headstage B,V2,Router contacts,system,https://hw116-byte.github.io/4K-System/boards/Review_V4/Router_160_contacts.csv,12370,1e1a57cb847a863f224900650644fc538c72e9f8baef14e7a9d39465a78d0dbb
 4K Headstage B,V2,Stack illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/four-b.webp,216330,4b91afa53c1854e2bc34dab88db69fa1d7f3feff7187275b7c149f3cf54431be
 4K Headstage B,V2,Exploded illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/four-b-parts.webp,211662,cfe45d1d0b2300c835242665da8494a286c00f175bb99bb4b39d313cc0839d16
 4K Headstage B,V2,With FPGA illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/four-b-link.webp,237176,e98b87666bd695bc543856da82ccb69cbdee6e8529ae6a1583eeef7a0ba8795e
 Three-site,V2,Design sheet,system,https://hw116-byte.github.io/4K-System/reference/docs/system-three-site.pdf,353857,f087d38c5afe61902717d92fca4223f2a99014239251df7afac8b97128eba45c
-Three-site,V2,Review pack,system,https://hw116-byte.github.io/4K-System/reference/files/three-site-V2.zip,2168015,20eb142383219c61122eed8d55f94d29c528171789116949b63175139ca0ff25
+Three-site,V2,Review pack,system,https://hw116-byte.github.io/4K-System/reference/files/three-site-V2.zip,2169506,d779c01c47248b9de42ece33183cab943e1bb5e816d2679420bed07aa88f775f
 Three-site,V2,Frontend contacts,system,https://hw116-byte.github.io/4K-System/reference/site-ldo/frontend-map.csv,5124,f54704fd8ad539bf090ed7e61606c58fe96f2f1a674b126230b25240d488ac5b
 Three-site,V2,Paired connector contacts,system,https://hw116-byte.github.io/4K-System/reference/files/interfaces/three-site.csv,103060,2896f2c8f6be919d2b535e760e198939c891ee1e3e579d63c2ba24f89a0a8010
+Three-site,V2,D1–D8 and READ paths,system,https://hw116-byte.github.io/4K-System/reference/files/signals/three-site.csv,20878,39392bc32103821eb18c07971a3dd08c23f37e054ece2c9373024fb9584a3f82
 Three-site,V2,P3 cable pairs,system,https://hw116-byte.github.io/4K-System/reference/files/link.csv,4519,e74c13119d8e04b861bff6ef29d469e6608f871afcf3ea6926c1e0002a79f83e
 Three-site,V2,LDO to flex,system,https://hw116-byte.github.io/4K-System/reference/files/ldo-flex.csv,4270,5cceda8951b6f03226731874a05a1d7fc85edbbc552b786f522513aceae127ad
 Three-site,V2,Flex to carrier,system,https://hw116-byte.github.io/4K-System/reference/files/flex-chip.csv,1332,ab7be299baa7f48793405ec9da4bc7fdd9a978994d7b3971194ab11f798970b1
@@ -42,21 +45,24 @@ Three-site,V2,Three sites illustration,system,https://hw116-byte.github.io/4K-Sy
 Three-site,V2,With FPGA illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/three-link.webp,248352,36ba1218cc80e2a6397f137bfac95ee016227c421cea9db97e0175069f9c922c
 Three-site,V2,Power stack illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/studio-split.webp,462292,cf5a837b9c9e67925e9f2d4440e6c036fb22ba67d36913a4481f367fd46bd0a0
 Direct 512,V2,Design sheet,system,https://hw116-byte.github.io/4K-System/reference/docs/system-direct-512.pdf,396758,c96bacc862d6813a936de8567b81a3461c93f415357fe89521f5a0859b83ff3f
-Direct 512,V2,Review pack,system,https://hw116-byte.github.io/4K-System/reference/files/direct-512-V2.zip,1589895,3db28cca0eafee2300b3c612b9ac3043431442bf55f6319354d9f2c5e23d195e
+Direct 512,V2,Review pack,system,https://hw116-byte.github.io/4K-System/reference/files/direct-512-V2.zip,1590602,92deb2e974658ceb9c3db4d7883006e54b2bb971e27805db585a105feab1cc60
 Direct 512,V2,Paired connector contacts,system,https://hw116-byte.github.io/4K-System/reference/files/interfaces/direct-512.csv,32417,ab48cf93d94f0d205ea493d1ab4d7c4e232e0145f25f7ebb7167d950dbc309fc
+Direct 512,V2,D1–D8 and READ paths,system,https://hw116-byte.github.io/4K-System/reference/files/signals/direct-512.csv,5077,cff55d9edfd818786f6cc93272ba4f44802225280efe5fd0806644933cbafdd0
 Direct 512,V2,Stack illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/single-carrier.webp,245436,f3d9560126966fe4d4c42287a12c825a59475a8946762601c6fac6faa2acdb73
 Direct 512,V2,Exploded illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/single-lift.webp,213642,cd229067a5f46a98c2fdd459c7a242320bb0298d09a29a690ba49a6479ff09e7
 Direct 512,V2,Boards illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/direct-one.webp,289506,8c3b4952e9f029a199da4cda47129cbbeec87bf5e90814fedbc0831b5d70382e
 Direct 4K,V2,Design sheet,system,https://hw116-byte.github.io/4K-System/reference/docs/system-direct-4k.pdf,327818,9692304f1884f782957a37ebf3f5b02efd9d2ba93dc8e9c747c91354f3b2df5c
-Direct 4K,V2,Review pack,system,https://hw116-byte.github.io/4K-System/reference/files/direct-4k-V2.zip,1972306,936a3df7b3c0ccaa844e862d208abaee1106e2e65c9f641e4bf47e5cd834174f
+Direct 4K,V2,Review pack,system,https://hw116-byte.github.io/4K-System/reference/files/direct-4k-V2.zip,1975112,b81f9feb57e937ce06de1cfc46f241355b1836d773877e60b1a6717a4ae922e8
 Direct 4K,V2,Paired connector contacts,system,https://hw116-byte.github.io/4K-System/reference/files/interfaces/direct-4k.csv,120823,92760bd7a6b5093b36d0f7465edf8e223535f1d7f039caac818c6d72c5601015
+Direct 4K,V2,D1–D8 and READ paths,system,https://hw116-byte.github.io/4K-System/reference/files/signals/direct-4k.csv,46486,d1b51d75c4d2661315f83c96ee640d12638a5023f0bc20eb142f1c86001f2952
 Direct 4K,V2,Router contacts,system,https://hw116-byte.github.io/4K-System/boards/Review_V4/Router_160_contacts.csv,12370,1e1a57cb847a863f224900650644fc538c72e9f8baef14e7a9d39465a78d0dbb
 Direct 4K,V2,Stack illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/direct-four.webp,212178,08098c892b52b5a762c09f65e2c94bd141ec31ecb893e26730c6840530a55e26
 Direct 4K,V2,Exploded illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/direct-four-parts.webp,210980,68a446d150f328977105fd6bb3dd1b222a2420d88ce992ea0b03f7e6fb8f3e0b
 Direct 4K,V2,Carrier illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/direct-4k.webp,362174,3e2681c937bcb85360dfaa0d99c0f461f89118e5b2026cfe8c67181261a9521f
 Wireless 2K,V2,Design sheet,system,https://hw116-byte.github.io/4K-System/reference/docs/system-wireless-2k.pdf,395919,6d4c0117ec5aad58fcce247030d4a872acbdee689265f61c4ab73bcc4ab201e7
-Wireless 2K,V2,Review pack,system,https://hw116-byte.github.io/4K-System/reference/files/wireless-2k-V2.zip,1331233,92bc6b3337c6fac809902e1aedcfcefbf2119502efb50346b81996e7643f0194
+Wireless 2K,V2,Review pack,system,https://hw116-byte.github.io/4K-System/reference/files/wireless-2k-V2.zip,1332205,f2ad771949cdc9e803d1a04187b5d4ffd1eece76eac9b61f62848ace94155e64
 Wireless 2K,V2,Paired connector contacts,system,https://hw116-byte.github.io/4K-System/reference/files/interfaces/wireless-2k.csv,33961,3409969c4f8d64efc7509e57dd90e013a25bee9d060da0020190160119117292
+Wireless 2K,V2,D1–D8 and READ paths,system,https://hw116-byte.github.io/4K-System/reference/files/signals/wireless-2k.csv,13424,d41724474460a9b7f37cd825f360926675ec7231f617c9e7890772e199f31aab
 Wireless 2K,V2,Stack illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/twin-logic.webp,193738,d54ffc84c2c88dd21515fbfef5e6c900b8469583f49c2918a9c895e69c8d48eb
 Wireless 2K,V2,Exploded illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/family/twin-parts.webp,207802,5b4adaaa5115c6ba86d7cfcb6b3aad7c41c1ebc5116d018a355e1f9b75e62581
 Wireless 2K,V2,Logic board illustration,system,https://hw116-byte.github.io/4K-System/reference/assets/radio-logic.webp,276748,3c40709fff72265d3764b1aa6b9d3b25070f4bb2d18f3b321bb2feced1615272

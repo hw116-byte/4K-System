@@ -658,3 +658,66 @@ body:has(.maxi){overflow:hidden}
 .image-download .icon{grid-column:2;grid-row:1/3;align-self:center;color:var(--accent)}
 .image-download:hover img{background:#eff0f2}
 @media(max-width:600px){.visuals{padding:28px 0}.visuals>div{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.image-download .photo{height:118px;padding:3px}.image-download small{font-size:12px}.image-download b{font-size:15px}}
+/* An expanded signal view stays within its design and uses the board's own labels. */
+.matchrows .exact-pin b{color:#004890;background:#e5f2ff;border-radius:5px;box-shadow:0 0 0 4px #e5f2ff}
+.matchrows a:focus-visible{outline-offset:-3px}
+.signal-route{scroll-margin-top:24px;border-block:1px solid var(--line);margin-top:32px;padding:40px 0 30px;outline:0}
+.signal-route .shop-heading{margin-bottom:9px;align-items:center}
+.signal-route>p,.route-note{color:var(--dark-text);font-size:16px;line-height:1.5;margin:0}
+.path-body{display:grid;grid-template-columns:minmax(230px,1fr) 3fr;gap:clamp(32px,5vw,70px);margin:35px 0 22px}
+.path-pick{display:flex;flex-direction:column;gap:16px}
+.path-pick .select,.path-pick select{width:100%;min-width:0;max-width:100%;font-size:16px}
+.path-pick select{text-overflow:ellipsis}
+.route-note{margin-top:6px;font-size:15px}
+.one-chip{font-size:20px;font-weight:590}
+.read-chain{min-width:0}
+.read-chain ol{list-style:none;margin:0;padding:0}
+.read-chain li,.path-caption{display:grid;align-items:center;gap:16px;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) minmax(170px,.92fr)}
+.path-caption{color:var(--muted);font-size:14px;font-weight:520;padding:0 0 12px}
+.read-chain li{border-top:1px solid var(--line);min-height:82px;padding:11px 0}
+.read-chain li>a{display:flex;gap:15px;align-items:center;font-size:16px;line-height:1.18}
+.read-chain img{object-fit:contain;width:clamp(55px,5.2vw,78px);height:54px}
+.read-chain strong{font-weight:590;letter-spacing:-.02em}
+.read-chain li small{font-size:13px;color:var(--muted);display:block;margin-top:5px}
+.read-chain a:hover strong,.read-chain li>div a:hover{text-decoration:underline;text-underline-offset:3px;color:var(--accent)}
+.read-chain code{font-family:ui-monospace,SFMono-Regular,monospace;font-size:13px;color:#363638;overflow-wrap:anywhere}
+.read-chain li>div{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:530;font-variant-numeric:tabular-nums}
+.read-chain li>div a{padding:9px 0;color:var(--accent)}
+.read-chain li>div i{width:clamp(16px,2.5vw,36px);height:1px;background:#b6bac0}
+.path-end,.path-end>div{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}
+.path-end small{font-size:14px;color:var(--muted)}
+.path-end .text-button,.path-end .bluefile,.signal-route .shop-heading .text-button{font-size:15px}
+.path-end>div{gap:24px}
+#path-fallback{display:block;color:var(--muted);font-size:14px;margin-top:15px}
+#path-fallback input{margin-top:6px;width:100%}
+@media(max-width:995px){
+ .path-body{grid-template-columns:minmax(0,1fr);gap:25px;margin:22px 0}
+ .path-pick{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;gap:12px}
+ .path-pick .route-note{grid-column:1/-1;margin:0}
+ .one-chip{align-self:center}
+}
+@media(max-width:680px){
+ .path-caption{display:none}
+ .signal-route{padding:27px 0 20px;scroll-margin-top:24px}
+ .path-pick{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:10px}
+ .path-pick .select>span{display:none}
+ .path-pick .select select{font-size:15px;padding-left:11px}
+ .read-chain li{grid-template-columns:minmax(0,1fr) minmax(123px,.88fr);gap:0 7px;padding:12px 0}
+ .read-chain li>a{grid-row:span 2;gap:9px;font-size:15px}
+ .read-chain li small{font-size:12px}
+ .read-chain li>div{font-size:14px;gap:6px}
+ .read-chain code{grid-column:2;font-size:12px}
+ .read-chain li>div a{padding:6px 0}
+ .read-chain img{width:43px;height:43px}
+ .read-chain li>div i{width:14px}
+ .route-note,.path-end small,.signal-route>p{font-size:14px}
+ .path-end>div{justify-content:space-between;width:100%}
+}
+@media(max-width:455px){
+ .read-chain img{display:none}
+ .read-chain li{grid-template-columns:minmax(0,.9fr) minmax(139px,1fr)}
+ .signal-route .shop-heading h2{font-size:26px}
+ .signal-route .shop-heading{flex-direction:row;flex-wrap:nowrap;gap:8px}
+ .path-pick .select select{padding-left:9px;padding-right:21px;background-position:right 6px center;font-size:14px}
+ .signal-route .path-pick:has(#path-device option[value="4"]:last-child){grid-template-columns:minmax(0,1.95fr) minmax(0,1fr)}
+}

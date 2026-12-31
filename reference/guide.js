@@ -11,6 +11,11 @@ const choose=(select,value)=>{if([...select.options].some(o=>o.value===value))se
 const node=(tag,txt)=>{let el=document.createElement(tag);if(txt!==undefined)el.textContent=txt;return el};
 const fmt=s=>String(s).toLowerCase().trim().replace(/[\s\-·_\/]+/g,' ');
 const matches=(q,s)=>{const txt=fmt(s);return fmt(q).split(' ').every(t=>txt.includes(t))};
+// A full pin or reference names one contact. Partial net names still work.
+const partMatches=(s,contact,text)=>{
+ const terms=fmt(s).split(' '),full=fmt(contact),line=fmt(text);
+ return terms.every(t=>/^(?:j|mc|u|tp|p|cn|sw|led)\d+\.[a-z]*\d+$/.test(t)?t===full:line.includes(t))
+};
 const bind=(selectors,cb)=>selectors.forEach(s=>$(s).addEventListener('input',cb));
 const more=$('.more');
 document.addEventListener('click',e=>{if(!more.contains(e.target))more.open=false});
@@ -167,7 +172,7 @@ if($('[data-alias]')){
  data(addr('reference/files/assignments.json')).then(db=>{
   function render(update=true){
    const k=stack.value,rows=db[k];
-   const candidates=rows.map((r,i)=>[i,r]).filter(([i,r])=>matches(search.value,r.join(' '))&&(!kind.value||r[4]===kind.value));
+   const candidates=rows.map((r,i)=>[i,r]).filter(([i,r])=>partMatches(search.value,r[0],r.join(' '))&&(!kind.value||r[4]===kind.value));
    candidates.sort(([,a],[,b])=>Number(b.some(x=>fmt(x)===fmt(search.value)))-Number(a.some(x=>fmt(x)===fmt(search.value))));
    const anchor=$('#assignment-file');
    anchor.href=addr('reference/'+k+'/frontend-map.csv');anchor.download=k+'-frontend-map.csv';
@@ -266,10 +271,12 @@ if(lookup||probe){
   function render(update=true){
    const src=d[mode],isPin=mode==='pins';
    const rows=[];
+   const onePart=!isPin&&/^[a-z]+\d+$/i.test(q.value.trim())&&src.some(a=>fmt(a[0])===fmt(q.value));
    for(const [i,r] of src.entries()){
     if(connector.value&&groupKey(r)!==connector.value)continue;
     const name=r[0]+(isPin?'.'+r[1]:'');
-    if(!matches(q.value,name+' '+r.slice(0,-2).join(' ')))continue;
+    if(!partMatches(q.value,name,name+' '+r.slice(0,-2).join(' ')))continue;
+    if(onePart&&fmt(name)!==fmt(q.value))continue;
     let entry=isPin?[name,r[2],r[3]]:[name,r[1],r[2],r[3]];
     rows.push([i,entry,Number(fmt(name)===fmt(q.value)||r.slice(1,-2).some(a=>fmt(a)===fmt(q.value)))])
    }

@@ -1,0 +1,109 @@
+﻿Design,Chip or site,Line,Position,Board,Contact A,Contact B,Board net,Basis
+Three-site,Brain,D1,1,Frontend FPGA · V29,U1.R16,J1.16,ASIC6_CLK32MHz_Out,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D1,2,Three-site LDO · V5 proposal,J1.16,J3.15,P1_D1,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D1,3,Direct flex · V4,J2.15,J1.1,D1,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D1,4,PCB 512 · Single-chip carrier,J2.1,,D<1>,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D2,1,Frontend FPGA · V29,U1.R18,J1.12,ASIC6_DATA5,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D2,2,Three-site LDO · V5 proposal,J1.12,J3.13,P1_D2,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D2,3,Direct flex · V4,J2.13,J1.3,D2,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D2,4,PCB 512 · Single-chip carrier,J2.3,,D<2>,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D3,1,Frontend FPGA · V29,U1.R17,J1.10,ASIC6_DATA6,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D3,2,Three-site LDO · V5 proposal,J1.10,J3.11,P1_D3,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D3,3,Direct flex · V4,J2.11,J1.5,D3,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D3,4,PCB 512 · Single-chip carrier,J2.5,,D<3>,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D4,1,Frontend FPGA · V29,U1.T18,J1.8,ASIC6_DATA7,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D4,2,Three-site LDO · V5 proposal,J1.8,J3.9,P1_D4,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D4,3,Direct flex · V4,J2.9,J1.7,D4,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D4,4,PCB 512 · Single-chip carrier,J2.7,,D<4>,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D5,1,Frontend FPGA · V29,U1.T15,J1.9,ASIC8_DATA6,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D5,2,Three-site LDO · V5 proposal,J1.9,J3.8,P1_D5,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D5,3,Direct flex · V4,J2.8,J1.41,D5,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D5,4,PCB 512 · Single-chip carrier,J2.41,,D<5>,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D6,1,Frontend FPGA · V29,U1.R13,J1.11,ASIC8_DATA5,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D6,2,Three-site LDO · V5 proposal,J1.11,J3.10,P1_D6,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D6,3,Direct flex · V4,J2.10,J1.43,D6,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D6,4,PCB 512 · Single-chip carrier,J2.43,,D<6>,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D7,1,Frontend FPGA · V29,U1.P16,J1.17,ASIC8_SYNC,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D7,2,Three-site LDO · V5 proposal,J1.17,J3.12,P1_D7,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D7,3,Direct flex · V4,J2.12,J1.45,D7,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D7,4,PCB 512 · Single-chip carrier,J2.45,,D<7>,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D8,1,Frontend FPGA · V29,U1.L14,J1.23,ASIC8_DATA4,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D8,2,Three-site LDO · V5 proposal,J1.23,J3.14,P1_D8,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D8,3,Direct flex · V4,J2.14,J1.47,D8,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,D8,4,PCB 512 · Single-chip carrier,J2.47,,D<8>,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,READ,1,Frontend FPGA · V29,U1.K15,J1.25,ASIC8_DATA3,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,READ,2,Three-site LDO · V5 proposal,J1.25,J3.16,P1_READ,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,READ,3,Direct flex · V4,J2.16,J1.49,READ,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Brain,READ,4,PCB 512 · Single-chip carrier,J2.49,,READ,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D1,1,Frontend FPGA · V29,U1.J4,J2.64,ASIC1_DATA2,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D1,2,Three-site LDO · V5 proposal,J2.64,J4.15,P2_D1,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D1,3,Direct flex · V4,J2.15,J1.1,D1,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D1,4,PCB 512 · Single-chip carrier,J2.1,,D<1>,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D2,1,Frontend FPGA · V29,U1.K2,J2.62,ASIC1_DATA3,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D2,2,Three-site LDO · V5 proposal,J2.62,J4.13,P2_D2,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D2,3,Direct flex · V4,J2.13,J1.3,D2,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D2,4,PCB 512 · Single-chip carrier,J2.3,,D<2>,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D3,1,Frontend FPGA · V29,U1.K1,J2.60,ASIC1_DATA4,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D3,2,Three-site LDO · V5 proposal,J2.60,J4.11,P2_D3,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D3,3,Direct flex · V4,J2.11,J1.5,D3,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D3,4,PCB 512 · Single-chip carrier,J2.5,,D<3>,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D4,1,Frontend FPGA · V29,U1.K3,J2.38,ASIC7_DATA5,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D4,2,Three-site LDO · V5 proposal,J2.38,J4.9,P2_D4,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D4,3,Direct flex · V4,J2.9,J1.7,D4,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D4,4,PCB 512 · Single-chip carrier,J2.7,,D<4>,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D5,1,Frontend FPGA · V29,U1.L3,J2.51,ASIC1_DATA8,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D5,2,Three-site LDO · V5 proposal,J2.51,J4.8,P2_D5,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D5,3,Direct flex · V4,J2.8,J1.41,D5,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D5,4,PCB 512 · Single-chip carrier,J2.41,,D<5>,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D6,1,Frontend FPGA · V29,U1.P1,J2.53,ASIC1_DATA7,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D6,2,Three-site LDO · V5 proposal,J2.53,J4.10,P2_D6,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D6,3,Direct flex · V4,J2.10,J1.43,D6,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D6,4,PCB 512 · Single-chip carrier,J2.43,,D<6>,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D7,1,Frontend FPGA · V29,U1.N1,J2.55,ASIC1_DATA6,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D7,2,Three-site LDO · V5 proposal,J2.55,J4.12,P2_D7,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D7,3,Direct flex · V4,J2.12,J1.45,D7,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D7,4,PCB 512 · Single-chip carrier,J2.45,,D<7>,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D8,1,Frontend FPGA · V29,U1.M1,J2.57,ASIC1_DATA5,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D8,2,Three-site LDO · V5 proposal,J2.57,J4.14,P2_D8,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D8,3,Direct flex · V4,J2.14,J1.47,D8,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,D8,4,PCB 512 · Single-chip carrier,J2.47,,D<8>,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,READ,1,Frontend FPGA · V29,U1.J5,J2.61,ASIC1_SYNC,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,READ,2,Three-site LDO · V5 proposal,J2.61,J4.16,P2_READ,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,READ,3,Direct flex · V4,J2.16,J1.49,READ,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 1,READ,4,PCB 512 · Single-chip carrier,J2.49,,READ,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D1,1,Frontend FPGA · V29,U1.R6,J2.18,ASIC7_DATA2,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D1,2,Three-site LDO · V5 proposal,J2.18,J5.15,P3_D1,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D1,3,Direct flex · V4,J2.15,J1.1,D1,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D1,4,PCB 512 · Single-chip carrier,J2.1,,D<1>,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D2,1,Frontend FPGA · V29,U1.R1,J2.16,ASIC7_DATA1,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D2,2,Three-site LDO · V5 proposal,J2.16,J5.13,P3_D2,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D2,3,Direct flex · V4,J2.13,J1.3,D2,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D2,4,PCB 512 · Single-chip carrier,J2.3,,D<2>,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D3,1,Frontend FPGA · V29,U1.T5,J2.10,ASIC5_DATA5,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D3,2,Three-site LDO · V5 proposal,J2.10,J5.11,P3_D3,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D3,3,Direct flex · V4,J2.11,J1.5,D3,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D3,4,PCB 512 · Single-chip carrier,J2.5,,D<3>,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D4,1,Frontend FPGA · V29,U1.T4,J2.8,ASIC5_DATA6,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D4,2,Three-site LDO · V5 proposal,J2.8,J5.9,P3_D4,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D4,3,Direct flex · V4,J2.9,J1.7,D4,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D4,4,PCB 512 · Single-chip carrier,J2.7,,D<4>,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D5,1,Frontend FPGA · V29,U1.V2,J2.3,ASIC5_SYNC,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D5,2,Three-site LDO · V5 proposal,J2.3,J5.8,P3_D5,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D5,3,Direct flex · V4,J2.8,J1.41,D5,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D5,4,PCB 512 · Single-chip carrier,J2.41,,D<5>,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D6,1,Frontend FPGA · V29,U1.V4,J2.5,ASIC5_DATA1,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D6,2,Three-site LDO · V5 proposal,J2.5,J5.10,P3_D6,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D6,3,Direct flex · V4,J2.10,J1.43,D6,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D6,4,PCB 512 · Single-chip carrier,J2.43,,D<6>,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D7,1,Frontend FPGA · V29,U1.U1,J2.7,ASIC5_DATA2,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D7,2,Three-site LDO · V5 proposal,J2.7,J5.12,P3_D7,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D7,3,Direct flex · V4,J2.12,J1.45,D7,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D7,4,PCB 512 · Single-chip carrier,J2.45,,D<7>,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D8,1,Frontend FPGA · V29,U1.U4,J2.9,ASIC5_DATA3,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D8,2,Three-site LDO · V5 proposal,J2.9,J5.14,P3_D8,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D8,3,Direct flex · V4,J2.14,J1.47,D8,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,D8,4,PCB 512 · Single-chip carrier,J2.47,,D<8>,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,READ,1,Frontend FPGA · V29,U1.U5,J2.11,ASIC5_DATA4,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,READ,2,Three-site LDO · V5 proposal,J2.11,J5.16,P3_READ,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,READ,3,Direct flex · V4,J2.16,J1.49,READ,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
+Three-site,Spinal cord 2,READ,4,PCB 512 · Single-chip carrier,J2.49,,READ,CAD assignment only. The Frontend labels follow V29. Use the V5 site assignment and check the flex numbering at each end.
