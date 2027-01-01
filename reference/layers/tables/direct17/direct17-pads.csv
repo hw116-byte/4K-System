@@ -1,0 +1,1062 @@
+﻿Board,Revision,Pad index,Footprint index,Reference,Pad number,Type,Net,X mm,Y mm,Rotation deg,Copper face,Copper layers,Mask layers,Paste layers,Drill X mm,Drill Y mm,Copper shape,Land X mm,Land Y mm,Shape offset X mm,Shape offset Y mm,Corner radius mm,Do not populate,Excluded from BOM
+direct17,V17,0,0,C1,1,Surface mount,'+12V,68.126,39.18,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,1,0,C1,2,Surface mount,GND,68.126,38.22,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,2,1,C10,1,Surface mount,'+3V3,51.806,29.4,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,3,1,C10,2,Surface mount,/XEM_Power_USB/FB_BUCK,50.846,29.4,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,4,2,C1001,1,Surface mount,/ASIC_Rails/STIM_PRE_NEG,36.331,38.295,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+direct17,V17,5,2,C1001,2,Surface mount,AGND,36.331,40.195,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+direct17,V17,6,3,C1002,1,Surface mount,ASIC_VSS10,29.571,38.745,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.15,1.8,0,0,0.25,No,No
+direct17,V17,7,3,C1002,2,Surface mount,AGND,29.571,41.695,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.15,1.8,0,0,0.25,No,No
+direct17,V17,8,4,C1003,1,Surface mount,Net-(U20-SET),31.886,43.045,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+direct17,V17,9,4,C1003,2,Surface mount,AGND,33.436,43.045,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+direct17,V17,10,5,C1004,1,Surface mount,ASIC_VSS10,28.521,43.52,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+direct17,V17,11,5,C1004,2,Surface mount,AGND,30.421,43.52,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+direct17,V17,12,6,C11,1,Surface mount,'+1V5,70.526,67.72,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,13,6,C11,2,Surface mount,GND,70.526,68.68,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,14,7,C12,1,Surface mount,'+3V3,65.266,68.53,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,15,7,C12,2,Surface mount,GND,65.266,69.49,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,16,8,C13,1,Surface mount,/XEM_Power_USB/USBJTAG_5V_FILTERED,54.846,67,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,17,8,C13,2,Surface mount,GND,55.806,67,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,18,9,C14,1,Surface mount,/XEM_Power_USB/USBJTAG_5V_FILTERED,52.096,62.83,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,19,9,C14,2,Surface mount,GND,53.056,62.83,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,20,10,C15,1,Surface mount,/ASIC_Rails/CAPP,43.371,35.217,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+direct17,V17,21,10,C15,2,Surface mount,GND,41.821,35.217,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+direct17,V17,22,11,C16,1,Surface mount,Net-(C16-Pad1),39.206,77,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,23,11,C16,2,Surface mount,GND,38.246,77,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,24,12,C17,1,Surface mount,Net-(U3-OSCI),53.696,69.3,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,25,12,C17,2,Surface mount,GND,54.656,69.3,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,26,13,C18,1,Surface mount,Net-(U3-OSCO),49.156,71.6,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,27,13,C18,2,Surface mount,GND,48.196,71.6,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,28,14,C19,1,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,61.846,64.975,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,29,14,C19,2,Surface mount,GND,62.806,64.975,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,30,15,C2,1,Surface mount,'+12V,51.826,16.4,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,3.2,1.6,0,0,0.25,No,No
+direct17,V17,31,15,C2,2,Surface mount,GND,46.826,16.4,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,3.2,1.6,0,0,0.25,No,No
+direct17,V17,32,16,C20,1,Surface mount,GND,55.306,77,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,33,16,C20,2,Surface mount,USBJTAG_5V_IN,54.346,77,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,34,17,C201,1,Surface mount,'+3V3,24.791001,31.5925,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+direct17,V17,35,17,C201,2,Surface mount,AGND,24.791001,33.1425,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+direct17,V17,36,18,C202,1,Surface mount,ASIC_VDD_FE,18.701,31.5925,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+direct17,V17,37,18,C202,2,Surface mount,AGND,18.701,33.1425,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+direct17,V17,38,19,C203,1,Surface mount,Net-(U12-SET),20.891,35.9475,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,39,19,C203,2,Surface mount,AGND,21.851,35.9475,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,40,20,C21,1,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,54.846,58,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,41,20,C21,2,Surface mount,GND,55.806,58,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,42,21,C22,1,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,54.046,62,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,43,21,C22,2,Surface mount,GND,55.006,62,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,44,22,C23,1,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,44.226,68.695,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,45,22,C23,2,Surface mount,GND,44.226,69.655,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,46,23,C24,1,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,41.756,60.75,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,47,23,C24,2,Surface mount,GND,40.796,60.75,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,48,24,C25,1,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,52.326,65.72,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,49,24,C25,2,Surface mount,GND,52.326,66.68,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,50,25,C26,1,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,38.906,71.8,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,51,25,C26,2,Surface mount,GND,37.946,71.8,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,52,26,C27,1,Surface mount,/XEM_Power_USB/USBJTAG_3.3V_PLL,44.846,72.3,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,53,26,C27,2,Surface mount,GND,45.806,72.3,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,54,27,C28,1,Surface mount,/XEM_Power_USB/USBJTAG_3.3V_PLL,46.076,68.695,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,55,27,C28,2,Surface mount,GND,46.076,69.655,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,56,28,C29,1,Surface mount,/XEM_Power_USB/USBJTAG_3.3V_PHY,48.526,74.18,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,57,28,C29,2,Surface mount,GND,48.526,73.22,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,58,29,C3,1,Surface mount,'+12V,57.301,29.8,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.15,1.8,0,0,0.25,No,No
+direct17,V17,59,29,C3,2,Surface mount,GND,54.351,29.8,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.15,1.8,0,0,0.25,No,No
+direct17,V17,60,30,C30,1,Surface mount,/XEM_Power_USB/USBJTAG_3.3V_PHY,48.876,68.82,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,61,30,C30,2,Surface mount,GND,48.876,69.78,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,62,31,C301,1,Surface mount,'+3V3,23.036,44.422,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,63,31,C301,2,Surface mount,AGND,23.036,45.382,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,64,32,C302,1,Surface mount,ASIC_VDD_ADC,17.836,44.422,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,65,32,C302,2,Surface mount,AGND,17.836,45.382,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,66,33,C31,1,Surface mount,GND,53.606,60.69,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,67,33,C31,2,Surface mount,/XEM_Power_USB/USBJTAG_1.8V_CORE,52.646,60.69,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,68,34,C32,1,Surface mount,GND,53.606,59.6,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,69,34,C32,2,Surface mount,/XEM_Power_USB/USBJTAG_1.8V_ANALOG,52.646,59.6,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,70,35,C33,1,Surface mount,Net-(U3-~{RESET}),48.726,58.23,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,71,35,C33,2,Surface mount,GND,48.726,57.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,72,36,C34,1,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,34.726,68.685,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,73,36,C34,2,Surface mount,GND,34.726,69.645,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,74,37,C35,1,Surface mount,/XEM_Power_USB/XEM_1.8V,29.626,68.685,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,75,37,C35,2,Surface mount,GND,29.626,69.645,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,76,38,C36,1,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,34.726,64.985,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,77,38,C36,2,Surface mount,GND,34.726,65.945,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,78,39,C37,1,Surface mount,/XEM_Power_USB/XEM_1.8V,29.626,64.985,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,79,39,C37,2,Surface mount,GND,29.626,65.945,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,80,40,C38,1,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,34.726,57.585,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,81,40,C38,2,Surface mount,GND,34.726,58.545,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,82,41,C39,1,Surface mount,/XEM_Power_USB/XEM_1.8V,29.626,57.585,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,83,41,C39,2,Surface mount,GND,29.626,58.545,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,84,42,C4,1,Surface mount,'+12V,55.646001,27.85,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,85,42,C4,2,Surface mount,GND,56.606001,27.85,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,86,43,C40,1,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,34.726,61.285,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,87,43,C40,2,Surface mount,GND,34.726,62.245,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,88,44,C401,1,Surface mount,'+3V3,23.636,22.718,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,89,44,C401,2,Surface mount,AGND,23.636,23.678,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,90,45,C402,1,Surface mount,ASIC_VDD_DRIVER,18.436,22.718,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,91,45,C402,2,Surface mount,AGND,18.436,23.678,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,92,46,C41,1,Surface mount,/XEM_Power_USB/XEM_1.8V,29.626,61.285,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,93,46,C41,2,Surface mount,GND,29.626,62.245,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,94,47,C42,1,Surface mount,'+3V3,40.746,49.167,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,Yes,No
+direct17,V17,95,47,C42,2,Surface mount,GND,40.746,47.267,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,Yes,No
+direct17,V17,96,48,C43,1,Surface mount,'+3V3,41.226,50.617,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,97,48,C43,2,Surface mount,GND,40.266,50.617,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,98,49,C44,1,Surface mount,/ASIC_Rails/EN_ASIC_RAILS,46.046,47.892,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+direct17,V17,99,49,C44,2,Surface mount,GND,46.046,46.342,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+direct17,V17,100,50,C45,1,Surface mount,'+3V3,46.046,43.342,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+direct17,V17,101,50,C45,2,Surface mount,GND,46.046,44.892,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+direct17,V17,102,51,C46,1,Surface mount,/ASIC_Rails/STIM_POS_12V,43.896,32.917,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+direct17,V17,103,51,C46,2,Surface mount,GND,41.996,32.917,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+direct17,V17,104,52,C47,1,Surface mount,/ASIC_Rails/RAMPP,40.826,38.717,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,105,52,C47,2,Surface mount,GND,39.866,38.717,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,106,53,C48,1,Surface mount,/ASIC_Rails/RAMPN,40.146,40.337,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,107,53,C48,2,Surface mount,GND,40.146,41.297,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,108,54,C49,1,Surface mount,/ASIC_Rails/STIM_NEG_12V,44.496,46.817,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+direct17,V17,109,54,C49,2,Surface mount,GND,42.596,46.817,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+direct17,V17,110,55,C5,1,Surface mount,GND,50.826,23.825,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+direct17,V17,111,55,C5,2,Surface mount,Net-(U1-VREG5),50.826,25.375,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+direct17,V17,112,56,C501,1,Surface mount,'+3V3,23.636,18.118,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,113,56,C501,2,Surface mount,GND,23.636,19.078,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,114,57,C502,1,Surface mount,ASIC_DVDD,18.436,18.118,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,115,57,C502,2,Surface mount,GND,18.436,19.078,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,116,58,C51,1,Surface mount,ASIC_VDD_FE,14.596,33.2,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,117,58,C51,2,Surface mount,AGND,15.556,33.2,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,118,59,C52,1,Surface mount,ASIC_VDD10,14.596,26,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,119,59,C52,2,Surface mount,AGND,15.556,26,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,120,60,C53,1,Surface mount,ASIC_VDD_DRIVER,14.596,27.2,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,121,60,C53,2,Surface mount,AGND,15.556,27.2,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,122,61,C54,1,Surface mount,ASIC_DVDD,14.596,24.8,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,123,61,C54,2,Surface mount,GND,15.556,24.8,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,124,62,C55,1,Surface mount,ASIC_REF_VDD,14.596,34.4,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,125,62,C55,2,Surface mount,AGND,15.556,34.4,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,126,63,C56,1,Surface mount,ASIC_VDD_CGEN,14.596,13.998,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,127,63,C56,2,Surface mount,AGND,15.556,13.998,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,128,64,C57,1,Surface mount,ASIC_REF_VCM,14.596,28.4,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,129,64,C57,2,Surface mount,AGND,15.556,28.4,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,130,65,C58,1,Surface mount,ASIC_VSS10,14.596,35.6,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,131,65,C58,2,Surface mount,AGND,15.556,35.6,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,132,66,C59,1,Surface mount,ASIC_VDD_ADC,14.596,36.8,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,133,66,C59,2,Surface mount,AGND,15.556,36.8,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,134,67,C6,1,Surface mount,GND,52.025999,22.62,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,135,67,C6,2,Surface mount,Net-(U1-SS),52.025999,23.58,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,136,68,C60,1,Surface mount,ASIC_DVDD,14.596,24.8,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,137,68,C60,2,Surface mount,GND,15.556,24.8,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,138,69,C601,1,Surface mount,'+3V3,24.791001,37.2425,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+direct17,V17,139,69,C601,2,Surface mount,AGND,24.791001,38.7925,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+direct17,V17,140,70,C602,1,Surface mount,ASIC_REF_VDD,18.701,37.2425,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+direct17,V17,141,70,C602,2,Surface mount,AGND,18.701,38.7925,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+direct17,V17,142,71,C603,1,Surface mount,Net-(U16-SET),20.891,41.5975,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,143,71,C603,2,Surface mount,AGND,21.851,41.5975,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,144,72,C61,1,Surface mount,ASIC_VDD10,14.596,26,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,145,72,C61,2,Surface mount,AGND,15.556,26,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,146,73,C62,1,Surface mount,ASIC_VDD_DRIVER,14.596,27.2,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,147,73,C62,2,Surface mount,AGND,15.556,27.2,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,148,74,C63,1,Surface mount,ASIC_REF_VCM,14.596,28.4,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,149,74,C63,2,Surface mount,AGND,15.556,28.4,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,150,75,C64,1,Surface mount,ASIC_VDD_FE,14.596,33.2,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,151,75,C64,2,Surface mount,AGND,15.556,33.2,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,152,76,C65,1,Surface mount,ASIC_REF_VDD,14.596,34.4,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,153,76,C65,2,Surface mount,AGND,15.556,34.4,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,154,77,C66,1,Surface mount,ASIC_VSS10,14.596,35.6,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,155,77,C66,2,Surface mount,AGND,15.556,35.6,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,156,78,C67,1,Surface mount,ASIC_VDD_ADC,14.596,36.8,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,157,78,C67,2,Surface mount,AGND,15.556,36.8,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,158,79,C68,1,Surface mount,'+3V3,51.926,50.877,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,159,79,C68,2,Surface mount,GND,51.926,49.917,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,160,80,C69,1,Surface mount,'+1V5,22.276,59.97,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,161,80,C69,2,Surface mount,GND,22.276,60.93,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,162,81,C7,1,Surface mount,Net-(U1-VBST),59.126001,26.18,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,163,81,C7,2,Surface mount,Net-(U1-SW1),59.126001,25.22,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,164,82,C70,1,Surface mount,'+1V5,22.276,58.68,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,165,82,C70,2,Surface mount,GND,22.276,57.72,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,166,83,C701,1,Surface mount,'+3V3,23.636,14.118,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,167,83,C701,2,Surface mount,AGND,23.636,15.078,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,168,84,C702,1,Surface mount,ASIC_VDD_CGEN,18.436,14.118,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,169,84,C702,2,Surface mount,AGND,18.436,15.078,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,170,85,C71,1,Surface mount,/XEM_Power_USB/+12V_SW_GATE,39.846,5.55,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,171,85,C71,2,Surface mount,'+12V,40.806,5.55,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,172,86,C72,1,Surface mount,/XEM_Power_USB/+12V_RAW,34.216,7.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+direct17,V17,173,86,C72,2,Surface mount,/XEM_Power_USB/+12V_SW_GATE,34.216,6.175,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+direct17,V17,174,87,C8,1,Surface mount,'+3V3,67.351,26.2,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.15,1.8,0,0,0.25,No,No
+direct17,V17,175,87,C8,2,Surface mount,GND,70.301,26.2,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.15,1.8,0,0,0.25,No,No
+direct17,V17,176,88,C801,1,Surface mount,'+3V3,24.791001,25.9425,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+direct17,V17,177,88,C801,2,Surface mount,AGND,24.791001,27.4925,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+direct17,V17,178,89,C802,1,Surface mount,ASIC_REF_VCM,18.701,25.9425,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+direct17,V17,179,89,C802,2,Surface mount,AGND,18.701,27.4925,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+direct17,V17,180,90,C803,1,Surface mount,Net-(U18-SET),20.891,30.2975,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,181,90,C803,2,Surface mount,AGND,21.851,30.2975,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+direct17,V17,182,91,C9,1,Surface mount,'+3V3,67.351,22.8,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.15,1.8,0,0,0.25,No,No
+direct17,V17,183,91,C9,2,Surface mount,GND,70.301,22.8,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.15,1.8,0,0,0.25,No,No
+direct17,V17,184,92,C901,1,Surface mount,/ASIC_Rails/STIM_PRE_POS,35.681,21.47,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+direct17,V17,185,92,C901,2,Surface mount,AGND,35.681,23.37,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+direct17,V17,186,93,C902,1,Surface mount,ASIC_VDD10,28.921,21.29,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.15,1.8,0,0,0.25,No,No
+direct17,V17,187,93,C902,2,Surface mount,AGND,28.921,24.24,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.15,1.8,0,0,0.25,No,No
+direct17,V17,188,94,C903,1,Surface mount,Net-(U19-SET),31.236,26.095,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+direct17,V17,189,94,C903,2,Surface mount,AGND,32.786,26.095,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+direct17,V17,190,95,D1,1,Surface mount,'+12V,60.176,16.4,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,2.5,2.3,0,0,0.25,No,No
+direct17,V17,191,95,D1,2,Surface mount,GND,55.876,16.4,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,2.5,2.3,0,0,0.25,No,No
+direct17,V17,192,96,D11,1,Surface mount,/ASIC_Rails/CAPP,42.726,37.017,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.56,0.69,0,0,,No,No
+direct17,V17,193,96,D11,2,Surface mount,/ASIC_Rails/SW_P,45.166,37.017,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.56,0.69,0,0,,No,No
+direct17,V17,194,97,D12,1,Surface mount,/ASIC_Rails/SW_N,40.846,42.897,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.56,0.69,0,0,,No,No
+direct17,V17,195,97,D12,2,Surface mount,/ASIC_Rails/STIM_NEG_12V,40.846,45.337,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.56,0.69,0,0,,No,No
+direct17,V17,196,98,D13,1,Surface mount,/ASIC_Rails/ASIC_EN_SRC,53.526,51.717,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.56,0.69,0,0,,No,No
+direct17,V17,197,98,D13,2,Surface mount,Net-(D13-A),53.526,49.277,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.56,0.69,0,0,,No,No
+direct17,V17,198,99,D2,1,Surface mount,GND,45.626,11.2875,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.875,0.95,0,0,0.21875,No,No
+direct17,V17,199,99,D2,2,Surface mount,Net-(D2-A),45.626,9.7125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.875,0.95,0,0,0.21875,No,No
+direct17,V17,200,100,D3,1,Surface mount,GND,34.986,12.4,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.8,0.8,0,0,,No,No
+direct17,V17,201,100,D3,2,Surface mount,Net-(D3-A),34.986,14.05,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.8,0.8,0,0,,No,No
+direct17,V17,202,101,D4,1,Surface mount,GND,62.001,78.3,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.8,0.8,0,0,,No,No
+direct17,V17,203,101,D4,2,Surface mount,Net-(D4-A),63.651,78.3,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.8,0.8,0,0,,No,No
+direct17,V17,204,102,FB1,1,Surface mount,USBJTAG_5V_IN,55.326,75.18,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.98,0.65,0,0,,No,No
+direct17,V17,205,102,FB1,2,Surface mount,/XEM_Power_USB/USBJTAG_5V_FILTERED,55.326,73.62,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.98,0.65,0,0,,No,No
+direct17,V17,206,103,FB2,1,Surface mount,GND,37.926,79.5,270.0,Back,B.Cu,Back,Back,,,Rectangle,1.4,1.2,0,0,,No,No
+direct17,V17,207,103,FB2,2,Surface mount,Net-(C16-Pad1),39.726,79.5,270.0,Back,B.Cu,Back,Back,,,Rectangle,1.4,1.2,0,0,,No,No
+direct17,V17,208,104,FB3,1,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,40.346,71.8,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.98,0.65,0,0,,No,No
+direct17,V17,209,104,FB3,2,Surface mount,/XEM_Power_USB/USBJTAG_3.3V_PLL,41.906,71.8,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.98,0.65,0,0,,No,No
+direct17,V17,210,105,FB4,1,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,54.006,73.4,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.98,0.65,0,0,,No,No
+direct17,V17,211,105,FB4,2,Surface mount,/XEM_Power_USB/USBJTAG_3.3V_PHY,52.446,73.4,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.98,0.65,0,0,,No,No
+direct17,V17,212,106,H1,,Non-plated hole,,24.826,9,0.0,,,Front and back,,3.2,3.2,,,,,,,No,Yes
+direct17,V17,213,107,H2,,Non-plated hole,,69.826,9,0.0,,,Front and back,,3.2,3.2,,,,,,,No,Yes
+direct17,V17,214,108,H3,,Non-plated hole,,24.826,79,0.0,,,Front and back,,3.2,3.2,,,,,,,No,Yes
+direct17,V17,215,109,H4,,Non-plated hole,,69.826,79,0.0,,,Front and back,,3.2,3.2,,,,,,,No,Yes
+direct17,V17,216,110,H5,,Non-plated hole,,5.413,15.372,0.0,,,Front and back,,2.2,2.2,,,,,,,No,Yes
+direct17,V17,217,111,H6,,Non-plated hole,,5.413,45.062,0.0,,,Front and back,,2.2,2.2,,,,,,,No,Yes
+direct17,V17,218,112,J3,1,Plated through hole,/XEM_Power_USB/+12V_RAW,58.126,10.3,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu,Front and back,,1.6,1,Rectangle,2.6,2.6,0,0,,No,No
+direct17,V17,219,112,J3,2,Plated through hole,GND,58.126,4.3,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu,Front and back,,1.6,1,Circle,2.6,2.6,0,0,,No,No
+direct17,V17,220,112,J3,3,Plated through hole,unconnected-(J3-Pad3),62.826,7.3,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu,Front and back,,1,1.6,Circle,2.6,2.6,0,0,,No,No
+direct17,V17,221,113,J4,,Non-plated hole,,44.086,76.775,180.0,,,Front and back,,0.65,0.65,,,,,,,No,No
+direct17,V17,222,113,J4,,Non-plated hole,,49.866,76.775,180.0,,,Front and back,,0.65,0.65,,,,,,,No,No
+direct17,V17,223,113,J4,A1,Surface mount,GND,50.176,75.7,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,1.15,0,0,0.3,No,No
+direct17,V17,224,113,J4,A12,Surface mount,GND,43.776,75.7,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,1.15,0,0,0.3,No,No
+direct17,V17,225,113,J4,A4,Surface mount,USBJTAG_5V_IN,49.376,75.7,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,1.15,0,0,0.15,No,No
+direct17,V17,226,113,J4,A5,Surface mount,Net-(J4-CC1),48.226,75.7,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,1.15,0,0,0.075,No,No
+direct17,V17,227,113,J4,A6,Surface mount,USB_D_P,47.226,75.7,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,1.15,0,0,0.075,No,No
+direct17,V17,228,113,J4,A7,Surface mount,USB_D_N,46.726,75.7,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,1.15,0,0,0.075,No,No
+direct17,V17,229,113,J4,A8,Surface mount,unconnected-(J4-SBU1-PadA8),45.726,75.7,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,1.15,0,0,0.075,No,No
+direct17,V17,230,113,J4,A9,Surface mount,USBJTAG_5V_IN,44.576,75.7,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,1.15,0,0,0.15,No,No
+direct17,V17,231,113,J4,B1,Surface mount,GND,43.776,75.7,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,1.15,0,0,0.3,No,No
+direct17,V17,232,113,J4,B12,Surface mount,GND,50.176,75.7,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,1.15,0,0,0.3,No,No
+direct17,V17,233,113,J4,B4,Surface mount,USBJTAG_5V_IN,44.576,75.7,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,1.15,0,0,0.15,No,No
+direct17,V17,234,113,J4,B5,Surface mount,Net-(J4-CC2),45.226,75.7,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,1.15,0,0,0.075,No,No
+direct17,V17,235,113,J4,B6,Surface mount,USB_D_P,46.226,75.7,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,1.15,0,0,0.075,No,No
+direct17,V17,236,113,J4,B7,Surface mount,USB_D_N,47.726,75.7,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,1.15,0,0,0.075,No,No
+direct17,V17,237,113,J4,B8,Surface mount,unconnected-(J4-SBU2-PadB8),48.726,75.7,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,1.15,0,0,0.075,No,No
+direct17,V17,238,113,J4,B9,Surface mount,USBJTAG_5V_IN,49.376,75.7,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,1.15,0,0,0.15,No,No
+direct17,V17,239,113,J4,M1,Surface mount,Net-(C16-Pad1),52.086,76.275,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,2.18,2,0,0,0.25,No,No
+direct17,V17,240,113,J4,M2,Surface mount,Net-(C16-Pad1),52.086,80.205,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,2.18,2,0,0,0.25,No,No
+direct17,V17,241,113,J4,M3,Surface mount,Net-(C16-Pad1),41.866,76.275,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,2.18,2,0,0,0.25,No,No
+direct17,V17,242,113,J4,M4,Surface mount,Net-(C16-Pad1),41.866,80.205,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,2.18,2,0,0,0.25,No,No
+direct17,V17,243,114,J5,1,Surface mount,ASIC_VDD_CGEN,6.211,22.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,244,114,J5,10,Surface mount,ASIC8_DATA5,8.921,23.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,245,114,J5,11,Surface mount,ASIC6_DATA8,6.211,24.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,246,114,J5,12,Surface mount,ASIC8_CLK32MHz_Out,8.921,24.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,247,114,J5,13,Surface mount,ASIC6_DATA7,6.211,24.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,248,114,J5,14,Surface mount,ASIC8_SYNC,8.921,24.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,249,114,J5,15,Surface mount,ASIC6_DATA6,6.211,25,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,250,114,J5,16,Surface mount,ASIC8_SPI_DR,8.921,25,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,251,114,J5,17,Surface mount,ASIC6_DATA5,6.211,25.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,252,114,J5,18,Surface mount,ASIC8_SPI_DL,8.921,25.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,253,114,J5,19,Surface mount,ASIC6_CLK32MHz_Out,6.211,25.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,254,114,J5,2,Surface mount,ASIC8_READ,8.921,22.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,255,114,J5,20,Surface mount,ASIC8_DATA4,8.921,25.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,256,114,J5,21,Surface mount,ASIC6_SYNC,6.211,26.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,257,114,J5,22,Surface mount,ASIC8_DATA3,8.921,26.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,258,114,J5,23,Surface mount,STIM_CHIP4_SPI_DR,6.211,26.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,259,114,J5,24,Surface mount,ASIC8_DATA2,8.921,26.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,260,114,J5,25,Surface mount,STIM_CHIP4_SPI_DL,6.211,27,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,261,114,J5,26,Surface mount,ASIC8_DATA1,8.921,27,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,262,114,J5,27,Surface mount,ASIC6_DATA4,6.211,27.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,263,114,J5,28,Surface mount,ASIC7_READ,8.921,27.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,264,114,J5,29,Surface mount,ASIC6_DATA3,6.211,27.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,265,114,J5,3,Surface mount,GND,6.211,22.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,266,114,J5,30,Surface mount,ASIC7_DATA8,8.921,27.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,267,114,J5,31,Surface mount,ASIC6_DATA2,6.211,28.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,268,114,J5,32,Surface mount,ASIC7_DATA7,8.921,28.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,269,114,J5,33,Surface mount,ASIC6_DATA1,6.211,28.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,270,114,J5,34,Surface mount,ASIC_DVDD,8.921,28.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,271,114,J5,35,Surface mount,ASIC5_READ,6.211,29,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,272,114,J5,36,Surface mount,ASIC_VDD10,8.921,29,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,273,114,J5,37,Surface mount,ASIC5_DATA8,6.211,29.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,274,114,J5,38,Surface mount,ASIC_VDD_DRIVER,8.921,29.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,275,114,J5,39,Surface mount,ASIC5_DATA7,6.211,29.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,276,114,J5,4,Surface mount,ASIC8_DATA8,8.921,22.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,277,114,J5,40,Surface mount,ASIC_REF_VCM,8.921,29.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,278,114,J5,41,Surface mount,ASIC5_DATA6,6.211,30.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,279,114,J5,42,Surface mount,AGND,8.921,30.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,280,114,J5,43,Surface mount,ASIC5_DATA5,6.211,30.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,281,114,J5,44,Surface mount,AGND,8.921,30.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,282,114,J5,45,Surface mount,ASIC5_CLK32MHz_Out,6.211,31,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,283,114,J5,46,Surface mount,GND,8.921,31,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,284,114,J5,47,Surface mount,ASIC5_SYNC,6.211,31.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,285,114,J5,48,Surface mount,GND,8.921,31.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,286,114,J5,49,Surface mount,STIM_CHB_SHARED,6.211,31.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,287,114,J5,5,Surface mount,GND,6.211,23,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,288,114,J5,50,Surface mount,ASIC_VDD_FE,8.921,31.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,289,114,J5,51,Surface mount,STIM_EN_SHARED,6.211,32.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,290,114,J5,52,Surface mount,ASIC_REF_VDD,8.921,32.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,291,114,J5,53,Surface mount,STIM_CLK_SHARED,6.211,32.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,292,114,J5,54,Surface mount,ASIC_VSS10,8.921,32.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,293,114,J5,55,Surface mount,STIM_START_SHARED,6.211,33,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,294,114,J5,56,Surface mount,ASIC_VDD_ADC,8.921,33,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,295,114,J5,57,Surface mount,STIM_CHIP3_SPI_DR,6.211,33.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,296,114,J5,58,Surface mount,ASIC7_DATA6,8.921,33.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,297,114,J5,59,Surface mount,STIM_CHIP3_SPI_DL,6.211,33.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,298,114,J5,6,Surface mount,ASIC8_DATA7,8.921,23,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,299,114,J5,60,Surface mount,ASIC7_DATA5,8.921,33.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,300,114,J5,61,Surface mount,BOARD3_SPI_LATCH,6.211,34.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,301,114,J5,62,Surface mount,ASIC7_CLK32MHz_Out,8.921,34.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,302,114,J5,63,Surface mount,BOARD3_SPI_CLK,6.211,34.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,303,114,J5,64,Surface mount,ASIC7_SYNC,8.921,34.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,304,114,J5,65,Surface mount,FE_RESET_SHARED,6.211,35,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,305,114,J5,66,Surface mount,ASIC7_SPI_DR,8.921,35,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,306,114,J5,67,Surface mount,IMP_TST_SHARED,6.211,35.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,307,114,J5,68,Surface mount,ASIC7_SPI_DL,8.921,35.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,308,114,J5,69,Surface mount,/Router_Interface/ASIC_AC_IN,6.211,35.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,309,114,J5,7,Surface mount,BOARD3_CLK,6.211,23.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,310,114,J5,70,Surface mount,ASIC7_8_TOP_SPI_LATCH,8.921,35.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,311,114,J5,71,Surface mount,CHIP_RESET_SHARED,6.211,36.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,312,114,J5,72,Surface mount,ASIC7_8_TOP_SPI_CLK,8.921,36.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,313,114,J5,73,Surface mount,ASIC5_DATA4,6.211,36.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,314,114,J5,74,Surface mount,ASIC7_DATA4,8.921,36.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,315,114,J5,75,Surface mount,ASIC5_DATA3,6.211,37,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,316,114,J5,76,Surface mount,ASIC7_DATA3,8.921,37,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,317,114,J5,77,Surface mount,ASIC5_DATA2,6.211,37.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,318,114,J5,78,Surface mount,ASIC7_DATA2,8.921,37.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,319,114,J5,79,Surface mount,ASIC5_DATA1,6.211,37.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,320,114,J5,8,Surface mount,ASIC8_DATA6,8.921,23.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,321,114,J5,80,Surface mount,ASIC7_DATA1,8.921,37.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,322,114,J5,9,Surface mount,ASIC6_READ,6.211,23.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,323,114,J5,MP,Surface mount,,6.211,21.725,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.35,0.66,0,0,,No,No
+direct17,V17,324,114,J5,MP,Surface mount,,6.211,38.275,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.35,0.66,0,0,,No,No
+direct17,V17,325,114,J5,MP,Surface mount,,8.921,21.725,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.35,0.66,0,0,,No,No
+direct17,V17,326,114,J5,MP,Surface mount,,8.921,38.275,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.35,0.66,0,0,,No,No
+direct17,V17,327,115,J6,1,Surface mount,ASIC4_READ,1.211,22.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,328,115,J6,10,Surface mount,ASIC2_READ,3.921,23.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,329,115,J6,11,Surface mount,ASIC4_CLK32MHz_Out,1.211,24.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,330,115,J6,12,Surface mount,ASIC2_DATA8,3.921,24.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,331,115,J6,13,Surface mount,ASIC4_SYNC,1.211,24.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,332,115,J6,14,Surface mount,ASIC2_DATA7,3.921,24.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,333,115,J6,15,Surface mount,ASIC4_SPI_DR,1.211,25,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,334,115,J6,16,Surface mount,ASIC2_DATA6,3.921,25,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,335,115,J6,17,Surface mount,ASIC4_SPI_DL,1.211,25.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,336,115,J6,18,Surface mount,ASIC2_DATA5,3.921,25.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,337,115,J6,19,Surface mount,ASIC4_DATA4,1.211,25.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,338,115,J6,2,Surface mount,ASIC_VDD_CGEN,3.921,22.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,339,115,J6,20,Surface mount,ASIC2_CLK32MHz_Out,3.921,25.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,340,115,J6,21,Surface mount,ASIC4_DATA3,1.211,26.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,341,115,J6,22,Surface mount,ASIC2_SYNC,3.921,26.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,342,115,J6,23,Surface mount,ASIC4_DATA2,1.211,26.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,343,115,J6,24,Surface mount,STIM_CHIP2_SPI_DR,3.921,26.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,344,115,J6,25,Surface mount,ASIC4_DATA1,1.211,27,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,345,115,J6,26,Surface mount,STIM_CHIP2_SPI_DL,3.921,27,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,346,115,J6,27,Surface mount,ASIC3_READ,1.211,27.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,347,115,J6,28,Surface mount,ASIC2_DATA4,3.921,27.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,348,115,J6,29,Surface mount,ASIC3_DATA8,1.211,27.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,349,115,J6,3,Surface mount,ASIC4_DATA8,1.211,22.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,350,115,J6,30,Surface mount,ASIC2_DATA3,3.921,27.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,351,115,J6,31,Surface mount,ASIC3_DATA7,1.211,28.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,352,115,J6,32,Surface mount,ASIC2_DATA2,3.921,28.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,353,115,J6,33,Surface mount,ASIC_DVDD,1.211,28.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,354,115,J6,34,Surface mount,ASIC2_DATA1,3.921,28.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,355,115,J6,35,Surface mount,ASIC_VDD10,1.211,29,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,356,115,J6,36,Surface mount,ASIC1_READ,3.921,29,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,357,115,J6,37,Surface mount,ASIC_VDD_DRIVER,1.211,29.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,358,115,J6,38,Surface mount,ASIC1_DATA8,3.921,29.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,359,115,J6,39,Surface mount,ASIC_REF_VCM,1.211,29.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,360,115,J6,4,Surface mount,GND,3.921,22.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,361,115,J6,40,Surface mount,ASIC1_DATA7,3.921,29.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,362,115,J6,41,Surface mount,AGND,1.211,30.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,363,115,J6,42,Surface mount,ASIC1_DATA6,3.921,30.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,364,115,J6,43,Surface mount,AGND,1.211,30.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,365,115,J6,44,Surface mount,ASIC1_DATA5,3.921,30.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,366,115,J6,45,Surface mount,GND,1.211,31,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,367,115,J6,46,Surface mount,ASIC1_CLK32MHz_Out,3.921,31,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,368,115,J6,47,Surface mount,GND,1.211,31.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,369,115,J6,48,Surface mount,ASIC1_SYNC,3.921,31.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,370,115,J6,49,Surface mount,ASIC_VDD_FE,1.211,31.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,371,115,J6,5,Surface mount,ASIC4_DATA7,1.211,23,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,372,115,J6,50,Surface mount,STIM_CHB_SHARED,3.921,31.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,373,115,J6,51,Surface mount,ASIC_REF_VDD,1.211,32.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,374,115,J6,52,Surface mount,STIM_EN_SHARED,3.921,32.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,375,115,J6,53,Surface mount,ASIC_VSS10,1.211,32.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,376,115,J6,54,Surface mount,STIM_CLK_SHARED,3.921,32.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,377,115,J6,55,Surface mount,ASIC_VDD_ADC,1.211,33,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,378,115,J6,56,Surface mount,STIM_START_SHARED,3.921,33,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,379,115,J6,57,Surface mount,ASIC3_DATA6,1.211,33.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,380,115,J6,58,Surface mount,STIM_CHIP1_SPI_DR,3.921,33.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,381,115,J6,59,Surface mount,ASIC3_DATA5,1.211,33.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,382,115,J6,6,Surface mount,GND,3.921,23,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,383,115,J6,60,Surface mount,STIM_CHIP1_SPI_DL,3.921,33.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,384,115,J6,61,Surface mount,ASIC3_CLK32MHz_Out,1.211,34.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,385,115,J6,62,Surface mount,BOARD1_SPI_LATCH,3.921,34.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,386,115,J6,63,Surface mount,ASIC3_SYNC,1.211,34.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,387,115,J6,64,Surface mount,BOARD1_SPI_CLK,3.921,34.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,388,115,J6,65,Surface mount,ASIC3_SPI_DR,1.211,35,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,389,115,J6,66,Surface mount,FE_RESET_SHARED,3.921,35,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,390,115,J6,67,Surface mount,ASIC3_SPI_DL,1.211,35.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,391,115,J6,68,Surface mount,IMP_TST_SHARED,3.921,35.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,392,115,J6,69,Surface mount,ASIC3_4_TOP_SPI_LATCH,1.211,35.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,393,115,J6,7,Surface mount,ASIC4_DATA6,1.211,23.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,394,115,J6,70,Surface mount,/Router_Interface/ASIC_AC_IN,3.921,35.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,395,115,J6,71,Surface mount,ASIC3_4_TOP_SPI_CLK,1.211,36.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,396,115,J6,72,Surface mount,CHIP_RESET_SHARED,3.921,36.2,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,397,115,J6,73,Surface mount,ASIC3_DATA4,1.211,36.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,398,115,J6,74,Surface mount,ASIC1_DATA4,3.921,36.6,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,399,115,J6,75,Surface mount,ASIC3_DATA3,1.211,37,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,400,115,J6,76,Surface mount,ASIC1_DATA3,3.921,37,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,401,115,J6,77,Surface mount,ASIC3_DATA2,1.211,37.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,402,115,J6,78,Surface mount,ASIC1_DATA2,3.921,37.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,403,115,J6,79,Surface mount,ASIC3_DATA1,1.211,37.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,404,115,J6,8,Surface mount,BOARD1_CLK,3.921,23.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,405,115,J6,80,Surface mount,ASIC1_DATA1,3.921,37.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,406,115,J6,9,Surface mount,ASIC4_DATA5,1.211,23.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+direct17,V17,407,115,J6,MP,Surface mount,,1.211,21.725,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.35,0.66,0,0,,No,No
+direct17,V17,408,115,J6,MP,Surface mount,,1.211,38.275,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.35,0.66,0,0,,No,No
+direct17,V17,409,115,J6,MP,Surface mount,,3.921,21.725,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.35,0.66,0,0,,No,No
+direct17,V17,410,115,J6,MP,Surface mount,,3.921,38.275,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.35,0.66,0,0,,No,No
+direct17,V17,411,116,JP1,1,Surface mount,/ASIC_Rails/STIM_POS_12V,37.026,30,90.0,Back,B.Cu,Back,,,,Custom,,,0,0,,No,Yes
+direct17,V17,412,116,JP1,2,Surface mount,/ASIC_Rails/STIM_PRE_POS,37.026,28.7,90.0,Back,B.Cu,Back,,,,Custom,,,0,0,,No,Yes
+direct17,V17,413,117,JP2,1,Surface mount,/ASIC_Rails/STIM_NEG_12V,43.196,49.967,0.0,Back,B.Cu,Back,,,,Custom,,,0,0,,No,Yes
+direct17,V17,414,117,JP2,2,Surface mount,/ASIC_Rails/STIM_PRE_NEG,44.496,49.967,0.0,Back,B.Cu,Back,,,,Custom,,,0,0,,No,Yes
+direct17,V17,415,118,L1,1,Surface mount,Net-(U1-SW1),61.271,24.5,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.18,4.7,0,0,0.25,No,No
+direct17,V17,416,118,L1,2,Surface mount,'+3V3,64.581,24.5,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.18,4.7,0,0,0.25,No,No
+direct17,V17,417,119,L11,1,Surface mount,'+3V3,45.796,33.942,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.55,1.6,0,0,0.1375,No,No
+direct17,V17,418,119,L11,2,Surface mount,/ASIC_Rails/SW_P,45.796,35.392,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.55,1.6,0,0,0.1375,No,No
+direct17,V17,419,120,L12,1,Surface mount,/ASIC_Rails/SW_N,44.171,44.067,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.55,1.6,0,0,0.1375,No,No
+direct17,V17,420,120,L12,2,Surface mount,GND,42.721,44.067,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.55,1.6,0,0,0.1375,No,No
+direct17,V17,421,121,MC1,,Non-plated hole,,70.77599,70.222779,270.0,,,Front and back,,0.95,0.95,,,,,,,No,No
+direct17,V17,422,121,MC1,,Non-plated hole,,71.24599,36.302779,270.0,,,Front and back,,0.95,0.95,,,,,,,No,No
+direct17,V17,423,121,MC1,1,Surface mount,'+1V5,69.97599,68.820279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,424,121,MC1,10,Surface mount,ASIC7_DATA1,71.57599,66.280279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,425,121,MC1,100,Surface mount,GND,71.57599,37.705279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,426,121,MC1,11,Surface mount,BOARD1_SPI_LATCH,69.97599,65.645279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,427,121,MC1,12,Surface mount,ASIC7_DATA2,71.57599,65.645279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,428,121,MC1,13,Surface mount,STIM_CHIP1_SPI_DL,69.97599,65.010279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,429,121,MC1,14,Surface mount,ASIC7_DATA3,71.57599,65.010279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,430,121,MC1,15,Surface mount,STIM_CHIP1_SPI_DR,69.97599,64.375279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,431,121,MC1,16,Surface mount,ASIC7_DATA4,71.57599,64.375279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,432,121,MC1,17,Surface mount,ASIC3_4_TOP_SPI_CLK,69.97599,63.740279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,433,121,MC1,18,Surface mount,ASIC7_8_TOP_SPI_CLK,71.57599,63.740279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,434,121,MC1,19,Surface mount,ASIC3_4_TOP_SPI_LATCH,69.97599,63.105279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,435,121,MC1,2,Surface mount,'+1V5,71.57599,68.820279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,436,121,MC1,20,Surface mount,ASIC7_8_TOP_SPI_LATCH,71.57599,63.105279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,437,121,MC1,21,Surface mount,ASIC3_SPI_DL,69.97599,62.470279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,438,121,MC1,22,Surface mount,ASIC7_SPI_DL,71.57599,62.470279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,439,121,MC1,23,Surface mount,ASIC3_SPI_DR,69.97599,61.835279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,440,121,MC1,24,Surface mount,ASIC7_SPI_DR,71.57599,61.835279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,441,121,MC1,25,Surface mount,ASIC7_SYNC,69.97599,61.200279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,442,121,MC1,26,Surface mount,ASIC7_CLK32MHz_Out,71.57599,61.200279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,443,121,MC1,27,Surface mount,CHIP_RESET_SHARED,69.97599,60.565279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,444,121,MC1,28,Surface mount,ASIC7_DATA5,71.57599,60.565279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,445,121,MC1,29,Surface mount,ASIC7_DATA7,69.97599,59.930279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,446,121,MC1,3,Surface mount,'+1V5,69.97599,68.185279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,447,121,MC1,30,Surface mount,ASIC7_DATA6,71.57599,59.930279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,448,121,MC1,31,Surface mount,ASIC7_DATA8,69.97599,59.295279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,449,121,MC1,32,Surface mount,ASIC7_READ,71.57599,59.295279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,450,121,MC1,33,Surface mount,GND,69.97599,58.660279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,451,121,MC1,34,Surface mount,GND,71.57599,58.660279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,452,121,MC1,35,Surface mount,ASIC5_DATA1,69.97599,58.025279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,453,121,MC1,36,Surface mount,ASIC5_DATA2,71.57599,58.025279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,454,121,MC1,37,Surface mount,ASIC5_DATA3,69.97599,57.390279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,455,121,MC1,38,Surface mount,ASIC5_DATA4,71.57599,57.390279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,456,121,MC1,39,Surface mount,FE_RESET_SHARED,69.97599,56.755279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,457,121,MC1,4,Surface mount,'+1V5,71.57599,68.185279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,458,121,MC1,40,Surface mount,IMP_TST_SHARED,71.57599,56.755279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,459,121,MC1,41,Surface mount,BOARD3_SPI_CLK,69.97599,56.120279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,460,121,MC1,42,Surface mount,ASIC8_DATA1,71.57599,56.120279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,461,121,MC1,43,Surface mount,ASIC4_SPI_DR,69.97599,55.485279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,462,121,MC1,44,Surface mount,ASIC8_DATA2,71.57599,55.485279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,463,121,MC1,45,Surface mount,BOARD3_SPI_LATCH,69.97599,54.850279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,464,121,MC1,46,Surface mount,ASIC8_DATA3,71.57599,54.850279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,465,121,MC1,47,Surface mount,STIM_CHIP3_SPI_DL,69.97599,54.215279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,466,121,MC1,48,Surface mount,ASIC8_DATA4,71.57599,54.215279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,467,121,MC1,49,Surface mount,STIM_CHIP3_SPI_DR,69.97599,53.580279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,468,121,MC1,5,Surface mount,GND,69.97599,67.550279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,469,121,MC1,50,Surface mount,ASIC8_SPI_DL,71.57599,53.580279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,470,121,MC1,51,Surface mount,STIM_CHIP2_SPI_DL,69.97599,52.945279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,471,121,MC1,52,Surface mount,ASIC8_SPI_DR,71.57599,52.945279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,472,121,MC1,53,Surface mount,STIM_CHIP2_SPI_DR,69.97599,52.310279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,473,121,MC1,54,Surface mount,ASIC8_SYNC,71.57599,52.310279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,474,121,MC1,55,Surface mount,STIM_CLK_SHARED,69.97599,51.675279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,475,121,MC1,56,Surface mount,ASIC8_CLK32MHz_Out,71.57599,51.675279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,476,121,MC1,57,Surface mount,STIM_CHB_SHARED,69.97599,51.040279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,477,121,MC1,58,Surface mount,STIM_EN_SHARED,71.57599,51.040279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,478,121,MC1,59,Surface mount,ASIC5_SYNC,69.97599,50.405279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,479,121,MC1,6,Surface mount,GND,71.57599,67.550279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,480,121,MC1,60,Surface mount,ASIC8_DATA5,71.57599,50.405279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,481,121,MC1,61,Surface mount,GND,69.97599,49.770279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,482,121,MC1,62,Surface mount,GND,71.57599,49.770279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,483,121,MC1,63,Surface mount,ASIC5_CLK32MHz_Out,69.97599,49.135279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,484,121,MC1,64,Surface mount,ASIC8_DATA6,71.57599,49.135279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,485,121,MC1,65,Surface mount,ASIC5_DATA5,69.97599,48.500279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,486,121,MC1,66,Surface mount,ASIC8_DATA7,71.57599,48.500279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,487,121,MC1,67,Surface mount,ASIC6_CLK32MHz_Out,69.97599,47.865279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,488,121,MC1,68,Surface mount,ASIC8_DATA8,71.57599,47.865279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,489,121,MC1,69,Surface mount,ASIC5_DATA6,69.97599,47.230279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,490,121,MC1,7,Surface mount,GND,69.97599,66.915279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,491,121,MC1,70,Surface mount,ASIC8_READ,71.57599,47.230279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,492,121,MC1,71,Surface mount,ASIC5_DATA7,69.97599,46.595279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,493,121,MC1,72,Surface mount,ASIC5_DATA8,71.57599,46.595279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,494,121,MC1,73,Surface mount,ASIC5_READ,69.97599,45.960279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,495,121,MC1,74,Surface mount,ASIC6_DATA1,71.57599,45.960279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,496,121,MC1,75,Surface mount,BOARD1_CLK,69.97599,45.325279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,497,121,MC1,76,Surface mount,ASIC6_DATA2,71.57599,45.325279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,498,121,MC1,77,Surface mount,ASIC6_DATA3,69.97599,44.690279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,499,121,MC1,78,Surface mount,ASIC6_DATA4,71.57599,44.690279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,500,121,MC1,79,Surface mount,STIM_CHIP4_SPI_DL,69.97599,44.055279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,501,121,MC1,8,Surface mount,GND,71.57599,66.915279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,502,121,MC1,80,Surface mount,STIM_CHIP4_SPI_DR,71.57599,44.055279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,503,121,MC1,81,Surface mount,ASIC6_SYNC,69.97599,43.420279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,504,121,MC1,82,Surface mount,ASIC6_DATA5,71.57599,43.420279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,505,121,MC1,83,Surface mount,ASIC6_DATA6,69.97599,42.785279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,506,121,MC1,84,Surface mount,ASIC6_DATA7,71.57599,42.785279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,507,121,MC1,85,Surface mount,ASIC6_READ,69.97599,42.150279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,508,121,MC1,86,Surface mount,ASIC6_DATA8,71.57599,42.150279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,509,121,MC1,87,Surface mount,unconnected-(MC1-RESERVED1-Pad87),69.97599,41.515279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,510,121,MC1,88,Surface mount,BOARD3_CLK,71.57599,41.515279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,511,121,MC1,89,Surface mount,unconnected-(MC1-VREF_64-Pad89),69.97599,40.880279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,512,121,MC1,9,Surface mount,BOARD1_SPI_CLK,69.97599,66.280279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,513,121,MC1,90,Surface mount,XEM PG,71.57599,40.880279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,514,121,MC1,91,Surface mount,'+12V,69.97599,40.245279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,515,121,MC1,92,Surface mount,GND,71.57599,40.245279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,516,121,MC1,93,Surface mount,'+12V,69.97599,39.610279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,517,121,MC1,94,Surface mount,GND,71.57599,39.610279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,518,121,MC1,95,Surface mount,'+12V,69.97599,38.975279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,519,121,MC1,96,Surface mount,GND,71.57599,38.975279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,520,121,MC1,97,Surface mount,'+12V,69.97599,38.340279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,521,121,MC1,98,Surface mount,GND,71.57599,38.340279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,522,121,MC1,99,Surface mount,'+12V,69.97599,37.705279,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,523,122,MC2,,Non-plated hole,,23.876,73.137499,270.0,,,Front and back,,0.95,0.95,,,,,,,No,No
+direct17,V17,524,122,MC2,,Non-plated hole,,24.34599,45.567499,270.0,,,Front and back,,0.95,0.95,,,,,,,No,No
+direct17,V17,525,122,MC2,1,Surface mount,JTAG_TCK_1.8V,23.07599,71.734999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,526,122,MC2,10,Surface mount,unconnected-(MC2-XADC_VN-Pad10),24.676,69.194999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,527,122,MC2,11,Surface mount,ASIC1_DATA1,23.07599,68.559999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,528,122,MC2,12,Surface mount,unconnected-(MC2-XADC_VP-Pad12),24.676,68.559999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,529,122,MC2,13,Surface mount,ASIC1_DATA2,23.07599,67.924999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,530,122,MC2,14,Surface mount,Net-(MC2-GNDADC),24.676,67.924999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,531,122,MC2,15,Surface mount,ASIC1_DATA3,23.07599,67.289999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,532,122,MC2,16,Surface mount,Net-(MC2-GNDADC),24.676,67.289999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,533,122,MC2,17,Surface mount,ASIC1_DATA4,23.07599,66.654999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,534,122,MC2,18,Surface mount,unconnected-(MC2-VCCADC-Pad18),24.676,66.654999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,535,122,MC2,19,Surface mount,unconnected-(MC2-B85_L3P-Pad19),23.07599,66.019999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,536,122,MC2,2,Surface mount,unconnected-(MC2-REFCLK0P_226-Pad2),24.676,71.734999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,537,122,MC2,20,Surface mount,GND,24.676,66.019999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,538,122,MC2,21,Surface mount,ASIC3_DATA1,23.07599,65.384999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,539,122,MC2,22,Surface mount,unconnected-(MC2-B85_L7P_HDGC-Pad22),24.676,65.384999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,540,122,MC2,23,Surface mount,ASIC3_DATA2,23.07599,64.749999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,541,122,MC2,24,Surface mount,ASIC3_DATA3,24.676,64.749999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,542,122,MC2,25,Surface mount,ASIC1_SYNC,23.07599,64.114999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,543,122,MC2,26,Surface mount,ASIC1_CLK32MHz_Out,24.676,64.114999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,544,122,MC2,27,Surface mount,ASIC3_DATA4,23.07599,63.479999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,545,122,MC2,28,Surface mount,ASIC1_DATA5,24.676,63.479999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,546,122,MC2,29,Surface mount,ASIC1_DATA6,23.07599,62.844999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,547,122,MC2,3,Surface mount,JTAG_TDI_1.8V,23.07599,71.099999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,548,122,MC2,30,Surface mount,ASIC1_DATA7,24.676,62.844999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,549,122,MC2,31,Surface mount,ASIC3_CLK32MHz_Out,23.07599,62.209999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,550,122,MC2,32,Surface mount,ASIC3_SYNC,24.676,62.209999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,551,122,MC2,33,Surface mount,ASIC3_DATA6,23.07599,61.574999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,552,122,MC2,34,Surface mount,ASIC3_DATA5,24.676,61.574999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,553,122,MC2,35,Surface mount,GND,23.07599,60.939999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,554,122,MC2,36,Surface mount,ASIC1_DATA8,24.676,60.939999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,555,122,MC2,37,Surface mount,'+1V5,23.07599,60.304999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,556,122,MC2,38,Surface mount,ASIC1_READ,24.676,60.304999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,557,122,MC2,39,Surface mount,'+1V5,23.07599,59.669999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,558,122,MC2,4,Surface mount,unconnected-(MC2-REFCLK0N_226-Pad4),24.676,71.099999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,559,122,MC2,40,Surface mount,ASIC3_DATA7,24.676,59.669999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,560,122,MC2,41,Surface mount,'+1V5,23.07599,59.034999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,561,122,MC2,42,Surface mount,ASIC3_DATA8,24.676,59.034999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,562,122,MC2,43,Surface mount,'+1V5,23.07599,58.399999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,563,122,MC2,44,Surface mount,ASIC3_READ,24.676,58.399999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,564,122,MC2,45,Surface mount,GND,23.07599,57.764999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,565,122,MC2,46,Surface mount,GND,24.676,57.764999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,566,122,MC2,47,Surface mount,GND,23.07599,57.129999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,567,122,MC2,48,Surface mount,ASIC4_DATA1,24.676,57.129999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,568,122,MC2,49,Surface mount,ASIC4_DATA3,23.07599,56.494999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,569,122,MC2,5,Surface mount,JTAG_TMS_1.8V,23.07599,70.464999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,570,122,MC2,50,Surface mount,ASIC4_DATA2,24.676,56.494999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,571,122,MC2,51,Surface mount,ASIC4_DATA4,23.07599,55.859999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,572,122,MC2,52,Surface mount,ASIC4_SPI_DL,24.676,55.859999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,573,122,MC2,53,Surface mount,ASIC4_CLK32MHz_Out,23.07599,55.224999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,574,122,MC2,54,Surface mount,ASIC4_SYNC,24.676,55.224999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,575,122,MC2,55,Surface mount,ASIC2_DATA1,23.07599,54.589999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,576,122,MC2,56,Surface mount,ASIC2_DATA2,24.676,54.589999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,577,122,MC2,57,Surface mount,ASIC2_DATA4,23.07599,53.954999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,578,122,MC2,58,Surface mount,ASIC2_DATA3,24.676,53.954999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,579,122,MC2,59,Surface mount,ASIC4_DATA5,23.07599,53.319999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,580,122,MC2,6,Surface mount,GND,24.676,70.464999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,581,122,MC2,60,Surface mount,STIM_START_SHARED,24.676,53.319999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,582,122,MC2,61,Surface mount,ASIC4_DATA6,23.07599,52.684999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,583,122,MC2,62,Surface mount,ASIC4_DATA7,24.676,52.684999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,584,122,MC2,63,Surface mount,ASIC2_SYNC,23.07599,52.049999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,585,122,MC2,64,Surface mount,ASIC2_CLK32MHz_Out,24.676,52.049999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,586,122,MC2,65,Surface mount,ASIC4_DATA8,23.07599,51.414999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,587,122,MC2,66,Surface mount,ASIC2_DATA5,24.676,51.414999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,588,122,MC2,67,Surface mount,ASIC2_DATA7,23.07599,50.779999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,589,122,MC2,68,Surface mount,ASIC2_DATA6,24.676,50.779999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,590,122,MC2,69,Surface mount,ASIC4_READ,23.07599,50.144999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,591,122,MC2,7,Surface mount,JTAG_TDO_1.8V,23.07599,69.829999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,592,122,MC2,70,Surface mount,ASIC2_DATA8,24.676,50.144999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,593,122,MC2,71,Surface mount,ASIC2_READ,23.07599,49.509999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,594,122,MC2,72,Surface mount,GND,24.676,49.509999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,595,122,MC2,73,Surface mount,GND,23.07599,48.874999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,596,122,MC2,74,Surface mount,GND,24.676,48.874999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,597,122,MC2,75,Surface mount,/XEM_Power_USB/XEM_1.8V,23.07599,48.239999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,598,122,MC2,76,Surface mount,GND,24.676,48.239999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,599,122,MC2,77,Surface mount,/XEM_Power_USB/XEM_1.8V,23.07599,47.604999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,600,122,MC2,78,Surface mount,unconnected-(MC2-DXP-Pad78),24.676,47.604999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,601,122,MC2,79,Surface mount,/XEM_Power_USB/XEM_1.8V,23.07599,46.969999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,602,122,MC2,8,Surface mount,unconnected-(MC2-VBATT-Pad8),24.676,69.829999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,603,122,MC2,80,Surface mount,unconnected-(MC2-DXN-Pad80),24.676,46.969999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,604,122,MC2,9,Surface mount,GND,23.07599,69.194999,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,605,123,MC3,,Non-plated hole,,31.5285,80.1,180.0,,,Front and back,,0.95,0.95,,,,,,,No,No
+direct17,V17,606,123,MC3,,Non-plated hole,,59.0985,80.56999,180.0,,,Front and back,,0.95,0.95,,,,,,,No,No
+direct17,V17,607,123,MC3,1,Surface mount,GND,32.931,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,608,123,MC3,10,Surface mount,unconnected-(MC3-MGT_RXP2_226-Pad10),35.471,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,609,123,MC3,11,Surface mount,unconnected-(MC3-MGT_TXN2_226-Pad11),36.106,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,610,123,MC3,12,Surface mount,unconnected-(MC3-MGT_RXN2_226-Pad12),36.106,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,611,123,MC3,13,Surface mount,GND,36.741,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,612,123,MC3,14,Surface mount,GND,36.741,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,613,123,MC3,15,Surface mount,unconnected-(MC3-MGT_TXP1_226-Pad15),37.376,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,614,123,MC3,16,Surface mount,unconnected-(MC3-MGT_RXP1_226-Pad16),37.376,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,615,123,MC3,17,Surface mount,unconnected-(MC3-MGT_TXN1_226-Pad17),38.011,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,616,123,MC3,18,Surface mount,unconnected-(MC3-MGT_RXN1_226-Pad18),38.011,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,617,123,MC3,19,Surface mount,GND,38.646,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,618,123,MC3,2,Surface mount,GND,32.931,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,619,123,MC3,20,Surface mount,GND,38.646,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,620,123,MC3,21,Surface mount,unconnected-(MC3-MGT_TXP0_226-Pad21),39.281,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,621,123,MC3,22,Surface mount,unconnected-(MC3-MGT_RXP0_226-Pad22),39.281,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,622,123,MC3,23,Surface mount,unconnected-(MC3-MGT_TXN0_226-Pad23),39.916,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,623,123,MC3,24,Surface mount,unconnected-(MC3-MGT_RXN0_226-Pad24),39.916,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,624,123,MC3,25,Surface mount,GND,40.551,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,625,123,MC3,26,Surface mount,GND,40.551,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,626,123,MC3,27,Surface mount,unconnected-(MC3-MGT_TXP3_225-Pad27),41.186,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,627,123,MC3,28,Surface mount,unconnected-(MC3-MGT_RXP3_225-Pad28),41.186,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,628,123,MC3,29,Surface mount,unconnected-(MC3-MGT_TXN3_225-Pad29),41.821,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,629,123,MC3,3,Surface mount,unconnected-(MC3-MGT_TXP3_226-Pad3),33.566,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,630,123,MC3,30,Surface mount,unconnected-(MC3-MGT_RXN3_225-Pad30),41.821,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,631,123,MC3,31,Surface mount,GND,42.456,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,632,123,MC3,32,Surface mount,GND,42.456,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,633,123,MC3,33,Surface mount,unconnected-(MC3-MGT_TXP2_225-Pad33),43.091,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,634,123,MC3,34,Surface mount,unconnected-(MC3-MGT_RXP2_225-Pad34),43.091,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,635,123,MC3,35,Surface mount,unconnected-(MC3-MGT_TXN2_225-Pad35),43.726,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,636,123,MC3,36,Surface mount,unconnected-(MC3-MGT_RXN2_225-Pad36),43.726,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,637,123,MC3,37,Surface mount,GND,44.361,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,638,123,MC3,38,Surface mount,GND,44.361,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,639,123,MC3,39,Surface mount,unconnected-(MC3-MGT_TXP1_225-Pad39),44.996,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,640,123,MC3,4,Surface mount,unconnected-(MC3-MGT_RXP3_226-Pad4),33.566,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,641,123,MC3,40,Surface mount,unconnected-(MC3-MGT_RXP1_225-Pad40),44.996,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,642,123,MC3,41,Surface mount,unconnected-(MC3-MGT_TXN1_225-Pad41),45.631,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,643,123,MC3,42,Surface mount,unconnected-(MC3-MGT_RXN1_225-Pad42),45.631,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,644,123,MC3,43,Surface mount,GND,46.266,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,645,123,MC3,44,Surface mount,GND,46.266,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,646,123,MC3,45,Surface mount,unconnected-(MC3-MGT_TXP0_225-Pad45),46.901,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,647,123,MC3,46,Surface mount,unconnected-(MC3-MGT_RXP0_225-Pad46),46.901,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,648,123,MC3,47,Surface mount,unconnected-(MC3-MGT_TXN0_225-Pad47),47.536,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,649,123,MC3,48,Surface mount,unconnected-(MC3-MGT_RXN0_225-Pad48),47.536,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,650,123,MC3,49,Surface mount,GND,48.171,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,651,123,MC3,5,Surface mount,unconnected-(MC3-MGT_TXN3_226-Pad5),34.201,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,652,123,MC3,50,Surface mount,GND,48.171,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,653,123,MC3,51,Surface mount,unconnected-(MC3-REFCLK0P_224-Pad51),48.806,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,654,123,MC3,52,Surface mount,unconnected-(MC3-REFCLK0P_225-Pad52),48.806,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,655,123,MC3,53,Surface mount,unconnected-(MC3-REFCLK0N_224-Pad53),49.441,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,656,123,MC3,54,Surface mount,unconnected-(MC3-REFCLK0N_225-Pad54),49.441,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,657,123,MC3,55,Surface mount,GND,50.076,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,658,123,MC3,56,Surface mount,GND,50.076,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,659,123,MC3,57,Surface mount,unconnected-(MC3-MGT_TXP3_224-Pad57),50.711,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,660,123,MC3,58,Surface mount,unconnected-(MC3-MGT_RXP3_224-Pad58),50.711,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,661,123,MC3,59,Surface mount,unconnected-(MC3-MGT_TXN3_224-Pad59),51.346,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,662,123,MC3,6,Surface mount,unconnected-(MC3-MGT_RXN3_226-Pad6),34.201,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,663,123,MC3,60,Surface mount,unconnected-(MC3-MGT_RXN3_224-Pad60),51.346,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,664,123,MC3,61,Surface mount,GND,51.981,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,665,123,MC3,62,Surface mount,GND,51.981,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,666,123,MC3,63,Surface mount,unconnected-(MC3-MGT_TXP2_224-Pad63),52.616,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,667,123,MC3,64,Surface mount,unconnected-(MC3-MGT_RXP2_224-Pad64),52.616,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,668,123,MC3,65,Surface mount,unconnected-(MC3-MGT_TXN2_224-Pad65),53.251,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,669,123,MC3,66,Surface mount,unconnected-(MC3-MGT_RXN2_224-Pad66),53.251,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,670,123,MC3,67,Surface mount,GND,53.886,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,671,123,MC3,68,Surface mount,GND,53.886,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,672,123,MC3,69,Surface mount,unconnected-(MC3-MGT_TXP1_224-Pad69),54.521,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,673,123,MC3,7,Surface mount,GND,34.836,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,674,123,MC3,70,Surface mount,unconnected-(MC3-MGT_RXP1_224-Pad70),54.521,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,675,123,MC3,71,Surface mount,unconnected-(MC3-MGT_TXN1_224-Pad71),55.156,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,676,123,MC3,72,Surface mount,unconnected-(MC3-MGT_RXN1_224-Pad72),55.156,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,677,123,MC3,73,Surface mount,GND,55.791,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,678,123,MC3,74,Surface mount,GND,55.791,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,679,123,MC3,75,Surface mount,unconnected-(MC3-MGT_TXP0_224-Pad75),56.426,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,680,123,MC3,76,Surface mount,unconnected-(MC3-MGT_RXP0_224-Pad76),56.426,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,681,123,MC3,77,Surface mount,unconnected-(MC3-MGT_TXN0_224-Pad77),57.061,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,682,123,MC3,78,Surface mount,unconnected-(MC3-MGT_RXN0_224-Pad78),57.061,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,683,123,MC3,79,Surface mount,GND,57.696,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,684,123,MC3,8,Surface mount,GND,34.836,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,685,123,MC3,80,Surface mount,GND,57.696,80.9,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,686,123,MC3,9,Surface mount,unconnected-(MC3-MGT_TXP2_226-Pad9),35.471,79.29999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,1,0,0,,No,No
+direct17,V17,687,124,NT1,1,Surface mount,GND,13.326,31.3,90.0,Back,B.Cu,,,,,Circle,0.5,0.5,0,0,,No,Yes
+direct17,V17,688,124,NT1,2,Surface mount,AGND,13.326,30.3,90.0,Back,B.Cu,,,,,Circle,0.5,0.5,0,0,,No,Yes
+direct17,V17,689,125,Q1,1,Surface mount,/XEM_Power_USB/+12V_RAW,37.851,10.905,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.95,0.6,0,0,0.15,No,No
+direct17,V17,690,125,Q1,2,Surface mount,/XEM_Power_USB/+12V_RAW,37.851,9.635,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.95,0.6,0,0,0.15,No,No
+direct17,V17,691,125,Q1,3,Surface mount,/XEM_Power_USB/+12V_RAW,37.851,8.365,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.95,0.6,0,0,0.15,No,No
+direct17,V17,692,125,Q1,4,Surface mount,/XEM_Power_USB/+12V_SW_GATE,37.851,7.095,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.95,0.6,0,0,0.15,No,No
+direct17,V17,693,125,Q1,5,Surface mount,'+12V,42.801,7.095,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.95,0.6,0,0,0.15,No,No
+direct17,V17,694,125,Q1,6,Surface mount,'+12V,42.801,8.365,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.95,0.6,0,0,0.15,No,No
+direct17,V17,695,125,Q1,7,Surface mount,'+12V,42.801,9.635,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.95,0.6,0,0,0.15,No,No
+direct17,V17,696,125,Q1,8,Surface mount,'+12V,42.801,10.905,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.95,0.6,0,0,0.15,No,No
+direct17,V17,697,126,R1,1,Surface mount,'+12V,45.626,6.375,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.8,0.95,0,0,0.2,No,No
+direct17,V17,698,126,R1,2,Surface mount,Net-(D2-A),45.626,8.025,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.8,0.95,0,0,0.2,No,No
+direct17,V17,699,127,R10,1,Surface mount,/XEM_Power_USB/USBJTAG_EEDATA,57.726,59.19,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,700,127,R10,2,Surface mount,Net-(U8-DO),57.726,60.21,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,701,128,R1001,1,Surface mount,Net-(U20-SET),32.151,41.745,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,702,128,R1001,2,Surface mount,AGND,33.171,41.745,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,703,129,R11,1,Surface mount,Net-(U8-DO),56.016,61.3,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,704,129,R11,2,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,57.036,61.3,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,705,130,R12,1,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,46.216,57.75,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,706,130,R12,2,Surface mount,Net-(U3-~{RESET}),47.236,57.75,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,707,131,R13,1,Surface mount,Net-(U3-REF),47.876,68.49,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,708,131,R13,2,Surface mount,GND,47.876,69.51,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,709,132,R14,1,Surface mount,'+3V3,34.986,17.35,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.8,0.95,0,0,0.2,No,No
+direct17,V17,710,132,R14,2,Surface mount,Net-(D3-A),34.986,15.7,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.8,0.95,0,0,0.2,No,No
+direct17,V17,711,133,R15,1,Surface mount,USBJTAG_5V_IN,58.801,78.3,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.8,0.95,0,0,0.2,No,No
+direct17,V17,712,133,R15,2,Surface mount,Net-(D4-A),60.451,78.3,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.8,0.95,0,0,0.2,No,No
+direct17,V17,713,134,R16,1,Surface mount,FE_RESET_SHARED,7.776,41.11,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,714,134,R16,2,Surface mount,GND,7.776,42.13,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,715,135,R17,1,Surface mount,IMP_TST_SHARED,6.726,41.11,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,716,135,R17,2,Surface mount,GND,6.726,42.13,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,717,136,R18,1,Surface mount,BOARD1_SPI_LATCH,3.576,39.19,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,718,136,R18,2,Surface mount,GND,3.576,40.21,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,719,137,R19,1,Surface mount,CHIP_RESET_SHARED,16.276,22.79,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,720,137,R19,2,Surface mount,ASIC_DVDD,16.276,23.81,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,721,138,R2,1,Surface mount,'+12V,55.526,20.09,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,722,138,R2,2,Surface mount,Net-(U1-EN),55.526,21.11,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,723,139,R20,1,Surface mount,BOARD1_CLK,3.076,20.01,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,724,139,R20,2,Surface mount,GND,3.076,18.99,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,725,140,R201,1,Surface mount,Net-(U12-SET),20.861,34.9175,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,726,140,R201,2,Surface mount,AGND,21.881,34.9175,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,727,141,R21,1,Surface mount,BOARD3_CLK,7.076,20.01,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,728,141,R21,2,Surface mount,GND,7.076,18.99,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,729,142,R22,1,Surface mount,BOARD1_SPI_CLK,2.526,39.19,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,730,142,R22,2,Surface mount,GND,2.526,40.21,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,731,143,R23,1,Surface mount,BOARD3_SPI_CLK,8.826,41.11,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,732,143,R23,2,Surface mount,GND,8.826,42.13,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,733,144,R24,1,Surface mount,ASIC3_4_TOP_SPI_CLK,1.476,41.11,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,734,144,R24,2,Surface mount,GND,1.476,42.13,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,735,145,R25,1,Surface mount,ASIC7_8_TOP_SPI_CLK,8.826,39.19,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,736,145,R25,2,Surface mount,GND,8.826,40.21,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,737,146,R26,1,Surface mount,ASIC3_4_TOP_SPI_LATCH,1.476,39.19,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,738,146,R26,2,Surface mount,GND,1.476,40.21,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,739,147,R27,1,Surface mount,ASIC7_8_TOP_SPI_LATCH,9.876,39.19,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,740,147,R27,2,Surface mount,GND,9.876,40.21,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,741,148,R28,1,Surface mount,BOARD3_SPI_LATCH,9.876,41.11,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,742,148,R28,2,Surface mount,GND,9.876,42.13,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,743,149,R29,1,Surface mount,/ASIC_Rails/ASIC_EN_SRC,46.046,50.127,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,744,149,R29,2,Surface mount,/ASIC_Rails/EN_ASIC_RAILS,46.046,49.107,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,745,150,R3,1,Surface mount,'+3V3,51.836,28,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,746,150,R3,2,Surface mount,/XEM_Power_USB/FB_BUCK,50.816,28,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,747,151,R30,1,Surface mount,STIM_EN_SHARED,6.726,39.19,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,748,151,R30,2,Surface mount,GND,6.726,40.21,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,749,152,R31,1,Surface mount,STIM_START_SHARED,4.626,39.19,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,750,152,R31,2,Surface mount,GND,4.626,40.21,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,751,153,R32,1,Surface mount,STIM_CHB_SHARED,7.776,39.19,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,752,153,R32,2,Surface mount,GND,7.776,40.21,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,753,154,R33,1,Surface mount,STIM_CLK_SHARED,5.676,39.19,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,754,154,R33,2,Surface mount,GND,5.676,40.21,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,755,155,R34,1,Surface mount,Net-(D13-A),48.836,52.797,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,756,155,R34,2,Surface mount,/ASIC_Rails/EN_ASIC_RAILS,47.816,52.797,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,757,156,R35,1,Surface mount,/XEM_Power_USB/+12V_RAW,35.626,7.91,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,758,156,R35,2,Surface mount,/XEM_Power_USB/+12V_SW_GATE,35.626,6.89,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,759,157,R36,1,Surface mount,/XEM_Power_USB/SW_ON,41.566,4.4,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,760,157,R36,2,Surface mount,GND,42.586,4.4,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,761,158,R37,1,Surface mount,/XEM_Power_USB/+12V_RAW,31.816,5.15,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,762,158,R37,2,Surface mount,/XEM_Power_USB/SW_OFF,32.836,5.15,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,763,159,R4,1,Surface mount,/XEM_Power_USB/FB_BUCK,50.816,26.8,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,764,159,R4,2,Surface mount,GND,51.836,26.8,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,765,160,R5,1,Surface mount,XEM PG,66.076,70.86,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,766,160,R5,2,Surface mount,GND,65.056,70.86,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,767,161,R6,1,Surface mount,GND,51.336,73.7,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,768,161,R6,2,Surface mount,Net-(J4-CC1),50.316,73.7,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,769,162,R601,1,Surface mount,Net-(U16-SET),20.861,40.5675,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,770,162,R601,2,Surface mount,AGND,21.881,40.5675,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,771,163,R7,1,Surface mount,Net-(J4-CC2),43.316,73.7,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,772,163,R7,2,Surface mount,GND,44.336,73.7,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,773,164,R8,1,Surface mount,/XEM_Power_USB/USBJTAG_EECS,57.816,66.7,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,774,164,R8,2,Surface mount,GND,58.836,66.7,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,775,165,R801,1,Surface mount,Net-(U18-SET),20.861,29.2675,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,776,165,R801,2,Surface mount,AGND,21.881,29.2675,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,777,166,R802,1,Surface mount,ASIC_REF_VCM,24.261,29.5425,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,778,166,R802,2,Surface mount,AGND,25.281,29.5425,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,779,167,R9,1,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,54.326,65.21,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,780,167,R9,2,Surface mount,/XEM_Power_USB/USBJTAG_EECLK,54.326,64.19,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,781,168,R901,1,Surface mount,Net-(U19-SET),31.501,24.795,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,782,168,R901,2,Surface mount,AGND,32.521,24.795,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+direct17,V17,783,169,SW1,,Non-plated hole,,35.826,1.85,0.0,,,Front and back,,0.85,0.85,,,,,,,No,No
+direct17,V17,784,169,SW1,,Non-plated hole,,38.826,1.85,0.0,,,Front and back,,0.85,0.85,,,,,,,No,No
+direct17,V17,785,169,SW1,1,Surface mount,/XEM_Power_USB/SW_OFF,35.076,3.8,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,1.3,0,0,0.15,No,No
+direct17,V17,786,169,SW1,2,Surface mount,/XEM_Power_USB/+12V_SW_GATE,38.076,3.8,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,1.3,0,0,0.15,No,No
+direct17,V17,787,169,SW1,3,Surface mount,/XEM_Power_USB/SW_ON,39.576,3.8,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,1.3,0,0,0.15,No,No
+direct17,V17,788,169,SW1,SH,Surface mount,GND,33.651,0.75,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.05,0.7,0,0,0.175,No,No
+direct17,V17,789,169,SW1,SH,Surface mount,GND,33.651,2.95,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.05,0.7,0,0,0.175,No,No
+direct17,V17,790,169,SW1,SH,Surface mount,GND,41.001,0.75,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.05,0.7,0,0,0.175,No,No
+direct17,V17,791,169,SW1,SH,Surface mount,GND,41.001,2.95,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.05,0.7,0,0,0.175,No,No
+direct17,V17,792,170,TP1,1,Surface mount,'+12V,50.276,7.54,0.0,Back,B.Cu,Back,,,,Circle,1.5,1.5,0,0,,No,Yes
+direct17,V17,793,171,TP11,1,Surface mount,ASIC_VDD_FE,16.526,32.6,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+direct17,V17,794,172,TP12,1,Surface mount,ASIC_VDD_ADC,16.526,36.2,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+direct17,V17,795,173,TP13,1,Surface mount,ASIC_VDD_DRIVER,16.526,27.8,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+direct17,V17,796,174,TP14,1,Surface mount,ASIC_DVDD,16.526,25.4,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+direct17,V17,797,175,TP15,1,Surface mount,ASIC_REF_VDD,16.526,33.8,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+direct17,V17,798,176,TP16,1,Surface mount,ASIC_VDD_CGEN,16.526,14.598,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+direct17,V17,799,177,TP17,1,Surface mount,ASIC_REF_VCM,16.526,29,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+direct17,V17,800,178,TP18,1,Surface mount,ASIC_VDD10,16.526,26.6,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+direct17,V17,801,179,TP19,1,Surface mount,ASIC_VSS10,16.526,35,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+direct17,V17,802,180,TP2,1,Surface mount,'+3V3,71.626,30.5,0.0,Back,B.Cu,Back,,,,Circle,1.5,1.5,0,0,,No,Yes
+direct17,V17,803,181,TP20,1,Surface mount,AGND,16.526,30.2,0.0,Back,B.Cu,Back,,,,Circle,1,1,0,0,,No,Yes
+direct17,V17,804,182,TP3,1,Surface mount,'+1V5,67.686,65.64,0.0,Back,B.Cu,Back,,,,Circle,1.5,1.5,0,0,,No,Yes
+direct17,V17,805,183,TP31,1,Surface mount,'+3V3,51.226,33.3,0.0,Back,B.Cu,Back,,,,Circle,1,1,0,0,,No,Yes
+direct17,V17,806,184,TP32,1,Surface mount,/ASIC_Rails/STIM_POS_12V,49.426,33.3,0.0,Back,B.Cu,Back,,,,Circle,1,1,0,0,,No,Yes
+direct17,V17,807,185,TP33,1,Surface mount,/ASIC_Rails/STIM_NEG_12V,49.426,46.5,0.0,Back,B.Cu,Back,,,,Circle,1,1,0,0,,No,Yes
+direct17,V17,808,186,TP34,1,Surface mount,/ASIC_Rails/EN_ASIC_RAILS,54.826,33.3,0.0,Back,B.Cu,Back,,,,Circle,1,1,0,0,,No,Yes
+direct17,V17,809,187,TP35,1,Surface mount,GND,53.026,33.3,0.0,Back,B.Cu,Back,,,,Circle,1,1,0,0,,No,Yes
+direct17,V17,810,188,TP36,1,Surface mount,AGND,35.026,46.4,0.0,Back,B.Cu,Back,,,,Circle,1,1,0,0,,No,Yes
+direct17,V17,811,189,TP38,1,Surface mount,/ASIC_Rails/STIM_PRE_POS,35.271,25.27,90.0,Back,B.Cu,Back,,,,Circle,1,1,0,0,,No,Yes
+direct17,V17,812,190,TP39,1,Surface mount,/ASIC_Rails/STIM_PRE_NEG,38.326,46.6,0.0,Back,B.Cu,Back,,,,Circle,1,1,0,0,,No,Yes
+direct17,V17,813,191,TP4,1,Surface mount,/XEM_Power_USB/XEM_1.8V,28.016,54.42,0.0,Back,B.Cu,Back,,,,Circle,1.5,1.5,0,0,,No,Yes
+direct17,V17,814,192,TP5,1,Surface mount,USBJTAG_5V_IN,58.126,75,0.0,Back,B.Cu,Back,,,,Circle,1.5,1.5,0,0,,No,Yes
+direct17,V17,815,193,TP6,1,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,54.826,54.8,0.0,Back,B.Cu,Back,,,,Circle,1.5,1.5,0,0,,No,Yes
+direct17,V17,816,194,TP7,1,Surface mount,GND,69.826,16.5,0.0,Back,B.Cu,Back,,,,Circle,1.5,1.5,0,0,,No,Yes
+direct17,V17,817,195,TP8,1,Surface mount,GND,38.826,58.8,0.0,Back,B.Cu,Back,,,,Circle,1.5,1.5,0,0,,No,Yes
+direct17,V17,818,196,U1,,Paste aperture,,54.926,23.6,0.0,,,,Back,,,,,,,,,No,No
+direct17,V17,819,196,U1,,Paste aperture,,54.926,24.5,0.0,,,,Back,,,,,,,,,No,No
+direct17,V17,820,196,U1,,Paste aperture,,54.926,25.4,0.0,,,,Back,,,,,,,,,No,No
+direct17,V17,821,196,U1,,Paste aperture,,55.826,23.6,0.0,,,,Back,,,,,,,,,No,No
+direct17,V17,822,196,U1,,Paste aperture,,55.826,24.5,0.0,,,,Back,,,,,,,,,No,No
+direct17,V17,823,196,U1,,Paste aperture,,55.826,25.4,0.0,,,,Back,,,,,,,,,No,No
+direct17,V17,824,196,U1,,Paste aperture,,56.726,23.6,0.0,,,,Back,,,,,,,,,No,No
+direct17,V17,825,196,U1,,Paste aperture,,56.726,24.5,0.0,,,,Back,,,,,,,,,No,No
+direct17,V17,826,196,U1,,Paste aperture,,56.726,25.4,0.0,,,,Back,,,,,,,,,No,No
+direct17,V17,827,196,U1,1,Surface mount,/XEM_Power_USB/FB_BUCK,53.926,25.475,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.31,0,0,0.0775,No,No
+direct17,V17,828,196,U1,10,Surface mount,Net-(U1-SW1),57.726,24.175,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.31,0,0,0.0775,No,No
+direct17,V17,829,196,U1,11,Surface mount,Net-(U1-SW1),57.726,24.825,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.31,0,0,0.0775,No,No
+direct17,V17,830,196,U1,12,Surface mount,Net-(U1-VBST),57.726,25.475,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.31,0,0,0.0775,No,No
+direct17,V17,831,196,U1,13,Surface mount,'+12V,56.801,26.4,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.31,0.6,0,0,0.0775,No,No
+direct17,V17,832,196,U1,14,Surface mount,'+12V,56.151,26.4,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.31,0.6,0,0,0.0775,No,No
+direct17,V17,833,196,U1,15,Surface mount,'+12V,55.501,26.4,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.31,0.6,0,0,0.0775,No,No
+direct17,V17,834,196,U1,16,Surface mount,'+3V3,54.851,26.4,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.31,0.6,0,0,0.0775,No,No
+direct17,V17,835,196,U1,17,Surface mount,GND,55.826,24.5,0.0,Back,B.Cu,Back,,,,Rectangle,2.7,2.7,0,0,,No,No
+direct17,V17,836,196,U1,2,Surface mount,Net-(U1-VREG5),53.926,24.825,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.31,0,0,0.0775,No,No
+direct17,V17,837,196,U1,3,Surface mount,Net-(U1-SS),53.926,24.175,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.31,0,0,0.0775,No,No
+direct17,V17,838,196,U1,4,Surface mount,GND,53.926,23.525,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.31,0,0,0.0775,No,No
+direct17,V17,839,196,U1,5,Surface mount,unconnected-(U1-PG-Pad5),54.851,22.6,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.31,0.6,0,0,0.0775,No,No
+direct17,V17,840,196,U1,6,Surface mount,Net-(U1-EN),55.501,22.6,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.31,0.6,0,0,0.0775,No,No
+direct17,V17,841,196,U1,7,Surface mount,GND,56.151,22.6,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.31,0.6,0,0,0.0775,No,No
+direct17,V17,842,196,U1,8,Surface mount,GND,56.801,22.6,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.31,0.6,0,0,0.0775,No,No
+direct17,V17,843,196,U1,9,Surface mount,Net-(U1-SW1),57.726,23.525,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.31,0,0,0.0775,No,No
+direct17,V17,844,197,U11,,Paste aperture,,43.386,39.857,90.0,,,,Back,,,,,,,,,No,No
+direct17,V17,845,197,U11,,Paste aperture,,43.386,40.577,90.0,,,,Back,,,,,,,,,No,No
+direct17,V17,846,197,U11,,Paste aperture,,44.106,39.857,90.0,,,,Back,,,,,,,,,No,No
+direct17,V17,847,197,U11,,Paste aperture,,44.106,40.577,90.0,,,,Back,,,,,,,,,No,No
+direct17,V17,848,197,U11,1,Surface mount,GND,44.496,41.6545,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.875,0.25,0,0,0.0625,No,No
+direct17,V17,849,197,U11,10,Surface mount,/ASIC_Rails/CAPP,43.496,38.7795,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.875,0.25,0,0,0.0625,No,No
+direct17,V17,850,197,U11,11,Surface mount,/ASIC_Rails/CAPP,43.996,38.7795,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.875,0.25,0,0,0.0625,No,No
+direct17,V17,851,197,U11,12,Surface mount,/ASIC_Rails/SW_P,44.496,38.7795,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.875,0.25,0,0,0.0625,No,No
+direct17,V17,852,197,U11,13,Surface mount,GND,45.1835,39.467,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.875,0,0,0.0625,No,No
+direct17,V17,853,197,U11,14,Surface mount,unconnected-(U11-VPP-Pad14),45.1835,39.967,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.875,0,0,0.0625,No,No
+direct17,V17,854,197,U11,15,Surface mount,GND,45.1835,40.467,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.875,0,0,0.0625,No,No
+direct17,V17,855,197,U11,16,Surface mount,GND,45.1835,40.967,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.875,0,0,0.0625,No,No
+direct17,V17,856,197,U11,17,Surface mount,GND,43.746,40.217,90.0,Back,B.Cu,Back,,,,Rectangle,1.45,1.45,0,0,,No,No
+direct17,V17,857,197,U11,2,Surface mount,/ASIC_Rails/STIM_NEG_12V,43.996,41.6545,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.875,0.25,0,0,0.0625,No,No
+direct17,V17,858,197,U11,3,Surface mount,/ASIC_Rails/SW_N,43.496,41.6545,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.875,0.25,0,0,0.0625,No,No
+direct17,V17,859,197,U11,4,Surface mount,/ASIC_Rails/SW_N,42.996,41.6545,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.875,0.25,0,0,0.0625,No,No
+direct17,V17,860,197,U11,5,Surface mount,'+3V3,42.3085,40.967,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.875,0,0,0.0625,No,No
+direct17,V17,861,197,U11,6,Surface mount,/ASIC_Rails/RAMPN,42.3085,40.467,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.875,0,0,0.0625,No,No
+direct17,V17,862,197,U11,7,Surface mount,/ASIC_Rails/RAMPP,42.3085,39.967,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.875,0,0,0.0625,No,No
+direct17,V17,863,197,U11,8,Surface mount,/ASIC_Rails/EN_ASIC_RAILS,42.3085,39.467,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.875,0,0,0.0625,No,No
+direct17,V17,864,197,U11,9,Surface mount,/ASIC_Rails/STIM_POS_12V,42.996,38.7795,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.875,0.25,0,0,0.0625,No,No
+direct17,V17,865,198,U12,,Paste aperture,,21.261,31.9975,180.0,,,,Back,,,,,,,,,No,No
+direct17,V17,866,198,U12,,Paste aperture,,21.261,33.1875,180.0,,,,Back,,,,,,,,,No,No
+direct17,V17,867,198,U12,,Paste aperture,,22.081,31.9975,180.0,,,,Back,,,,,,,,,No,No
+direct17,V17,868,198,U12,,Paste aperture,,22.081,33.1875,180.0,,,,Back,,,,,,,,,No,No
+direct17,V17,869,198,U12,1,Surface mount,'+3V3,23.121,31.5925,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,870,198,U12,10,Surface mount,ASIC_VDD_FE,20.221,31.5925,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,871,198,U12,11,Surface mount,AGND,21.671,32.5925,180.0,Back,B.Cu,Back,,,,Rectangle,1.65,2.38,0,0,,No,No
+direct17,V17,872,198,U12,2,Surface mount,'+3V3,23.121,32.0925,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,873,198,U12,3,Surface mount,/ASIC_Rails/EN_ASIC_RAILS,23.121,32.5925,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,874,198,U12,4,Surface mount,unconnected-(U12-PG-Pad4),23.121,33.0925,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,875,198,U12,5,Surface mount,AGND,23.121,33.5925,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,876,198,U12,6,Surface mount,'+3V3,20.221,33.5925,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,877,198,U12,7,Surface mount,Net-(U12-SET),20.221,33.0925,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,878,198,U12,8,Surface mount,AGND,20.221,32.5925,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,879,198,U12,9,Surface mount,ASIC_VDD_FE,20.221,32.0925,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,880,199,U13,1,Surface mount,'+3V3,21.5735,43.952,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+direct17,V17,881,199,U13,2,Surface mount,AGND,21.5735,44.902,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+direct17,V17,882,199,U13,3,Surface mount,/ASIC_Rails/EN_ASIC_RAILS,21.5735,45.852,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+direct17,V17,883,199,U13,4,Surface mount,unconnected-(U13-NC-Pad4),19.2985,45.852,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+direct17,V17,884,199,U13,5,Surface mount,ASIC_VDD_ADC,19.2985,43.952,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+direct17,V17,885,200,U14,1,Surface mount,'+3V3,22.1735,22.248,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+direct17,V17,886,200,U14,2,Surface mount,AGND,22.1735,23.198,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+direct17,V17,887,200,U14,3,Surface mount,/ASIC_Rails/EN_ASIC_RAILS,22.1735,24.148,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+direct17,V17,888,200,U14,4,Surface mount,unconnected-(U14-NC-Pad4),19.8985,24.148,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+direct17,V17,889,200,U14,5,Surface mount,ASIC_VDD_DRIVER,19.8985,22.248,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+direct17,V17,890,201,U15,1,Surface mount,'+3V3,22.1735,17.648,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+direct17,V17,891,201,U15,2,Surface mount,GND,22.1735,18.598,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+direct17,V17,892,201,U15,3,Surface mount,/ASIC_Rails/EN_ASIC_RAILS,22.1735,19.548,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+direct17,V17,893,201,U15,4,Surface mount,unconnected-(U15-NC-Pad4),19.8985,19.548,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+direct17,V17,894,201,U15,5,Surface mount,ASIC_DVDD,19.8985,17.648,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+direct17,V17,895,202,U16,,Paste aperture,,21.261,37.6475,180.0,,,,Back,,,,,,,,,No,No
+direct17,V17,896,202,U16,,Paste aperture,,21.261,38.8375,180.0,,,,Back,,,,,,,,,No,No
+direct17,V17,897,202,U16,,Paste aperture,,22.081,37.6475,180.0,,,,Back,,,,,,,,,No,No
+direct17,V17,898,202,U16,,Paste aperture,,22.081,38.8375,180.0,,,,Back,,,,,,,,,No,No
+direct17,V17,899,202,U16,1,Surface mount,'+3V3,23.121,37.2425,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,900,202,U16,10,Surface mount,ASIC_REF_VDD,20.221,37.2425,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,901,202,U16,11,Surface mount,AGND,21.671,38.2425,180.0,Back,B.Cu,Back,,,,Rectangle,1.65,2.38,0,0,,No,No
+direct17,V17,902,202,U16,2,Surface mount,'+3V3,23.121,37.7425,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,903,202,U16,3,Surface mount,/ASIC_Rails/EN_ASIC_RAILS,23.121,38.2425,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,904,202,U16,4,Surface mount,unconnected-(U16-PG-Pad4),23.121,38.7425,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,905,202,U16,5,Surface mount,AGND,23.121,39.2425,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,906,202,U16,6,Surface mount,'+3V3,20.221,39.2425,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,907,202,U16,7,Surface mount,Net-(U16-SET),20.221,38.7425,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,908,202,U16,8,Surface mount,AGND,20.221,38.2425,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,909,202,U16,9,Surface mount,ASIC_REF_VDD,20.221,37.7425,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,910,203,U17,1,Surface mount,'+3V3,22.1735,13.648,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+direct17,V17,911,203,U17,2,Surface mount,AGND,22.1735,14.598,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+direct17,V17,912,203,U17,3,Surface mount,/ASIC_Rails/EN_ASIC_RAILS,22.1735,15.548,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+direct17,V17,913,203,U17,4,Surface mount,unconnected-(U17-NC-Pad4),19.8985,15.548,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+direct17,V17,914,203,U17,5,Surface mount,ASIC_VDD_CGEN,19.8985,13.648,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+direct17,V17,915,204,U18,,Paste aperture,,21.261,26.3475,180.0,,,,Back,,,,,,,,,No,No
+direct17,V17,916,204,U18,,Paste aperture,,21.261,27.5375,180.0,,,,Back,,,,,,,,,No,No
+direct17,V17,917,204,U18,,Paste aperture,,22.081,26.3475,180.0,,,,Back,,,,,,,,,No,No
+direct17,V17,918,204,U18,,Paste aperture,,22.081,27.5375,180.0,,,,Back,,,,,,,,,No,No
+direct17,V17,919,204,U18,1,Surface mount,'+3V3,23.121,25.9425,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,920,204,U18,10,Surface mount,ASIC_REF_VCM,20.221,25.9425,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,921,204,U18,11,Surface mount,AGND,21.671,26.9425,180.0,Back,B.Cu,Back,,,,Rectangle,1.65,2.38,0,0,,No,No
+direct17,V17,922,204,U18,2,Surface mount,'+3V3,23.121,26.4425,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,923,204,U18,3,Surface mount,/ASIC_Rails/EN_ASIC_RAILS,23.121,26.9425,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,924,204,U18,4,Surface mount,unconnected-(U18-PG-Pad4),23.121,27.4425,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,925,204,U18,5,Surface mount,AGND,23.121,27.9425,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,926,204,U18,6,Surface mount,'+3V3,20.221,27.9425,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,927,204,U18,7,Surface mount,Net-(U18-SET),20.221,27.4425,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,928,204,U18,8,Surface mount,AGND,20.221,26.9425,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,929,204,U18,9,Surface mount,ASIC_REF_VCM,20.221,26.4425,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,930,205,U19,,Paste aperture,,31.901,21.875,180.0,,,,Back,,,,,,,,,No,No
+direct17,V17,931,205,U19,,Paste aperture,,31.901,23.065,180.0,,,,Back,,,,,,,,,No,No
+direct17,V17,932,205,U19,,Paste aperture,,32.721,21.875,180.0,,,,Back,,,,,,,,,No,No
+direct17,V17,933,205,U19,,Paste aperture,,32.721,23.065,180.0,,,,Back,,,,,,,,,No,No
+direct17,V17,934,205,U19,1,Surface mount,/ASIC_Rails/STIM_PRE_POS,33.761,21.47,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,935,205,U19,10,Surface mount,ASIC_VDD10,30.861,21.47,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,936,205,U19,11,Surface mount,AGND,32.311,22.47,180.0,Back,B.Cu,Back,,,,Rectangle,1.65,2.38,0,0,,No,No
+direct17,V17,937,205,U19,2,Surface mount,/ASIC_Rails/STIM_PRE_POS,33.761,21.97,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,938,205,U19,3,Surface mount,/ASIC_Rails/EN_ASIC_RAILS,33.761,22.47,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,939,205,U19,4,Surface mount,unconnected-(U19-PG-Pad4),33.761,22.97,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,940,205,U19,5,Surface mount,AGND,33.761,23.47,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,941,205,U19,6,Surface mount,/ASIC_Rails/STIM_PRE_POS,30.861,23.47,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,942,205,U19,7,Surface mount,Net-(U19-SET),30.861,22.97,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,943,205,U19,8,Surface mount,AGND,30.861,22.47,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,944,205,U19,9,Surface mount,ASIC_VDD10,30.861,21.97,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,945,206,U2,,Paste aperture,,67.666,68.41,180.0,,,,Back,,,,,,,,,No,No
+direct17,V17,946,206,U2,,Paste aperture,,67.666,69.31,180.0,,,,Back,,,,,,,,,No,No
+direct17,V17,947,206,U2,1,Surface mount,'+1V5,68.641,68.21,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.45,0.3,0,0,0.05,No,No
+direct17,V17,948,206,U2,2,Surface mount,unconnected-(U2-NC-Pad2),68.641,68.86,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.45,0.3,0,0,0.05,No,No
+direct17,V17,949,206,U2,3,Surface mount,GND,68.641,69.51,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.45,0.3,0,0,0.05,No,No
+direct17,V17,950,206,U2,4,Surface mount,XEM PG,66.691,69.51,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.45,0.3,0,0,0.05,No,No
+direct17,V17,951,206,U2,5,Surface mount,unconnected-(U2-NC-Pad5),66.691,68.86,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.45,0.3,0,0,0.05,No,No
+direct17,V17,952,206,U2,6,Surface mount,'+3V3,66.691,68.21,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.45,0.3,0,0,0.05,No,No
+direct17,V17,953,206,U2,7,Surface mount,GND,67.666,68.86,180.0,Back,B.Cu,Back,,,,Rounded rectangle,1,1.6,0,0,0.05,No,No
+direct17,V17,954,207,U20,,Paste aperture,,32.551,38.825,180.0,,,,Back,,,,,,,,,No,No
+direct17,V17,955,207,U20,,Paste aperture,,32.551,40.015,180.0,,,,Back,,,,,,,,,No,No
+direct17,V17,956,207,U20,,Paste aperture,,33.371,38.825,180.0,,,,Back,,,,,,,,,No,No
+direct17,V17,957,207,U20,,Paste aperture,,33.371,40.015,180.0,,,,Back,,,,,,,,,No,No
+direct17,V17,958,207,U20,1,Surface mount,/ASIC_Rails/STIM_PRE_NEG,34.411,38.295,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,959,207,U20,10,Surface mount,ASIC_VSS10,31.511,39.195,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,960,207,U20,11,Surface mount,ASIC_VSS10,31.511,38.745,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,961,207,U20,12,Surface mount,ASIC_VSS10,31.511,38.295,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,962,207,U20,13,Surface mount,/ASIC_Rails/STIM_PRE_NEG,32.961,39.42,180.0,Back,B.Cu,Back,,,,Rectangle,1.65,2.38,0,0,,No,No
+direct17,V17,963,207,U20,2,Surface mount,/ASIC_Rails/STIM_PRE_NEG,34.411,38.745,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,964,207,U20,3,Surface mount,/ASIC_Rails/EN_ASIC_RAILS,34.411,39.195,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,965,207,U20,4,Surface mount,unconnected-(U20-PG-Pad4),34.411,39.645,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,966,207,U20,5,Surface mount,/ASIC_Rails/STIM_PRE_NEG,34.411,40.095,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,967,207,U20,6,Surface mount,AGND,34.411,40.545,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,968,207,U20,7,Surface mount,unconnected-(U20-VIOC-Pad7),31.511,40.545,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,969,207,U20,8,Surface mount,Net-(U20-SET),31.511,40.095,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,970,207,U20,9,Surface mount,AGND,31.511,39.645,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+direct17,V17,971,208,U21,1,Surface mount,unconnected-(U21-NC-Pad1),48.0385,51.347,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+direct17,V17,972,208,U21,2,Surface mount,XEM PG,48.0385,50.397,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+direct17,V17,973,208,U21,3,Surface mount,GND,48.0385,49.447,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+direct17,V17,974,208,U21,4,Surface mount,/ASIC_Rails/ASIC_EN_SRC,50.3135,49.447,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+direct17,V17,975,208,U21,5,Surface mount,'+3V3,50.3135,51.347,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+direct17,V17,976,209,U3,1,Surface mount,Net-(U3-OSCI),49.726,67.525,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,977,209,U3,10,Surface mount,GND,45.226,67.525,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,978,209,U3,11,Surface mount,GND,44.726,67.525,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,979,209,U3,12,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,44.226,67.525,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,980,209,U3,13,Surface mount,Net-(U3-ADBUS0_{slash}_TCK_{slash}_SK),42.951,66.25,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,981,209,U3,14,Surface mount,Net-(U3-ADBUS1_{slash}_TDI_{slash}_DO),42.951,65.75,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,982,209,U3,15,Surface mount,Net-(U3-ADBUS2_{slash}_TDO_{slash}_DI),42.951,65.25,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,983,209,U3,16,Surface mount,Net-(U3-ADBUS3_{slash}_TMS_{slash}_CS),42.951,64.75,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,984,209,U3,17,Surface mount,unconnected-(U3-ADBUS4_{slash}_GPIOL0-Pad17),42.951,64.25,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,985,209,U3,18,Surface mount,unconnected-(U3-ADBUS5_{slash}_GPIOL1-Pad18),42.951,63.75,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,986,209,U3,19,Surface mount,unconnected-(U3-ADBUS6_{slash}_GPIOL2-Pad19),42.951,63.25,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,987,209,U3,2,Surface mount,Net-(U3-OSCO),49.226,67.525,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,988,209,U3,20,Surface mount,unconnected-(U3-ADBUS7_{slash}_GPIOL3-Pad20),42.951,62.75,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,989,209,U3,21,Surface mount,unconnected-(U3-ACBUS0_{slash}_GPIOH0-Pad21),42.951,62.25,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,990,209,U3,22,Surface mount,GND,42.951,61.75,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,991,209,U3,23,Surface mount,GND,42.951,61.25,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,992,209,U3,24,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,42.951,60.75,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,993,209,U3,25,Surface mount,unconnected-(U3-ACBUS1_{slash}_GPIOH1-Pad25),44.226,59.475,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,994,209,U3,26,Surface mount,unconnected-(U3-ACBUS2_{slash}_GPIOH2-Pad26),44.726,59.475,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,995,209,U3,27,Surface mount,unconnected-(U3-ACBUS3_{slash}_GPIOH3-Pad27),45.226,59.475,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,996,209,U3,28,Surface mount,unconnected-(U3-ACBUS4_{slash}_GPIOH4-Pad28),45.726,59.475,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,997,209,U3,29,Surface mount,unconnected-(U3-ACBUS5_{slash}_GPIOH5-Pad29),46.226,59.475,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,998,209,U3,3,Surface mount,/XEM_Power_USB/USBJTAG_3.3V_PHY,48.726,67.525,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,999,209,U3,30,Surface mount,unconnected-(U3-ACBUS6_{slash}_GPIOH6-Pad30),46.726,59.475,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,1000,209,U3,31,Surface mount,unconnected-(U3-ACBUS7_{slash}_GPIOH7-Pad31),47.226,59.475,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,1001,209,U3,32,Surface mount,unconnected-(U3-ACBUS8-Pad32),47.726,59.475,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,1002,209,U3,33,Surface mount,unconnected-(U3-ACBUS9-Pad33),48.226,59.475,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,1003,209,U3,34,Surface mount,Net-(U3-~{RESET}),48.726,59.475,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,1004,209,U3,35,Surface mount,GND,49.226,59.475,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,1005,209,U3,36,Surface mount,GND,49.726,59.475,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,1006,209,U3,37,Surface mount,/XEM_Power_USB/USBJTAG_1.8V_ANALOG,51.001,60.75,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,1007,209,U3,38,Surface mount,/XEM_Power_USB/USBJTAG_1.8V_CORE,51.001,61.25,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,1008,209,U3,39,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,51.001,61.75,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,1009,209,U3,4,Surface mount,GND,48.226,67.525,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,1010,209,U3,40,Surface mount,/XEM_Power_USB/USBJTAG_5V_FILTERED,51.001,62.25,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,1011,209,U3,41,Surface mount,GND,51.001,62.75,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,1012,209,U3,42,Surface mount,GND,51.001,63.25,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,1013,209,U3,43,Surface mount,/XEM_Power_USB/USBJTAG_EEDATA,51.001,63.75,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,1014,209,U3,44,Surface mount,/XEM_Power_USB/USBJTAG_EECLK,51.001,64.25,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,1015,209,U3,45,Surface mount,/XEM_Power_USB/USBJTAG_EECS,51.001,64.75,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,1016,209,U3,46,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,51.001,65.25,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,1017,209,U3,47,Surface mount,GND,51.001,65.75,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,1018,209,U3,48,Surface mount,GND,51.001,66.25,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,1019,209,U3,5,Surface mount,Net-(U3-REF),47.726,67.525,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,1020,209,U3,6,Surface mount,USB_D_N,47.226,67.525,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,1021,209,U3,7,Surface mount,USB_D_P,46.726,67.525,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,1022,209,U3,8,Surface mount,/XEM_Power_USB/USBJTAG_3.3V_PLL,46.226,67.525,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,1023,209,U3,9,Surface mount,GND,45.726,67.525,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.125,No,No
+direct17,V17,1024,209,U3,PAD,Surface mount,GND,46.976,63.5,90.0,Back,B.Cu,Back,,,,Rectangle,6.29,6.29,0,0,,No,No
+direct17,V17,1025,210,U4,1,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,33.526,68.69,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.6,1.05,0,0,,No,No
+direct17,V17,1026,210,U4,2,Surface mount,GND,33.526,69.64,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.6,1.05,0,0,,No,No
+direct17,V17,1027,210,U4,3,Surface mount,Net-(U3-ADBUS0_{slash}_TCK_{slash}_SK),33.526,70.59,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.6,1.05,0,0,,No,No
+direct17,V17,1028,210,U4,4,Surface mount,JTAG_TCK_1.8V,30.826,70.59,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.6,1.05,0,0,,No,No
+direct17,V17,1029,210,U4,5,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,30.826,69.64,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.6,1.05,0,0,,No,No
+direct17,V17,1030,210,U4,6,Surface mount,/XEM_Power_USB/XEM_1.8V,30.826,68.69,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.6,1.05,0,0,,No,No
+direct17,V17,1031,211,U5,1,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,33.526,64.99,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.6,1.05,0,0,,No,No
+direct17,V17,1032,211,U5,2,Surface mount,GND,33.526,65.94,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.6,1.05,0,0,,No,No
+direct17,V17,1033,211,U5,3,Surface mount,Net-(U3-ADBUS1_{slash}_TDI_{slash}_DO),33.526,66.89,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.6,1.05,0,0,,No,No
+direct17,V17,1034,211,U5,4,Surface mount,JTAG_TDI_1.8V,30.826,66.89,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.6,1.05,0,0,,No,No
+direct17,V17,1035,211,U5,5,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,30.826,65.94,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.6,1.05,0,0,,No,No
+direct17,V17,1036,211,U5,6,Surface mount,/XEM_Power_USB/XEM_1.8V,30.826,64.99,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.6,1.05,0,0,,No,No
+direct17,V17,1037,212,U6,1,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,33.526,57.59,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.6,1.05,0,0,,No,No
+direct17,V17,1038,212,U6,2,Surface mount,GND,33.526,58.54,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.6,1.05,0,0,,No,No
+direct17,V17,1039,212,U6,3,Surface mount,Net-(U3-ADBUS2_{slash}_TDO_{slash}_DI),33.526,59.49,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.6,1.05,0,0,,No,No
+direct17,V17,1040,212,U6,4,Surface mount,JTAG_TDO_1.8V,30.826,59.49,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.6,1.05,0,0,,No,No
+direct17,V17,1041,212,U6,5,Surface mount,GND,30.826,58.54,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.6,1.05,0,0,,No,No
+direct17,V17,1042,212,U6,6,Surface mount,/XEM_Power_USB/XEM_1.8V,30.826,57.59,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.6,1.05,0,0,,No,No
+direct17,V17,1043,213,U7,1,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,33.526,61.29,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.6,1.05,0,0,,No,No
+direct17,V17,1044,213,U7,2,Surface mount,GND,33.526,62.24,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.6,1.05,0,0,,No,No
+direct17,V17,1045,213,U7,3,Surface mount,Net-(U3-ADBUS3_{slash}_TMS_{slash}_CS),33.526,63.19,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.6,1.05,0,0,,No,No
+direct17,V17,1046,213,U7,4,Surface mount,JTAG_TMS_1.8V,30.826,63.19,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.6,1.05,0,0,,No,No
+direct17,V17,1047,213,U7,5,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,30.826,62.24,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.6,1.05,0,0,,No,No
+direct17,V17,1048,213,U7,6,Surface mount,/XEM_Power_USB/XEM_1.8V,30.826,61.29,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.6,1.05,0,0,,No,No
+direct17,V17,1049,214,U8,1,Surface mount,/XEM_Power_USB/USBJTAG_EECS,55.926,64.975,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.45,1.45,0,0,,No,No
+direct17,V17,1050,214,U8,2,Surface mount,/XEM_Power_USB/USBJTAG_EECLK,55.926,64.325,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.45,1.45,0,0,,No,No
+direct17,V17,1051,214,U8,3,Surface mount,/XEM_Power_USB/USBJTAG_EEDATA,55.926,63.675,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.45,1.45,0,0,,No,No
+direct17,V17,1052,214,U8,4,Surface mount,Net-(U8-DO),55.926,63.025,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.45,1.45,0,0,,No,No
+direct17,V17,1053,214,U8,5,Surface mount,GND,60.326,63.025,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.45,1.45,0,0,,No,No
+direct17,V17,1054,214,U8,6,Surface mount,unconnected-(U8-NC-Pad6),60.326,63.675,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.45,1.45,0,0,,No,No
+direct17,V17,1055,214,U8,7,Surface mount,unconnected-(U8-NC-Pad7),60.326,64.325,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.45,1.45,0,0,,No,No
+direct17,V17,1056,214,U8,8,Surface mount,/XEM_Power_USB/USBJTAG_3.3V,60.326,64.975,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.45,1.45,0,0,,No,No
+direct17,V17,1057,215,Y1,1,Surface mount,Net-(U3-OSCI),52.351,69.3,270.0,Back,B.Cu,Back,Back,,,Rectangle,1.3,1.05,0,0,,No,No
+direct17,V17,1058,215,Y1,2,Surface mount,GND,52.351,71.6,270.0,Back,B.Cu,Back,Back,,,Rectangle,1.3,1.05,0,0,,No,No
+direct17,V17,1059,215,Y1,3,Surface mount,Net-(U3-OSCO),50.501,71.6,270.0,Back,B.Cu,Back,Back,,,Rectangle,1.3,1.05,0,0,,No,No
+direct17,V17,1060,215,Y1,4,Surface mount,GND,50.501,69.3,270.0,Back,B.Cu,Back,Back,,,Rectangle,1.3,1.05,0,0,,No,No

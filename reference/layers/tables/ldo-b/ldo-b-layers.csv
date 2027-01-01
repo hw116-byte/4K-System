@@ -1,0 +1,22 @@
+﻿Board,Revision,Order,Layer,Layer name,Ply,Kind,Type,Material,Thickness mm,Front depth mm,Back depth mm,Relative permittivity,Loss tangent,Copper pad lands,Via lands,Track segments,Filled zone layers,Copper graphics
+ldo-b,V22,1,F.Mask,F.Mask,,mask,Top Solder Mask,,0.01,0,0.01,,,,,,,
+ldo-b,V22,2,F.Cu,L1_DATA_TOP_A,,copper,copper,,0.035,0.01,0.045,,,358,359,319,7,0
+ldo-b,V22,3,dielectric 1,,,dielectric,prepreg,"1078 laser layer (PROVISIONAL, same as FPGA-LDO A V36, JLC has not seen this stack)",0.071,0.045,0.116,3.99,0.02,,,,,
+ldo-b,V22,4,In1.Cu,L2_DATA_TOP_B,,copper,copper,,0.03,0.116,0.146,,,2,524,271,0,0
+ldo-b,V22,5,dielectric 2,,,dielectric,core,"core 0.20 mm (PROVISIONAL, same as FPGA-LDO A V36, JLC has not seen this stack)",0.2,0.146,0.346,4.4,0.02,,,,,
+ldo-b,V22,6,In2.Cu,L3_GND,,copper,copper,,0.03,0.346,0.376,,,3,367,2,1,0
+ldo-b,V22,7,dielectric 3,,,dielectric,prepreg,"2116 prepreg (PROVISIONAL, same as FPGA-LDO A V36, JLC has not seen this stack)",0.1093,0.376,0.4853,4.4,0.02,,,,,
+ldo-b,V22,8,In3.Cu,L4_DPWR,,copper,copper,,0.03,0.4853,0.5153,,,3,367,4,13,0
+ldo-b,V22,9,dielectric 4,,,dielectric,core,"core 0.20 mm (PROVISIONAL, same as FPGA-LDO A V36, JLC has not seen this stack)",0.2,0.5153,0.7153,4.4,0.02,,,,,
+ldo-b,V22,10,In4.Cu,L5_GND,,copper,copper,,0.03,0.7153,0.7453,,,3,367,0,1,0
+ldo-b,V22,11,dielectric 5,,,dielectric,prepreg,"2116 prepreg (PROVISIONAL, same as FPGA-LDO A V36, JLC has not seen this stack)",0.1093,0.7453,0.8546,4.4,0.02,,,,,
+ldo-b,V22,12,In5.Cu,L6_AGND,,copper,copper,,0.03,0.8546,0.8846,,,3,367,0,2,0
+ldo-b,V22,13,dielectric 6,,,dielectric,core,"core 0.20 mm (PROVISIONAL, same as FPGA-LDO A V36, JLC has not seen this stack)",0.2,0.8846,1.0846,4.4,0.02,,,,,
+ldo-b,V22,14,In6.Cu,L7_APWR,,copper,copper,,0.03,1.0846,1.1146,,,3,367,0,10,0
+ldo-b,V22,15,dielectric 7,,,dielectric,prepreg,"2116 prepreg (PROVISIONAL, same as FPGA-LDO A V36, JLC has not seen this stack)",0.1094,1.1146,1.224,4.4,0.02,,,,,
+ldo-b,V22,16,In7.Cu,L8_AGND_GND,,copper,copper,,0.03,1.224,1.254,,,3,367,0,2,0
+ldo-b,V22,17,dielectric 8,,,dielectric,core,"core 0.20 mm (PROVISIONAL, same as FPGA-LDO A V36, JLC has not seen this stack)",0.2,1.254,1.454,4.4,0.02,,,,,
+ldo-b,V22,18,In8.Cu,L9_DATA_BOT_B,,copper,copper,,0.03,1.454,1.484,,,0,562,180,24,0
+ldo-b,V22,19,dielectric 9,,,dielectric,prepreg,"1078 laser layer (PROVISIONAL, same as FPGA-LDO A V36, JLC has not seen this stack)",0.071,1.484,1.555,3.99,0.02,,,,,
+ldo-b,V22,20,B.Cu,L10_DATA_BOT_A,,copper,copper,,0.035,1.555,1.59,,,257,397,432,8,3
+ldo-b,V22,21,B.Mask,B.Mask,,mask,Bottom Solder Mask,,0.01,1.59,1.6,,,,,,,

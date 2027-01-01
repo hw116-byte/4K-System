@@ -47,61 +47,27 @@
 })();
 
 (()=>{
- const el=id=>document.getElementById(id),pair=el('contact-map');
- if(!pair)return;
- const sets=JSON.parse(el('mate-data').textContent),select=el('pair-name'),field=el('pair-find'),rows=el('pair-rows'),query=new URLSearchParams(location.search),base=new URL(document.body.dataset.base,location.href);
- select.value=sets[query.get('interface')]?.lines?query.get('interface'):pair.dataset.pair;
- field.value=query.get('signal')||'';
- function terminal(k,pin,net,matchTerms){
-  const a=document.createElement('a'),name=document.createElement('b'),value=document.createElement('span');
-  name.textContent=pin;value.textContent=net||'—';a.href=new URL('reference/'+k+'/?find='+encodeURIComponent(pin)+'&list=pins#contacts',base);
-  if(matchTerms.includes(pin.toLowerCase()))a.classList.add('exact-pin');
-  a.setAttribute('title','Locate '+pin+' on the board');a.append(name,value);return a
- }
- function draw(save=true){
-  const data=sets[select.value],q=field.value.toLowerCase().trim(),match=q.split(/\s+/);
-  const pin=/^j\d+\.\d+$/i;
-  const results=data.lines.filter(entry=>match.every(t=>pin.test(t)?[entry[0],entry[2]].some(c=>c.toLowerCase()===t):entry.join(' ').toLowerCase().includes(t)));
-  const score=entry=>entry[0].toLowerCase()===q?2:entry.some(c=>c.toLowerCase()===q)?1:0;
-  results.sort((a,b)=>score(b)-score(a));
-  el('pair-left').textContent=data.one;el('pair-right').textContent=data.two;
-  el('matchnote').textContent=data.note;
-  rows.replaceChildren();rows.scrollTop=0;
-  for(const [a,x,b,y]of results){
-   const row=document.createElement('div');row.setAttribute('role','listitem');
-   row.append(terminal(data.left,a,x,match),terminal(data.right,b,y,match));
-   rows.append(row)
-  }
-  if(!results.length){const p=document.createElement('p');p.textContent='No matching pairs on this interface.';rows.append(p)}
-  el('count-pair').textContent=results.length+' of '+data.lines.length+' pairs · Select a contact to locate it on the board.';
-  if(save){
-   const u=new URL(location.href);
-   u.searchParams.set('interface',select.value);
-   if(q)u.searchParams.set('signal',field.value);else u.searchParams.delete('signal');
-   if(u.hash)u.hash='contact-map';
-   history.replaceState(null,'',u)
-  }
- }
- field.oninput=()=>draw();select.onchange=()=>{field.value='';draw()};
- el('pair-reset').onclick=()=>{field.value='';draw();field.focus()};
- for(const a of document.querySelectorAll('[data-pinlink]'))a.addEventListener('click',e=>{
-  if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;
-  e.preventDefault();select.value=a.dataset.pinlink;field.value='';history.replaceState(null,'',a.href);draw(false);
-  pair.scrollIntoView({block:'start'});select.focus({preventScroll:true})
- });
- draw(false)
-})();
-
-(()=>{
  const one=q=>document.querySelector(q),all=q=>Array.from(document.querySelectorAll(q));
  const component=one('[data-partrooms]'),hub=one('#by-system'),links=all('[data-kind]');
  if(!links.length)return;
  const params=new URLSearchParams(location.search);
  const surface=key=>component?one('[data-room="'+key+'"]'):document.getElementById(key);
+ if(hub){
+  const tabs=one('.kinds'),top=one('.top');
+  // Native fragment jumps run before or after the enhanced tabs depending on
+  // browser timing. Keep the complete (sometimes wrapped) tab strip in view.
+  const offset=()=>{
+   const padding=parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop)||0;
+   const strip=tabs.getBoundingClientRect().height+(parseFloat(getComputedStyle(tabs).marginBottom)||0);
+   const extra=Math.max(0,Math.ceil(strip+top.getBoundingClientRect().height+8-padding));
+   for(const b of links)surface(b.dataset.kind).style.scrollMarginTop=extra+'px';
+  };
+  offset();new ResizeObserver(offset).observe(tabs);
+ }
  function choose(initial=false){
   const target=location.hash.slice(1);
   let tab=target;
-  if(component)tab=({contacts:'connections',related:'overview',files:'files'})[target]||target;
+  if(component)tab=({contacts:'connections',related:'overview',files:'files','cad-tables':'files'})[target]||target;
   const keys=links.map(b=>b.dataset.kind);
   if(!keys.includes(tab))tab=component?'overview':params.has('stack')||params.has('kind')||params.has('q')?'assign':params.has('port')?'cable':'by-system';
   for(const b of links){
@@ -122,7 +88,8 @@
    if(!el)return;
    requestAnimationFrame(()=>{
     const sticky=component?one('.sheetbar').clientHeight:one('.top').clientHeight;
-    const y=(hub?one('.kinds'):el).getBoundingClientRect().top+scrollY-sticky-(component?3:8);
+    const gap=target==='inside'?0:target==='cad-tables'?20:component?3:8;
+    const y=(hub?one('.kinds'):el).getBoundingClientRect().top+scrollY-sticky-gap;
     window.scrollTo({top:Math.max(0,y),behavior:'instant'})
    })
   }
@@ -134,73 +101,4 @@
   const update=()=>all('[data-mate]').forEach(el=>{el.hidden=!el.dataset.mate.split(' ').includes(stack.value)});
   window.addEventListener('DOMContentLoaded',update);stack.addEventListener('input',update)
  }
-})();
-(()=>{
- const el=id=>document.getElementById(id),pane=el('signal-route');
- if(!pane)return;
- const {routes,boards}=JSON.parse(el('path-database').textContent);
- const base=new URL(document.body.dataset.base,location.href);
- const device=el('path-device'),line=el('path-line'),stops=el('path-stops'),copy=el('path-copy'),fallback=el('path-fallback');
- const link=document.querySelector('a[href="#signal-route"]');
- link.setAttribute('aria-controls',pane.id);link.setAttribute('aria-expanded','false');
- const create=(tag,text)=>{const out=document.createElement(tag);if(text)out.textContent=text;return out};
- const assign=(field,val)=>{if(field&&Array.from(field.options).some(o=>o.value===val))field.value=val};
- const routeUrl=()=>{
-  const u=new URL(location.href);
-  u.search='';u.hash=pane.id;
-  if(device)u.searchParams.set('chip',device.value);
-  u.searchParams.set('line',line.value);
-  return u
- };
- let timer;
- function render(save=true){
-  clearTimeout(timer);copy.textContent='Copy link';fallback.hidden=true;
-  const chosen=routes[Number(device?.value||'1')-1][line.value];
-  const list=document.createDocumentFragment();
-  for(const [id,net,contacts]of chosen){
-   const info=boards[id],step=create('li'),pcb=create('a'),photo=create('img'),who=create('div'),signal=create('code',net),pins=create('div');
-   pcb.href=new URL('reference/'+id+'/',base).href;
-   photo.alt='';photo.src=new URL(info.img,base).href;
-   who.append(create('strong',info.name),create('small',info.revision));
-   pcb.append(photo,who);
-   for(const pin of contacts){
-    const a=create('a',pin),u=new URL(pcb.href);
-    u.searchParams.set('find',pin);u.searchParams.set('list','pins');u.hash='contacts';
-    a.href=u.href;a.setAttribute('aria-label','Locate '+pin+' on '+info.name);
-    if(pins.childElementCount)pins.append(create('i'));
-    pins.append(a)
-   }
-   step.append(pcb,signal,pins);list.append(step)
-  }
-  stops.replaceChildren(list);
-  if(save)history.replaceState(null,'',routeUrl())
- }
- function open(focus=false){
-  const q=new URLSearchParams(location.search);
-  assign(device,pane.dataset.first);assign(device,q.get('chip'));assign(line,'D1');assign(line,q.get('line'));
-  pane.hidden=false;link.setAttribute('aria-expanded','true');render(false);
-  if(focus)pane.focus({preventScroll:true});
-  pane.scrollIntoView({block:'start'})
- }
- link.addEventListener('click',e=>{
-  if(e.button!==0||e.metaKey||e.altKey||e.shiftKey||e.ctrlKey)return;
-  e.preventDefault();if(location.hash!=='#signal-route')history.pushState(null,'',link.href);open(true)
- });
- const hide=()=>{pane.hidden=true;link.setAttribute('aria-expanded','false')};
- el('path-close').onclick=()=>{
-  const u=new URL(location.href);u.hash='';u.searchParams.delete('chip');u.searchParams.delete('line');
-  history.replaceState(null,'',u);hide();link.focus({preventScroll:true});link.scrollIntoView({block:'center'})
- };
- device?.addEventListener('change',()=>render());line.addEventListener('change',()=>render());
- copy.onclick=async()=>{
-  const value=routeUrl().href;
-  try{
-   await navigator.clipboard.writeText(value);
-   copy.textContent='Copied';clearTimeout(timer);timer=setTimeout(()=>{copy.textContent='Copy link'},1800);
-  }catch{
-   const field=fallback.querySelector('input');fallback.hidden=false;field.value=value;field.select()
-  }
- };
- window.addEventListener('hashchange',()=>{if(location.hash==='#signal-route')open();else hide()});
- if(location.hash==='#signal-route')open()
 })();

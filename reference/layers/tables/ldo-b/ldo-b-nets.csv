@@ -1,0 +1,161 @@
+﻿Board,Revision,Net,Footprints with copper pads,Copper pads,Vias,Track segments,Zone layers,Zone layers with fill,Copper graphics,Copper layers with geometry
+ldo-b,V22,/Frontend_And_Regulators/CAPP,3,4,0,4,0,0,0,B.Cu
+ldo-b,V22,/Frontend_And_Regulators/RAMPN,2,2,0,1,0,0,0,B.Cu
+ldo-b,V22,/Frontend_And_Regulators/RAMPP,2,2,0,3,0,0,0,B.Cu
+ldo-b,V22,/Frontend_And_Regulators/STIM_NEG_12V,6,6,1,15,2,2,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,/Frontend_And_Regulators/STIM_POS_12V,5,5,2,14,3,3,0,F.Cu | In8.Cu | B.Cu
+ldo-b,V22,/Frontend_And_Regulators/STIM_PRE_NEG,5,9,13,8,5,5,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,/Frontend_And_Regulators/STIM_PRE_POS,4,7,8,7,2,2,0,In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,/Frontend_And_Regulators/SW_N,3,4,0,5,0,0,0,B.Cu
+ldo-b,V22,/Frontend_And_Regulators/SW_P,3,3,0,4,0,0,0,B.Cu
+ldo-b,V22,/Frontend_And_Regulators/VIN_3V3,25,41,63,58,7,7,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,/Frontend_And_Regulators/VIN_5V,2,2,3,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,/Router_Interface/ASIC_AC_IN,2,2,0,1,0,0,0,F.Cu
+ldo-b,V22,AGND,57,68,130,8,8,8,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC1_CLK32MHz_Out,2,2,4,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu
+ldo-b,V22,ASIC1_DATA1,2,2,0,7,0,0,0,F.Cu
+ldo-b,V22,ASIC1_DATA2,2,2,4,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu
+ldo-b,V22,ASIC1_DATA3,2,2,4,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu
+ldo-b,V22,ASIC1_DATA4,2,2,4,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu
+ldo-b,V22,ASIC1_DATA5,2,2,4,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu
+ldo-b,V22,ASIC1_DATA6,2,2,4,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu
+ldo-b,V22,ASIC1_DATA7,2,2,4,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu
+ldo-b,V22,ASIC1_DATA8,2,2,4,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu
+ldo-b,V22,ASIC1_READ,2,2,4,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu
+ldo-b,V22,ASIC1_SYNC,2,2,4,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu
+ldo-b,V22,ASIC2_CLK32MHz_Out,2,2,4,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu
+ldo-b,V22,ASIC2_DATA1,2,2,4,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC2_DATA2,2,2,4,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu
+ldo-b,V22,ASIC2_DATA3,2,2,4,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu
+ldo-b,V22,ASIC2_DATA4,2,2,4,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu
+ldo-b,V22,ASIC2_DATA5,2,2,4,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu
+ldo-b,V22,ASIC2_DATA6,2,2,4,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu
+ldo-b,V22,ASIC2_DATA7,2,2,4,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu
+ldo-b,V22,ASIC2_DATA8,2,2,4,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu
+ldo-b,V22,ASIC2_READ,2,2,4,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu
+ldo-b,V22,ASIC2_SYNC,2,2,4,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu
+ldo-b,V22,ASIC3_4_TOP_SPI_CLK,3,3,2,9,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC3_4_TOP_SPI_LATCH,3,3,2,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC3_CLK32MHz_Out,2,2,2,7,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC3_DATA1,2,2,2,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC3_DATA2,2,2,2,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC3_DATA3,2,2,2,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC3_DATA4,2,2,2,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC3_DATA5,2,2,2,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC3_DATA6,2,2,4,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC3_DATA7,2,2,2,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC3_DATA8,2,2,2,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC3_READ,2,2,2,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC3_SPI_DL,2,2,2,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC3_SPI_DR,2,2,2,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC3_SYNC,2,2,2,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC4_CLK32MHz_Out,2,2,2,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC4_DATA1,2,2,2,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC4_DATA2,2,2,2,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC4_DATA3,2,2,2,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC4_DATA4,2,2,2,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC4_DATA5,2,2,2,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC4_DATA6,2,2,2,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC4_DATA7,2,2,2,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC4_DATA8,2,2,2,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC4_READ,2,2,2,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC4_SPI_DL,2,2,2,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC4_SPI_DR,2,2,2,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC4_SYNC,2,2,2,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC5_CLK32MHz_Out,2,2,2,7,0,0,0,F.Cu | In1.Cu
+ldo-b,V22,ASIC5_DATA1,2,2,0,7,0,0,0,F.Cu
+ldo-b,V22,ASIC5_DATA2,2,2,0,7,0,0,0,F.Cu
+ldo-b,V22,ASIC5_DATA3,2,2,0,7,0,0,0,F.Cu
+ldo-b,V22,ASIC5_DATA4,2,2,0,7,0,0,0,F.Cu
+ldo-b,V22,ASIC5_DATA5,2,2,2,7,0,0,0,F.Cu | In1.Cu
+ldo-b,V22,ASIC5_DATA6,2,2,2,7,0,0,0,F.Cu | In1.Cu
+ldo-b,V22,ASIC5_DATA7,2,2,2,7,0,0,0,F.Cu | In1.Cu
+ldo-b,V22,ASIC5_DATA8,2,2,2,7,0,0,0,F.Cu | In1.Cu
+ldo-b,V22,ASIC5_READ,2,2,2,7,0,0,0,F.Cu | In1.Cu
+ldo-b,V22,ASIC5_SYNC,2,2,2,9,0,0,0,F.Cu | In1.Cu
+ldo-b,V22,ASIC6_CLK32MHz_Out,2,2,2,5,0,0,0,F.Cu | In1.Cu
+ldo-b,V22,ASIC6_DATA1,2,2,2,3,0,0,0,F.Cu | In1.Cu
+ldo-b,V22,ASIC6_DATA2,2,2,2,5,0,0,0,F.Cu | In1.Cu
+ldo-b,V22,ASIC6_DATA3,2,2,2,5,0,0,0,F.Cu | In1.Cu
+ldo-b,V22,ASIC6_DATA4,2,2,2,5,0,0,0,F.Cu | In1.Cu
+ldo-b,V22,ASIC6_DATA5,2,2,2,5,0,0,0,F.Cu | In1.Cu
+ldo-b,V22,ASIC6_DATA6,2,2,2,5,0,0,0,F.Cu | In1.Cu
+ldo-b,V22,ASIC6_DATA7,2,2,2,5,0,0,0,F.Cu | In1.Cu
+ldo-b,V22,ASIC6_DATA8,2,2,2,5,0,0,0,F.Cu | In1.Cu
+ldo-b,V22,ASIC6_READ,2,2,2,5,0,0,0,F.Cu | In1.Cu
+ldo-b,V22,ASIC6_SYNC,2,2,2,5,0,0,0,F.Cu | In1.Cu
+ldo-b,V22,ASIC7_8_TOP_SPI_CLK,3,3,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC7_8_TOP_SPI_LATCH,3,3,1,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC7_CLK32MHz_Out,2,2,0,5,0,0,0,F.Cu
+ldo-b,V22,ASIC7_DATA1,2,2,0,5,0,0,0,F.Cu
+ldo-b,V22,ASIC7_DATA2,2,2,0,5,0,0,0,F.Cu
+ldo-b,V22,ASIC7_DATA3,2,2,0,5,0,0,0,F.Cu
+ldo-b,V22,ASIC7_DATA4,2,2,0,5,0,0,0,F.Cu
+ldo-b,V22,ASIC7_DATA5,2,2,2,4,0,0,0,F.Cu | In1.Cu
+ldo-b,V22,ASIC7_DATA6,2,2,2,4,0,0,0,F.Cu | In1.Cu
+ldo-b,V22,ASIC7_DATA7,2,2,0,9,0,0,0,F.Cu
+ldo-b,V22,ASIC7_DATA8,2,2,2,7,0,0,0,F.Cu | In1.Cu
+ldo-b,V22,ASIC7_READ,2,2,0,9,0,0,0,F.Cu
+ldo-b,V22,ASIC7_SPI_DL,2,2,0,5,0,0,0,F.Cu
+ldo-b,V22,ASIC7_SPI_DR,2,2,0,5,0,0,0,F.Cu
+ldo-b,V22,ASIC7_SYNC,2,2,0,5,0,0,0,F.Cu
+ldo-b,V22,ASIC8_CLK32MHz_Out,2,2,0,5,0,0,0,F.Cu
+ldo-b,V22,ASIC8_DATA1,2,2,2,8,0,0,0,F.Cu | In1.Cu
+ldo-b,V22,ASIC8_DATA2,2,2,2,5,0,0,0,F.Cu | In1.Cu
+ldo-b,V22,ASIC8_DATA3,2,2,0,9,0,0,0,F.Cu
+ldo-b,V22,ASIC8_DATA4,2,2,0,5,0,0,0,F.Cu
+ldo-b,V22,ASIC8_DATA5,2,2,0,5,0,0,0,F.Cu
+ldo-b,V22,ASIC8_DATA6,2,2,0,5,0,0,0,F.Cu
+ldo-b,V22,ASIC8_DATA7,2,2,0,5,0,0,0,F.Cu
+ldo-b,V22,ASIC8_DATA8,2,2,0,5,0,0,0,F.Cu
+ldo-b,V22,ASIC8_READ,2,2,0,5,0,0,0,F.Cu
+ldo-b,V22,ASIC8_SPI_DL,2,2,0,5,0,0,0,F.Cu
+ldo-b,V22,ASIC8_SPI_DR,2,2,0,5,0,0,0,F.Cu
+ldo-b,V22,ASIC8_SYNC,2,2,0,5,0,0,0,F.Cu
+ldo-b,V22,ASIC_DVDD,8,8,10,8,4,4,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC_REF_VCM,8,9,21,11,4,4,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC_REF_VDD,7,8,20,8,4,4,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC_VDD10,7,8,21,7,4,4,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC_VDD_ADC,7,7,13,4,4,4,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC_VDD_CGEN,7,7,13,11,2,2,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC_VDD_DRIVER,7,7,13,7,4,4,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC_VDD_FE,7,8,18,5,4,4,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,ASIC_VSS10,8,10,23,4,4,4,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,BOARD1_CLK,3,3,3,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,BOARD1_SPI_CLK,3,3,5,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,BOARD1_SPI_LATCH,3,3,5,7,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,BOARD3_CLK,3,3,2,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,BOARD3_SPI_CLK,3,3,0,10,0,0,0,F.Cu
+ldo-b,V22,BOARD3_SPI_LATCH,3,3,3,13,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,CHIP_RESET_SHARED,4,4,4,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,FE_RESET_SHARED,4,4,4,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,GND,41,64,96,53,7,7,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,IMP_TST_SHARED,4,4,4,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,Net-(U10-SET),3,3,0,5,0,0,0,B.Cu
+ldo-b,V22,Net-(U2-SET),3,3,0,8,0,0,0,B.Cu
+ldo-b,V22,Net-(U6-SET),3,3,0,8,0,0,0,B.Cu
+ldo-b,V22,Net-(U8-SET),3,3,0,8,0,0,0,B.Cu
+ldo-b,V22,Net-(U9-SET),3,3,0,5,0,0,0,B.Cu
+ldo-b,V22,STIM_CHB_SHARED,4,4,3,11,0,0,0,F.Cu | In1.Cu
+ldo-b,V22,STIM_CHIP1_SPI_DL,2,2,4,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu
+ldo-b,V22,STIM_CHIP1_SPI_DR,2,2,4,7,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu
+ldo-b,V22,STIM_CHIP2_SPI_DL,2,2,4,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu
+ldo-b,V22,STIM_CHIP2_SPI_DR,2,2,4,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu
+ldo-b,V22,STIM_CHIP3_SPI_DL,2,2,0,7,0,0,0,F.Cu
+ldo-b,V22,STIM_CHIP3_SPI_DR,2,2,0,7,0,0,0,F.Cu
+ldo-b,V22,STIM_CHIP4_SPI_DL,2,2,2,5,0,0,0,F.Cu | In1.Cu
+ldo-b,V22,STIM_CHIP4_SPI_DR,2,2,2,5,0,0,0,F.Cu | In1.Cu
+ldo-b,V22,STIM_CLK_SHARED,5,5,3,14,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,STIM_EN_SHARED,5,5,3,14,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+ldo-b,V22,STIM_START_SHARED,5,5,2,12,0,0,0,F.Cu | In1.Cu | B.Cu
+ldo-b,V22,unconnected-(U1-VPP-Pad14),1,1,0,0,0,0,0,B.Cu
+ldo-b,V22,unconnected-(U10-PG-Pad4),1,1,0,0,0,0,0,B.Cu
+ldo-b,V22,unconnected-(U10-VIOC-Pad7),1,1,0,0,0,0,0,B.Cu
+ldo-b,V22,unconnected-(U2-PG-Pad4),1,1,0,0,0,0,0,B.Cu
+ldo-b,V22,unconnected-(U3-NC-Pad4),1,1,0,0,0,0,0,B.Cu
+ldo-b,V22,unconnected-(U4-NC-Pad4),1,1,0,0,0,0,0,B.Cu
+ldo-b,V22,unconnected-(U5-NC-Pad4),1,1,0,0,0,0,0,F.Cu
+ldo-b,V22,unconnected-(U6-PG-Pad4),1,1,0,0,0,0,0,B.Cu
+ldo-b,V22,unconnected-(U7-NC-Pad4),1,1,0,0,0,0,0,F.Cu
+ldo-b,V22,unconnected-(U8-PG-Pad4),1,1,0,0,0,0,0,B.Cu
+ldo-b,V22,unconnected-(U9-PG-Pad4),1,1,0,0,0,0,0,B.Cu

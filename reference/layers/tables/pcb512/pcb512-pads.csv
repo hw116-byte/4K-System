@@ -1,0 +1,427 @@
+﻿Board,Revision,Pad index,Footprint index,Reference,Pad number,Type,Net,X mm,Y mm,Rotation deg,Copper face,Copper layers,Mask layers,Paste layers,Drill X mm,Drill Y mm,Copper shape,Land X mm,Land Y mm,Shape offset X mm,Shape offset Y mm,Corner radius mm,Do not populate,Excluded from BOM
+pcb512,Single-chip carrier,0,0,C1,,Paste aperture,,12.23156,4.874,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,1,0,C1,,Paste aperture,,12.23156,5.564,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,2,0,C1,1,Surface mount,/VDD_ADC,12.23156,4.899,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,3,0,C1,2,Surface mount,/AGND,12.23156,5.539,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,4,1,C10,,Paste aperture,,15.09916,4.874,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,5,1,C10,,Paste aperture,,15.09916,5.564,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,6,1,C10,1,Surface mount,/DVDD,15.09916,4.899,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,7,1,C10,2,Surface mount,/DGND,15.09916,5.539,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,8,2,C11,,Paste aperture,,14.38796,4.874,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,9,2,C11,,Paste aperture,,14.38796,5.564,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,10,2,C11,1,Surface mount,/DVDD,14.38796,4.899,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,11,2,C11,2,Surface mount,/DGND,14.38796,5.539,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,12,3,C12,,Paste aperture,,13.69516,4.874,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,13,3,C12,,Paste aperture,,13.69516,5.564,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,14,3,C12,1,Surface mount,/DVDD,13.69516,4.899,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,15,3,C12,2,Surface mount,/DGND,13.69516,5.539,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,16,4,C13,,Paste aperture,,2.70396,4.874,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,17,4,C13,,Paste aperture,,2.70396,5.564,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,18,4,C13,1,Surface mount,/DVDD,2.70396,4.899,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,19,4,C13,2,Surface mount,/DGND,2.70396,5.539,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,20,5,C14,,Paste aperture,,12.96556,4.874,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,21,5,C14,,Paste aperture,,12.96556,5.564,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,22,5,C14,1,Surface mount,/DVDD,12.96556,4.899,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,23,5,C14,2,Surface mount,/DGND,12.96556,5.539,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,24,6,C15,,Paste aperture,,12.959618,0.605,90.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,25,6,C15,,Paste aperture,,12.959618,1.295,90.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,26,6,C15,1,Surface mount,/VDD10,12.959618,1.27,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,27,6,C15,2,Surface mount,/AGND,12.959618,0.63,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,28,7,C16,,Paste aperture,,13.67676,0.605,90.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,29,7,C16,,Paste aperture,,13.67676,1.295,90.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,30,7,C16,1,Surface mount,/VDD10,13.67676,1.27,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,31,7,C16,2,Surface mount,/AGND,13.67676,0.63,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,32,8,C17,,Paste aperture,,14.382018,0.605,90.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,33,8,C17,,Paste aperture,,14.382018,1.295,90.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,34,8,C17,1,Surface mount,/VDD10,14.382018,1.27,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,35,8,C17,2,Surface mount,/AGND,14.382018,0.63,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,36,9,C18,,Paste aperture,,1.28156,0.625,90.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,37,9,C18,,Paste aperture,,1.28156,1.315,90.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,38,9,C18,1,Surface mount,/VDD10,1.28156,1.29,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,39,9,C18,2,Surface mount,/AGND,1.28156,0.65,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,40,10,C19,,Paste aperture,,1.99276,0.625,90.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,41,10,C19,,Paste aperture,,1.99276,1.315,90.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,42,10,C19,1,Surface mount,/VDD10,1.99276,1.29,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,43,10,C19,2,Surface mount,/AGND,1.99276,0.65,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,44,11,C2,,Paste aperture,,15.09916,3.4516,90.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,45,11,C2,,Paste aperture,,15.09916,4.1416,90.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,46,11,C2,1,Surface mount,/REF_VDD,15.09916,4.1166,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,47,11,C2,2,Surface mount,/AGND,15.09916,3.4766,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,48,12,C20,,Paste aperture,,2.70396,0.626212,90.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,49,12,C20,,Paste aperture,,2.70396,1.316212,90.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,50,12,C20,1,Surface mount,/VDD10,2.70396,1.291212,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,51,12,C20,2,Surface mount,/AGND,2.70396,0.651212,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,52,13,C21,,Paste aperture,,2.71436,2.0292,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,53,13,C21,,Paste aperture,,2.71436,2.7192,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,54,13,C21,1,Surface mount,/VSS10,2.71436,2.0542,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,55,13,C21,2,Surface mount,/AGND,2.71436,2.6942,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,56,14,C22,,Paste aperture,,1.99276,2.0292,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,57,14,C22,,Paste aperture,,1.99276,2.7192,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,58,14,C22,1,Surface mount,/VSS10,1.99276,2.0542,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,59,14,C22,2,Surface mount,/AGND,1.99276,2.6942,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,60,15,C23,,Paste aperture,,1.29196,2.0292,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,61,15,C23,,Paste aperture,,1.29196,2.7192,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,62,15,C23,1,Surface mount,/VSS10,1.29196,2.0542,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,63,15,C23,2,Surface mount,/AGND,1.29196,2.6942,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,64,16,C24,,Paste aperture,,14.393902,2.0292,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,65,16,C24,,Paste aperture,,14.393902,2.7192,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,66,16,C24,1,Surface mount,/VSS10,14.393902,2.0542,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,67,16,C24,2,Surface mount,/AGND,14.393902,2.6942,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,68,17,C25,,Paste aperture,,13.682702,2.0292,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,69,17,C25,,Paste aperture,,13.682702,2.7192,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,70,17,C25,1,Surface mount,/VSS10,13.682702,2.0542,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,71,17,C25,2,Surface mount,/AGND,13.682702,2.6942,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,72,18,C26,,Paste aperture,,12.971502,2.0292,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,73,18,C26,,Paste aperture,,12.971502,2.7192,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,74,18,C26,1,Surface mount,/VSS10,12.971502,2.0542,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,75,18,C26,2,Surface mount,/AGND,12.971502,2.6942,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,76,19,C27,,Paste aperture,,12.96556,3.4516,90.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,77,19,C27,,Paste aperture,,12.96556,4.1416,90.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,78,19,C27,1,Surface mount,/REF_VDD,12.96556,4.1166,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,79,19,C27,2,Surface mount,/AGND,12.96556,3.4766,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,80,20,C28,,Paste aperture,,13.67676,3.4516,90.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,81,20,C28,,Paste aperture,,13.67676,4.1416,90.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,82,20,C28,1,Surface mount,/REF_VDD,13.67676,4.1166,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,83,20,C28,2,Surface mount,/AGND,13.67676,3.4766,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,84,21,C29,,Paste aperture,,14.38796,3.4516,90.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,85,21,C29,,Paste aperture,,14.38796,4.1416,90.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,86,21,C29,1,Surface mount,/REF_VDD,14.38796,4.1166,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,87,21,C29,2,Surface mount,/AGND,14.38796,3.4766,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,88,22,C3,,Paste aperture,,4.838576,3.436936,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,89,22,C3,,Paste aperture,,4.838576,4.126936,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,90,22,C3,1,Surface mount,/VDD_DRIVER,4.838576,3.461936,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,91,22,C3,2,Surface mount,/AGND,4.838576,4.101936,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,92,23,C30,,Paste aperture,,0.57036,3.4516,90.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,93,23,C30,,Paste aperture,,0.57036,4.1416,90.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,94,23,C30,1,Surface mount,/REF_VDD,0.57036,4.1166,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,95,23,C30,2,Surface mount,/AGND,0.57036,3.4766,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,96,24,C31,,Paste aperture,,1.28156,3.4516,90.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,97,24,C31,,Paste aperture,,1.28156,4.1416,90.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,98,24,C31,1,Surface mount,/REF_VDD,1.28156,4.1166,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,99,24,C31,2,Surface mount,/AGND,1.28156,3.4766,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,100,25,C32,,Paste aperture,,1.99276,3.4516,90.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,101,25,C32,,Paste aperture,,1.99276,4.1416,90.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,102,25,C32,1,Surface mount,/REF_VDD,1.99276,4.1166,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,103,25,C32,2,Surface mount,/AGND,1.99276,3.4766,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,104,26,C33,,Paste aperture,,2.70396,3.4516,90.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,105,26,C33,,Paste aperture,,2.70396,4.1416,90.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,106,26,C33,1,Surface mount,/REF_VDD,2.70396,4.1166,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,107,26,C33,2,Surface mount,/AGND,2.70396,3.4766,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,108,27,C34,,Paste aperture,,4.83756,4.8892,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,109,27,C34,,Paste aperture,,4.83756,5.5792,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,110,27,C34,1,Surface mount,/VDD_ADC,4.83756,4.9142,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,111,27,C34,2,Surface mount,/AGND,4.83756,5.5542,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,112,28,C35,,Paste aperture,,4.14916,4.8892,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,113,28,C35,,Paste aperture,,4.14916,5.5792,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,114,28,C35,1,Surface mount,/VDD_ADC,4.14916,4.9142,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,115,28,C35,2,Surface mount,/AGND,4.14916,5.5542,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,116,29,C36,,Paste aperture,,3.41516,4.8892,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,117,29,C36,,Paste aperture,,3.41516,5.5792,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,118,29,C36,1,Surface mount,/VDD_ADC,3.41516,4.9142,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,119,29,C36,2,Surface mount,/AGND,3.41516,5.5542,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,120,30,C37,,Paste aperture,,11.54316,4.874,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,121,30,C37,,Paste aperture,,11.54316,5.564,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,122,30,C37,1,Surface mount,/VDD_ADC,11.54316,4.899,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,123,30,C37,2,Surface mount,/AGND,11.54316,5.539,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,124,31,C38,,Paste aperture,,10.80916,4.874,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,125,31,C38,,Paste aperture,,10.80916,5.564,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,126,31,C38,1,Surface mount,/VDD_ADC,10.80916,4.899,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,127,31,C38,2,Surface mount,/AGND,10.80916,5.539,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,128,32,C39,,Paste aperture,,4.150176,3.436936,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,129,32,C39,,Paste aperture,,4.150176,4.126936,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,130,32,C39,1,Surface mount,/VDD_DRIVER,4.150176,3.461936,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,131,32,C39,2,Surface mount,/AGND,4.150176,4.101936,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,132,33,C4,,Paste aperture,,6.97116,3.425,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,133,33,C4,,Paste aperture,,6.97116,4.115,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,134,33,C4,1,Surface mount,/VDD_FE,6.97116,3.45,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,135,33,C4,2,Surface mount,/AGND,6.97116,4.09,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,136,34,C40,,Paste aperture,,3.416176,3.436936,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,137,34,C40,,Paste aperture,,3.416176,4.126936,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,138,34,C40,1,Surface mount,/VDD_DRIVER,3.416176,3.461936,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,139,34,C40,2,Surface mount,/AGND,3.416176,4.101936,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,140,35,C41,,Paste aperture,,12.23156,3.4516,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,141,35,C41,,Paste aperture,,12.23156,4.1416,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,142,35,C41,1,Surface mount,/VDD_DRIVER,12.23156,3.4766,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,143,35,C41,2,Surface mount,/AGND,12.23156,4.1166,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,144,36,C42,,Paste aperture,,11.54316,3.4516,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,145,36,C42,,Paste aperture,,11.54316,4.1416,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,146,36,C42,1,Surface mount,/VDD_DRIVER,11.54316,3.4766,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,147,36,C42,2,Surface mount,/AGND,11.54316,4.1166,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,148,37,C43,,Paste aperture,,10.80916,3.4516,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,149,37,C43,,Paste aperture,,10.80916,4.1416,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,150,37,C43,1,Surface mount,/VDD_DRIVER,10.80916,3.4766,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,151,37,C43,2,Surface mount,/AGND,10.80916,4.1166,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,152,38,C44,,Paste aperture,,6.28276,3.425,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,153,38,C44,,Paste aperture,,6.28276,4.115,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,154,38,C44,1,Surface mount,/VDD_FE,6.28276,3.45,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,155,38,C44,2,Surface mount,/AGND,6.28276,4.09,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,156,39,C45,,Paste aperture,,5.54876,3.425,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,157,39,C45,,Paste aperture,,5.54876,4.115,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,158,39,C45,1,Surface mount,/VDD_FE,5.54876,3.45,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,159,39,C45,2,Surface mount,/AGND,5.54876,4.09,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,160,40,C46,,Paste aperture,,10.10776,3.45,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,161,40,C46,,Paste aperture,,10.10776,4.14,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,162,40,C46,1,Surface mount,/REF_VCM,10.10776,3.475,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,163,40,C46,2,Surface mount,/AGND,10.10776,4.115,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,164,41,C47,,Paste aperture,,9.39656,3.45,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,165,41,C47,,Paste aperture,,9.39656,4.14,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,166,41,C47,1,Surface mount,/REF_VCM,9.39656,3.475,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,167,41,C47,2,Surface mount,/AGND,9.39656,4.115,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,168,42,C48,,Paste aperture,,7.68276,3.425,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,169,42,C48,,Paste aperture,,7.68276,4.115,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,170,42,C48,1,Surface mount,/VDD_FE,7.68276,3.45,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,171,42,C48,2,Surface mount,/AGND,7.68276,4.09,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,172,43,C5,,Paste aperture,,8.68536,3.45,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,173,43,C5,,Paste aperture,,8.68536,4.14,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,174,43,C5,1,Surface mount,/REF_VCM,8.68536,3.475,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,175,43,C5,2,Surface mount,/AGND,8.68536,4.115,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,176,44,C6,,Paste aperture,,8.29196,5.6868,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,177,44,C6,,Paste aperture,,8.29196,6.3768,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,178,44,C6,1,Surface mount,/VDD_CGEN,8.29196,5.7118,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,179,44,C6,2,Surface mount,/AGND,8.29196,6.3518,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,180,45,C7,,Paste aperture,,1.99276,4.874,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,181,45,C7,,Paste aperture,,1.99276,5.564,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,182,45,C7,1,Surface mount,/DVDD,1.99276,4.899,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,183,45,C7,2,Surface mount,/DGND,1.99276,5.539,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,184,46,C8,,Paste aperture,,1.28156,4.874,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,185,46,C8,,Paste aperture,,1.28156,5.564,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,186,46,C8,1,Surface mount,/DVDD,1.28156,4.899,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,187,46,C8,2,Surface mount,/DGND,1.28156,5.539,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,188,47,C9,,Paste aperture,,0.57036,4.874,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,189,47,C9,,Paste aperture,,0.57036,5.564,270.0,,,,Front,,,,,,,,,No,No
+pcb512,Single-chip carrier,190,47,C9,1,Surface mount,/DVDD,0.57036,4.899,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,191,47,C9,2,Surface mount,/DGND,0.57036,5.539,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+pcb512,Single-chip carrier,192,48,J1,1,Plated through hole,/AGND,15.00776,0.55,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu,Front and back,,0.5,0.5,Rectangle,0.85,0.85,0,0,,No,No
+pcb512,Single-chip carrier,193,49,J2,1,Surface mount,/D<1>,3.08556,3.7292,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,194,49,J2,10,Surface mount,/VDD_ADC,4.68556,1.0192,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,195,49,J2,11,Surface mount,/AC_IN,5.08556,3.7292,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,196,49,J2,12,Surface mount,/REF_VCM,5.08556,1.0192,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,197,49,J2,13,Surface mount,/IMP_TEST,5.48556,3.7292,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,198,49,J2,14,Surface mount,/VDD_FE,5.48556,1.0192,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,199,49,J2,15,Surface mount,/FE_RESET,5.88556,3.7292,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,200,49,J2,16,Surface mount,/REF_VDD,5.88556,1.0192,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,201,49,J2,17,Surface mount,/SPI_CLK,6.28556,3.7292,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,202,49,J2,18,Surface mount,/AGND,6.28556,1.0192,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,203,49,J2,19,Surface mount,/SPI_LATCH,6.68556,3.7292,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,204,49,J2,2,Surface mount,/CLKH,3.08556,1.0192,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,205,49,J2,20,Surface mount,/AGND,6.68556,1.0192,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,206,49,J2,21,Surface mount,/SPI_DINL,7.08556,3.7292,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,207,49,J2,22,Surface mount,/DGND,7.08556,1.0192,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,208,49,J2,23,Surface mount,/SPI_DINR,7.48556,3.7292,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,209,49,J2,24,Surface mount,/DGND,7.48556,1.0192,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,210,49,J2,25,Surface mount,/VDD_CGEN,7.88556,3.7292,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,211,49,J2,26,Surface mount,/DGND,7.88556,1.0192,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,212,49,J2,27,Surface mount,/AGND,8.28556,3.7292,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,213,49,J2,28,Surface mount,/DGND,8.28556,1.0192,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,214,49,J2,29,Surface mount,/STIM_START,8.68556,3.7292,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,215,49,J2,3,Surface mount,/D<2>,3.48556,3.7292,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,216,49,J2,30,Surface mount,/AGND,8.68556,1.0192,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,217,49,J2,31,Surface mount,/STIM_CLK,9.08556,3.7292,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,218,49,J2,32,Surface mount,/AGND,9.08556,1.0192,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,219,49,J2,33,Surface mount,/STIM_EN,9.48556,3.7292,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,220,49,J2,34,Surface mount,/REF_VDD,9.48556,1.0192,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,221,49,J2,35,Surface mount,/STIM_CHB,9.88556,3.7292,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,222,49,J2,36,Surface mount,/DVDD,9.88556,1.0192,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,223,49,J2,37,Surface mount,/SYNC,10.28556,3.7292,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,224,49,J2,38,Surface mount,/DVDD,10.28556,1.0192,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,225,49,J2,39,Surface mount,/CLK32MHZ,10.68556,3.7292,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,226,49,J2,4,Surface mount,/AGND,3.48556,1.0192,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,227,49,J2,40,Surface mount,/VDD_FE,10.68556,1.0192,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,228,49,J2,41,Surface mount,/D<5>,11.08556,3.7292,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,229,49,J2,42,Surface mount,/VDD_ADC,11.08556,1.0192,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,230,49,J2,43,Surface mount,/D<6>,11.48556,3.7292,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,231,49,J2,44,Surface mount,/VDD_DRIVER,11.48556,1.0192,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,232,49,J2,45,Surface mount,/D<7>,11.88556,3.7292,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,233,49,J2,46,Surface mount,/VSS10,11.88556,1.0192,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,234,49,J2,47,Surface mount,/D<8>,12.28556,3.7292,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,235,49,J2,48,Surface mount,/AGND,12.28556,1.0192,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,236,49,J2,49,Surface mount,/READ,12.68556,3.7292,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,237,49,J2,5,Surface mount,/D<3>,3.88556,3.7292,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,238,49,J2,50,Surface mount,unconnected-(J2-Pin_50-Pad50),12.68556,1.0192,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,239,49,J2,6,Surface mount,/VDD10,3.88556,1.0192,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,240,49,J2,7,Surface mount,/D<4>,4.28556,3.7292,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,241,49,J2,8,Surface mount,/VDD_DRIVER,4.28556,1.0192,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,242,49,J2,9,Surface mount,/CHIP_RESET,4.68556,3.7292,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+pcb512,Single-chip carrier,243,49,J2,MP,Surface mount,,2.61056,1.0192,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.35,0.66,0,0,,No,No
+pcb512,Single-chip carrier,244,49,J2,MP,Surface mount,,2.61056,3.7292,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.35,0.66,0,0,,No,No
+pcb512,Single-chip carrier,245,49,J2,MP,Surface mount,,13.16056,1.0192,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.35,0.66,0,0,,No,No
+pcb512,Single-chip carrier,246,49,J2,MP,Surface mount,,13.16056,3.7292,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.35,0.66,0,0,,No,No
+pcb512,Single-chip carrier,247,50,JP1,1,Surface mount,/REF,7.48276,5.625,0.0,Front,F.Cu,Front,,,,Rectangle,0.6,0.45,0,0,,No,Yes
+pcb512,Single-chip carrier,248,50,JP1,2,Surface mount,/AGND,7.48276,5.025,0.0,Front,F.Cu,Front,,,,Rectangle,0.6,0.45,0,0,,No,Yes
+pcb512,Single-chip carrier,249,51,U01_BCD1,AC_IN,Surface mount,/AC_IN,5.05103,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,250,51,U01_BCD1,AGND2,Surface mount,/AGND,2.71216,9.010584,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,251,51,U01_BCD1,AGND_1,Surface mount,/AGND,8.09903,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,252,51,U01_BCD1,BITL<1>,Surface mount,/BITL<1>,4.44143,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,253,51,U01_BCD1,BITL<2>,Surface mount,/BITL<2>,4.64463,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,254,51,U01_BCD1,BITL<3>,Surface mount,/BITL<3>,4.84783,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,255,51,U01_BCD1,BITR<1>,Surface mount,/BITR<1>,10.33423,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,256,51,U01_BCD1,BITR<2>,Surface mount,/BITR<2>,10.53743,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,257,51,U01_BCD1,BITR<3>,Surface mount,/BITR<3>,10.74063,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,258,51,U01_BCD1,CGEN_BK,Surface mount,/CGEN_PAD,12.97376,8.807384,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,259,51,U01_BCD1,CGEN_RST,Surface mount,/DVDD,5.66063,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,260,51,U01_BCD1,CLK32MHZ,Surface mount,/CLK32MHZ,11.35023,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,261,51,U01_BCD1,CLKH,Surface mount,/CLKH,2.71009,16.691044,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,262,51,U01_BCD1,DATAL<1>,Surface mount,/D<4>,4.03503,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,263,51,U01_BCD1,DATAL<2>,Surface mount,/D<3>,3.83183,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,264,51,U01_BCD1,DATAL<3>,Surface mount,/D<2>,3.62863,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,265,51,U01_BCD1,DATAL<4>,Surface mount,/D<1>,3.42543,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,266,51,U01_BCD1,DATAR<1>,Surface mount,/D<8>,12.16303,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,267,51,U01_BCD1,DATAR<2>,Surface mount,/D<7>,11.95983,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,268,51,U01_BCD1,DATAR<3>,Surface mount,/D<6>,11.75663,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,269,51,U01_BCD1,DATAR<4>,Surface mount,/D<5>,11.55343,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,270,51,U01_BCD1,DGND1,Surface mount,/DGND,5.45743,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,271,51,U01_BCD1,DGND2,Surface mount,/DGND,7.48943,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,272,51,U01_BCD1,DGND3,Surface mount,/DGND,12.56943,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,273,51,U01_BCD1,DGND4,Surface mount,/DGND,2.71216,8.604184,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,274,51,U01_BCD1,DISC_OUT,Surface mount,/DISC_OUT,12.97376,9.010584,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,275,51,U01_BCD1,EN_LDO,Surface mount,/DGND,3.22223,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,276,51,U01_BCD1,FPGA_CHBL,Surface mount,/STIM_CHB,9.31823,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,277,51,U01_BCD1,FPGA_CHBR,Surface mount,/STIM_CHB,9.52143,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,278,51,U01_BCD1,FPGA_CLK,Surface mount,/STIM_CLK,8.91183,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,279,51,U01_BCD1,FPGA_EN,Surface mount,/STIM_EN,9.11503,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,280,51,U01_BCD1,FPGA_START,Surface mount,/STIM_START,8.70863,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,281,51,U01_BCD1,IMP_TST,Surface mount,/IMP_TEST,6.27023,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,282,51,U01_BCD1,LAGND_1,Surface mount,/AGND,3.42543,9.620184,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,283,51,U01_BCD1,LAGND_10,Surface mount,/AGND,3.42543,13.480984,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,284,51,U01_BCD1,LAGND_11,Surface mount,/AGND,3.42543,14.090584,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,285,51,U01_BCD1,LAGND_12,Surface mount,/AGND,3.42543,14.903384,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,286,51,U01_BCD1,LAGND_13,Surface mount,/AGND,3.42543,15.309784,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,287,51,U01_BCD1,LAGND_14,Surface mount,/AGND,3.42543,15.512984,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,288,51,U01_BCD1,LAGND_15,Surface mount,/AGND,3.42336,16.058704,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,289,51,U01_BCD1,LAGND_2,Surface mount,/AGND,3.42543,9.823384,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,290,51,U01_BCD1,LAGND_3,Surface mount,/AGND,3.42543,10.432984,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,291,51,U01_BCD1,LAGND_4,Surface mount,/AGND,3.42543,10.839384,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,292,51,U01_BCD1,LAGND_5,Surface mount,/AGND,3.42543,11.042584,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,293,51,U01_BCD1,LAGND_6,Surface mount,/AGND,3.42543,12.261784,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,294,51,U01_BCD1,LAGND_7,Surface mount,/AGND,3.42543,12.464984,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,295,51,U01_BCD1,LAGND_8,Surface mount,/AGND,3.42543,12.668184,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,296,51,U01_BCD1,LAGND_9,Surface mount,/AGND,3.42543,13.277784,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,297,51,U01_BCD1,LDGND_1,Surface mount,/DGND,3.42543,10.026584,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,298,51,U01_BCD1,LDGND_10,Surface mount,/DGND,3.42543,15.106584,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,299,51,U01_BCD1,LDGND_11,Surface mount,/DGND,3.42336,15.785844,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.2032,0.254,0,0,,No,No
+pcb512,Single-chip carrier,300,51,U01_BCD1,LDGND_12,Surface mount,/DGND,3.42336,16.261904,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,301,51,U01_BCD1,LDGND_13,Surface mount,/DGND,3.42336,16.465104,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,302,51,U01_BCD1,LDGND_2,Surface mount,/DGND,3.42543,10.229784,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,303,51,U01_BCD1,LDGND_3,Surface mount,/DGND,3.42543,10.636184,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,304,51,U01_BCD1,LDGND_4,Surface mount,/DGND,3.42543,11.245784,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,305,51,U01_BCD1,LDGND_5,Surface mount,/DGND,3.42543,11.448984,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,306,51,U01_BCD1,LDGND_6,Surface mount,/DGND,3.42543,12.058584,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,307,51,U01_BCD1,LDGND_7,Surface mount,/DGND,3.42543,13.887384,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,308,51,U01_BCD1,LDGND_8,Surface mount,/DGND,3.42543,14.293784,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,309,51,U01_BCD1,LDGND_9,Surface mount,/DGND,3.42543,14.700184,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,310,51,U01_BCD1,LDVDD_B1,Surface mount,/DVDD,2.71216,14.395384,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,311,51,U01_BCD1,LDVDD_B2,Surface mount,/DVDD,2.71216,16.443844,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,312,51,U01_BCD1,LDVDD_B3,Surface mount,/DVDD,2.71216,14.090584,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,313,51,U01_BCD1,LDVDD_T1,Surface mount,/DVDD,2.71216,9.620184,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,314,51,U01_BCD1,LDVDD_T2,Surface mount,/DVDD,2.71216,12.534644,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,315,51,U01_BCD1,LDVDD_T3,Surface mount,/DVDD,3.42543,11.855384,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,316,51,U01_BCD1,LREF_GND1,Surface mount,/AGND,2.71216,10.839384,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,317,51,U01_BCD1,LREF_GND2,Surface mount,/AGND,2.71216,12.058584,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,318,51,U01_BCD1,LREF_GND3,Surface mount,/AGND,2.71216,13.684184,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,319,51,U01_BCD1,LREF_GND4,Surface mount,/AGND,2.71216,15.208184,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,320,51,U01_BCD1,LREF_VCM1,Surface mount,/REF_VCM,2.71216,10.636184,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,321,51,U01_BCD1,LREF_VCM2,Surface mount,/REF_VCM,2.71216,11.855384,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,322,51,U01_BCD1,LREF_VCM3,Surface mount,/REF_VCM,2.71216,13.480984,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,323,51,U01_BCD1,LREF_VCM4,Surface mount,/REF_VCM,2.71216,15.416044,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,324,51,U01_BCD1,LREF_VDD1,Surface mount,/REF_VDD,2.71216,10.432984,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,325,51,U01_BCD1,LREF_VDD2,Surface mount,/REF_VDD,2.71216,11.652184,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,326,51,U01_BCD1,LREF_VDD3,Surface mount,/REF_VDD,2.71216,13.277784,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,327,51,U01_BCD1,LREF_VDD4,Surface mount,/REF_VDD,2.71216,15.631044,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,328,51,U01_BCD1,LVDD_ADC1,Surface mount,/VDD_ADC,2.71216,10.229784,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,329,51,U01_BCD1,LVDD_ADC2,Surface mount,/VDD_ADC,2.71216,11.042584,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,330,51,U01_BCD1,LVDD_ADC3,Surface mount,/VDD_ADC,2.71216,15.004984,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,331,51,U01_BCD1,LVDD_ADC4,Surface mount,/VDD_ADC,2.71216,15.834244,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,332,51,U01_BCD1,LVDD_ADC5,Surface mount,/VDD_ADC,2.71216,12.972984,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,333,51,U01_BCD1,LVDD_DRIVER1,Surface mount,/VDD_DRIVER,2.71216,10.026584,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,334,51,U01_BCD1,LVDD_DRIVER2,Surface mount,/VDD_DRIVER,2.71216,11.448984,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,335,51,U01_BCD1,LVDD_DRIVER3,Surface mount,/VDD_DRIVER,2.71216,14.598584,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,336,51,U01_BCD1,LVDD_DRIVER4,Surface mount,/VDD_DRIVER,2.71216,16.037444,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,337,51,U01_BCD1,LVDD_DRIVER5,Surface mount,/VDD_DRIVER,2.71216,12.769784,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,338,51,U01_BCD1,LVDD_FE1,Surface mount,/VDD_FE,2.71216,9.823384,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,339,51,U01_BCD1,LVDD_FE2,Surface mount,/VDD_FE,2.71216,11.245784,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,340,51,U01_BCD1,LVDD_FE3,Surface mount,/VDD_FE,2.71216,14.801784,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,341,51,U01_BCD1,LVDD_FE4,Surface mount,/VDD_FE,2.71216,16.240644,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,342,51,U01_BCD1,M10_L,Surface mount,/VSS10,2.71216,9.213784,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,343,51,U01_BCD1,M10_R,Surface mount,/VSS10,12.97376,9.213784,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,344,51,U01_BCD1,P10_L,Surface mount,/VDD10,2.71216,9.416984,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,345,51,U01_BCD1,P10_R,Surface mount,/VDD10,12.97376,9.416984,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,346,51,U01_BCD1,RAGND_1,Surface mount,/AGND,12.26463,9.620184,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,347,51,U01_BCD1,RAGND_10,Surface mount,/AGND,12.26463,13.480984,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,348,51,U01_BCD1,RAGND_11,Surface mount,/AGND,12.26463,14.090584,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,349,51,U01_BCD1,RAGND_12,Surface mount,/AGND,12.26463,14.903384,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,350,51,U01_BCD1,RAGND_13,Surface mount,/AGND,12.26463,15.309784,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,351,51,U01_BCD1,RAGND_14,Surface mount,/AGND,12.26463,15.512984,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,352,51,U01_BCD1,RAGND_15,Surface mount,/AGND,12.26256,16.090644,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,353,51,U01_BCD1,RAGND_2,Surface mount,/AGND,12.26463,9.823384,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,354,51,U01_BCD1,RAGND_3,Surface mount,/AGND,12.26463,10.432984,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,355,51,U01_BCD1,RAGND_4,Surface mount,/AGND,12.26463,10.839384,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,356,51,U01_BCD1,RAGND_5,Surface mount,/AGND,12.26463,11.042584,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,357,51,U01_BCD1,RAGND_6,Surface mount,/AGND,12.26463,12.261784,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,358,51,U01_BCD1,RAGND_7,Surface mount,/AGND,12.26463,12.464984,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,359,51,U01_BCD1,RAGND_8,Surface mount,/AGND,12.26463,12.668184,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,360,51,U01_BCD1,RAGND_9,Surface mount,/AGND,12.26463,13.277784,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,361,51,U01_BCD1,RDGND_1,Surface mount,/DGND,12.26463,10.026584,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,362,51,U01_BCD1,RDGND_10,Surface mount,/DGND,12.26463,15.106584,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,363,51,U01_BCD1,RDGND_11,Surface mount,/DGND,12.26256,15.785844,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.2032,0.254,0,0,,No,No
+pcb512,Single-chip carrier,364,51,U01_BCD1,RDGND_12,Surface mount,/DGND,12.26256,16.293844,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,365,51,U01_BCD1,RDGND_13,Surface mount,/DGND,12.26256,16.497044,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,366,51,U01_BCD1,RDGND_2,Surface mount,/DGND,12.26463,10.229784,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,367,51,U01_BCD1,RDGND_3,Surface mount,/DGND,12.26463,10.636184,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,368,51,U01_BCD1,RDGND_4,Surface mount,/DGND,12.26463,11.245784,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,369,51,U01_BCD1,RDGND_5,Surface mount,/DGND,12.26463,11.448984,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,370,51,U01_BCD1,RDGND_6,Surface mount,/DGND,12.26463,12.058584,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,371,51,U01_BCD1,RDGND_7,Surface mount,/DGND,12.26463,13.887384,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,372,51,U01_BCD1,RDGND_8,Surface mount,/DGND,12.26463,14.293784,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,373,51,U01_BCD1,RDGND_9,Surface mount,/DGND,12.26463,14.700184,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,374,51,U01_BCD1,RDVDD_B1,Surface mount,/DVDD,12.97376,14.395384,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,375,51,U01_BCD1,RDVDD_B2,Surface mount,/DVDD,12.97329,16.497044,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,376,51,U01_BCD1,RDVDD_B3,Surface mount,/DVDD,12.97376,14.090584,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,377,51,U01_BCD1,RDVDD_T1,Surface mount,/DVDD,12.97376,9.620184,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,378,51,U01_BCD1,RDVDD_T2,Surface mount,/DVDD,12.97376,12.534644,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,379,51,U01_BCD1,RDVDD_T3,Surface mount,/DVDD,12.26463,11.855384,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,380,51,U01_BCD1,READ,Surface mount,/READ,12.36623,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,381,51,U01_BCD1,REF_1,Surface mount,/REF,5.86383,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,382,51,U01_BCD1,REF_2,Surface mount,/REF,6.06703,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,383,51,U01_BCD1,REF_3,Surface mount,/REF,9.72463,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,384,51,U01_BCD1,REF_4,Surface mount,/REF,9.92783,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,385,51,U01_BCD1,RREF_GND1,Surface mount,/AGND,12.97376,10.839384,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,386,51,U01_BCD1,RREF_GND2,Surface mount,/AGND,12.97376,12.058584,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,387,51,U01_BCD1,RREF_GND3,Surface mount,/AGND,12.97376,13.684184,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,388,51,U01_BCD1,RREF_GND4,Surface mount,/AGND,12.97376,15.208184,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,389,51,U01_BCD1,RREF_VCM1,Surface mount,/REF_VCM,12.97376,10.636184,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,390,51,U01_BCD1,RREF_VCM2,Surface mount,/REF_VCM,12.97376,11.855384,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,391,51,U01_BCD1,RREF_VCM3,Surface mount,/REF_VCM,12.97376,13.480984,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,392,51,U01_BCD1,RREF_VCM4,Surface mount,/REF_VCM,12.97376,15.416044,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,393,51,U01_BCD1,RREF_VDD1,Surface mount,/REF_VDD,12.97376,10.432984,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,394,51,U01_BCD1,RREF_VDD2,Surface mount,/REF_VDD,12.97376,11.652184,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,395,51,U01_BCD1,RREF_VDD3,Surface mount,/REF_VDD,12.97376,13.277784,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,396,51,U01_BCD1,RREF_VDD4,Surface mount,/REF_VDD,12.97329,15.631044,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,397,51,U01_BCD1,RRST_DIGITAL,Surface mount,/CHIP_RESET,12.97329,16.700244,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,398,51,U01_BCD1,RST_DRIVER,Surface mount,/CHIP_RESET,4.23823,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,399,51,U01_BCD1,RST_FEL,Surface mount,/FE_RESET,6.47343,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,400,51,U01_BCD1,RST_FER,Surface mount,/FE_RESET,10.13103,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,401,51,U01_BCD1,RVDD_ADC1,Surface mount,/VDD_ADC,12.97376,10.229784,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,402,51,U01_BCD1,RVDD_ADC2,Surface mount,/VDD_ADC,12.97376,11.042584,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,403,51,U01_BCD1,RVDD_ADC3,Surface mount,/VDD_ADC,12.97376,15.004984,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,404,51,U01_BCD1,RVDD_ADC4,Surface mount,/VDD_ADC,12.97329,15.834244,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,405,51,U01_BCD1,RVDD_ADC5,Surface mount,/VDD_ADC,12.97376,12.972984,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,406,51,U01_BCD1,RVDD_DRIVER1,Surface mount,/VDD_DRIVER,12.97376,10.026584,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,407,51,U01_BCD1,RVDD_DRIVER2,Surface mount,/VDD_DRIVER,12.97376,11.448984,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,408,51,U01_BCD1,RVDD_DRIVER3,Surface mount,/VDD_DRIVER,12.97376,14.598584,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,409,51,U01_BCD1,RVDD_DRIVER4,Surface mount,/VDD_DRIVER,12.97329,16.037444,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,410,51,U01_BCD1,RVDD_DRIVER5,Surface mount,/VDD_DRIVER,12.97376,12.769784,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,411,51,U01_BCD1,RVDD_FE1,Surface mount,/VDD_FE,12.97376,9.823384,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,412,51,U01_BCD1,RVDD_FE2,Surface mount,/VDD_FE,12.97376,11.245784,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,413,51,U01_BCD1,RVDD_FE3,Surface mount,/VDD_FE,12.97376,14.801784,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,414,51,U01_BCD1,RVDD_FE4,Surface mount,/VDD_FE,12.97329,16.240644,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,415,51,U01_BCD1,SPI_CLK,Surface mount,/SPI_CLK,6.67663,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,416,51,U01_BCD1,SPI_DINL,Surface mount,/SPI_DINL,7.08303,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,417,51,U01_BCD1,SPI_DINR,Surface mount,/SPI_DINR,7.28623,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,418,51,U01_BCD1,SPI_LATCH,Surface mount,/SPI_LATCH,6.87983,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,419,51,U01_BCD1,SPI_LDO_O,Surface mount,/DVDD,8.40383,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.2032,0.635,0,0,,No,No
+pcb512,Single-chip carrier,420,51,U01_BCD1,SPI_LDO_P,Surface mount,/DVDD,10.94383,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,421,51,U01_BCD1,SPI_LDO_P1,Surface mount,/DVDD,5.25423,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,422,51,U01_BCD1,SPI_LDO_P2,Surface mount,/DVDD,7.69263,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,423,51,U01_BCD1,SYNC,Surface mount,/SYNC,11.14703,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No
+pcb512,Single-chip carrier,424,51,U01_BCD1,VCM,Surface mount,/REF_VCM,2.71216,8.807384,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.254,0,0,,No,No
+pcb512,Single-chip carrier,425,51,U01_BCD1,VDD_CGEN,Surface mount,/VDD_CGEN,7.89583,8.096184,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.1016,0.635,0,0,,No,No

@@ -1,0 +1,664 @@
+﻿Board,Revision,Via index,Net,X mm,Y mm,Via type,Start layer,End layer,Drill mm,Vias at XY on net,F.Cu land mm,In1.Cu land mm,In2.Cu land mm,In3.Cu land mm,In4.Cu land mm,In5.Cu land mm,In6.Cu land mm,In7.Cu land mm,In8.Cu land mm,B.Cu land mm
+ldo-a50,V50 · Frame V19,0,/VIN_3V3,4.82,30.56,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,1,/VIN_3V3,5.045,29.81,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,2,/VIN_3V3,5.92,29.46,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,3,/VIN_3V3,5.92,30.56,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,4,/VIN_3V3,5.92,31.66,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,5,/VIN_3V3,6.915,14.43,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,6,/VIN_3V3,7.03,13.735,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,7,/VIN_3V3,7.03,21.035,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,8,/VIN_3V3,7.07,29.61,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,9,/VIN_3V3,7.51,13.735,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,10,/VIN_3V3,7.51,21.035,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,11,/VIN_3V3,7.595,14.48,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,12,/VIN_3V3,7.75,15.48,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,13,/VIN_3V3,8.245,11.96,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,14,/VIN_3V3,8.245,13.41,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,15,/VIN_3V3,8.245,13.96,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,16,/VIN_3V3,8.245,14.51,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,17,/VIN_3V3,8.245,20.71,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,18,/VIN_3V3,8.245,21.26,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,19,/VIN_3V3,8.245,21.81,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,20,/VIN_3V3,8.27,29.61,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,21,/VIN_3V3,8.72,13.46,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,22,/VIN_3V3,8.72,13.96,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,23,/VIN_3V3,8.72,20.76,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,24,/VIN_3V3,8.72,21.26,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,25,/VIN_3V3,8.865,14.43,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,26,/VIN_3V3,9.47,29.61,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,27,/VIN_3V3,9.545,14.48,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,28,/VIN_3V3,10.01,15.3,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,29,/VIN_3V3,10.01,15.66,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,30,/VIN_3V3,10.295,11.96,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,31,/VIN_3V3,10.295,17.61,Buried via,In1.Cu,In8.Cu,0.2,1,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,32,/VIN_3V3,10.57,29.74,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,33,/VIN_3V3,10.57,34.41,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,34,/VIN_3V3,10.865,11.47,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,35,/VIN_3V3,10.87,17.61,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,36,/VIN_3V3,11.02,29.61,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,37,/VIN_3V3,11.545,11.52,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,38,/VIN_3V3,11.67,11.96,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,39,/VIN_3V3,11.67,19.26,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,40,/VIN_3V3,11.7,12.34,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,41,/VIN_3V3,11.7,12.7,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,42,/VIN_3V3,12.07,33.86,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,43,/VIN_3V3,12.07,34.51,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,44,/VIN_3V3,12.22,29.61,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,45,/VIN_3V3,12.345,11.96,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,46,/VIN_3V3,12.345,19.26,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,47,/VIN_3V3,12.52,33.46,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,48,/VIN_3V3,12.72,33.86,Buried via,In1.Cu,In8.Cu,0.2,1,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,49,/VIN_3V3,13.42,29.61,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,50,/VIN_3V3,13.82,15.61,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,51,/VIN_3V3,13.82,16.11,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,52,/VIN_3V3,14.395,15.06,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,53,/VIN_3V3,14.395,15.61,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,54,/VIN_3V3,14.395,16.16,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,55,/VIN_3V3,14.395,17.59,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,56,/VIN_3V3,14.515,17.07,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,57,/VIN_3V3,14.62,29.61,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,58,/VIN_3V3,15.03,15.835,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,59,/VIN_3V3,15.195,17.12,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,60,/VIN_3V3,15.35,17.94,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,61,/VIN_3V3,15.35,18.3,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,62,/VIN_3V3,15.51,15.835,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,63,/VIN_3V3,18.57,23.06,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,64,/VIN_3V3,18.57,23.06,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,65,/VIN_3V3,18.82,23.46,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,66,/VIN_3V3,18.82,23.46,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,67,/VIN_3V3,19.27,23.26,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,68,/VIN_3V3,19.27,23.26,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,69,/VIN_3V3,19.72,23.26,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,70,/VIN_3V3,19.72,23.26,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,71,/VIN_3V3,20.22,23.26,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,72,/VIN_3V3,20.22,23.26,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,73,/VIN_3V3,20.27,35.51,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,74,/VIN_3V3,20.62,23.01,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,75,/VIN_3V3,20.62,23.01,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,76,/VIN_3V3,20.67,29.46,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,77,/VIN_3V3,21.54,23.46,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,78,/VIN_3V3,21.54,23.46,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,79,GND,1.1,16.26,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,80,GND,1.1,16.26,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,81,GND,1.1,19.46,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,82,GND,1.1,19.46,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,83,GND,1.1,22.66,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,84,GND,1.1,22.66,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,85,GND,1.17,15.46,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,86,GND,1.22,1.28,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,87,GND,1.22,1.28,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,88,GND,1.22,12.26,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,89,GND,1.22,12.26,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,90,GND,1.34,16.64,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,91,GND,1.34,16.64,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,92,GND,1.72,35.66,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,93,GND,1.72,35.66,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,94,GND,2.62,6.58,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,95,GND,2.62,6.58,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,96,GND,3.703,0.48,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,97,GND,3.703,1.16,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,98,GND,3.82,17.859999,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,99,GND,3.82,17.859999,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,100,GND,4.02,34.16,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,101,GND,4.08,15.06,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,102,GND,4.08,15.06,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,103,GND,4.103,0.86,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,104,GND,4.13,12.66,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,105,GND,4.13,12.66,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,106,GND,6.32,34.26,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,107,GND,8.245,10.21,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,108,GND,8.245,10.81,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,109,GND,8.74,8.01,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,110,GND,8.74,12.52,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,111,GND,8.82,13.12,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,112,GND,9.82,36.11,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,113,GND,11.68,31.9,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,114,GND,11.68,32.62,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,115,GND,12.103,5.51,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,116,GND,12.103,6.01,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,117,GND,12.103,6.51,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,118,GND,12.103,7.01,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,119,GND,12.4,35.86,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,120,GND,12.503,5.76,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,121,GND,12.503,6.26,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,122,GND,12.503,6.76,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,123,GND,12.503,7.26,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,124,GND,14.82,33.285,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,125,GND,15.52,33.285,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,126,GND,15.57,7.17,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,127,GND,15.57,7.17,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,128,GND,15.995,30.06,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,129,GND,16.02,7.17,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,130,GND,16.02,7.17,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,131,GND,16.97,5.15,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,132,GND,17.07,19.46,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,133,GND,17.07,19.46,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,134,GND,17.445,30.06,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,135,GND,17.52,19.46,Buried via,In1.Cu,In8.Cu,0.2,1,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,136,GND,17.62,33.41,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,137,GND,17.84,29.82,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,138,GND,18.22,33.41,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,139,GND,18.27,22.68,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,140,GND,18.27,22.68,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,141,GND,18.37,34.86,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,142,GND,18.72,16.26,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,143,GND,18.72,19.46,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,144,GND,18.72,24.5,Buried via,In1.Cu,In8.Cu,0.2,1,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,145,GND,18.82,22.66,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,146,GND,18.82,22.66,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,147,GND,18.87,5.85,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,148,GND,18.97,29.82,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,149,GND,19.37,13.38,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,150,GND,19.42,22.28,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,151,GND,19.42,22.28,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,152,GND,19.47,16.26,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,153,GND,19.47,19.46,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,154,GND,19.92,24.5,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,155,GND,19.94,21.89,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,156,GND,20.32,24.5,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,157,GND,20.72,22.28,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,158,GND,20.72,22.28,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,159,GND,20.92,26.5,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,160,GND,21.3,12.66,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,161,GND,21.3,12.66,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,162,GND,21.3,15.06,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,163,GND,21.3,15.06,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,164,GND,21.54,17.859999,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,165,GND,21.54,17.859999,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,166,GND,21.72,35.74,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,167,/STIM_PRE_NEG,17.29,25.85,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,168,/STIM_PRE_NEG,17.29,27.65,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,169,/STIM_PRE_NEG,17.79,26.1,Buried via,In1.Cu,In8.Cu,0.2,1,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,170,/STIM_PRE_NEG,17.79,27.4,Buried via,In1.Cu,In8.Cu,0.2,1,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,171,/STIM_PRE_NEG,18.29,25.85,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,172,/STIM_PRE_NEG,18.29,27.65,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,173,/STIM_PRE_NEG,18.99,27.425,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,174,/STIM_PRE_NEG,19.49,25.625,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,175,/STIM_PRE_NEG,19.49,26.075,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,176,/STIM_PRE_NEG,20.62,31.51,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,177,/STIM_PRE_NEG,20.74,25.8,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,178,/STIM_PRE_NEG,20.74,25.8,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,179,/STIM_PRE_NEG,21.34,25.8,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,180,/STIM_PRE_NEG,21.34,25.8,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,181,AGND,1.005,25.8,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,182,AGND,1.605,25.8,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,183,AGND,2.855,25.75,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,184,AGND,4.055,25.85,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,185,AGND,4.055,26.75,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,186,AGND,4.055,27.65,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,187,AGND,4.555,26.15,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,188,AGND,4.555,27.35,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,189,AGND,5.055,25.85,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,190,AGND,5.055,26.75,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,191,AGND,5.055,27.65,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,192,AGND,6.255,26.75,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,193,AGND,6.79,8.01,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,194,AGND,6.79,8.01,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,195,AGND,6.79,12.56,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,196,AGND,6.79,12.56,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,197,AGND,6.96,16.06,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,198,AGND,6.99,17.16,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,199,AGND,7.03,12.185,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,200,AGND,7.03,19.484999,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,201,AGND,7.26,16.7,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,202,AGND,7.26,16.7,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,203,AGND,7.475,25.275,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,204,AGND,7.51,12.185,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,205,AGND,7.51,19.484999,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,206,AGND,7.975,25.275,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,207,AGND,8.475,25.275,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,208,AGND,8.72,11.96,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,209,AGND,8.72,19.26,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,210,AGND,9.03,17.385,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,211,AGND,9.51,17.385,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,212,AGND,9.77,12.06,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,213,AGND,9.77,12.96,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,214,AGND,9.77,13.86,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,215,AGND,9.77,19.359999,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,216,AGND,9.77,20.26,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,217,AGND,9.77,21.16,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,218,AGND,10.17,26.775,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,219,AGND,10.295,12.51,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,220,AGND,10.295,12.96,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,221,AGND,10.295,13.41,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,222,AGND,10.295,19.81,Buried via,In1.Cu,In8.Cu,0.2,1,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,223,AGND,10.295,20.26,Buried via,In1.Cu,In8.Cu,0.2,1,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,224,AGND,10.295,20.71,Buried via,In1.Cu,In8.Cu,0.2,1,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,225,AGND,10.57,16.61,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,226,AGND,10.68,24.95,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,227,AGND,10.74,9.56,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,228,AGND,10.74,9.56,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,229,AGND,10.74,12.52,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,230,AGND,10.74,12.52,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,231,AGND,10.77,12.06,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,232,AGND,10.77,12.96,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,233,AGND,10.77,13.86,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,234,AGND,10.77,19.359999,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,235,AGND,10.77,20.26,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,236,AGND,10.77,21.16,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,237,AGND,11.303,5.51,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,238,AGND,11.303,6.01,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,239,AGND,11.303,6.51,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,240,AGND,11.303,7.01,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,241,AGND,11.66,24.95,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,242,AGND,11.703,5.76,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,243,AGND,11.703,6.26,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,244,AGND,11.703,6.76,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,245,AGND,11.703,7.26,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,246,AGND,11.77,15.71,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,247,AGND,11.77,16.61,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,248,AGND,11.77,17.51,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,249,AGND,11.97,12.96,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,250,AGND,11.97,20.26,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,251,AGND,12.17,26.775,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,252,AGND,12.345,16.16,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,253,AGND,12.345,17.06,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,254,AGND,12.77,15.71,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,255,AGND,12.77,16.61,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,256,AGND,12.77,17.51,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,257,AGND,13.03,12.185,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,258,AGND,13.03,19.484999,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,259,AGND,13.47,22.81,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,260,AGND,13.47,23.609999,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,261,AGND,13.51,12.185,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,262,AGND,13.51,19.484999,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,263,AGND,13.62,27.1,Buried via,In1.Cu,In8.Cu,0.2,1,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,264,AGND,13.82,17.61,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,265,AGND,13.87,28.225,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,266,AGND,13.89,15.16,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,267,AGND,13.89,15.16,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,268,AGND,14.17,27.1,Buried via,In1.Cu,In8.Cu,0.2,1,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,269,AGND,14.37,28.225,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,270,AGND,14.39,18.12,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,271,AGND,14.39,18.12,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,272,AGND,14.87,28.225,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,273,AGND,15.03,17.385,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,274,AGND,15.51,17.385,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,275,AGND,15.55,13.51,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,276,AGND,15.55,20.81,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,277,AGND,15.58,12.41,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,278,AGND,15.58,19.71,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,279,AGND,16.09,26.975,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,280,AGND,17.77,24.61,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,281,AGND,17.77,24.61,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,282,AGND,19.32,33.96,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,283,AGND,19.49,27.875,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,284,AGND,20.32,33.16,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,285,AGND,20.32,33.16,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,286,AGND,20.72,34.41,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,287,AGND,20.72,34.41,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,288,AGND,20.74,27.7,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,289,AGND,21.34,27.7,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,290,AGND,21.72,1.62,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,291,AGND,21.92,24.06,Buried via,In1.Cu,In8.Cu,0.2,1,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,292,/ASIC_VSS10,13.62,25.025,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,293,/ASIC_VSS10,13.62,25.575,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,294,/ASIC_VSS10,13.703,5.51,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,295,/ASIC_VSS10,13.703,6.01,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,296,/ASIC_VSS10,13.703,6.51,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,297,/ASIC_VSS10,13.703,7.01,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,298,/ASIC_VSS10,14.02,25.025,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,299,/ASIC_VSS10,14.02,25.575,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,300,/ASIC_VSS10,15.07,25,Buried via,In1.Cu,In8.Cu,0.2,1,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,301,/ASIC_VSS10,15.07,25.55,Buried via,In1.Cu,In8.Cu,0.2,1,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,302,/ASIC_VSS10,15.37,22.81,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,303,/ASIC_VSS10,15.37,22.81,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,304,/ASIC_VSS10,15.37,23.609999,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,305,/ASIC_VSS10,15.37,23.609999,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,306,/ASIC_VSS10,15.59,25,Buried via,In1.Cu,In8.Cu,0.2,1,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,307,/ASIC_VSS10,15.59,25.55,Buried via,In1.Cu,In8.Cu,0.2,1,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,308,/ASIC_VSS10,16.54,25.625,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,309,/ASIC_VSS10,16.54,26.075,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,310,/ASIC_VSS10,16.54,26.525,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,311,/STIM_POS_12V,4.02,32.11,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,312,/STIM_POS_12V,9.07,33.52,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,313,/ASIC_VDD_FE,11.32,14.78,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,314,/ASIC_VDD_FE,11.32,14.78,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,315,/ASIC_VDD_FE,11.42,13.46,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,316,/ASIC_VDD_FE,11.42,13.46,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,317,/ASIC_VDD_FE,11.42,13.96,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,318,/ASIC_VDD_FE,11.42,13.96,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,319,/ASIC_VDD_FE,11.87,13.46,Buried via,In1.Cu,In8.Cu,0.2,1,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,320,/ASIC_VDD_FE,11.87,13.96,Buried via,In1.Cu,In8.Cu,0.2,1,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,321,/ASIC_VDD_FE,12.57,9.13,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,322,/ASIC_VDD_FE,12.57,9.13,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,323,/ASIC_VDD_FE,12.903,5.51,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,324,/ASIC_VDD_FE,12.903,6.01,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,325,/ASIC_VDD_FE,12.903,6.51,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,326,/ASIC_VDD_FE,12.903,7.01,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,327,/ASIC_VDD_FE,13.01,13.735,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,328,/ASIC_VDD_FE,13.53,13.735,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,329,/STIM_NEG_12V,16.77,31.06,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,330,/ASIC_VDD_ADC,14.103,5.76,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,331,/ASIC_VDD_ADC,14.103,6.26,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,332,/ASIC_VDD_ADC,14.103,6.76,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,333,/ASIC_VDD_ADC,14.103,7.26,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,334,/ASIC_VDD_DRIVER,10.503,5.51,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,335,/ASIC_VDD_DRIVER,10.503,6.01,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,336,/ASIC_VDD_DRIVER,10.503,6.51,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,337,/ASIC_VDD_DRIVER,10.503,7.01,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,338,/ASIC_DVDD,9.703,5.51,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,339,/ASIC_DVDD,9.703,6.01,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,340,/ASIC_DVDD,9.703,6.51,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,341,/ASIC_DVDD,9.703,7.01,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,342,/ASIC_DVDD,16.07,21.96,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,343,/ASIC_REF_VDD,11.42,20.76,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,344,/ASIC_REF_VDD,11.42,21.26,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,345,/ASIC_REF_VDD,13.01,20.79,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,346,/ASIC_REF_VDD,13.01,20.79,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,347,/ASIC_REF_VDD,13.01,21.28,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,348,/ASIC_REF_VDD,13.01,21.28,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,349,/ASIC_REF_VDD,13.303,5.76,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,350,/ASIC_REF_VDD,13.303,6.26,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,351,/ASIC_REF_VDD,13.303,6.76,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,352,/ASIC_REF_VDD,13.303,7.26,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,353,/ASIC_REF_VDD,13.37,14.78,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,354,/ASIC_REF_VDD,13.37,14.78,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,355,/ASIC_REF_VDD,13.53,20.79,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,356,/ASIC_REF_VDD,13.53,20.79,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,357,/ASIC_REF_VDD,13.53,21.28,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,358,/ASIC_REF_VDD,13.53,21.28,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,359,/ASIC_REF_VDD,13.65,9.21,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,360,/ASIC_REF_VDD,13.65,9.21,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,361,/ASIC_VDD_CGEN,2.903,0.51,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,362,/ASIC_VDD_CGEN,3.303,0.86,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,363,/ASIC_VDD_CGEN,7.75,8.01,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,364,/ASIC_VDD_CGEN,7.75,12.52,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,365,/ASIC_VDD_CGEN,8.245,9.56,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,366,/ASIC_VDD_CGEN,8.245,9.56,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,367,/ASIC_REF_VCM,9.01,15.59,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,368,/ASIC_REF_VCM,9.01,15.59,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,369,/ASIC_REF_VCM,9.01,16.08,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,370,/ASIC_REF_VCM,9.01,16.08,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,371,/ASIC_REF_VCM,9.27,16.7,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,372,/ASIC_REF_VCM,9.27,16.7,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,373,/ASIC_REF_VCM,9.53,15.59,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,374,/ASIC_REF_VCM,9.53,15.59,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,375,/ASIC_REF_VCM,9.53,16.08,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,376,/ASIC_REF_VCM,9.53,16.08,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,377,/ASIC_REF_VCM,10.8,8.63,Buried via,In1.Cu,In8.Cu,0.2,2,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,378,/ASIC_REF_VCM,10.8,8.63,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,379,/ASIC_REF_VCM,10.903,5.76,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,380,/ASIC_REF_VCM,10.903,6.26,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,381,/ASIC_REF_VCM,10.903,6.76,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,382,/ASIC_REF_VCM,10.903,7.26,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,383,/ASIC_REF_VCM,11.12,15.61,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,384,/ASIC_REF_VCM,11.12,16.11,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,385,/STIM_PRE_POS,1.005,27.7,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,386,/STIM_PRE_POS,1.605,27.7,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,387,/STIM_PRE_POS,2.37,27.3,Buried via,In1.Cu,In8.Cu,0.2,1,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,388,/STIM_PRE_POS,2.37,27.8,Buried via,In1.Cu,In8.Cu,0.2,1,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,389,/STIM_PRE_POS,2.855,27.25,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,390,/STIM_PRE_POS,2.855,27.75,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,391,/STIM_PRE_POS,5.72,25.3,Buried via,In1.Cu,In8.Cu,0.2,1,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,392,/STIM_PRE_POS,5.855,25.75,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,393,/ASIC_VDD10,5.805,27.25,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,394,/ASIC_VDD10,5.805,27.75,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,395,/ASIC_VDD10,7.27,27.95,Buried via,In1.Cu,In8.Cu,0.2,1,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,396,/ASIC_VDD10,7.27,28.5,Buried via,In1.Cu,In8.Cu,0.2,1,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,397,/ASIC_VDD10,7.77,27.95,Buried via,In1.Cu,In8.Cu,0.2,1,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,398,/ASIC_VDD10,7.77,28.5,Buried via,In1.Cu,In8.Cu,0.2,1,,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,
+ldo-a50,V50 · Frame V19,399,/ASIC_VDD10,8.325,27.975,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,400,/ASIC_VDD10,8.325,28.525,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,401,/ASIC_VDD10,8.725,27.975,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,402,/ASIC_VDD10,8.725,28.525,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,403,/ASIC_VDD10,10.103,5.76,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,404,/ASIC_VDD10,10.103,6.26,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,405,/ASIC_VDD10,10.103,6.76,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,406,/ASIC_VDD10,10.103,7.26,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+ldo-a50,V50 · Frame V19,407,/ASIC8_DATA1,4.12,9.86,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,408,/ASIC8_DATA1,8.103,5.63,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,409,/ASIC6_DATA6,1.07,11.46,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,410,/ASIC6_DATA6,6.103,1.818,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,411,/ASIC6_DATA5,1.07,11.86,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,412,/ASIC6_DATA5,6.503,1.818,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,413,/ASIC6_CLK32MHz_Out,1.07,12.66,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,414,/ASIC6_CLK32MHz_Out,6.903,1.818,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,415,/ASIC6_SYNC,1.07,13.06,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,416,/ASIC6_SYNC,7.303,1.818,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,417,/BOARD3_CLK,1.07,9.86,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,418,/BOARD3_CLK,3.52,6.23,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,419,/BOARD3_CLK,4.503,1.818,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,420,/STIM_CHIP4_SPI_DR,1.07,13.46,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,421,/STIM_CHIP4_SPI_DR,7.703,1.818,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,422,/STIM_CHIP4_SPI_DL,1.07,13.86,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,423,/STIM_CHIP4_SPI_DL,8.103,1.818,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,424,/ASIC6_DATA4,1.07,14.26,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,425,/ASIC6_DATA4,8.503,1.818,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,426,/ASIC6_DATA3,1.07,14.66,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,427,/ASIC6_DATA3,8.903,1.818,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,428,/ASIC6_DATA2,1.07,15.06,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,429,/ASIC6_DATA2,9.303,1.818,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,430,/ASIC6_DATA1,4.1,15.86,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,431,/ASIC6_DATA1,9.703,1.818,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,432,/VIN_5V,1.34,15.86,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,433,/VIN_5V,1.34,15.86,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,434,/VIN_5V,1.34,15.86,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,435,/BOARD3_SPI_LATCH,13.9,2.41,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,436,/BOARD3_SPI_LATCH,15.303,1.96,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,437,/ASIC2_DATA8,1.1,17.06,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,438,/ASIC2_DATA8,1.1,17.06,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,439,/ASIC2_DATA8,5.303,1.638,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,440,/ASIC3_DATA7,5.77,17.46,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,441,/ASIC3_DATA7,5.77,17.46,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,442,/ASIC3_DATA7,5.77,17.46,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,443,/ASIC6_READ,1.07,10.26,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,444,/ASIC6_READ,4.903,1.818,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,445,/ASIC2_READ,1.34,17.46,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,446,/ASIC2_READ,1.34,17.46,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,447,/ASIC2_READ,4.903,1.638,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,448,/BOARD1_CLK,1.1,17.859999,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,449,/BOARD1_CLK,1.1,17.859999,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,450,/BOARD1_CLK,1.1,17.859999,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,451,/BOARD1_CLK,4.503,1.638,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,452,/ASIC3_DATA8,5.47,18.26,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,453,/ASIC3_DATA8,5.47,18.26,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,454,/ASIC3_DATA8,5.47,18.26,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,455,/ASIC4_DATA3,1.34,18.26,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,456,/ASIC4_DATA3,1.34,18.26,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,457,/ASIC4_DATA3,1.34,18.26,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,458,/ASIC3_READ,5.17,18.66,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,459,/ASIC3_READ,5.17,18.66,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,460,/ASIC3_READ,5.17,18.66,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,461,/ASIC4_DATA4,1.1,18.66,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,462,/ASIC4_DATA4,1.1,18.66,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,463,/ASIC4_DATA4,1.1,18.66,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,464,/ASIC4_DATA1,4.87,19.06,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,465,/ASIC4_DATA1,4.87,19.06,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,466,/ASIC4_DATA1,4.87,19.06,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,467,/ASIC4_SPI_DL,1.34,19.06,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,468,/ASIC4_SPI_DL,1.34,19.06,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,469,/ASIC4_SPI_DL,1.34,19.06,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,470,/ASIC4_DATA2,4.57,19.46,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,471,/ASIC4_DATA2,4.57,19.46,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,472,/ASIC4_DATA2,4.57,19.46,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,473,/ASIC2_DATA2,4.07,19.859999,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,474,/ASIC2_DATA2,4.07,19.859999,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,475,/ASIC2_DATA2,9.303,1.638,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,476,/ASIC4_SPI_DR,1.34,19.859999,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,477,/ASIC4_SPI_DR,1.34,19.859999,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,478,/ASIC4_SPI_DR,1.34,19.859999,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,479,/ASIC2_DATA3,3.82,20.26,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,480,/ASIC2_DATA3,3.82,20.26,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,481,/ASIC2_DATA3,8.903,1.638,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,482,/ASIC4_SYNC,1.1,20.26,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,483,/ASIC4_SYNC,1.1,20.26,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,484,/ASIC4_SYNC,1.1,20.26,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,485,/ASIC2_DATA4,4.07,20.66,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,486,/ASIC2_DATA4,4.07,20.66,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,487,/ASIC2_DATA4,8.503,1.638,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,488,/ASIC4_CLK32MHz_Out,1.34,20.66,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,489,/ASIC4_CLK32MHz_Out,1.34,20.66,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,490,/ASIC4_CLK32MHz_Out,1.34,20.66,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,491,/STIM_CHIP2_SPI_DL,3.82,21.06,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,492,/STIM_CHIP2_SPI_DL,3.82,21.06,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,493,/STIM_CHIP2_SPI_DL,8.103,1.638,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,494,/ASIC4_DATA5,1.1,21.06,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,495,/ASIC4_DATA5,1.1,21.06,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,496,/ASIC4_DATA5,1.1,21.06,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,497,/STIM_CHIP2_SPI_DR,4.07,21.46,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,498,/STIM_CHIP2_SPI_DR,4.07,21.46,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,499,/STIM_CHIP2_SPI_DR,7.703,1.638,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,500,/ASIC6_DATA8,1.07,10.66,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,501,/ASIC6_DATA8,5.303,1.818,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,502,/ASIC4_DATA6,1.34,21.46,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,503,/ASIC4_DATA6,1.34,21.46,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,504,/ASIC4_DATA6,1.34,21.46,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,505,/ASIC2_SYNC,3.82,21.859999,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,506,/ASIC2_SYNC,3.82,21.859999,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,507,/ASIC2_SYNC,7.303,1.638,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,508,/ASIC4_DATA7,1.1,21.859999,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,509,/ASIC4_DATA7,1.1,21.859999,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,510,/ASIC4_DATA7,1.1,21.859999,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,511,/ASIC2_CLK32MHz_Out,4.07,22.26,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,512,/ASIC2_CLK32MHz_Out,4.07,22.26,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,513,/ASIC2_CLK32MHz_Out,6.903,1.638,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,514,/ASIC4_DATA8,1.34,22.26,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,515,/ASIC4_DATA8,1.34,22.26,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,516,/ASIC4_DATA8,1.34,22.26,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,517,/ASIC2_DATA5,3.82,22.66,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,518,/ASIC2_DATA5,3.82,22.66,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,519,/ASIC2_DATA5,6.503,1.638,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,520,/ASIC2_DATA6,4.07,23.06,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,521,/ASIC2_DATA6,4.07,23.06,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,522,/ASIC2_DATA6,6.103,1.638,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,523,/ASIC4_READ,1.34,23.06,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,524,/ASIC4_READ,1.34,23.06,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,525,/ASIC4_READ,1.34,23.06,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,526,/ASIC2_DATA7,3.82,23.46,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,527,/ASIC2_DATA7,3.82,23.46,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,528,/ASIC2_DATA7,5.703,1.638,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,529,/ASIC2_DATA1,1.1,23.46,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,530,/ASIC2_DATA1,1.1,23.46,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,531,/ASIC2_DATA1,9.703,1.638,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,532,/ASIC6_DATA7,1.07,11.06,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,533,/ASIC6_DATA7,5.703,1.818,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,534,/STIM_CHB_SHARED,11.853,0.44,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,535,/STIM_CHB_SHARED,21.57,4.86,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,536,/STIM_CHB_SHARED,21.57,9.86,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,537,/ASIC5_DATA5,11.703,1.818,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,538,/ASIC5_DATA5,18.87,11.46,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,539,/ASIC5_CLK32MHz_Out,12.103,1.818,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,540,/ASIC5_CLK32MHz_Out,18.87,11.86,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,541,/ASIC5_READ,10.103,1.818,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,542,/ASIC5_READ,18.87,9.86,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,543,/ASIC1_DATA1,21.54,13.86,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,544,/ASIC1_DATA1,21.54,13.86,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,545,/ASIC1_DATA1,21.54,13.86,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,546,/ASIC3_DATA5,21.3,14.26,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,547,/ASIC3_DATA5,21.3,14.26,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,548,/ASIC3_DATA5,21.3,14.26,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,549,/ASIC7_8_TOP_SPI_CLK,18.82,14.26,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,550,/ASIC7_8_TOP_SPI_CLK,18.84,8.63,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,551,/ASIC3_CLK32MHz_Out,21.54,14.66,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,552,/ASIC3_CLK32MHz_Out,21.54,14.66,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,553,/ASIC3_CLK32MHz_Out,21.54,14.66,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,554,/ASIC7_8_TOP_SPI_LATCH,18.52,14.66,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,555,/ASIC7_8_TOP_SPI_LATCH,18.84,6.87,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,556,/ASIC3_SYNC,21.54,15.46,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,557,/ASIC3_SYNC,21.54,15.46,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,558,/ASIC3_SYNC,21.54,15.46,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,559,/ASIC5_SYNC,12.503,1.818,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,560,/ASIC5_SYNC,21.24,10.26,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,561,/ASIC3_SPI_DR,21.3,15.86,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,562,/ASIC3_SPI_DR,21.3,15.86,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,563,/ASIC3_SPI_DR,21.3,15.86,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,564,/ASIC3_SPI_DL,21.54,16.26,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,565,/ASIC3_SPI_DL,21.54,16.26,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,566,/ASIC3_SPI_DL,21.54,16.26,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,567,/ASIC3_4_TOP_SPI_LATCH,21.3,16.66,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,568,/ASIC3_4_TOP_SPI_LATCH,21.3,16.66,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,569,/ASIC3_4_TOP_SPI_LATCH,21.3,16.66,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,570,/ASIC3_4_TOP_SPI_CLK,21.54,17.06,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,571,/ASIC3_4_TOP_SPI_CLK,21.54,17.06,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,572,/ASIC3_4_TOP_SPI_CLK,21.54,17.06,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,573,/ASIC7_DATA5,14.903,4.41,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,574,/ASIC7_DATA5,18.57,17.06,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,575,/ASIC3_DATA4,21.3,17.46,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,576,/ASIC3_DATA4,21.3,17.46,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,577,/ASIC3_DATA4,21.3,17.46,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,578,/ASIC5_DATA8,10.503,1.818,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,579,/ASIC5_DATA8,18.87,10.26,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,580,/ASIC7_DATA6,14.503,4.6,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,581,/ASIC7_DATA6,18.57,17.46,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,582,/ASIC3_DATA6,14.503,4.593,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,583,/ASIC3_DATA6,16.75,17.859999,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,584,/ASIC3_DATA6,18.82,17.859999,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,585,/ASIC3_DATA3,21.3,18.26,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,586,/ASIC3_DATA3,21.3,18.26,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,587,/ASIC3_DATA3,21.3,18.26,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,588,/STIM_CHIP1_SPI_DR,14.503,1.91,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,589,/STIM_CHIP1_SPI_DR,16.54,18.26,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,590,/STIM_CHIP1_SPI_DR,18.57,18.26,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,591,/ASIC3_DATA2,21.54,18.66,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,592,/ASIC3_DATA2,21.54,18.66,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,593,/ASIC3_DATA2,21.54,18.66,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,594,/STIM_CHIP1_SPI_DL,14.903,1.91,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,595,/STIM_CHIP1_SPI_DL,16.75,18.66,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,596,/STIM_CHIP1_SPI_DL,18.82,18.66,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,597,/ASIC3_DATA1,21.3,19.06,Microvia,F.Cu,In1.Cu,0.1,3,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,598,/ASIC3_DATA1,21.3,19.06,Buried via,In1.Cu,In8.Cu,0.15,3,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,599,/ASIC3_DATA1,21.3,19.06,Microvia,In8.Cu,B.Cu,0.1,3,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,600,/BOARD1_SPI_LATCH,15.303,1.91,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,601,/BOARD1_SPI_LATCH,16.54,19.06,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,602,/BOARD1_SPI_LATCH,16.54,19.06,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,603,/BOARD1_SPI_LATCH,18.57,19.06,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,604,/ASIC1_READ,20.6,2.01,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,605,/ASIC1_READ,21.54,19.46,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,606,/ASIC1_READ,21.54,19.46,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,607,/ASIC1_DATA8,10.503,1.91,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,608,/ASIC1_DATA8,21.3,19.859999,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,609,/ASIC1_DATA8,21.3,19.859999,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,610,/BOARD1_SPI_CLK,15.703,1.91,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,611,/BOARD1_SPI_CLK,16.54,19.859999,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,612,/BOARD1_SPI_CLK,16.54,19.859999,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,613,/BOARD1_SPI_CLK,18.57,19.859999,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,614,/ASIC1_DATA7,10.903,1.91,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,615,/ASIC1_DATA7,21.54,20.26,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,616,/ASIC1_DATA7,21.54,20.26,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,617,/FE_RESET_SHARED,16.103,1.818,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,618,/FE_RESET_SHARED,16.103,1.91,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,619,/FE_RESET_SHARED,16.75,20.26,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,620,/FE_RESET_SHARED,16.75,20.26,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,621,/FE_RESET_SHARED,18.82,20.26,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,622,/ASIC1_DATA6,11.303,1.91,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,623,/ASIC1_DATA6,21.3,20.66,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,624,/ASIC1_DATA6,21.3,20.66,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,625,/IMP_TST_SHARED,16.503,1.818,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,626,/IMP_TST_SHARED,16.503,1.91,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,627,/IMP_TST_SHARED,16.54,20.66,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,628,/IMP_TST_SHARED,16.54,20.66,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,629,/IMP_TST_SHARED,18.57,20.66,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,630,/ASIC1_DATA5,11.703,1.91,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,631,/ASIC1_DATA5,21.54,21.06,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,632,/ASIC1_DATA5,21.54,21.06,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,633,/CHIP_RESET_SHARED,16.75,21.06,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,634,/CHIP_RESET_SHARED,16.75,21.06,Microvia,In8.Cu,B.Cu,0.1,2,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,635,/CHIP_RESET_SHARED,17.303,1.818,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,636,/CHIP_RESET_SHARED,17.303,1.91,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,637,/CHIP_RESET_SHARED,18.82,21.06,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,638,/ASIC1_CLK32MHz_Out,12.103,1.91,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,639,/ASIC1_CLK32MHz_Out,21.3,21.46,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,640,/ASIC1_CLK32MHz_Out,21.3,21.46,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,641,/ASIC5_DATA7,10.903,1.818,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,642,/ASIC5_DATA7,18.87,10.66,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,643,/ASIC1_DATA4,16.54,21.46,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,644,/ASIC1_DATA4,17.703,1.91,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,645,/ASIC1_DATA4,18.57,21.46,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,646,/ASIC1_SYNC,12.503,1.91,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,647,/ASIC1_SYNC,21.54,21.859999,Microvia,F.Cu,In1.Cu,0.1,2,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,648,/ASIC1_SYNC,21.54,21.859999,Buried via,In1.Cu,In8.Cu,0.15,2,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,649,/ASIC1_DATA3,16.75,21.859999,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,650,/ASIC1_DATA3,18.103,1.91,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,651,/ASIC1_DATA3,18.82,21.859999,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,652,/STIM_EN_SHARED,13.15,0.44,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,653,/STIM_EN_SHARED,21.22,22.26,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,654,/ASIC1_DATA2,16.54,22.26,Buried via,In1.Cu,In8.Cu,0.15,1,,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,
+ldo-a50,V50 · Frame V19,655,/ASIC1_DATA2,18.503,1.91,Microvia,In8.Cu,B.Cu,0.1,1,,,,,,,,,0.25,0.25
+ldo-a50,V50 · Frame V19,656,/ASIC1_DATA2,18.57,22.26,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,657,/STIM_CLK_SHARED,14.45,0.44,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,658,/STIM_CLK_SHARED,21.22,22.66,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,659,/STIM_START_SHARED,15.72,0.44,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,660,/STIM_START_SHARED,21.22,23.06,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,661,/ASIC5_DATA6,11.303,1.818,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,
+ldo-a50,V50 · Frame V19,662,/ASIC5_DATA6,18.87,11.06,Microvia,F.Cu,In1.Cu,0.1,1,0.25,0.25,,,,,,,,

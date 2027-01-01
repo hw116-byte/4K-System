@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1030" height="779" viewBox="0 0 1030 779" role="img" aria-labelledby="t d">
+ <title id="t">One G-chip group on eight data lines</title>
+ <desc id="d">The first group in frame one at 09:44:54 on 30 November 2026. A 64-clock timeline for each of D1 through D8, derived from the decoded CSV. The 48 data clocks start at offset 13.</desc>
+ <defs>
+ <linearGradient id="plate" x1=".21" y1="0" x2=".72" y2="1"><stop stop-color="#203e45"/><stop offset=".56" stop-color="#102b31"/><stop offset="1" stop-color="#081c24"/></linearGradient>
+ <linearGradient id="cyan"><stop stop-color="#66d9cf"/><stop offset=".3" stop-color="#95eee6"/><stop offset=".76" stop-color="#84d3ff"/><stop offset="1" stop-color="#549de9"/></linearGradient>
+ <linearGradient id="black"><stop stop-color="#163d41"/><stop offset=".3" stop-color="#136762"/><stop offset=".76" stop-color="#288191"/><stop offset="1" stop-color="#3974ba"/></linearGradient>
+ </defs>
+ <rect x="5" y="5" width="1020" height="769" rx="65" fill="url(#plate)" stroke="#162f36" stroke-width="2"/>
+  <path d="M60 50h910" fill="none" stroke="#ffffff" opacity=".08" />
+ <g transform="translate(129 89)" font-family="-apple-system,BlinkMacSystemFont,Helvetica Neue,Arial,sans-serif">
+ <path d="M0 -7v616M52 -7v616M104 -7v616M156 -7v616M208 -7v616M260 -7v616M312 -7v616M364 -7v616M416 -7v616M468 -7v616M520 -7v616M572 -7v616M624 -7v616M676 -7v616M728 -7v616M780 -7v616M832 -7v616" stroke="#c6d7dc" opacity=".145" stroke-width="1"/>
+ <g>
+  <text x="-29" y="35" text-anchor="end" fill="#c6d7dc" font-size="24" font-weight="500">D1</text>
+  <path d="M0 26H832" stroke="#c6d7dc" stroke-width="1" opacity=".145" fill="none" stroke-dasharray="1.8 6"/>
+  <path d="M0 49H169V3H234V49H260V3H286V49H325V3H416V49H429V3H468V49H481V3H520V49H533V3H572V49H585V3H624V49H637V3H676V49H689V3H728V49H780V3H793V49H832Z" fill="url(#cyan)" fill-opacity=".11" />
+  <path d="M0 49H169V3H234V49H260V3H286V49H325V3H416V49H429V3H468V49H481V3H520V49H533V3H572V49H585V3H624V49H637V3H676V49H689V3H728V49H780V3H793V49H832" stroke="url(#cyan)" fill="none" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+ </g><g>
+  <text x="-29" y="113" text-anchor="end" fill="#c6d7dc" font-size="24" font-weight="500">D2</text>
+  <path d="M0 104H832" stroke="#c6d7dc" stroke-width="1" opacity=".145" fill="none" stroke-dasharray="1.8 6"/>
+  <path d="M0 127H169V81H182V127H195V81H208V127H273V81H338V127H351V81H390V127H403V81H416V127H429V81H442V127H455V81H468V127H481V81H494V127H507V81H520V127H533V81H546V127H559V81H572V127H585V81H598V127H611V81H624V127H637V81H650V127H663V81H676V127H689V81H702V127H715V81H728V127H754V81H767V127H780V81H793V127H832Z" fill="url(#cyan)" fill-opacity=".11" />
+  <path d="M0 127H169V81H182V127H195V81H208V127H273V81H338V127H351V81H390V127H403V81H416V127H429V81H442V127H455V81H468V127H481V81H494V127H507V81H520V127H533V81H546V127H559V81H572V127H585V81H598V127H611V81H624V127H637V81H650V127H663V81H676V127H689V81H702V127H715V81H728V127H754V81H767V127H780V81H793V127H832" stroke="url(#cyan)" fill="none" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+ </g><g>
+  <text x="-29" y="191" text-anchor="end" fill="#c6d7dc" font-size="24" font-weight="500">D3</text>
+  <path d="M0 182H832" stroke="#c6d7dc" stroke-width="1" opacity=".145" fill="none" stroke-dasharray="1.8 6"/>
+  <path d="M0 205H208V159H234V205H247V159H312V205H325V159H351V205H416V159H442V205H741V159H793V205H832Z" fill="url(#cyan)" fill-opacity=".11" />
+  <path d="M0 205H208V159H234V205H247V159H312V205H325V159H351V205H416V159H442V205H741V159H793V205H832" stroke="url(#cyan)" fill="none" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+ </g><g>
+  <text x="-29" y="269" text-anchor="end" fill="#c6d7dc" font-size="24" font-weight="500">D4</text>
+  <path d="M0 260H832" stroke="#c6d7dc" stroke-width="1" opacity=".145" fill="none" stroke-dasharray="1.8 6"/>
+  <path d="M0 283H182V237H195V283H234V237H247V283H260V237H286V283H299V237H312V283H325V237H338V283H364V237H377V283H390V237H442V283H455V237H468V283H481V237H520V283H585V237H598V283H741V237H793V283H832Z" fill="url(#cyan)" fill-opacity=".11" />
+  <path d="M0 283H182V237H195V283H234V237H247V283H260V237H286V283H299V237H312V283H325V237H338V283H364V237H377V283H390V237H442V283H455V237H468V283H481V237H520V283H585V237H598V283H741V237H793V283H832" stroke="url(#cyan)" fill="none" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+ </g><g>
+  <text x="-29" y="347" text-anchor="end" fill="#c6d7dc" font-size="24" font-weight="500">D5</text>
+  <path d="M0 338H832" stroke="#c6d7dc" stroke-width="1" opacity=".145" fill="none" stroke-dasharray="1.8 6"/>
+  <path d="M0 361H169V315H195V361H208V315H221V361H234V315H338V361H364V315H377V361H390V315H403V361H416V315H442V361H455V315H468V361H741V315H793V361H832Z" fill="url(#cyan)" fill-opacity=".11" />
+  <path d="M0 361H169V315H195V361H208V315H221V361H234V315H338V361H364V315H377V361H390V315H403V361H416V315H442V361H455V315H468V361H741V315H793V361H832" stroke="url(#cyan)" fill="none" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+ </g><g>
+  <text x="-29" y="425" text-anchor="end" fill="#c6d7dc" font-size="24" font-weight="500">D6</text>
+  <path d="M0 416H832" stroke="#c6d7dc" stroke-width="1" opacity=".145" fill="none" stroke-dasharray="1.8 6"/>
+  <path d="M0 439H195V393H221V439H234V393H247V439H260V393H273V439H286V393H299V439H312V393H338V439H351V393H364V439H741V393H793V439H832Z" fill="url(#cyan)" fill-opacity=".11" />
+  <path d="M0 439H195V393H221V439H234V393H247V439H260V393H273V439H286V393H299V439H312V393H338V439H351V393H364V439H741V393H793V439H832" stroke="url(#cyan)" fill="none" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+ </g><g>
+  <text x="-29" y="503" text-anchor="end" fill="#c6d7dc" font-size="24" font-weight="500">D7</text>
+  <path d="M0 494H832" stroke="#c6d7dc" stroke-width="1" opacity=".145" fill="none" stroke-dasharray="1.8 6"/>
+  <path d="M0 517H169V471H208V517H221V471H247V517H260V471H273V517H299V471H338V517H351V471H403V517H741V471H793V517H832Z" fill="url(#cyan)" fill-opacity=".11" />
+  <path d="M0 517H169V471H208V517H221V471H247V517H260V471H273V517H299V471H338V517H351V471H403V517H741V471H793V517H832" stroke="url(#cyan)" fill="none" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+ </g><g>
+  <text x="-29" y="581" text-anchor="end" fill="#c6d7dc" font-size="24" font-weight="500">D8</text>
+  <path d="M0 572H832" stroke="#c6d7dc" stroke-width="1" opacity=".145" fill="none" stroke-dasharray="1.8 6"/>
+  <path d="M0 595H182V549H208V595H221V549H247V595H312V549H338V595H351V549H364V595H377V549H390V595H403V549H416V595H468V549H481V595H494V549H507V595H533V549H546V595H559V549H572V595H585V549H598V595H741V549H793V595H832Z" fill="url(#cyan)" fill-opacity=".11" />
+  <path d="M0 595H182V549H208V595H221V549H247V595H312V549H338V595H351V549H364V595H377V549H390V595H403V549H416V595H468V549H481V595H494V549H507V595H533V549H546V595H559V549H572V595H585V549H598V595H741V549H793V595H832" stroke="url(#cyan)" fill="none" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+ </g>
+ </g>
+</svg>

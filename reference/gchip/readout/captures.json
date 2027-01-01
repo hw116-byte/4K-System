@@ -1,0 +1,163 @@
+{
+ "date": "2026-11-30",
+ "snapshots": [
+  {
+   "stamp": "094454",
+   "event": "First capture",
+   "start": 13,
+   "skip": 0,
+   "sha256": "7224f1cca62c2b29870dc5d0a8222eba21e134172f7a474ecd1192265cc74f68",
+   "min": 2023,
+   "max": 2459
+  },
+  {
+   "stamp": "095013",
+   "event": "After first chip reset",
+   "start": 15,
+   "skip": 0,
+   "sha256": "5713e292ccb6edc2f987565555c7931d190a868f76360ad0359ad1e244fdb242",
+   "min": 2025,
+   "max": 2478
+  },
+  {
+   "stamp": "095033",
+   "event": "Second baseline",
+   "start": 15,
+   "skip": 0,
+   "sha256": "82dc943f153e993c774d1178ceba32622a3715b0d3308f3b4d9ef2d7882dd92d",
+   "min": 2026,
+   "max": 2460
+  },
+  {
+   "stamp": "095055",
+   "event": "After chip reset",
+   "start": 15,
+   "skip": 0,
+   "sha256": "bef11ce5ea2a5e97e77f4ae2bea75461257f952e47d1aef4877580644180169c",
+   "min": 2016,
+   "max": 2428
+  },
+  {
+   "stamp": "095116",
+   "event": "After front-end reset",
+   "start": 15,
+   "skip": 0,
+   "sha256": "cc4b65beda1843ddaca88de278c74209f9a5ac823ac627140c6fef2bc9d2eefb",
+   "min": 1982,
+   "max": 2516
+  },
+  {
+   "stamp": "095149",
+   "event": "After clock restart",
+   "start": 15,
+   "skip": 0,
+   "sha256": "5c21f0d1b56dd74bcc570aed7fb3e7c25f2525de2f86d96bf63a1a81bc053ae1",
+   "min": 2026,
+   "max": 2478
+  },
+  {
+   "stamp": "095737",
+   "event": "After chip reset",
+   "start": 15,
+   "skip": 0,
+   "sha256": "47ce89013b5846a68c126bfb65a69ca1259442bacadd5e2a77a428a9f781bcb9",
+   "min": 2024,
+   "max": 2456
+  },
+  {
+   "stamp": "095758",
+   "event": "After chip reset",
+   "start": 15,
+   "skip": 0,
+   "sha256": "a562a00decc3e2fa67bb51a471a5f8a2294b00ff3513e68bab3a49fd5983d38d",
+   "min": 2009,
+   "max": 2453
+  },
+  {
+   "stamp": "095824",
+   "event": "After clock restart",
+   "start": 15,
+   "skip": 1,
+   "sha256": "abef5b1e5b000ead7567b71e5d377114d9421e9ef2bdaf4a009802d0a28fc4bc",
+   "min": 2028,
+   "max": 2456
+  },
+  {
+   "stamp": "095847",
+   "event": "After front-end reset",
+   "start": 15,
+   "skip": 1,
+   "sha256": "e62eeadd984639fb4b31df5d4ff55de28ca620bd6fc8abe3d47f07d44fc96715",
+   "min": 1995,
+   "max": 2680
+  },
+  {
+   "stamp": "095903",
+   "event": "Follow-up",
+   "start": 15,
+   "skip": 1,
+   "sha256": "172fc7c7a7a30f43ad58e6c4e4b522049bb1ee3d3099744836d3d63fcc029fc0",
+   "min": 2019,
+   "max": 2524
+  },
+  {
+   "stamp": "100014",
+   "event": "Final capture",
+   "start": 15,
+   "skip": 1,
+   "sha256": "c9c54d9b91422a181fd16a02a83218c8575767fcb3b6d91ff23d7b9365082793",
+   "min": 2025,
+   "max": 2445
+  }
+ ],
+ "lines": [
+  {
+   "line": "D1",
+   "j": "J1.4",
+   "mc": "MC1.85",
+   "ball": "AF22"
+  },
+  {
+   "line": "D2",
+   "j": "J1.6",
+   "mc": "MC1.83",
+   "ball": "AE22"
+  },
+  {
+   "line": "D3",
+   "j": "J1.8",
+   "mc": "MC1.81",
+   "ball": "AE23"
+  },
+  {
+   "line": "D4",
+   "j": "J1.10",
+   "mc": "MC1.79",
+   "ball": "AD23"
+  },
+  {
+   "line": "D5",
+   "j": "J1.38",
+   "mc": "MC1.47",
+   "ball": "AA20"
+  },
+  {
+   "line": "D6",
+   "j": "J1.40",
+   "mc": "MC1.45",
+   "ball": "AC17"
+  },
+  {
+   "line": "D7",
+   "j": "J1.42",
+   "mc": "MC1.43",
+   "ball": "AB17"
+  },
+  {
+   "line": "D8",
+   "j": "J1.44",
+   "mc": "MC1.41",
+   "ball": "AA17"
+  }
+ ]
+}

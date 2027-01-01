@@ -1,0 +1,347 @@
+﻿Board,Revision,Pad index,Footprint index,Reference,Pad number,Type,Net,X mm,Y mm,Rotation deg,Copper face,Copper layers,Mask layers,Paste layers,Drill X mm,Drill Y mm,Copper shape,Land X mm,Land Y mm,Shape offset X mm,Shape offset Y mm,Corner radius mm,Do not populate,Excluded from BOM
+breakout,V5,0,0,C1,1,Surface mount,/5V_USB,43.4,10.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+breakout,V5,1,0,C1,2,Surface mount,GND,43.4,12.5,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+breakout,V5,2,1,C2,1,Surface mount,/VIN_5V,40.6,18.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+breakout,V5,3,1,C2,2,Surface mount,GND,40.6,20.3,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+breakout,V5,4,2,C3,1,Surface mount,/5V_BENCH,57.5,14.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+breakout,V5,5,2,C3,2,Surface mount,GND,57.5,16.3,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+breakout,V5,6,3,D1,1,Surface mount,/VIN_5V,40.6,14.6,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,2.5,1.8,0,0,0.25,No,No
+breakout,V5,7,3,D1,2,Surface mount,/5V_USB,40.6,10.6,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,2.5,1.8,0,0,0.25,No,No
+breakout,V5,8,4,D2,1,Surface mount,GND,47.5,23.4375,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.975,1.4,0,0,0.24375,No,No
+breakout,V5,9,4,D2,2,Surface mount,Net-(D2-A),47.5,21.5625,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.975,1.4,0,0,0.24375,No,No
+breakout,V5,10,5,D3,1,Surface mount,GND,86.5375,95.6,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.975,1.4,0,0,0.24375,No,No
+breakout,V5,11,5,D3,2,Surface mount,Net-(D3-A),84.6625,95.6,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.975,1.4,0,0,0.24375,No,No
+breakout,V5,12,6,D4,1,Surface mount,/VIN_5V,54.5,18.4,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,2.5,1.8,0,0,0.25,No,No
+breakout,V5,13,6,D4,2,Surface mount,/5V_BENCH,54.5,14.4,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,2.5,1.8,0,0,0.25,No,No
+breakout,V5,14,7,H1,,Non-plated hole,,3.5,8,0.0,,,Front and back,,3.2,3.2,,,,,,,No,Yes
+breakout,V5,15,8,H2,,Non-plated hole,,92.5,8,0.0,,,Front and back,,3.2,3.2,,,,,,,No,Yes
+breakout,V5,16,9,H3,,Non-plated hole,,3.5,94.5,0.0,,,Front and back,,3.2,3.2,,,,,,,No,Yes
+breakout,V5,17,10,H4,,Non-plated hole,,92.5,94.5,0.0,,,Front and back,,3.2,3.2,,,,,,,No,Yes
+breakout,V5,18,11,J1,1,Surface mount,/ASIC6_DATA1,40.61,42.2,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,19,11,J1,10,Surface mount,/ASIC6_DATA6,37.9,43.8,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,20,11,J1,11,Surface mount,/ASIC8_DATA5,40.61,44.2,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,21,11,J1,12,Surface mount,/ASIC6_DATA5,37.9,44.2,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,22,11,J1,13,Surface mount,/ASIC8_CLK32MHz_Out,40.61,44.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,23,11,J1,14,Surface mount,GND,37.9,44.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,24,11,J1,15,Surface mount,GND,40.61,45,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,25,11,J1,16,Surface mount,/ASIC6_CLK32MHz_Out,37.9,45,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,26,11,J1,17,Surface mount,/ASIC8_SYNC,40.61,45.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,27,11,J1,18,Surface mount,/ASIC6_SYNC,37.9,45.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,28,11,J1,19,Surface mount,/ASIC8_SPI_DR,40.61,45.8,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,29,11,J1,2,Surface mount,/BOARD3_CLK,37.9,42.2,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,30,11,J1,20,Surface mount,/STIM_CHIP4_SPI_DR,37.9,45.8,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,31,11,J1,21,Surface mount,/ASIC8_SPI_DL,40.61,46.2,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,32,11,J1,22,Surface mount,/STIM_CHIP4_SPI_DL,37.9,46.2,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,33,11,J1,23,Surface mount,/ASIC8_DATA4,40.61,46.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,34,11,J1,24,Surface mount,/ASIC6_DATA4,37.9,46.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,35,11,J1,25,Surface mount,/ASIC8_DATA3,40.61,47,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,36,11,J1,26,Surface mount,/ASIC6_DATA3,37.9,47,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,37,11,J1,27,Surface mount,GND,40.61,47.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,38,11,J1,28,Surface mount,/ASIC6_DATA2,37.9,47.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,39,11,J1,29,Surface mount,/ASIC8_DATA2,40.61,47.8,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,40,11,J1,3,Surface mount,/ASIC8_READ,40.61,42.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,41,11,J1,30,Surface mount,GND,37.9,47.8,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,42,11,J1,31,Surface mount,/ASIC8_DATA1,40.61,48.2,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,43,11,J1,32,Surface mount,/VIN_5V,37.9,48.2,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,44,11,J1,33,Surface mount,/ASIC7_READ,40.61,48.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,45,11,J1,34,Surface mount,GND,37.9,48.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,46,11,J1,35,Surface mount,/ASIC7_DATA8,40.61,49,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,47,11,J1,36,Surface mount,/BOARD3_SPI_LATCH,37.9,49,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,48,11,J1,37,Surface mount,/ASIC7_DATA7,40.61,49.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,49,11,J1,38,Surface mount,/ASIC2_DATA8,37.9,49.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,50,11,J1,39,Surface mount,/ASIC3_DATA7,40.61,49.8,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,51,11,J1,4,Surface mount,/ASIC6_READ,37.9,42.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,52,11,J1,40,Surface mount,/ASIC2_READ,37.9,49.8,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,53,11,J1,41,Surface mount,GND,40.61,50.2,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,54,11,J1,42,Surface mount,/BOARD1_CLK,37.9,50.2,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,55,11,J1,43,Surface mount,/ASIC3_DATA8,40.61,50.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,56,11,J1,44,Surface mount,/ASIC4_DATA3,37.9,50.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,57,11,J1,45,Surface mount,/ASIC3_READ,40.61,51,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,58,11,J1,46,Surface mount,/ASIC4_DATA4,37.9,51,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,59,11,J1,47,Surface mount,/ASIC4_DATA1,40.61,51.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,60,11,J1,48,Surface mount,/ASIC4_SPI_DL,37.9,51.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,61,11,J1,49,Surface mount,/ASIC4_DATA2,40.61,51.8,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,62,11,J1,5,Surface mount,/ASIC8_DATA8,40.61,43,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,63,11,J1,50,Surface mount,GND,37.9,51.8,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,64,11,J1,51,Surface mount,/ASIC2_DATA2,40.61,52.2,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,65,11,J1,52,Surface mount,/ASIC4_SPI_DR,37.9,52.2,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,66,11,J1,53,Surface mount,/ASIC2_DATA3,40.61,52.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,67,11,J1,54,Surface mount,/ASIC4_SYNC,37.9,52.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,68,11,J1,55,Surface mount,/ASIC2_DATA4,40.61,53,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,69,11,J1,56,Surface mount,/ASIC4_CLK32MHz_Out,37.9,53,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,70,11,J1,57,Surface mount,/STIM_CHIP2_SPI_DL,40.61,53.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,71,11,J1,58,Surface mount,/ASIC4_DATA5,37.9,53.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,72,11,J1,59,Surface mount,/STIM_CHIP2_SPI_DR,40.61,53.8,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,73,11,J1,6,Surface mount,/ASIC6_DATA8,37.9,43,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,74,11,J1,60,Surface mount,/ASIC4_DATA6,37.9,53.8,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,75,11,J1,61,Surface mount,/ASIC2_SYNC,40.61,54.2,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,76,11,J1,62,Surface mount,/ASIC4_DATA7,37.9,54.2,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,77,11,J1,63,Surface mount,/ASIC2_CLK32MHz_Out,40.61,54.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,78,11,J1,64,Surface mount,/ASIC4_DATA8,37.9,54.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,79,11,J1,65,Surface mount,/ASIC2_DATA5,40.61,55,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,80,11,J1,66,Surface mount,GND,37.9,55,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,81,11,J1,67,Surface mount,/ASIC2_DATA6,40.61,55.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,82,11,J1,68,Surface mount,/ASIC4_READ,37.9,55.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,83,11,J1,69,Surface mount,/ASIC2_DATA7,40.61,55.8,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,84,11,J1,7,Surface mount,/ASIC8_DATA7,40.61,43.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,85,11,J1,70,Surface mount,/ASIC2_DATA1,37.9,55.8,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,86,11,J1,8,Surface mount,/ASIC6_DATA7,37.9,43.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,87,11,J1,9,Surface mount,/ASIC8_DATA6,40.61,43.8,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,88,11,J1,MP,Surface mount,,37.9,41.725,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+breakout,V5,89,11,J1,MP,Surface mount,,37.9,56.275,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+breakout,V5,90,11,J1,MP,Surface mount,,40.61,41.725,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+breakout,V5,91,11,J1,MP,Surface mount,,40.61,56.275,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+breakout,V5,92,12,J2,1,Surface mount,/STIM_CHB_SHARED,58.11,42.2,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,93,12,J2,10,Surface mount,/ASIC5_DATA5,55.4,43.8,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,94,12,J2,11,Surface mount,/ASIC5_DATA4,58.11,44.2,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,95,12,J2,12,Surface mount,/ASIC5_CLK32MHz_Out,55.4,44.2,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,96,12,J2,13,Surface mount,/BOARD3_SPI_CLK,58.11,44.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,97,12,J2,14,Surface mount,GND,55.4,44.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,98,12,J2,15,Surface mount,GND,58.11,45,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,99,12,J2,16,Surface mount,/ASIC7_DATA1,55.4,45,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,100,12,J2,17,Surface mount,/STIM_CHIP3_SPI_DL,58.11,45.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,101,12,J2,18,Surface mount,/ASIC7_DATA2,55.4,45.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,102,12,J2,19,Surface mount,/STIM_CHIP3_SPI_DR,58.11,45.8,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,103,12,J2,2,Surface mount,/ASIC5_READ,55.4,42.2,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,104,12,J2,20,Surface mount,/ASIC7_DATA3,55.4,45.8,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,105,12,J2,21,Surface mount,/ASIC1_DATA1,58.11,46.2,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,106,12,J2,22,Surface mount,/ASIC7_DATA4,55.4,46.2,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,107,12,J2,23,Surface mount,/ASIC3_DATA5,58.11,46.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,108,12,J2,24,Surface mount,/ASIC7_8_TOP_SPI_CLK,55.4,46.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,109,12,J2,25,Surface mount,/ASIC3_CLK32MHz_Out,58.11,47,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,110,12,J2,26,Surface mount,/ASIC7_8_TOP_SPI_LATCH,55.4,47,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,111,12,J2,27,Surface mount,GND,58.11,47.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,112,12,J2,28,Surface mount,/ASIC7_SPI_DL,55.4,47.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,113,12,J2,29,Surface mount,/ASIC3_SYNC,58.11,47.8,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,114,12,J2,3,Surface mount,/ASIC5_SYNC,58.11,42.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,115,12,J2,30,Surface mount,/ASIC7_SPI_DR,55.4,47.8,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,116,12,J2,31,Surface mount,/ASIC3_SPI_DR,58.11,48.2,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,117,12,J2,32,Surface mount,/ASIC7_SYNC,55.4,48.2,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,118,12,J2,33,Surface mount,/ASIC3_SPI_DL,58.11,48.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,119,12,J2,34,Surface mount,GND,55.4,48.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,120,12,J2,35,Surface mount,/ASIC3_4_TOP_SPI_LATCH,58.11,49,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,121,12,J2,36,Surface mount,/ASIC7_CLK32MHz_Out,55.4,49,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,122,12,J2,37,Surface mount,/ASIC3_4_TOP_SPI_CLK,58.11,49.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,123,12,J2,38,Surface mount,/ASIC7_DATA5,55.4,49.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,124,12,J2,39,Surface mount,/ASIC3_DATA4,58.11,49.8,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,125,12,J2,4,Surface mount,/ASIC5_DATA8,55.4,42.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,126,12,J2,40,Surface mount,/ASIC7_DATA6,55.4,49.8,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,127,12,J2,41,Surface mount,GND,58.11,50.2,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,128,12,J2,42,Surface mount,/ASIC3_DATA6,55.4,50.2,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,129,12,J2,43,Surface mount,/ASIC3_DATA3,58.11,50.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,130,12,J2,44,Surface mount,/STIM_CHIP1_SPI_DR,55.4,50.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,131,12,J2,45,Surface mount,/ASIC3_DATA2,58.11,51,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,132,12,J2,46,Surface mount,/STIM_CHIP1_SPI_DL,55.4,51,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,133,12,J2,47,Surface mount,/ASIC3_DATA1,58.11,51.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,134,12,J2,48,Surface mount,/BOARD1_SPI_LATCH,55.4,51.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,135,12,J2,49,Surface mount,/ASIC1_READ,58.11,51.8,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,136,12,J2,5,Surface mount,/ASIC5_DATA1,58.11,43,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,137,12,J2,50,Surface mount,GND,55.4,51.8,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,138,12,J2,51,Surface mount,/ASIC1_DATA8,58.11,52.2,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,139,12,J2,52,Surface mount,/BOARD1_SPI_CLK,55.4,52.2,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,140,12,J2,53,Surface mount,/ASIC1_DATA7,58.11,52.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,141,12,J2,54,Surface mount,/FE_RESET_SHARED,55.4,52.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,142,12,J2,55,Surface mount,/ASIC1_DATA6,58.11,53,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,143,12,J2,56,Surface mount,/IMP_TST_SHARED,55.4,53,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,144,12,J2,57,Surface mount,/ASIC1_DATA5,58.11,53.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,145,12,J2,58,Surface mount,/CHIP_RESET_SHARED,55.4,53.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,146,12,J2,59,Surface mount,/ASIC1_CLK32MHz_Out,58.11,53.8,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,147,12,J2,6,Surface mount,/ASIC5_DATA7,55.4,43,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,148,12,J2,60,Surface mount,/ASIC1_DATA4,55.4,53.8,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,149,12,J2,61,Surface mount,/ASIC1_SYNC,58.11,54.2,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,150,12,J2,62,Surface mount,/ASIC1_DATA3,55.4,54.2,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,151,12,J2,63,Surface mount,/STIM_EN_SHARED,58.11,54.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,152,12,J2,64,Surface mount,/ASIC1_DATA2,55.4,54.6,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,153,12,J2,65,Surface mount,/STIM_CLK_SHARED,58.11,55,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,154,12,J2,66,Surface mount,GND,55.4,55,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,155,12,J2,67,Surface mount,/STIM_START_SHARED,58.11,55.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,156,12,J2,68,Surface mount,/VIN_3V3,55.4,55.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,157,12,J2,69,Surface mount,/VIN_3V3,58.11,55.8,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,158,12,J2,7,Surface mount,/ASIC5_DATA2,58.11,43.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,159,12,J2,70,Surface mount,/VIN_3V3,55.4,55.8,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,160,12,J2,8,Surface mount,/ASIC5_DATA6,55.4,43.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,161,12,J2,9,Surface mount,/ASIC5_DATA3,58.11,43.8,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+breakout,V5,162,12,J2,MP,Surface mount,,55.4,41.725,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+breakout,V5,163,12,J2,MP,Surface mount,,55.4,56.275,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+breakout,V5,164,12,J2,MP,Surface mount,,58.11,41.725,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+breakout,V5,165,12,J2,MP,Surface mount,,58.11,56.275,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+breakout,V5,166,13,J3,1,Plated through hole,/ASIC6_DATA1,18.2,5.82,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Rectangle,1.7,1.7,0,0,,No,No
+breakout,V5,167,13,J3,10,Plated through hole,/ASIC6_DATA6,20.74,15.98,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,168,13,J3,11,Plated through hole,/ASIC8_DATA5,18.2,18.52,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,169,13,J3,12,Plated through hole,/ASIC6_DATA5,20.74,18.52,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,170,13,J3,13,Plated through hole,/ASIC8_CLK32MHz_Out,18.2,21.06,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,171,13,J3,14,Plated through hole,GND,20.74,21.06,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,172,13,J3,15,Plated through hole,GND,18.2,23.6,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,173,13,J3,16,Plated through hole,/ASIC6_CLK32MHz_Out,20.74,23.6,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,174,13,J3,17,Plated through hole,/ASIC8_SYNC,18.2,26.14,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,175,13,J3,18,Plated through hole,/ASIC6_SYNC,20.74,26.14,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,176,13,J3,19,Plated through hole,/ASIC8_SPI_DR,18.2,28.68,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,177,13,J3,2,Plated through hole,/BOARD3_CLK,20.74,5.82,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,178,13,J3,20,Plated through hole,/STIM_CHIP4_SPI_DR,20.74,28.68,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,179,13,J3,21,Plated through hole,/ASIC8_SPI_DL,18.2,31.22,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,180,13,J3,22,Plated through hole,/STIM_CHIP4_SPI_DL,20.74,31.22,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,181,13,J3,23,Plated through hole,/ASIC8_DATA4,18.2,33.76,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,182,13,J3,24,Plated through hole,/ASIC6_DATA4,20.74,33.76,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,183,13,J3,25,Plated through hole,/ASIC8_DATA3,18.2,36.3,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,184,13,J3,26,Plated through hole,/ASIC6_DATA3,20.74,36.3,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,185,13,J3,27,Plated through hole,GND,18.2,38.84,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,186,13,J3,28,Plated through hole,/ASIC6_DATA2,20.74,38.84,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,187,13,J3,29,Plated through hole,/ASIC8_DATA2,18.2,41.38,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,188,13,J3,3,Plated through hole,/ASIC8_READ,18.2,8.36,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,189,13,J3,30,Plated through hole,GND,20.74,41.38,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,190,13,J3,31,Plated through hole,/ASIC8_DATA1,18.2,43.92,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,191,13,J3,32,Plated through hole,/VIN_5V,20.74,43.92,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,192,13,J3,33,Plated through hole,/ASIC7_READ,18.2,46.46,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,193,13,J3,34,Plated through hole,GND,20.74,46.46,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,194,13,J3,35,Plated through hole,/ASIC7_DATA8,18.2,49,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,195,13,J3,36,Plated through hole,/BOARD3_SPI_LATCH,20.74,49,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,196,13,J3,37,Plated through hole,/ASIC7_DATA7,18.2,51.54,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,197,13,J3,38,Plated through hole,/ASIC2_DATA8,20.74,51.54,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,198,13,J3,39,Plated through hole,/ASIC3_DATA7,18.2,54.08,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,199,13,J3,4,Plated through hole,/ASIC6_READ,20.74,8.36,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,200,13,J3,40,Plated through hole,/ASIC2_READ,20.74,54.08,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,201,13,J3,41,Plated through hole,GND,18.2,56.62,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,202,13,J3,42,Plated through hole,/BOARD1_CLK,20.74,56.62,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,203,13,J3,43,Plated through hole,/ASIC3_DATA8,18.2,59.16,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,204,13,J3,44,Plated through hole,/ASIC4_DATA3,20.74,59.16,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,205,13,J3,45,Plated through hole,/ASIC3_READ,18.2,61.7,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,206,13,J3,46,Plated through hole,/ASIC4_DATA4,20.74,61.7,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,207,13,J3,47,Plated through hole,/ASIC4_DATA1,18.2,64.24,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,208,13,J3,48,Plated through hole,/ASIC4_SPI_DL,20.74,64.24,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,209,13,J3,49,Plated through hole,/ASIC4_DATA2,18.2,66.78,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,210,13,J3,5,Plated through hole,/ASIC8_DATA8,18.2,10.9,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,211,13,J3,50,Plated through hole,GND,20.74,66.78,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,212,13,J3,51,Plated through hole,/ASIC2_DATA2,18.2,69.32,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,213,13,J3,52,Plated through hole,/ASIC4_SPI_DR,20.74,69.32,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,214,13,J3,53,Plated through hole,/ASIC2_DATA3,18.2,71.86,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,215,13,J3,54,Plated through hole,/ASIC4_SYNC,20.74,71.86,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,216,13,J3,55,Plated through hole,/ASIC2_DATA4,18.2,74.4,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,217,13,J3,56,Plated through hole,/ASIC4_CLK32MHz_Out,20.74,74.4,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,218,13,J3,57,Plated through hole,/STIM_CHIP2_SPI_DL,18.2,76.94,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,219,13,J3,58,Plated through hole,/ASIC4_DATA5,20.74,76.94,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,220,13,J3,59,Plated through hole,/STIM_CHIP2_SPI_DR,18.2,79.48,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,221,13,J3,6,Plated through hole,/ASIC6_DATA8,20.74,10.9,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,222,13,J3,60,Plated through hole,/ASIC4_DATA6,20.74,79.48,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,223,13,J3,61,Plated through hole,/ASIC2_SYNC,18.2,82.02,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,224,13,J3,62,Plated through hole,/ASIC4_DATA7,20.74,82.02,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,225,13,J3,63,Plated through hole,/ASIC2_CLK32MHz_Out,18.2,84.56,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,226,13,J3,64,Plated through hole,/ASIC4_DATA8,20.74,84.56,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,227,13,J3,65,Plated through hole,/ASIC2_DATA5,18.2,87.1,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,228,13,J3,66,Plated through hole,GND,20.74,87.1,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,229,13,J3,67,Plated through hole,/ASIC2_DATA6,18.2,89.64,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,230,13,J3,68,Plated through hole,/ASIC4_READ,20.74,89.64,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,231,13,J3,69,Plated through hole,/ASIC2_DATA7,18.2,92.18,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,232,13,J3,7,Plated through hole,/ASIC8_DATA7,18.2,13.44,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,233,13,J3,70,Plated through hole,/ASIC2_DATA1,20.74,92.18,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,234,13,J3,8,Plated through hole,/ASIC6_DATA7,20.74,13.44,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,235,13,J3,9,Plated through hole,/ASIC8_DATA6,18.2,15.98,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,236,14,J4,1,Plated through hole,/STIM_CHB_SHARED,75.27,5.82,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Rectangle,1.7,1.7,0,0,,No,No
+breakout,V5,237,14,J4,10,Plated through hole,/ASIC5_DATA5,77.81,15.98,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,238,14,J4,11,Plated through hole,/ASIC5_DATA4,75.27,18.52,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,239,14,J4,12,Plated through hole,/ASIC5_CLK32MHz_Out,77.81,18.52,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,240,14,J4,13,Plated through hole,/BOARD3_SPI_CLK,75.27,21.06,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,241,14,J4,14,Plated through hole,GND,77.81,21.06,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,242,14,J4,15,Plated through hole,GND,75.27,23.6,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,243,14,J4,16,Plated through hole,/ASIC7_DATA1,77.81,23.6,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,244,14,J4,17,Plated through hole,/STIM_CHIP3_SPI_DL,75.27,26.14,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,245,14,J4,18,Plated through hole,/ASIC7_DATA2,77.81,26.14,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,246,14,J4,19,Plated through hole,/STIM_CHIP3_SPI_DR,75.27,28.68,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,247,14,J4,2,Plated through hole,/ASIC5_READ,77.81,5.82,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,248,14,J4,20,Plated through hole,/ASIC7_DATA3,77.81,28.68,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,249,14,J4,21,Plated through hole,/ASIC1_DATA1,75.27,31.22,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,250,14,J4,22,Plated through hole,/ASIC7_DATA4,77.81,31.22,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,251,14,J4,23,Plated through hole,/ASIC3_DATA5,75.27,33.76,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,252,14,J4,24,Plated through hole,/ASIC7_8_TOP_SPI_CLK,77.81,33.76,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,253,14,J4,25,Plated through hole,/ASIC3_CLK32MHz_Out,75.27,36.3,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,254,14,J4,26,Plated through hole,/ASIC7_8_TOP_SPI_LATCH,77.81,36.3,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,255,14,J4,27,Plated through hole,GND,75.27,38.84,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,256,14,J4,28,Plated through hole,/ASIC7_SPI_DL,77.81,38.84,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,257,14,J4,29,Plated through hole,/ASIC3_SYNC,75.27,41.38,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,258,14,J4,3,Plated through hole,/ASIC5_SYNC,75.27,8.36,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,259,14,J4,30,Plated through hole,/ASIC7_SPI_DR,77.81,41.38,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,260,14,J4,31,Plated through hole,/ASIC3_SPI_DR,75.27,43.92,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,261,14,J4,32,Plated through hole,/ASIC7_SYNC,77.81,43.92,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,262,14,J4,33,Plated through hole,/ASIC3_SPI_DL,75.27,46.46,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,263,14,J4,34,Plated through hole,GND,77.81,46.46,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,264,14,J4,35,Plated through hole,/ASIC3_4_TOP_SPI_LATCH,75.27,49,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,265,14,J4,36,Plated through hole,/ASIC7_CLK32MHz_Out,77.81,49,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,266,14,J4,37,Plated through hole,/ASIC3_4_TOP_SPI_CLK,75.27,51.54,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,267,14,J4,38,Plated through hole,/ASIC7_DATA5,77.81,51.54,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,268,14,J4,39,Plated through hole,/ASIC3_DATA4,75.27,54.08,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,269,14,J4,4,Plated through hole,/ASIC5_DATA8,77.81,8.36,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,270,14,J4,40,Plated through hole,/ASIC7_DATA6,77.81,54.08,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,271,14,J4,41,Plated through hole,GND,75.27,56.62,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,272,14,J4,42,Plated through hole,/ASIC3_DATA6,77.81,56.62,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,273,14,J4,43,Plated through hole,/ASIC3_DATA3,75.27,59.16,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,274,14,J4,44,Plated through hole,/STIM_CHIP1_SPI_DR,77.81,59.16,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,275,14,J4,45,Plated through hole,/ASIC3_DATA2,75.27,61.7,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,276,14,J4,46,Plated through hole,/STIM_CHIP1_SPI_DL,77.81,61.7,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,277,14,J4,47,Plated through hole,/ASIC3_DATA1,75.27,64.24,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,278,14,J4,48,Plated through hole,/BOARD1_SPI_LATCH,77.81,64.24,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,279,14,J4,49,Plated through hole,/ASIC1_READ,75.27,66.78,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,280,14,J4,5,Plated through hole,/ASIC5_DATA1,75.27,10.9,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,281,14,J4,50,Plated through hole,GND,77.81,66.78,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,282,14,J4,51,Plated through hole,/ASIC1_DATA8,75.27,69.32,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,283,14,J4,52,Plated through hole,/BOARD1_SPI_CLK,77.81,69.32,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,284,14,J4,53,Plated through hole,/ASIC1_DATA7,75.27,71.86,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,285,14,J4,54,Plated through hole,/FE_RESET_SHARED,77.81,71.86,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,286,14,J4,55,Plated through hole,/ASIC1_DATA6,75.27,74.4,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,287,14,J4,56,Plated through hole,/IMP_TST_SHARED,77.81,74.4,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,288,14,J4,57,Plated through hole,/ASIC1_DATA5,75.27,76.94,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,289,14,J4,58,Plated through hole,/CHIP_RESET_SHARED,77.81,76.94,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,290,14,J4,59,Plated through hole,/ASIC1_CLK32MHz_Out,75.27,79.48,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,291,14,J4,6,Plated through hole,/ASIC5_DATA7,77.81,10.9,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,292,14,J4,60,Plated through hole,/ASIC1_DATA4,77.81,79.48,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,293,14,J4,61,Plated through hole,/ASIC1_SYNC,75.27,82.02,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,294,14,J4,62,Plated through hole,/ASIC1_DATA3,77.81,82.02,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,295,14,J4,63,Plated through hole,/STIM_EN_SHARED,75.27,84.56,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,296,14,J4,64,Plated through hole,/ASIC1_DATA2,77.81,84.56,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,297,14,J4,65,Plated through hole,/STIM_CLK_SHARED,75.27,87.1,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,298,14,J4,66,Plated through hole,GND,77.81,87.1,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,299,14,J4,67,Plated through hole,/STIM_START_SHARED,75.27,89.64,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,300,14,J4,68,Plated through hole,/VIN_3V3,77.81,89.64,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,301,14,J4,69,Plated through hole,/VIN_3V3,75.27,92.18,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,302,14,J4,7,Plated through hole,/ASIC5_DATA2,75.27,13.44,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,303,14,J4,70,Plated through hole,/VIN_3V3,77.81,92.18,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,304,14,J4,8,Plated through hole,/ASIC5_DATA6,77.81,13.44,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,305,14,J4,9,Plated through hole,/ASIC5_DATA3,75.27,15.98,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,306,15,J5,,Non-plated hole,,45.11,6.25,180.0,,,Front and back,,0.65,0.65,,,,,,,No,No
+breakout,V5,307,15,J5,,Non-plated hole,,50.89,6.25,180.0,,,Front and back,,0.65,0.65,,,,,,,No,No
+breakout,V5,308,15,J5,A1,Surface mount,GND,51.25,7.695,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.6,1.45,0,0,0.15,No,No
+breakout,V5,309,15,J5,A12,Surface mount,GND,44.75,7.695,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.6,1.45,0,0,0.15,No,No
+breakout,V5,310,15,J5,A4,Surface mount,/5V_USB,50.45,7.695,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.6,1.45,0,0,0.15,No,No
+breakout,V5,311,15,J5,A5,Surface mount,/USB_CC1,49.25,7.695,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.3,1.45,0,0,0.075,No,No
+breakout,V5,312,15,J5,A6,Surface mount,unconnected-(J5-D+-PadA6),48.25,7.695,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.3,1.45,0,0,0.075,No,No
+breakout,V5,313,15,J5,A7,Surface mount,unconnected-(J5-D--PadA7),47.75,7.695,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.3,1.45,0,0,0.075,No,No
+breakout,V5,314,15,J5,A8,Surface mount,unconnected-(J5-SBU1-PadA8),46.75,7.695,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.3,1.45,0,0,0.075,No,No
+breakout,V5,315,15,J5,A9,Surface mount,/5V_USB,45.55,7.695,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.6,1.45,0,0,0.15,No,No
+breakout,V5,316,15,J5,B1,Surface mount,GND,44.75,7.695,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.6,1.45,0,0,0.15,No,No
+breakout,V5,317,15,J5,B12,Surface mount,GND,51.25,7.695,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.6,1.45,0,0,0.15,No,No
+breakout,V5,318,15,J5,B4,Surface mount,/5V_USB,45.55,7.695,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.6,1.45,0,0,0.15,No,No
+breakout,V5,319,15,J5,B5,Surface mount,/USB_CC2,46.25,7.695,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.3,1.45,0,0,0.075,No,No
+breakout,V5,320,15,J5,B6,Surface mount,unconnected-(J5-D+-PadB6),47.25,7.695,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.3,1.45,0,0,0.075,No,No
+breakout,V5,321,15,J5,B7,Surface mount,unconnected-(J5-D--PadB7),48.75,7.695,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.3,1.45,0,0,0.075,No,No
+breakout,V5,322,15,J5,B8,Surface mount,unconnected-(J5-SBU2-PadB8),49.75,7.695,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.3,1.45,0,0,0.075,No,No
+breakout,V5,323,15,J5,B9,Surface mount,/5V_USB,50.45,7.695,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.6,1.45,0,0,0.15,No,No
+breakout,V5,324,15,J5,SH,Plated through hole,GND,43.68,2.6,180.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,0.6,1.2,Oval,1,1.6,0,0,,No,No
+breakout,V5,325,15,J5,SH,Plated through hole,GND,43.68,6.78,180.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,0.6,1.7,Oval,1,2.1,0,0,,No,No
+breakout,V5,326,15,J5,SH,Plated through hole,GND,52.32,2.6,180.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,0.6,1.2,Oval,1,1.6,0,0,,No,No
+breakout,V5,327,15,J5,SH,Plated through hole,GND,52.32,6.78,180.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,0.6,1.7,Oval,1,2.1,0,0,,No,No
+breakout,V5,328,16,J6,1,Plated through hole,/5V_BENCH,54.5,11,90.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Rectangle,1.7,1.7,0,0,,No,No
+breakout,V5,329,16,J6,2,Plated through hole,GND,57.04,11,90.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,330,17,J7,1,Plated through hole,GND,6,2.2,90.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Rectangle,1.7,1.7,0,0,,No,No
+breakout,V5,331,17,J7,2,Plated through hole,GND,8.54,2.2,90.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,332,17,J7,3,Plated through hole,GND,11.08,2.2,90.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,333,17,J7,4,Plated through hole,GND,13.62,2.2,90.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,334,18,J8,1,Plated through hole,GND,90.01,2.2,270.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Rectangle,1.7,1.7,0,0,,No,No
+breakout,V5,335,18,J8,2,Plated through hole,GND,87.47,2.2,270.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,336,18,J8,3,Plated through hole,GND,84.93,2.2,270.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,337,18,J8,4,Plated through hole,GND,82.39,2.2,270.0,Front and back,F.Cu | In1.Cu | In2.Cu | B.Cu,Front and back,,1,1,Circle,1.7,1.7,0,0,,No,No
+breakout,V5,338,19,R1,1,Surface mount,/USB_CC1,49.25,11.675,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.8,0.95,0,0,0.2,No,No
+breakout,V5,339,19,R1,2,Surface mount,GND,49.25,13.325,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.8,0.95,0,0,0.2,No,No
+breakout,V5,340,20,R2,1,Surface mount,/USB_CC2,46.25,11.675,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.8,0.95,0,0,0.2,No,No
+breakout,V5,341,20,R2,2,Surface mount,GND,46.25,13.325,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.8,0.95,0,0,0.2,No,No
+breakout,V5,342,21,R3,1,Surface mount,/VIN_5V,47.5,18.4,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.8,0.95,0,0,0.2,No,No
+breakout,V5,343,21,R3,2,Surface mount,Net-(D2-A),47.5,20.05,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.8,0.95,0,0,0.2,No,No
+breakout,V5,344,22,R4,1,Surface mount,/VIN_3V3,81.175,95.6,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.8,0.95,0,0,0.2,No,No
+breakout,V5,345,22,R4,2,Surface mount,Net-(D3-A),82.825,95.6,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.8,0.95,0,0,0.2,No,No

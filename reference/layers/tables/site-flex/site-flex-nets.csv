@@ -1,0 +1,57 @@
+﻿Board,Revision,Net,Footprints with copper pads,Copper pads,Vias,Track segments,Zone layers,Zone layers with fill,Copper graphics,Copper layers with geometry
+site-flex,V4,/Direct/CN,3,3,2,9,0,0,0,F.Cu | B.Cu
+site-flex,V4,/Direct/CP,3,3,2,11,0,0,0,F.Cu | B.Cu
+site-flex,V4,AC_IN,2,2,1,10,0,0,0,F.Cu | B.Cu
+site-flex,V4,ADC_LINK,1,2,0,5,0,0,0,F.Cu
+site-flex,V4,AGND,13,22,17,93,1,1,0,F.Cu | B.Cu
+site-flex,V4,CHIP_RESET,3,3,2,13,0,0,0,F.Cu | B.Cu
+site-flex,V4,CLK32,2,2,1,16,0,0,0,F.Cu | B.Cu
+site-flex,V4,CLKH,2,2,1,13,0,0,0,F.Cu | B.Cu
+site-flex,V4,CLKH_C,3,3,0,4,0,0,0,B.Cu
+site-flex,V4,D1,2,2,1,12,0,0,0,F.Cu | B.Cu
+site-flex,V4,D2,2,2,1,14,0,0,0,F.Cu | B.Cu
+site-flex,V4,D3,2,2,1,14,0,0,0,F.Cu | B.Cu
+site-flex,V4,D4,2,2,1,14,0,0,0,F.Cu | B.Cu
+site-flex,V4,D5,2,2,1,12,0,0,0,F.Cu | B.Cu
+site-flex,V4,D6,2,2,1,12,0,0,0,F.Cu | B.Cu
+site-flex,V4,D7,2,2,1,12,0,0,0,F.Cu | B.Cu
+site-flex,V4,D8,2,2,1,12,0,0,0,F.Cu | B.Cu
+site-flex,V4,DVDD,3,5,4,42,0,0,0,F.Cu | B.Cu
+site-flex,V4,FE_RESET,3,3,2,13,0,0,0,F.Cu | B.Cu
+site-flex,V4,GND,13,20,24,59,7,7,0,F.Cu | B.Cu
+site-flex,V4,IMP_TEST,3,3,2,13,0,0,0,F.Cu | B.Cu
+site-flex,V4,LOCK_GND,4,4,2,15,0,0,0,F.Cu | B.Cu
+site-flex,V4,Net-(Q1A-B1),3,3,0,2,0,0,0,B.Cu
+site-flex,V4,Net-(Q1B-B2),3,3,0,5,0,0,0,B.Cu
+site-flex,V4,Net-(Q2NMOS-G),3,3,0,5,0,0,0,B.Cu
+site-flex,V4,Net-(Q2PMOS-D),2,2,0,1,0,0,0,B.Cu
+site-flex,V4,Net-(Q2PMOS-G),2,2,0,5,0,0,0,B.Cu
+site-flex,V4,Net-(Q3NMOS-D),2,2,0,3,0,0,0,B.Cu
+site-flex,V4,Net-(Q3NMOS-G),2,2,0,7,0,0,0,B.Cu
+site-flex,V4,Net-(Q3PMOS-G),3,3,0,7,0,0,0,B.Cu
+site-flex,V4,READ,2,2,1,12,0,0,0,F.Cu | B.Cu
+site-flex,V4,REF_VCM,3,3,1,12,0,0,0,F.Cu | B.Cu
+site-flex,V4,REF_VDD,3,4,1,20,0,0,0,F.Cu | B.Cu
+site-flex,V4,SPI_CLK,3,3,2,15,0,0,0,F.Cu | B.Cu
+site-flex,V4,SPI_DINL,3,3,2,15,0,0,0,F.Cu | B.Cu
+site-flex,V4,SPI_DINR,3,3,2,15,0,0,0,F.Cu | B.Cu
+site-flex,V4,SPI_LATCH,3,3,2,15,0,0,0,F.Cu | B.Cu
+site-flex,V4,STIM_CLK,3,3,2,25,0,0,0,F.Cu | B.Cu
+site-flex,V4,STIM_EN,3,3,2,26,0,0,0,F.Cu | B.Cu
+site-flex,V4,STIM_START,3,3,2,15,0,0,0,F.Cu | B.Cu
+site-flex,V4,SYNC,2,2,1,17,0,0,0,F.Cu | B.Cu
+site-flex,V4,unconnected-(J1-Pin_32-Pad32),1,1,0,0,0,0,0,B.Cu
+site-flex,V4,unconnected-(J1-Pin_50-Pad50),1,1,0,0,0,0,0,B.Cu
+site-flex,V4,unconnected-(J2-Pin_4-Pad4),1,1,0,0,0,0,0,F.Cu
+site-flex,V4,unconnected-(J2-Pin_44-Pad44),1,1,0,0,0,0,0,F.Cu
+site-flex,V4,unconnected-(J2-Pin_45-Pad45),1,1,0,0,0,0,0,F.Cu
+site-flex,V4,unconnected-(J2-Pin_5-Pad5),1,1,0,0,0,0,0,F.Cu
+site-flex,V4,VADC_BACK,4,4,0,7,0,0,0,B.Cu
+site-flex,V4,VDD10,3,3,3,18,0,0,0,F.Cu | B.Cu
+site-flex,V4,VDD10_C,4,4,0,8,0,0,0,B.Cu
+site-flex,V4,VDD_ADC,3,3,1,25,0,0,0,F.Cu | B.Cu
+site-flex,V4,VDD_CGEN,3,3,3,18,0,0,0,F.Cu | B.Cu
+site-flex,V4,VDD_DRIVER,4,5,1,26,0,0,0,F.Cu | B.Cu
+site-flex,V4,VDD_FE,3,5,1,23,0,0,0,F.Cu | B.Cu
+site-flex,V4,VSS10,3,3,3,13,0,0,0,F.Cu | B.Cu
+site-flex,V4,VSS10_C,4,4,2,16,0,0,0,F.Cu | B.Cu

@@ -1,0 +1,82 @@
+﻿Board,Revision,Net,Footprints with copper pads,Copper pads,Vias,Track segments,Zone layers,Zone layers with fill,Copper graphics,Copper layers with geometry
+radio-card,V1,a_CLK32,2,2,2,13,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,a_D1,2,2,2,10,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,a_D2,2,2,2,12,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,a_D3,2,2,2,9,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,a_D4,2,2,2,11,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,a_D5,2,2,2,13,2,2,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,a_D6,2,2,2,15,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,a_D7,2,2,2,12,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,a_D8,2,2,2,11,2,2,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,a_READ,2,2,2,14,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,a_SPI_DINL,2,2,2,9,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,a_SPI_DINR,2,2,2,8,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,a_SYNC,2,2,2,19,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,AC_IN,3,3,5,29,9,9,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,AGND,55,143,193,157,108,108,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,b_CLK32,2,2,2,13,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,b_D1,2,2,2,13,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,b_D2,2,2,2,11,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,b_D3,2,2,2,10,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,b_D4,2,2,2,13,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,b_D5,2,2,2,11,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,b_D6,2,2,2,13,2,2,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,b_D7,2,2,2,9,2,2,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,b_D8,2,2,3,12,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,b_READ,2,2,2,17,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,b_SPI_DINL,2,2,3,11,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,b_SPI_DINR,2,2,2,10,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,b_SYNC,2,2,2,16,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,CARD_EN,2,2,2,9,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,CARD_PG,2,2,2,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,CHIP_RESET,3,5,5,38,18,18,0,F.Cu | B.Cu
+radio-card,V1,CLKH,3,3,1,16,5,5,0,F.Cu | B.Cu
+radio-card,V1,DVDD,9,41,30,99,72,72,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,FE_RESET,3,5,5,47,17,17,0,F.Cu | B.Cu
+radio-card,V1,GND,15,97,65,230,131,131,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,IMP_TEST,3,3,3,25,9,9,0,F.Cu | B.Cu
+radio-card,V1,Net-(U10-SENSE),4,4,0,9,0,0,0,B.Cu
+radio-card,V1,Net-(U4-FB),3,3,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,Net-(U9-FB),3,3,0,14,0,0,0,F.Cu
+radio-card,V1,REF_VCM,10,26,23,55,41,41,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,REF_VDD,9,23,22,40,37,37,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,SPI_CLK,3,3,4,29,9,9,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,SPI_LATCH,3,3,4,28,8,8,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,STIM_CHB,3,5,3,36,12,12,0,F.Cu | B.Cu
+radio-card,V1,STIM_CLK,3,3,3,24,9,9,0,F.Cu | B.Cu
+radio-card,V1,STIM_EN,3,3,3,29,9,9,0,F.Cu | B.Cu
+radio-card,V1,STIM_START,3,3,3,27,9,9,0,F.Cu | B.Cu
+radio-card,V1,unconnected-(J1-Pad36),1,1,0,0,0,0,0,B.Cu
+radio-card,V1,unconnected-(J1-Pad37),1,1,0,0,0,0,0,B.Cu
+radio-card,V1,unconnected-(J1-Pad38),1,1,0,0,0,0,0,B.Cu
+radio-card,V1,unconnected-(J1-Pad42),1,1,0,0,0,0,0,B.Cu
+radio-card,V1,unconnected-(U1-PadBITL<1>),1,1,0,0,0,0,0,F.Cu
+radio-card,V1,unconnected-(U1-PadBITL<2>),1,1,0,0,0,0,0,F.Cu
+radio-card,V1,unconnected-(U1-PadBITL<3>),1,1,0,0,0,0,0,F.Cu
+radio-card,V1,unconnected-(U1-PadBITR<1>),1,1,0,0,0,0,0,F.Cu
+radio-card,V1,unconnected-(U1-PadBITR<2>),1,1,0,0,0,0,0,F.Cu
+radio-card,V1,unconnected-(U1-PadBITR<3>),1,1,0,0,0,0,0,F.Cu
+radio-card,V1,unconnected-(U1-PadDISC_OUT),1,1,0,0,0,0,0,F.Cu
+radio-card,V1,unconnected-(U10-CT-Pad3),1,1,0,0,0,0,0,B.Cu
+radio-card,V1,unconnected-(U10-~{MR}-Pad4),1,1,0,0,0,0,0,B.Cu
+radio-card,V1,unconnected-(U2-PadBITL<1>),1,1,0,0,0,0,0,F.Cu
+radio-card,V1,unconnected-(U2-PadBITL<2>),1,1,0,0,0,0,0,F.Cu
+radio-card,V1,unconnected-(U2-PadBITL<3>),1,1,0,0,0,0,0,F.Cu
+radio-card,V1,unconnected-(U2-PadBITR<1>),1,1,0,0,0,0,0,F.Cu
+radio-card,V1,unconnected-(U2-PadBITR<2>),1,1,0,0,0,0,0,F.Cu
+radio-card,V1,unconnected-(U2-PadBITR<3>),1,1,0,0,0,0,0,F.Cu
+radio-card,V1,unconnected-(U2-PadDISC_OUT),1,1,0,0,0,0,0,F.Cu
+radio-card,V1,unconnected-(U3-NC-Pad4),1,1,0,0,0,0,0,F.Cu
+radio-card,V1,unconnected-(U4-DNC-Pad5),1,1,0,0,0,0,0,F.Cu
+radio-card,V1,unconnected-(U5-NC-Pad4),1,1,0,0,0,0,0,F.Cu
+radio-card,V1,unconnected-(U6-NC-Pad4),1,1,0,0,0,0,0,F.Cu
+radio-card,V1,unconnected-(U7-NC-Pad4),1,1,0,0,0,0,0,F.Cu
+radio-card,V1,unconnected-(U8-NC-Pad4),1,1,0,0,0,0,0,F.Cu
+radio-card,V1,unconnected-(U9-DNC-Pad5),1,1,0,0,0,0,0,F.Cu
+radio-card,V1,V1P8_CARD,17,20,6,28,1,1,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,VDD10,7,9,6,26,9,9,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,VDD_ADC,9,27,21,56,44,44,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,VDD_CGEN,10,10,3,46,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,VDD_DRIVER,9,27,24,45,43,43,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,VDD_FE,9,23,22,37,37,37,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu
+radio-card,V1,VSS10,7,9,6,33,9,9,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu

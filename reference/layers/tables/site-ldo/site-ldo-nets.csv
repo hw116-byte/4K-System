@@ -1,0 +1,182 @@
+﻿Board,Revision,Net,Footprints with copper pads,Copper pads,Vias,Track segments,Zone layers,Zone layers with fill,Copper graphics,Copper layers with geometry
+site-ldo,V5 proposal,'+12V,5,7,4,15,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,'+3V3,18,27,32,65,11,11,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,'+9V,7,8,8,17,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,'-11V,3,3,0,0,1,1,0,B.Cu
+site-ldo,V5 proposal,'-9V,7,10,2,12,2,2,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,AC_IN,4,4,0,8,0,0,0,B.Cu
+site-ldo,V5 proposal,ADC_LINK_P1,1,2,0,9,0,0,0,B.Cu
+site-ldo,V5 proposal,ADC_LINK_P2,1,2,0,12,0,0,0,B.Cu
+site-ldo,V5 proposal,ADC_LINK_P3,1,2,0,9,0,0,0,B.Cu
+site-ldo,V5 proposal,AGND,62,92,68,144,8,8,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,ALIVE,5,5,2,17,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,BOARD_ID_A,2,2,2,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,BOARD_ID_B,2,2,2,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,DVDD,9,12,11,47,6,6,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,GND,22,45,80,72,14,14,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,HB,2,2,1,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,M_INEG,3,3,0,5,0,0,0,F.Cu
+site-ldo,V5 proposal,M_INEG_N,2,2,2,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,M_IPOS,3,3,2,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,M_IPOS_N,2,2,0,1,0,0,0,F.Cu
+site-ldo,V5 proposal,M_LOW,5,11,4,21,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,M_LOW_N,2,2,1,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,M_NINE,2,2,0,7,0,0,0,F.Cu
+site-ldo,V5 proposal,M_NINE_N,2,2,0,1,0,0,0,F.Cu
+site-ldo,V5 proposal,Net-(C131-Pad1),6,6,2,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,Net-(C2-Pad1),2,2,0,1,0,0,0,B.Cu
+site-ldo,V5 proposal,Net-(C83-Pad1),2,2,0,0,1,1,0,B.Cu
+site-ldo,V5 proposal,Net-(C83-Pad2),2,2,0,0,1,1,0,B.Cu
+site-ldo,V5 proposal,Net-(D1-COM),2,2,0,2,0,0,0,B.Cu
+site-ldo,V5 proposal,Net-(D1-K),4,4,0,3,0,0,0,B.Cu
+site-ldo,V5 proposal,Net-(D4-A),3,3,0,0,1,1,0,B.Cu
+site-ldo,V5 proposal,Net-(D7-A),5,8,0,0,1,1,0,B.Cu
+site-ldo,V5 proposal,Net-(D8-A),2,2,0,2,0,0,0,B.Cu
+site-ldo,V5 proposal,Net-(R112-Pad1),2,2,0,1,0,0,0,F.Cu
+site-ldo,V5 proposal,Net-(R122-Pad1),2,2,0,1,0,0,0,F.Cu
+site-ldo,V5 proposal,Net-(U1-ILIM),2,2,0,1,0,0,0,F.Cu
+site-ldo,V5 proposal,Net-(U1-SET),3,3,0,4,0,0,0,F.Cu
+site-ldo,V5 proposal,Net-(U10-SET),3,3,0,4,0,0,0,B.Cu
+site-ldo,V5 proposal,Net-(U2-ILIM),2,2,0,2,0,0,0,F.Cu
+site-ldo,V5 proposal,Net-(U2-SET),3,3,0,3,0,0,0,F.Cu
+site-ldo,V5 proposal,Net-(U3-ILIM),2,2,0,1,0,0,0,F.Cu
+site-ldo,V5 proposal,Net-(U3-SET),3,3,0,8,0,0,0,F.Cu
+site-ldo,V5 proposal,Net-(U4-IN),3,3,0,0,1,1,0,F.Cu
+site-ldo,V5 proposal,Net-(U5-IN),3,3,0,0,1,1,0,F.Cu
+site-ldo,V5 proposal,Net-(U6-IN),3,3,0,0,1,1,0,F.Cu
+site-ldo,V5 proposal,Net-(U7-IN),3,3,0,0,1,1,0,F.Cu
+site-ldo,V5 proposal,Net-(U8-SW),3,3,0,0,1,1,0,B.Cu
+site-ldo,V5 proposal,Net-(U9-EN{slash}UV),2,2,0,1,0,0,0,B.Cu
+site-ldo,V5 proposal,Net-(U9-ILIM),2,2,2,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,Net-(U9-SET),3,3,2,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P1_CHIP_RESET,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P1_CLK32,2,2,1,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P1_CLKH,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P1_D1,2,2,1,3,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P1_D2,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P1_D3,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P1_D4,2,2,1,3,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P1_D5,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P1_D6,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P1_D7,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P1_D8,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P1_FE_RESET,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P1_IMP_TEST,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P1_READ,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P1_SPI_CLK,2,2,1,3,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P1_SPI_DINL,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P1_SPI_DINR,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P1_SPI_LATCH,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P1_STIM_CLK,2,2,1,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P1_STIM_EN,2,2,1,7,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P1_STIM_START,2,2,1,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P1_SYNC,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P2_CHIP_RESET,2,2,1,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P2_CLK32,2,2,1,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P2_CLKH,2,2,1,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P2_D1,2,2,1,14,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P2_D2,2,2,1,14,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P2_D3,2,2,1,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P2_D4,2,2,1,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P2_D5,2,2,1,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P2_D6,2,2,1,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P2_D7,2,2,1,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P2_D8,2,2,1,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P2_FE_RESET,2,2,1,13,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P2_IMP_TEST,2,2,1,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P2_READ,2,2,1,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P2_SPI_CLK,2,2,1,13,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P2_SPI_DINL,2,2,1,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P2_SPI_DINR,2,2,1,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P2_SPI_LATCH,2,2,1,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P2_STIM_CLK,2,2,1,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P2_STIM_EN,2,2,1,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P2_STIM_START,2,2,1,13,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P2_SYNC,2,2,1,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P3_CHIP_RESET,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P3_CLK32,2,2,1,7,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P3_CLKH,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P3_D1,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P3_D2,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P3_D3,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P3_D4,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P3_D5,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P3_D6,2,2,1,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P3_D7,2,2,1,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P3_D8,2,2,1,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P3_FE_RESET,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P3_IMP_TEST,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P3_READ,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P3_SPI_CLK,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P3_SPI_DINL,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P3_SPI_DINR,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P3_SPI_LATCH,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P3_STIM_CLK,2,2,1,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P3_STIM_EN,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P3_STIM_START,2,2,1,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,P3_SYNC,2,2,1,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,PWR_EN,8,8,9,34,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,REF_VCM,9,10,10,33,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,REF_VDD,8,9,10,25,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,STIM_PWR_EN,3,3,2,24,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,unconnected-(J1-Pin_1-Pad1),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J1-Pin_19-Pad19),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J1-Pin_2-Pad2),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J1-Pin_21-Pad21),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J1-Pin_3-Pad3),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J1-Pin_32-Pad32),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J1-Pin_35-Pad35),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J1-Pin_36-Pad36),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J1-Pin_38-Pad38),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J1-Pin_42-Pad42),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J1-Pin_44-Pad44),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J1-Pin_46-Pad46),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J1-Pin_48-Pad48),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J1-Pin_52-Pad52),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J1-Pin_54-Pad54),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J1-Pin_56-Pad56),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J1-Pin_58-Pad58),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J1-Pin_60-Pad60),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J1-Pin_62-Pad62),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J1-Pin_64-Pad64),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J1-Pin_69-Pad69),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J1-Pin_7-Pad7),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J2-Pin_1-Pad1),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J2-Pin_23-Pad23),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J2-Pin_25-Pad25),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J2-Pin_29-Pad29),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J2-Pin_31-Pad31),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J2-Pin_32-Pad32),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J2-Pin_33-Pad33),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J2-Pin_35-Pad35),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J2-Pin_37-Pad37),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J2-Pin_39-Pad39),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J2-Pin_40-Pad40),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J2-Pin_43-Pad43),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J2-Pin_44-Pad44),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J2-Pin_45-Pad45),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J2-Pin_46-Pad46),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J2-Pin_48-Pad48),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J2-Pin_52-Pad52),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J2-Pin_59-Pad59),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J2-Pin_63-Pad63),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J2-Pin_65-Pad65),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J2-Pin_67-Pad67),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(J3-Pin_4-Pad4),1,1,0,0,0,0,0,B.Cu
+site-ldo,V5 proposal,unconnected-(J3-Pin_5-Pad5),1,1,0,0,0,0,0,B.Cu
+site-ldo,V5 proposal,unconnected-(J4-Pin_4-Pad4),1,1,0,0,0,0,0,B.Cu
+site-ldo,V5 proposal,unconnected-(J4-Pin_5-Pad5),1,1,0,0,0,0,0,B.Cu
+site-ldo,V5 proposal,unconnected-(J5-Pin_4-Pad4),1,1,0,0,0,0,0,B.Cu
+site-ldo,V5 proposal,unconnected-(J5-Pin_5-Pad5),1,1,0,0,0,0,0,B.Cu
+site-ldo,V5 proposal,unconnected-(U1-PG-Pad4),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(U10-PG-Pad4),1,1,0,0,0,0,0,B.Cu
+site-ldo,V5 proposal,unconnected-(U10-VIOC-Pad7),1,1,0,0,0,0,0,B.Cu
+site-ldo,V5 proposal,unconnected-(U2-PG-Pad4),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(U3-PG-Pad4),1,1,0,0,0,0,0,F.Cu
+site-ldo,V5 proposal,unconnected-(U9-PG-Pad4),1,1,0,0,0,0,0,B.Cu
+site-ldo,V5 proposal,VDD10,8,8,11,33,4,4,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,VDD_ADC,8,8,10,18,2,2,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,VDD_CGEN,7,7,6,9,2,2,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,VDD_DRIVER,8,8,13,35,5,5,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,VDD_FE,8,12,11,30,7,7,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+site-ldo,V5 proposal,VSS10,8,8,11,38,2,2,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu

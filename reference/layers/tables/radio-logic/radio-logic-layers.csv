@@ -1,0 +1,26 @@
+﻿Board,Revision,Order,Layer,Layer name,Ply,Kind,Type,Material,Thickness mm,Front depth mm,Back depth mm,Relative permittivity,Loss tangent,Copper pad lands,Via lands,Track segments,Filled zone layers,Copper graphics
+radio-logic,V1,1,F.Mask,F.Mask,,mask,Top Solder Mask,,0.01,0,0.01,,,,,,,
+radio-logic,V1,2,F.Cu,L1_TOP,,copper,copper,,0.035,0.01,0.045,,,610,511,588,0,0
+radio-logic,V1,3,dielectric 1,,,dielectric,prepreg,1080 (laser layer),0.075,0.045,0.12,4.1,0.02,,,,,
+radio-logic,V1,4,In1.Cu,L2_SIG,,copper,copper,,0.0175,0.12,0.1375,,,4,945,405,0,0
+radio-logic,V1,5,dielectric 2,,,dielectric,prepreg,1080 (laser layer),0.075,0.1375,0.2125,4.1,0.02,,,,,
+radio-logic,V1,6,In2.Cu,L3_GND,,copper,copper,,0.0175,0.2125,0.23,,,4,896,0,1,0
+radio-logic,V1,7,dielectric 3,,,dielectric,core,FR4,0.15,0.23,0.38,4.5,0.02,,,,,
+radio-logic,V1,8,In3.Cu,L4_SIG,,copper,copper,,0.0175,0.38,0.3975,,,4,462,248,0,0
+radio-logic,V1,9,dielectric 4,,,dielectric,prepreg,FR4,0.15,0.3975,0.5475,4.5,0.02,,,,,
+radio-logic,V1,10,In4.Cu,L5_SIG,,copper,copper,,0.0175,0.5475,0.565,,,4,462,74,0,0
+radio-logic,V1,11,dielectric 5,,,dielectric,core,FR4,0.15,0.565,0.715,4.5,0.02,,,,,
+radio-logic,V1,12,In5.Cu,L6_PWR,,copper,copper,,0.0175,0.715,0.7325,,,4,462,0,4,0
+radio-logic,V1,13,dielectric 6,,,dielectric,prepreg,FR4,0.15,0.7325,0.8825,4.5,0.02,,,,,
+radio-logic,V1,14,In6.Cu,L7_PWR,,copper,copper,,0.0175,0.8825,0.9,,,4,462,0,3,0
+radio-logic,V1,15,dielectric 7,,,dielectric,core,FR4,0.15,0.9,1.05,4.5,0.02,,,,,
+radio-logic,V1,16,In7.Cu,L8_SIG,,copper,copper,,0.0175,1.05,1.0675,,,4,462,122,0,0
+radio-logic,V1,17,dielectric 8,,,dielectric,prepreg,FR4,0.15,1.0675,1.2175,4.5,0.02,,,,,
+radio-logic,V1,18,In8.Cu,L9_SIG,,copper,copper,,0.0175,1.2175,1.235,,,4,462,108,0,0
+radio-logic,V1,19,dielectric 9,,,dielectric,core,FR4,0.15,1.235,1.385,4.5,0.02,,,,,
+radio-logic,V1,20,In9.Cu,L10_GND,,copper,copper,,0.0175,1.385,1.4025,,,4,797,0,1,0
+radio-logic,V1,21,dielectric 10,,,dielectric,prepreg,1080 (laser layer),0.075,1.4025,1.4775,4.1,0.02,,,,,
+radio-logic,V1,22,In10.Cu,L11_SIG,,copper,copper,,0.0175,1.4775,1.495,,,4,717,255,0,0
+radio-logic,V1,23,dielectric 11,,,dielectric,prepreg,1080 (laser layer),0.075,1.495,1.57,4.1,0.02,,,,,
+radio-logic,V1,24,B.Cu,L12_BOT,,copper,copper,,0.035,1.57,1.605,,,390,382,641,0,0
+radio-logic,V1,25,B.Mask,B.Mask,,mask,Bottom Solder Mask,,0.01,1.605,1.615,,,,,,,

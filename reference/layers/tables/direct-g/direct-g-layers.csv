@@ -1,0 +1,10 @@
+﻿Board,Revision,Order,Layer,Layer name,Ply,Kind,Type,Material,Thickness mm,Front depth mm,Back depth mm,Relative permittivity,Loss tangent,Copper pad lands,Via lands,Track segments,Filled zone layers,Copper graphics
+direct-g,V6,1,F.Mask,F.Mask,,mask,Top Solder Mask,,0.01524,0,0.01524,,,,,,,
+direct-g,V6,2,F.Cu,F.Cu,,copper,copper,,0.035,0.01524,0.05024,,,263,219,261,2,0
+direct-g,V6,3,dielectric 1,,,dielectric,prepreg,Nan Ya NP-155F 3313 RC57%,0.0994,0.05024,0.14964,4.1,0.02,,,,,
+direct-g,V6,4,In1.Cu,GND_1,,copper,copper,,0.0152,0.14964,0.16484,,,3,219,0,1,0
+direct-g,V6,5,dielectric 2,,,dielectric,core,Nan Ya NP-155F core,1.265,0.16484,1.42984,4.42,0.02,,,,,
+direct-g,V6,6,In2.Cu,GND_2,,copper,copper,,0.0152,1.42984,1.44504,,,3,219,0,1,0
+direct-g,V6,7,dielectric 3,,,dielectric,prepreg,Nan Ya NP-155F 3313 RC57%,0.0994,1.44504,1.54444,4.1,0.02,,,,,
+direct-g,V6,8,B.Cu,B.Cu,,copper,copper,,0.035,1.54444,1.57944,,,342,219,368,14,0
+direct-g,V6,9,B.Mask,B.Mask,,mask,Bottom Solder Mask,,0.01524,1.57944,1.59468,,,,,,,

@@ -1,0 +1,80 @@
+/* A full-window CAD plate. The normal page and its links still work without it. */
+.inspect-photo{display:grid;place-items:center;border-radius:50%;width:43px;height:43px;background:#e5e5e9d9;color:#252527;flex:none;transition:background .16s ease}
+.inspect-photo[hidden],.plates [hidden]{display:none}
+.inspect-photo:hover,.plates button:hover{background:#dcdce1;color:#121214}
+.inspect-photo:active,.plates button:active{background:#d4d4da}
+.inspect-photo svg{width:22px;height:22px}
+.plates{--space-x:clamp(18px,4vw,64px);--space-y:clamp(14px,2.45svh,27px);position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;box-shadow:none;border-radius:0;color:#161617;background:#f7f7f9;overflow:hidden;margin:0;padding:0;overscroll-behavior:contain}
+.plates[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.plates::backdrop{background:#f7f7f9}
+.plates .plate-title{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:max(env(safe-area-inset-top),var(--space-y)) var(--space-x) 8px}
+.plate-heading{display:flex;flex-direction:column;gap:3px;min-width:0}
+.plate-heading small{font-weight:535;font-size:14px;line-height:1.25;color:#626268;letter-spacing:-.01em}
+.plate-heading h2{margin:0;font-size:clamp(23px,2vw,32px);line-height:1.1;letter-spacing:-.024em;font-weight:610;text-wrap:balance}
+.plate-meta{display:flex;align-items:center;gap:clamp(16px,2vw,28px)}
+.plates .plate-link{display:inline-flex;align-items:center;gap:5px;min-height:44px;font-size:16px;white-space:nowrap;color:#0066c8}
+.plates .plate-link:hover{text-decoration:underline}
+.plates .plate-link svg{width:15px;height:15px}
+.plates button{display:grid;place-items:center;background:#e9e9ec;color:#262628;line-height:1.15;border-radius:100px;width:44px;height:44px;flex:none;transition:background .17s ease}
+.plates button:disabled{color:#95959c;cursor:default;background:transparent}
+.plates button svg{width:22px;height:22px}
+.plates :is(button,a):focus-visible,.inspect-photo:focus-visible,.plate-window:focus-visible{outline:3px solid #0071df;outline-offset:2px}
+.plate-area{position:relative;isolation:isolate;min-height:0;overflow:hidden}
+.plate-window{position:absolute;inset:0;overflow:hidden;user-select:none;-webkit-user-select:none;touch-action:none;cursor:zoom-in}
+.plate-window:focus-visible{outline-offset:-4px}
+.plate-window img{display:block;pointer-events:none;position:absolute;max-width:none;max-height:none;transform-origin:0 0;object-fit:contain;left:0;top:0}
+.plate-window[data-zoomed]{cursor:grab}
+.plate-window[data-zoomed]:active{cursor:grabbing}
+.plate-area button{position:absolute;top:calc(50% - 23px);width:46px;height:46px;background:#fffefeeb;box-shadow:0 2px 14px #15151c0a}
+.plates button[data-previous]{left:var(--space-x)}
+.plates button[data-previous] svg{transform:rotate(180deg)}
+.plates button[data-next]{right:var(--space-x)}
+.plate-bottom{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:16px var(--space-x) max(env(safe-area-inset-bottom),var(--space-y));gap:18px}
+.plate-count,.plate-caption{font-size:15px;line-height:1.41;letter-spacing:-.012em;color:#57575f}
+.plate-controls{display:flex;align-items:center;padding:3px;gap:2px;border-radius:50px;background:#e9e9ec}
+.plate-controls button{background:transparent}
+.plate-controls [data-fit]{width:77px;line-height:1;font-size:15px;letter-spacing:-.008em;font-weight:530;font-variant-numeric:tabular-nums;background:#fff;box-shadow:0 1px 5px #25252a0d}
+.plate-count{justify-self:end;font-variant-numeric:tabular-nums;width:max-content;white-space:nowrap}
+.plate-caption{max-width:31em;text-wrap:pretty}
+.plates .plate-sr{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden;white-space:nowrap;top:0;left:0}
+@media(max-width:830px){
+ .plate-bottom{grid-template-columns:1fr auto;row-gap:13px}
+ .plate-caption{grid-column:1/-1;max-width:100%;font-size:14px}
+ .plate-controls{grid-column:1;grid-row:2;width:fit-content}
+ .plate-count{grid-row:2;grid-column:2}
+ .plate-title{align-items:flex-start}
+ .plates .plate-link{font-size:15px}
+ .plate-heading small{font-size:13px}
+ .plates .plate-meta{gap:12px}
+}
+@media(max-width:650px)and (min-height:511px){
+ .plate-area button{top:auto;bottom:12px;width:44px;height:44px;background:#eaeaeef5;box-shadow:none}
+ .plate-heading h2{font-size:22px}
+ .plates .plate-title{gap:8px}
+ .plate-window{bottom:52px}
+ .plate-bottom{padding-top:7px}
+ .plate-caption{min-height:2.82em;text-align:center;margin:0 auto;max-width:31em;text-wrap:balance}
+ .plate-controls{justify-self:center;grid-column:1/-1;gap:5px}
+ .plate-count{position:absolute;grid-area:auto;left:50%;width:max-content;white-space:nowrap;transform:translateX(-50%);bottom:calc(100% + 20px);text-align:center;background:#f7f7f9ee;border-radius:22px;padding:3px 14px;pointer-events:none}
+ .plate-bottom{position:relative}
+}
+@media(max-width:540px){.inspect-photo{width:42px;height:42px}.plates .plate-link svg{display:none}}
+@media(max-width:389px){
+ .plate-heading h2{font-size:18px}
+ .plates .plate-meta{gap:10px}
+ .plates .plate-link{font-size:14px}
+}
+@media(max-height:510px){
+ .plates{--space-y:7px;--space-x:18px}
+ .plates .plate-title{padding-bottom:0}
+ .plate-heading{flex-direction:row;gap:13px;align-items:baseline}
+ .plate-heading h2{font-size:20px}
+ .plate-caption{display:none}
+ .plate-bottom{padding-top:2px;display:flex;justify-content:center}
+ .plate-count{position:absolute;grid-area:auto;right:var(--space-x);bottom:calc(12px + var(--space-y))}
+ .plate-controls button{height:39px}
+}
+@media(max-height:510px) and (max-width:550px){.plate-heading small,.plate-count{display:none}}
+@media(prefers-reduced-motion:reduce){.inspect-photo,.plates button{transition:none}}
+@media(prefers-reduced-motion:no-preference){.plates[open]{animation:plates-in .18s ease-out}@keyframes plates-in{from{opacity:.5}to{opacity:1}}}
+@media print{.inspect-photo,.plates[open]{display:none!important}}

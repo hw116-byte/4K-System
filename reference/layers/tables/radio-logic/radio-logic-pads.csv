@@ -1,0 +1,1215 @@
+﻿Board,Revision,Pad index,Footprint index,Reference,Pad number,Type,Net,X mm,Y mm,Rotation deg,Copper face,Copper layers,Mask layers,Paste layers,Drill X mm,Drill Y mm,Copper shape,Land X mm,Land Y mm,Shape offset X mm,Shape offset Y mm,Corner radius mm,Do not populate,Excluded from BOM
+radio-logic,V1,0,0,AE1,1,Surface mount,Net-(AE1-FEED),8.9,1.5,180.0,Front,F.Cu,Front,Front,,,Rectangle,1,1.8,0,0,,No,No
+radio-logic,V1,1,0,AE1,2,Surface mount,unconnected-(AE1-PCB_Trace-Pad2),2.5,1.5,180.0,Front,F.Cu,Front,Front,,,Rectangle,4,1.8,0,0,,No,No
+radio-logic,V1,2,1,C1,1,Surface mount,CABLE_5V,18.899999,6.279999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,3,1,C1,2,Surface mount,GND,18.899999,5.319999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,4,2,C10,,Paste aperture,,17.347498,27.354998,90.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,5,2,C10,,Paste aperture,,17.347498,28.044998,90.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,6,2,C10,1,Surface mount,Net-(U3-EN),17.347498,28.019998,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,7,2,C10,2,Surface mount,GND,17.347498,27.379998,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,8,3,C100,1,Surface mount,Net-(U15-ANT),12.599999,4.419999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,9,3,C100,2,Surface mount,GND,12.599999,5.379999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,10,4,C101,1,Surface mount,Net-(AE1-FEED),10.419999,1.199999,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,11,4,C101,2,Surface mount,GND,11.379999,1.199999,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,12,5,C102,,Paste aperture,,11.859999,10.729999,270.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,13,5,C102,,Paste aperture,,11.859999,11.419999,270.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,14,5,C102,1,Surface mount,/Radio/CELL_SENSE,11.859999,10.754999,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,15,5,C102,2,Surface mount,GND,11.859999,11.394999,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,16,6,C103,1,Surface mount,VSYS,19.499999,8.579999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,17,6,C103,2,Surface mount,GND,19.499999,7.619999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,18,7,C104,1,Surface mount,VSYS,20.519999,8.499999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,19,7,C104,2,Surface mount,GND,21.479999,8.499999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,20,8,C105,,Paste aperture,,11.399998,13.054998,90.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,21,8,C105,,Paste aperture,,11.399998,13.744998,90.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,22,8,C105,1,Surface mount,Net-(U16-VIN),11.399998,13.719998,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,23,8,C105,2,Surface mount,GND,11.399998,13.079998,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,24,9,C106,,Paste aperture,,11.304998,12.249998,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,25,9,C106,,Paste aperture,,11.994998,12.249998,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,26,9,C106,1,Surface mount,Net-(U16-CP),11.329998,12.249998,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,27,9,C106,2,Surface mount,GND,11.969998,12.249998,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,28,10,C107,,Paste aperture,,5.854998,13.249998,180.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,29,10,C107,,Paste aperture,,6.544998,13.249998,180.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,30,10,C107,1,Surface mount,Net-(U16-CN),6.519998,13.249998,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,31,10,C107,2,Surface mount,GND,5.879998,13.249998,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,32,11,C108,1,Surface mount,Net-(U16-VREF),9.519998,13.549998,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,33,11,C108,2,Surface mount,GND,10.479998,13.549998,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,34,12,C109,,Paste aperture,,18.199999,14.754999,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,35,12,C109,,Paste aperture,,18.199999,15.444999,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,36,12,C109,1,Surface mount,/Stimulation supply/STIM_POS_12V,18.199999,14.779999,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,37,12,C109,2,Surface mount,Net-(U16-FBP),18.199999,15.419999,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,38,13,C11,1,Surface mount,'+1V8,16.698999,21.894999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,39,13,C11,2,Surface mount,GND,17.658999,21.894999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,40,14,C110,,Paste aperture,,0.599999,14.454999,90.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,41,14,C110,,Paste aperture,,0.599999,15.144999,90.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,42,14,C110,1,Surface mount,/Stimulation supply/STIM_NEG_12V,0.599999,15.119999,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,43,14,C110,2,Surface mount,Net-(U16-FBN),0.599999,14.479999,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,44,15,C111,1,Surface mount,/Stimulation supply/STIM_POS_12V,16.649999,13.299999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+radio-logic,V1,45,15,C111,2,Surface mount,GND,18.549999,13.299999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+radio-logic,V1,46,16,C112,1,Surface mount,/Stimulation supply/STIM_POS_12V,15.899999,10.849999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+radio-logic,V1,47,16,C112,2,Surface mount,GND,15.899999,8.949999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+radio-logic,V1,48,17,C113,1,Surface mount,/Stimulation supply/STIM_NEG_12V,8.599999,6.249999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+radio-logic,V1,49,17,C113,2,Surface mount,GND,8.599999,4.349999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+radio-logic,V1,50,18,C114,1,Surface mount,/Stimulation supply/STIM_NEG_12V,10.699999,6.249999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+radio-logic,V1,51,18,C114,2,Surface mount,GND,10.699999,4.349999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+radio-logic,V1,52,19,C115,1,Surface mount,/Stimulation supply/STIM_POS_12V,17.749999,11.199999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+radio-logic,V1,53,19,C115,2,Surface mount,GND,19.649999,11.199999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+radio-logic,V1,54,20,C116,1,Surface mount,Net-(U17-SET),15.699999,14.679999,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,55,20,C116,2,Surface mount,GND,15.699999,13.719999,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,56,21,C117,1,Surface mount,VDD10,20.599999,17.049999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+radio-logic,V1,57,21,C117,2,Surface mount,GND,20.599999,15.149999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+radio-logic,V1,58,22,C118,1,Surface mount,/Stimulation supply/STIM_NEG_12V,17.249999,8.899999,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+radio-logic,V1,59,22,C118,2,Surface mount,GND,19.149999,8.899999,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+radio-logic,V1,60,23,C119,1,Surface mount,Net-(U18-SET),12.219999,1.899999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,61,23,C119,2,Surface mount,GND,13.179999,1.899999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,62,24,C12,1,Surface mount,'+1V5,21.678999,25.974999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,63,24,C12,2,Surface mount,GND,21.678999,25.014999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,64,25,C120,1,Surface mount,VSS10,16.699999,3.949999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+radio-logic,V1,65,25,C120,2,Surface mount,GND,16.699999,2.049999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+radio-logic,V1,66,26,C121,1,Surface mount,VSS10,18.799999,3.949999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+radio-logic,V1,67,26,C121,2,Surface mount,GND,18.799999,2.049999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+radio-logic,V1,68,27,C13,1,Surface mount,'+1V5,20.778999,29.244999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+radio-logic,V1,69,27,C13,2,Surface mount,GND,20.778999,27.344999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+radio-logic,V1,70,28,C14,1,Surface mount,'+1V8,21.678999,23.974999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,71,28,C14,2,Surface mount,GND,21.678999,23.014999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,72,29,C15,1,Surface mount,MGTAVCC,20.158959,19.304999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,73,29,C15,2,Surface mount,GND,20.158959,18.344999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,74,30,C16,1,Surface mount,'+1V8,21.258959,19.304999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,75,30,C16,2,Surface mount,GND,21.258959,18.344999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,76,31,C17,1,Surface mount,MGTAVTT,21.678999,25.174999,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,77,31,C17,2,Surface mount,GND,21.678999,24.214999,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,78,32,C18,1,Surface mount,CABLE_5V,18.182498,11.249998,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,79,32,C18,2,Surface mount,GND,19.142498,11.249998,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,80,33,C19,1,Surface mount,'+3V3,20.487498,11.279998,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,81,33,C19,2,Surface mount,GND,20.487498,10.319998,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,82,34,C2,1,Surface mount,VCELL,3.079999,4.099999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,83,34,C2,2,Surface mount,GND,2.119999,4.099999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,84,35,C20,1,Surface mount,'+1V8,8.404998,21.682498,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,85,35,C20,2,Surface mount,GND,7.444998,21.682498,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,86,36,C21,1,Surface mount,V1P8_CARD_A,2.273229,19.748124,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,87,36,C21,2,Surface mount,GND,2.273229,18.788124,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,88,37,C22,1,Surface mount,'+1V8,2.304998,17.782499,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,89,37,C22,2,Surface mount,GND,1.344998,17.782499,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,90,38,C23,1,Surface mount,V1P8_CARD_B,2.303317,16.768124,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,91,38,C23,2,Surface mount,GND,1.343317,16.768124,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,92,39,C3,1,Surface mount,VSYS,19.228999,31.294999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+radio-logic,V1,93,39,C3,2,Surface mount,GND,21.128999,31.294999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+radio-logic,V1,94,40,C30,1,Surface mount,'+1V0,11.068999,25.994999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,95,40,C30,2,Surface mount,GND,10.108999,25.994999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,96,41,C31,1,Surface mount,'+1V0,11.088999,24.974999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,97,41,C31,2,Surface mount,GND,11.088999,24.014999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,98,42,C32,1,Surface mount,'+1V0,12.088999,26.014999,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,99,42,C32,2,Surface mount,GND,12.088999,26.974999,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,100,43,C33,,Paste aperture,,10.443999,26.894999,180.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,101,43,C33,,Paste aperture,,11.133999,26.894999,180.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,102,43,C33,1,Surface mount,'+1V0,11.108999,26.894999,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,103,43,C33,2,Surface mount,GND,10.468999,26.894999,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,104,44,C34,,Paste aperture,,11.988999,24.349999,90.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,105,44,C34,,Paste aperture,,11.988999,25.039999,90.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,106,44,C34,1,Surface mount,'+1V0,11.988999,25.014999,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,107,44,C34,2,Surface mount,GND,11.988999,24.374999,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,108,45,C35,,Paste aperture,,10.088999,24.349999,90.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,109,45,C35,,Paste aperture,,10.088999,25.039999,90.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,110,45,C35,1,Surface mount,'+1V0,10.088999,25.014999,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,111,45,C35,2,Surface mount,GND,10.088999,24.374999,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,112,46,C36,,Paste aperture,,10.443999,27.694999,180.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,113,46,C36,,Paste aperture,,11.133999,27.694999,180.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,114,46,C36,1,Surface mount,'+1V0,11.108999,27.694999,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,115,46,C36,2,Surface mount,GND,10.468999,27.694999,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,116,47,C37,,Paste aperture,,8.943999,26.894999,180.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,117,47,C37,,Paste aperture,,9.633999,26.894999,180.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,118,47,C37,1,Surface mount,'+1V0,9.608999,26.894999,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,119,47,C37,2,Surface mount,GND,8.968999,26.894999,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,120,48,C38,,Paste aperture,,9.188999,25.349999,90.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,121,48,C38,,Paste aperture,,9.188999,26.039999,90.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,122,48,C38,1,Surface mount,'+1V0,9.188999,26.014999,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,123,48,C38,2,Surface mount,GND,9.188999,25.374999,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,124,49,C39,1,Surface mount,'+1V8,9.108999,28.794999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,125,49,C39,2,Surface mount,GND,10.068999,28.794999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,126,50,C4,1,Surface mount,VSYS,2.019999,23.094999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,127,50,C4,2,Surface mount,GND,2.979999,23.094999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,128,51,C40,,Paste aperture,,8.443999,29.694999,180.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,129,51,C40,,Paste aperture,,9.133999,29.694999,180.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,130,51,C40,1,Surface mount,'+1V8,9.108999,29.694999,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,131,51,C40,2,Surface mount,GND,8.468999,29.694999,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,132,52,C41,,Paste aperture,,8.188999,28.149999,90.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,133,52,C41,,Paste aperture,,8.188999,28.839999,90.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,134,52,C41,1,Surface mount,'+1V8,8.188999,28.814999,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,135,52,C41,2,Surface mount,GND,8.188999,28.174999,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,136,53,C42,,Paste aperture,,9.988999,29.749999,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,137,53,C42,,Paste aperture,,9.988999,30.439999,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,138,53,C42,1,Surface mount,Net-(U10F-VCCADC_0),9.988999,29.774999,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,139,53,C42,2,Surface mount,GNDADC,9.988999,30.414999,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,140,54,C43,1,Surface mount,MGTAVCC,13.868999,28.394999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,141,54,C43,2,Surface mount,GND,12.908999,28.394999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,142,55,C44,,Paste aperture,,14.743999,28.394999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,143,55,C44,,Paste aperture,,15.433999,28.394999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,144,55,C44,1,Surface mount,MGTAVCC,14.768999,28.394999,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,145,55,C44,2,Surface mount,GND,15.408999,28.394999,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,146,56,C45,,Paste aperture,,13.888999,26.749999,90.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,147,56,C45,,Paste aperture,,13.888999,27.439999,90.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,148,56,C45,1,Surface mount,MGTAVCC,13.888999,27.414999,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,149,56,C45,2,Surface mount,GND,13.888999,26.774999,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,150,57,C46,1,Surface mount,MGTAVTT,14.288999,29.414999,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,151,57,C46,2,Surface mount,GND,14.288999,30.374999,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,152,58,C47,,Paste aperture,,15.188999,29.249999,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,153,58,C47,,Paste aperture,,15.188999,29.939999,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,154,58,C47,1,Surface mount,MGTAVTT,15.188999,29.274999,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,155,58,C47,2,Surface mount,GND,15.188999,29.914999,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,156,59,C48,,Paste aperture,,12.643999,29.294999,180.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,157,59,C48,,Paste aperture,,13.333999,29.294999,180.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,158,59,C48,1,Surface mount,MGTAVTT,13.308999,29.294999,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,159,59,C48,2,Surface mount,GND,12.668999,29.294999,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,160,60,C49,,Paste aperture,,16.933999,24.494999,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,161,60,C49,,Paste aperture,,17.623999,24.494999,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,162,60,C49,1,Surface mount,'+1V5,16.958999,24.494999,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,163,60,C49,2,Surface mount,GND,17.598999,24.494999,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,164,61,C5,1,Surface mount,'+1V0,5.099999,30.419999,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+radio-logic,V1,165,61,C5,2,Surface mount,GND,5.099999,31.969999,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+radio-logic,V1,166,62,C50,,Paste aperture,,4.704998,29.249998,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,167,62,C50,,Paste aperture,,5.394998,29.249998,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,168,62,C50,1,Surface mount,'+1V5,4.729998,29.249998,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,169,62,C50,2,Surface mount,GND,5.369998,29.249998,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,170,63,C51,,Paste aperture,,5.399999,23.449999,90.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,171,63,C51,,Paste aperture,,5.399999,24.139999,90.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,172,63,C51,1,Surface mount,'+1V8,5.399999,24.114999,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,173,63,C51,2,Surface mount,GND,5.399999,23.474999,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,174,64,C52,,Paste aperture,,5.399999,21.949999,90.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,175,64,C52,,Paste aperture,,5.399999,22.639999,90.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,176,64,C52,1,Surface mount,'+1V8,5.399999,22.614999,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,177,64,C52,2,Surface mount,GND,5.399999,21.974999,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,178,65,C6,1,Surface mount,'+1V0,0.999999,29.119999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+radio-logic,V1,179,65,C6,2,Surface mount,GND,0.999999,30.669999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+radio-logic,V1,180,66,C60,1,Surface mount,'+1V5,12.888999,24.974999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,181,66,C60,2,Surface mount,GND,12.888999,24.014999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,182,67,C61,1,Surface mount,'+1V5,11.568999,22.994999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,183,67,C61,2,Surface mount,GND,10.608999,22.994999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,184,68,C62,,Paste aperture,,12.988999,25.849999,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,185,68,C62,,Paste aperture,,12.988999,26.539999,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,186,68,C62,1,Surface mount,'+1V5,12.988999,25.874999,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,187,68,C62,2,Surface mount,GND,12.988999,26.514999,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,188,69,C63,,Paste aperture,,13.843999,24.094999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,189,69,C63,,Paste aperture,,14.533999,24.094999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,190,69,C63,1,Surface mount,'+1V5,13.868999,24.094999,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,191,69,C63,2,Surface mount,GND,14.508999,24.094999,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,192,70,C64,,Paste aperture,,11.543999,21.994999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,193,70,C64,,Paste aperture,,12.233999,21.994999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,194,70,C64,1,Surface mount,'+1V5,11.568999,21.994999,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,195,70,C64,2,Surface mount,GND,12.208999,21.994999,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,196,71,C65,,Paste aperture,,8.388999,25.349999,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,197,71,C65,,Paste aperture,,8.388999,26.039999,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,198,71,C65,1,Surface mount,'+1V5,8.388999,25.374999,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,199,71,C65,2,Surface mount,GND,8.388999,26.014999,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,200,72,C66,1,Surface mount,'+1V8,7.268999,29.094999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,201,72,C66,2,Surface mount,GND,6.308999,29.094999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,202,73,C67,1,Surface mount,'+1V8,7.188999,28.074999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,203,73,C67,2,Surface mount,GND,7.188999,27.114999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,204,74,C68,,Paste aperture,,5.544,28.094999,180.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,205,74,C68,,Paste aperture,,6.234,28.094999,180.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,206,74,C68,1,Surface mount,'+1V8,6.209,28.094999,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,207,74,C68,2,Surface mount,GND,5.569,28.094999,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,208,75,C69,,Paste aperture,,8.443999,31.294999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,209,75,C69,,Paste aperture,,9.133999,31.294999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,210,75,C69,1,Surface mount,'+1V8,8.468999,31.294999,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,211,75,C69,2,Surface mount,GND,9.108999,31.294999,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,212,76,C7,1,Surface mount,VSYS,19.579998,28.724999,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,213,76,C7,2,Surface mount,GND,18.619998,28.724999,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,214,77,C70,,Paste aperture,,5.544,27.294999,180.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,215,77,C70,,Paste aperture,,6.234,27.294999,180.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,216,77,C70,1,Surface mount,'+1V8,6.209,27.294999,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,217,77,C70,2,Surface mount,GND,5.569,27.294999,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,218,78,C71,,Paste aperture,,10.943999,28.894999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,219,78,C71,,Paste aperture,,11.633999,28.894999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,220,78,C71,1,Surface mount,'+1V8,10.968999,28.894999,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,221,78,C71,2,Surface mount,GND,11.608999,28.894999,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,222,79,C72,1,Surface mount,'+1V5,13.908999,25.094999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,223,79,C72,2,Surface mount,GND,14.868999,25.094999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,224,80,C73,1,Surface mount,'+1V5,12.608999,22.994999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,225,80,C73,2,Surface mount,GND,13.568999,22.994999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,226,81,C74,,Paste aperture,,14.688999,26.049999,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,227,81,C74,,Paste aperture,,14.688999,26.739999,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,228,81,C74,1,Surface mount,'+1V5,14.688999,26.074999,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,229,81,C74,2,Surface mount,GND,14.688999,26.714999,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,230,82,C75,,Paste aperture,,7.943999,23.394999,180.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,231,82,C75,,Paste aperture,,8.633999,23.394999,180.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,232,82,C75,1,Surface mount,'+1V5,8.608999,23.394999,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,233,82,C75,2,Surface mount,GND,7.968999,23.394999,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,234,83,C76,,Paste aperture,,14.443999,23.294999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,235,83,C76,,Paste aperture,,15.133999,23.294999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,236,83,C76,1,Surface mount,'+1V5,14.468999,23.294999,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,237,83,C76,2,Surface mount,GND,15.108999,23.294999,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,238,84,C77,,Paste aperture,,13.043999,21.994999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,239,84,C77,,Paste aperture,,13.733999,21.994999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,240,84,C77,1,Surface mount,'+1V5,13.068999,21.994999,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,241,84,C77,2,Surface mount,GND,13.708999,21.994999,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,242,85,C78,1,Surface mount,'+1V5,9.168999,24.394999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,243,85,C78,2,Surface mount,GND,8.208999,24.394999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,244,86,C79,1,Surface mount,'+1V5,9.588999,23.374999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,245,86,C79,2,Surface mount,GND,9.588999,22.414999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,246,87,C8,1,Surface mount,'+1V8,20.878999,26.519999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+radio-logic,V1,247,87,C8,2,Surface mount,GND,20.878999,28.069999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+radio-logic,V1,248,88,C80,,Paste aperture,,10.043999,21.494999,180.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,249,88,C80,,Paste aperture,,10.733999,21.494999,180.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,250,88,C80,1,Surface mount,'+1V5,10.708999,21.494999,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,251,88,C80,2,Surface mount,GND,10.068999,21.494999,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,252,89,C81,,Paste aperture,,7.943999,22.594999,180.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,253,89,C81,,Paste aperture,,8.633999,22.594999,180.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,254,89,C81,1,Surface mount,'+1V5,8.608999,22.594999,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,255,89,C81,2,Surface mount,GND,7.968999,22.594999,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,256,90,C82,,Paste aperture,,15.343999,24.094999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,257,90,C82,,Paste aperture,,16.033999,24.094999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,258,90,C82,1,Surface mount,'+1V5,15.368999,24.094999,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,259,90,C82,2,Surface mount,GND,16.008999,24.094999,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,260,91,C83,,Paste aperture,,7.588999,25.349999,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,261,91,C83,,Paste aperture,,7.588999,26.039999,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,262,91,C83,1,Surface mount,'+1V5,7.588999,25.374999,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,263,91,C83,2,Surface mount,GND,7.588999,26.014999,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,264,92,C84,,Paste aperture,,4.699999,27.649999,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,265,92,C84,,Paste aperture,,4.699999,28.339999,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,266,92,C84,1,Surface mount,'+3V3,4.699999,27.674999,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,267,92,C84,2,Surface mount,GND,4.699999,28.314999,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,268,93,C85,,Paste aperture,,8.496999,32.094999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,269,93,C85,,Paste aperture,,9.186999,32.094999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,270,93,C85,1,Surface mount,Net-(Y1-OUTP),8.521999,32.094999,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,271,93,C85,2,Surface mount,Net-(U10C-MGTREFCLK0P_216),9.161999,32.094999,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,272,94,C86,,Paste aperture,,11.041999,31.249999,90.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,273,94,C86,,Paste aperture,,11.041999,31.939999,90.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,274,94,C86,1,Surface mount,Net-(Y1-OUTN),11.041999,31.914999,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,275,94,C86,2,Surface mount,Net-(U10C-MGTREFCLK0N_216),11.041999,31.274999,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,276,95,C87,,Paste aperture,,9.988999,31.249999,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,277,95,C87,,Paste aperture,,9.988999,31.939999,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,278,95,C87,1,Surface mount,'+1V8,9.988999,31.274999,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,279,95,C87,2,Surface mount,GND,9.988999,31.914999,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,280,96,C9,,Paste aperture,,18.992498,27.799998,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,281,96,C9,,Paste aperture,,19.682498,27.799998,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,282,96,C9,1,Surface mount,'+1V8,19.017498,27.799998,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,283,96,C9,2,Surface mount,Net-(U3-FB),19.657498,27.799998,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,284,97,C90,,Paste aperture,,9.699999,7.254999,270.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,285,97,C90,,Paste aperture,,9.699999,7.944999,270.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,286,97,C90,1,Surface mount,Net-(U15-XC1),9.699999,7.279999,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,287,97,C90,2,Surface mount,GND,9.699999,7.919999,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,288,98,C91,,Paste aperture,,12.499999,6.254999,270.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,289,98,C91,,Paste aperture,,12.499999,6.944999,270.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,290,98,C91,1,Surface mount,Net-(U15-XC2),12.499999,6.279999,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,291,98,C91,2,Surface mount,GND,12.499999,6.919999,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,292,99,C92,,Paste aperture,,3.954999,4.244999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,293,99,C92,,Paste aperture,,4.644999,4.244999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,294,99,C92,1,Surface mount,Net-(U15-DEC1),3.979999,4.244999,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,295,99,C92,2,Surface mount,GND,4.619999,4.244999,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,296,100,C93,1,Surface mount,'+1V8,1.699999,13.319999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,297,100,C93,2,Surface mount,GND,1.699999,14.279999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,298,101,C94,,Paste aperture,,9.699999,11.954999,270.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,299,101,C94,,Paste aperture,,9.699999,12.644999,270.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,300,101,C94,1,Surface mount,'+1V8,9.699999,11.979999,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,301,101,C94,2,Surface mount,GND,9.699999,12.619999,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,302,102,C95,1,Surface mount,'+1V8,3.779999,15.499999,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,303,102,C95,2,Surface mount,GND,2.819999,15.499999,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,304,103,C96,,Paste aperture,,1.799999,15.154999,270.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,305,103,C96,,Paste aperture,,1.799999,15.844999,270.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,306,103,C96,1,Surface mount,'+1V8,1.799999,15.179999,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,307,103,C96,2,Surface mount,GND,1.799999,15.819999,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,308,104,C97,,Paste aperture,,0.699999,14.754999,270.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,309,104,C97,,Paste aperture,,0.699999,15.444999,270.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,310,104,C97,1,Surface mount,'+1V8,0.699999,14.779999,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,311,104,C97,2,Surface mount,GND,0.699999,15.419999,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,312,105,C98,1,Surface mount,Net-(U15-DEC4),5.544999,4.144999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,313,105,C98,2,Surface mount,GND,6.504999,4.144999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+radio-logic,V1,314,106,C99,,Paste aperture,,7.299999,7.449999,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,315,106,C99,,Paste aperture,,7.299999,8.139999,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,316,106,C99,1,Surface mount,Net-(U15-DEC3),7.299999,7.474999,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,317,106,C99,2,Surface mount,GND,7.299999,8.114999,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,318,107,D1,1,Surface mount,Net-(D1-K),11.173999,32.194999,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.59,0.64,0,0,0.1475,No,No
+radio-logic,V1,319,107,D1,2,Surface mount,Net-(D1-A),10.203999,32.194999,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.59,0.64,0,0,0.1475,No,No
+radio-logic,V1,320,108,D2,1,Surface mount,/Stimulation supply/STIM_POS_12V,17.999999,9.549999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.45,0,0,0.1125,No,No
+radio-logic,V1,321,108,D2,2,Surface mount,Net-(D2-A),17.999999,7.449999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.45,0,0,0.1125,No,No
+radio-logic,V1,322,109,D3,1,Surface mount,Net-(D3-K),3.199999,15.249999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.45,0,0,0.1125,No,No
+radio-logic,V1,323,109,D3,2,Surface mount,/Stimulation supply/STIM_NEG_12V,3.199999,13.149999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.45,0,0,0.1125,No,No
+radio-logic,V1,324,110,FB1,1,Surface mount,Net-(U10F-VCCADC_0),9.063999,30.494999,180.0,Back,B.Cu,Back,Back,,,Rectangle,0.25,0.3,0,0,,No,No
+radio-logic,V1,325,110,FB1,2,Surface mount,'+1V8,8.513999,30.494999,180.0,Back,B.Cu,Back,Back,,,Rectangle,0.25,0.3,0,0,,No,No
+radio-logic,V1,326,111,FB2,1,Surface mount,GNDADC,10.788999,30.369999,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.25,0.3,0,0,,No,No
+radio-logic,V1,327,111,FB2,2,Surface mount,GND,10.788999,29.819999,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.25,0.3,0,0,,No,No
+radio-logic,V1,328,112,J1,1,Surface mount,/Cable socket/CABLE_VREF,15.968,6.475,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+radio-logic,V1,329,112,J1,10,Surface mount,GND,17.768,5.25,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1,0,0,,No,No
+radio-logic,V1,330,112,J1,11,Surface mount,CABLE_CMDSYNC_N,17.968,6.475,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+radio-logic,V1,331,112,J1,12,Surface mount,CABLE_SYNC_P,18.168,5.25,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1,0,0,,No,No
+radio-logic,V1,332,112,J1,13,Surface mount,GND,18.368,6.475,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+radio-logic,V1,333,112,J1,14,Surface mount,CABLE_SYNC_N,18.568,5.25,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1,0,0,,No,No
+radio-logic,V1,334,112,J1,15,Surface mount,FPGA_TDI,18.768,6.475,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+radio-logic,V1,335,112,J1,16,Surface mount,GND,18.968,5.25,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1,0,0,,No,No
+radio-logic,V1,336,112,J1,17,Surface mount,FPGA_TCK,19.168,6.475,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+radio-logic,V1,337,112,J1,18,Surface mount,FPGA_TDO,19.368,5.25,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1,0,0,,No,No
+radio-logic,V1,338,112,J1,19,Surface mount,CABLE_5V,19.568,6.475,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+radio-logic,V1,339,112,J1,2,Surface mount,FPGA_TMS,16.168,5.25,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1,0,0,,No,No
+radio-logic,V1,340,112,J1,3,Surface mount,GTP_TX0_N,16.368,6.475,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+radio-logic,V1,341,112,J1,4,Surface mount,GND,16.568,5.25,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1,0,0,,No,No
+radio-logic,V1,342,112,J1,5,Surface mount,GTP_TX0_P,16.768,6.475,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+radio-logic,V1,343,112,J1,6,Surface mount,CABLE_CLK_P,16.968,5.25,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1,0,0,,No,No
+radio-logic,V1,344,112,J1,7,Surface mount,GND,17.168,6.475,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+radio-logic,V1,345,112,J1,8,Surface mount,CABLE_CLK_N,17.368,5.25,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1,0,0,,No,No
+radio-logic,V1,346,112,J1,9,Surface mount,CABLE_CMDSYNC_P,17.568,6.475,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+radio-logic,V1,347,112,J1,SH,Plated through hole,GND,14.668,1.7,180.0,Front and back,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu,Front and back,,0.65,1.7,Oval,1.5,2.55,0,0,,No,No
+radio-logic,V1,348,112,J1,SH,Plated through hole,GND,14.668,5.06,180.0,Front and back,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu,Front and back,,0.65,1.7,Oval,1.5,2.55,0,0,,No,No
+radio-logic,V1,349,112,J1,SH,Plated through hole,GND,20.868,1.7,180.0,Front and back,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu,Front and back,,0.65,1.7,Oval,1.5,2.55,0,0,,No,No
+radio-logic,V1,350,112,J1,SH,Plated through hole,GND,20.868,5.06,180.0,Front and back,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu,Front and back,,0.65,1.7,Oval,1.5,2.55,0,0,,No,No
+radio-logic,V1,351,113,J2,1,Surface mount,V1P8_CARD_A,4.38396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,352,113,J2,10,Surface mount,GND,5.98396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,353,113,J2,11,Surface mount,FE_RESET,6.38396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,354,113,J2,12,Surface mount,A_a_D3,6.38396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,355,113,J2,13,Surface mount,A_a_D4,6.78396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,356,113,J2,14,Surface mount,A_SPI_CLK,6.78396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,357,113,J2,15,Surface mount,GND,7.18396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,358,113,J2,16,Surface mount,GND,7.18396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,359,113,J2,17,Surface mount,A_SPI_LATCH,7.58396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,360,113,J2,18,Surface mount,GND,7.58396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,361,113,J2,19,Surface mount,STIM_START,7.98396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,362,113,J2,2,Surface mount,V1P8_CARD_A,4.38396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,363,113,J2,20,Surface mount,A_a_SPI_DINL,7.98396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,364,113,J2,21,Surface mount,A_a_SPI_DINR,8.38396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,365,113,J2,22,Surface mount,A_a_SYNC,8.38396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,366,113,J2,23,Surface mount,GND,8.78396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,367,113,J2,24,Surface mount,GND,8.78396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,368,113,J2,25,Surface mount,A_a_CLK32,9.18396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,369,113,J2,26,Surface mount,GND,9.18396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,370,113,J2,27,Surface mount,STIM_CLK,9.58396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,371,113,J2,28,Surface mount,A_a_D6,9.58396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,372,113,J2,29,Surface mount,STIM_EN,9.98396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,373,113,J2,3,Surface mount,GND,4.78396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,374,113,J2,30,Surface mount,A_a_D5,9.98396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,375,113,J2,31,Surface mount,STIM_CHB,10.38396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,376,113,J2,32,Surface mount,A_CARD_EN,10.38396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,377,113,J2,33,Surface mount,VDD10,10.78396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,378,113,J2,34,Surface mount,VSS10,10.78396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,379,113,J2,35,Surface mount,A_CARD_PRESENT_N,11.18396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,380,113,J2,36,Surface mount,unconnected-(J2-Pad36),11.18396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,381,113,J2,37,Surface mount,unconnected-(J2-Pad37),11.58396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,382,113,J2,38,Surface mount,unconnected-(J2-Pad38),11.58396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,383,113,J2,39,Surface mount,A_CARD_PG,11.98396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,384,113,J2,4,Surface mount,GND,4.78396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,385,113,J2,40,Surface mount,GND,11.98396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,386,113,J2,41,Surface mount,A_a_D7,12.38396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,387,113,J2,42,Surface mount,unconnected-(J2-Pad42),12.38396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,388,113,J2,43,Surface mount,A_a_D8,12.78396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,389,113,J2,44,Surface mount,A_a_READ,12.78396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,390,113,J2,45,Surface mount,GND,13.18396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,391,113,J2,46,Surface mount,A_b_D2,13.18396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,392,113,J2,47,Surface mount,GND,13.58396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,393,113,J2,48,Surface mount,GND,13.58396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,394,113,J2,49,Surface mount,A_b_D4,13.98396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,395,113,J2,5,Surface mount,CHIP_RESET,5.18396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,396,113,J2,50,Surface mount,A_b_D1,13.98396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,397,113,J2,51,Surface mount,A_b_D3,14.38396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,398,113,J2,52,Surface mount,A_b_SPI_DINL,14.38396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,399,113,J2,53,Surface mount,GND,14.78396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,400,113,J2,54,Surface mount,A_b_SPI_DINR,14.78396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,401,113,J2,55,Surface mount,GND,15.18396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,402,113,J2,56,Surface mount,GND,15.18396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,403,113,J2,57,Surface mount,A_b_CLK32,15.58396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,404,113,J2,58,Surface mount,A_b_SYNC,15.58396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,405,113,J2,59,Surface mount,A_b_D5,15.98396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,406,113,J2,6,Surface mount,A_a_D1,5.18396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,407,113,J2,60,Surface mount,A_b_D6,15.98396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,408,113,J2,61,Surface mount,GND,16.38396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,409,113,J2,62,Surface mount,GND,16.38396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,410,113,J2,63,Surface mount,A_b_D8,16.78396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,411,113,J2,64,Surface mount,A_b_D7,16.78396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,412,113,J2,65,Surface mount,A_CLKH,17.18396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,413,113,J2,66,Surface mount,A_b_READ,17.18396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,414,113,J2,67,Surface mount,GND,17.58396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,415,113,J2,68,Surface mount,GND,17.58396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,416,113,J2,69,Surface mount,V1P8_CARD_A,17.98396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,417,113,J2,7,Surface mount,IMP_TEST,5.58396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,418,113,J2,70,Surface mount,V1P8_CARD_A,17.98396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,419,113,J2,8,Surface mount,A_a_D2,5.58396,17.02,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,420,113,J2,9,Surface mount,GND,5.98396,20.1,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,421,114,J3,1,Surface mount,V1P8_CARD_B,17.984136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,422,114,J3,10,Surface mount,GND,16.384136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,423,114,J3,11,Surface mount,FE_RESET,15.984136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,424,114,J3,12,Surface mount,B_a_D3,15.984136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,425,114,J3,13,Surface mount,B_a_D4,15.584136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,426,114,J3,14,Surface mount,B_SPI_CLK,15.584136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,427,114,J3,15,Surface mount,GND,15.184136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,428,114,J3,16,Surface mount,GND,15.184136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,429,114,J3,17,Surface mount,B_SPI_LATCH,14.784136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,430,114,J3,18,Surface mount,GND,14.784136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,431,114,J3,19,Surface mount,STIM_START,14.384136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,432,114,J3,2,Surface mount,V1P8_CARD_B,17.984136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,433,114,J3,20,Surface mount,B_a_SPI_DINL,14.384136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,434,114,J3,21,Surface mount,B_a_SPI_DINR,13.984136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,435,114,J3,22,Surface mount,B_a_SYNC,13.984136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,436,114,J3,23,Surface mount,GND,13.584136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,437,114,J3,24,Surface mount,GND,13.584136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,438,114,J3,25,Surface mount,B_a_CLK32,13.184136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,439,114,J3,26,Surface mount,GND,13.184136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,440,114,J3,27,Surface mount,STIM_CLK,12.784136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,441,114,J3,28,Surface mount,B_a_D6,12.784136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,442,114,J3,29,Surface mount,STIM_EN,12.384136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,443,114,J3,3,Surface mount,GND,17.584136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,444,114,J3,30,Surface mount,B_a_D5,12.384136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,445,114,J3,31,Surface mount,STIM_CHB,11.984136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,446,114,J3,32,Surface mount,B_CARD_EN,11.984136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,447,114,J3,33,Surface mount,VDD10,11.584136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,448,114,J3,34,Surface mount,VSS10,11.584136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,449,114,J3,35,Surface mount,B_CARD_PRESENT_N,11.184136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,450,114,J3,36,Surface mount,unconnected-(J3-Pad36),11.184136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,451,114,J3,37,Surface mount,unconnected-(J3-Pad37),10.784136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,452,114,J3,38,Surface mount,unconnected-(J3-Pad38),10.784136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,453,114,J3,39,Surface mount,B_CARD_PG,10.384136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,454,114,J3,4,Surface mount,GND,17.584136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,455,114,J3,40,Surface mount,GND,10.384136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,456,114,J3,41,Surface mount,B_a_D7,9.984136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,457,114,J3,42,Surface mount,unconnected-(J3-Pad42),9.984136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,458,114,J3,43,Surface mount,B_a_D8,9.584136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,459,114,J3,44,Surface mount,B_a_READ,9.584136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,460,114,J3,45,Surface mount,GND,9.184136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,461,114,J3,46,Surface mount,B_b_D2,9.184136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,462,114,J3,47,Surface mount,GND,8.784136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,463,114,J3,48,Surface mount,GND,8.784136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,464,114,J3,49,Surface mount,B_b_D4,8.384136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,465,114,J3,5,Surface mount,CHIP_RESET,17.184136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,466,114,J3,50,Surface mount,B_b_D1,8.384136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,467,114,J3,51,Surface mount,B_b_D3,7.984136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,468,114,J3,52,Surface mount,B_b_SPI_DINL,7.984136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,469,114,J3,53,Surface mount,GND,7.584136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,470,114,J3,54,Surface mount,B_b_SPI_DINR,7.584136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,471,114,J3,55,Surface mount,GND,7.184136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,472,114,J3,56,Surface mount,GND,7.184136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,473,114,J3,57,Surface mount,B_b_CLK32,6.784136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,474,114,J3,58,Surface mount,B_b_SYNC,6.784136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,475,114,J3,59,Surface mount,B_b_D5,6.384136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,476,114,J3,6,Surface mount,B_a_D1,17.184136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,477,114,J3,60,Surface mount,B_b_D6,6.384136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,478,114,J3,61,Surface mount,GND,5.984136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,479,114,J3,62,Surface mount,GND,5.984136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,480,114,J3,63,Surface mount,B_b_D8,5.584136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,481,114,J3,64,Surface mount,B_b_D7,5.584136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,482,114,J3,65,Surface mount,B_CLKH,5.184136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,483,114,J3,66,Surface mount,B_b_READ,5.184136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,484,114,J3,67,Surface mount,GND,4.784136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,485,114,J3,68,Surface mount,GND,4.784136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,486,114,J3,69,Surface mount,V1P8_CARD_B,4.384136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,487,114,J3,7,Surface mount,IMP_TEST,16.784136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,488,114,J3,70,Surface mount,V1P8_CARD_B,4.384136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,489,114,J3,8,Surface mount,B_a_D2,16.784136,17.02,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,490,114,J3,9,Surface mount,GND,16.384136,20.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+radio-logic,V1,491,115,J4,1,Surface mount,VCELL,5.45,10.1,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,1.55,0,0,0.15,No,No
+radio-logic,V1,492,115,J4,2,Surface mount,VCELL,5.45,9.1,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,1.55,0,0,0.15,No,No
+radio-logic,V1,493,115,J4,3,Surface mount,GND,5.45,8.1,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,1.55,0,0,0.15,No,No
+radio-logic,V1,494,115,J4,4,Surface mount,GND,5.45,7.1,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,1.55,0,0,0.15,No,No
+radio-logic,V1,495,115,J4,MP,Surface mount,GND,1.575,5.8,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.2,1.8,0,0,0.25,No,No
+radio-logic,V1,496,115,J4,MP,Surface mount,GND,1.575,11.4,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.2,1.8,0,0,0.25,No,No
+radio-logic,V1,497,116,L1,1,Surface mount,Net-(U2-SW),4.899999,26.319999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.55,1.6,0,0,0.1375,No,No
+radio-logic,V1,498,116,L1,2,Surface mount,'+1V0,4.899999,24.869999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.55,1.6,0,0,0.1375,No,No
+radio-logic,V1,499,117,L2,1,Surface mount,Net-(U3-SW),17.278999,32.219999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.55,1.6,0,0,0.1375,No,No
+radio-logic,V1,500,117,L2,2,Surface mount,'+1V8,17.278999,30.769999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.55,1.6,0,0,0.1375,No,No
+radio-logic,V1,501,118,L3,1,Surface mount,Net-(U15-ANT),10.499999,3.184999,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.59,0.64,0,0,0.1475,No,No
+radio-logic,V1,502,118,L3,2,Surface mount,Net-(AE1-FEED),10.499999,2.214999,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.59,0.64,0,0,0.1475,No,No
+radio-logic,V1,503,119,L4,1,Surface mount,VSYS,14.224999,10.599999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.55,1.6,0,0,0.1375,No,No
+radio-logic,V1,504,119,L4,2,Surface mount,Net-(D2-A),12.774999,10.599999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.55,1.6,0,0,0.1375,No,No
+radio-logic,V1,505,120,L5,1,Surface mount,Net-(D3-K),6.224999,14.399999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.55,1.6,0,0,0.1375,No,No
+radio-logic,V1,506,120,L5,2,Surface mount,GND,4.774999,14.399999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.55,1.6,0,0,0.1375,No,No
+radio-logic,V1,507,121,Q1,1,Surface mount,/FPGA I{slash}O and clocks/FPGA_LED,3.024999,30.644999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.4,0.25,0,0,0.05,No,No
+radio-logic,V1,508,121,Q1,2,Surface mount,GND,2.574999,30.644999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.4,0.25,0,0,0.05,No,No
+radio-logic,V1,509,121,Q1,3,Surface mount,Net-(D1-K),2.799999,31.344999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.4,0.7,0,0,0.05,No,No
+radio-logic,V1,510,122,R1,,Paste aperture,,17.254999,0.699999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,511,122,R1,,Paste aperture,,17.944999,0.699999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,512,122,R1,1,Surface mount,CABLE_5V,17.279999,0.699999,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,513,122,R1,2,Surface mount,Net-(U1-PR1),17.919999,0.699999,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,514,123,R10,,Paste aperture,,17.017498,28.849998,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,515,123,R10,,Paste aperture,,17.707498,28.849998,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,516,123,R10,1,Surface mount,VSYS,17.042498,28.849998,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,517,123,R10,2,Surface mount,Net-(U3-EN),17.682498,28.849998,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,518,124,R11,,Paste aperture,,21.178999,21.349999,90.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,519,124,R11,,Paste aperture,,21.178999,22.039999,90.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,520,124,R11,1,Surface mount,MGTAVCC,21.178999,22.014999,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,521,124,R11,2,Surface mount,Net-(U5-FB),21.178999,21.374999,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,522,125,R12,,Paste aperture,,20.813959,20.524999,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,523,125,R12,,Paste aperture,,21.503959,20.524999,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,524,125,R12,1,Surface mount,Net-(U5-FB),20.838959,20.524999,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,525,125,R12,2,Surface mount,GND,21.478959,20.524999,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,526,126,R13,,Paste aperture,,16.554999,15.699999,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,527,126,R13,,Paste aperture,,17.244999,15.699999,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,528,126,R13,1,Surface mount,GT_EN,16.579999,15.699999,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,529,126,R13,2,Surface mount,GND,17.219999,15.699999,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,530,127,R14,,Paste aperture,,20.778999,23.749999,90.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,531,127,R14,,Paste aperture,,20.778999,24.439999,90.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,532,127,R14,1,Surface mount,MGTAVTT,20.778999,24.414999,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,533,127,R14,2,Surface mount,GT_PG,20.778999,23.774999,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,534,128,R2,,Paste aperture,,18.754999,0.699999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,535,128,R2,,Paste aperture,,19.444999,0.699999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,536,128,R2,1,Surface mount,Net-(U1-PR1),18.779999,0.699999,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,537,128,R2,2,Surface mount,GND,19.419999,0.699999,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,538,129,R20,,Paste aperture,,12.643999,30.094999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,539,129,R20,,Paste aperture,,13.333999,30.094999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,540,129,R20,1,Surface mount,Net-(U10D-MGTRREF_216),12.668999,30.094999,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,541,129,R20,2,Surface mount,MGTAVTT,13.308999,30.094999,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,542,130,R21,,Paste aperture,,18.433999,24.294999,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,543,130,R21,,Paste aperture,,19.123999,24.294999,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,544,130,R21,1,Surface mount,/FPGA configuration/FPGA_DONE,18.458999,24.294999,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,545,130,R21,2,Surface mount,'+1V5,19.098999,24.294999,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,546,131,R22,,Paste aperture,,3.854999,21.994999,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,547,131,R22,,Paste aperture,,4.544999,21.994999,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,548,131,R22,1,Surface mount,/FPGA configuration/FPGA_INIT_B,3.879999,21.994999,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,549,131,R22,2,Surface mount,'+1V5,4.519999,21.994999,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,550,132,R23,,Paste aperture,,19.978999,23.749999,270.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,551,132,R23,,Paste aperture,,19.978999,24.439999,270.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,552,132,R23,1,Surface mount,/FPGA configuration/FPGA_PROGRAM_B,19.978999,23.774999,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,553,132,R23,2,Surface mount,'+1V5,19.978999,24.414999,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,554,133,R24,,Paste aperture,,3.891999,31.127499,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,555,133,R24,,Paste aperture,,3.891999,31.817499,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,556,133,R24,1,Surface mount,/FPGA configuration/FPGA_CCLK,3.891999,31.152499,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,557,133,R24,2,Surface mount,'+1V5,3.891999,31.792499,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,558,134,R25,,Paste aperture,,6.541999,25.502499,90.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,559,134,R25,,Paste aperture,,6.541999,26.192499,90.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,560,134,R25,1,Surface mount,FPGA_SPI_CS_N,6.541999,26.167499,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,561,134,R25,2,Surface mount,'+1V5,6.541999,25.527499,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,562,135,R26,,Paste aperture,,2.396999,31.097499,180.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,563,135,R26,,Paste aperture,,3.086999,31.097499,180.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,564,135,R26,1,Surface mount,FPGA_SPI_MOSI,3.061999,31.097499,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,565,135,R26,2,Surface mount,'+1V5,2.421999,31.097499,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,566,136,R27,,Paste aperture,,1.591999,31.102499,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,567,136,R27,,Paste aperture,,1.591999,31.792499,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,568,136,R27,1,Surface mount,FPGA_SPI_MISO,1.591999,31.127499,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,569,136,R27,2,Surface mount,GND,1.591999,31.767499,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,570,137,R28,,Paste aperture,,0.854999,26.394999,180.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,571,137,R28,,Paste aperture,,1.544999,26.394999,180.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,572,137,R28,1,Surface mount,/FPGA configuration/FLASH_SCK,1.519999,26.394999,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,573,137,R28,2,Surface mount,GND,0.879999,26.394999,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,574,138,R29,,Paste aperture,,3.449998,21.477498,90.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,575,138,R29,,Paste aperture,,3.449998,22.167498,90.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,576,138,R29,1,Surface mount,/FPGA configuration/FLASH_CS_N,3.449998,22.142498,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,577,138,R29,2,Surface mount,'+1V8,3.449998,21.502498,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,578,139,R3,,Paste aperture,,1.299999,19.079999,270.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,579,139,R3,,Paste aperture,,1.299999,19.769999,270.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,580,139,R3,1,Surface mount,PWR_FROM_CABLE,1.299999,19.104999,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,581,139,R3,2,Surface mount,'+1V5,1.299999,19.744999,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,582,140,R30,,Paste aperture,,1.499999,27.249999,270.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,583,140,R30,,Paste aperture,,1.499999,27.939999,270.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,584,140,R30,1,Surface mount,/FPGA configuration/FLASH_SI,1.499999,27.274999,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,585,140,R30,2,Surface mount,'+1V8,1.499999,27.914999,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,586,141,R31,,Paste aperture,,6.404998,24.522498,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,587,141,R31,,Paste aperture,,7.094998,24.522498,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,588,141,R31,1,Surface mount,/FPGA configuration/FLASH_SO,6.429998,24.522498,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,589,141,R31,2,Surface mount,GND,7.069998,24.522498,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,590,142,R32,,Paste aperture,,0.699999,27.249999,270.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,591,142,R32,,Paste aperture,,0.699999,27.939999,270.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,592,142,R32,1,Surface mount,Net-(U11-WP#_{slash}_DQ2),0.699999,27.274999,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,593,142,R32,2,Surface mount,'+1V8,0.699999,27.914999,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,594,143,R33,,Paste aperture,,2.254999,29.794999,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,595,143,R33,,Paste aperture,,2.944999,29.794999,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,596,143,R33,1,Surface mount,Net-(U11-HOLD#_{slash}_DQ3),2.279999,29.794999,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,597,143,R33,2,Surface mount,'+1V8,2.919999,29.794999,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,598,144,R34,,Paste aperture,,5.399999,24.949999,90.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,599,144,R34,,Paste aperture,,5.399999,25.639999,90.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,600,144,R34,1,Surface mount,/FPGA I{slash}O and clocks/FPGA_PUDC_B,5.399999,25.614999,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,601,144,R34,2,Surface mount,'+1V5,5.399999,24.974999,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,602,145,R35,,Paste aperture,,8.543999,32.194999,180.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,603,145,R35,,Paste aperture,,9.233999,32.194999,180.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,604,145,R35,1,Surface mount,Net-(D1-A),9.208999,32.194999,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,605,145,R35,2,Surface mount,VSYS,8.568999,32.194999,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,606,146,R36,,Paste aperture,,6.343999,31.994999,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,607,146,R36,,Paste aperture,,7.033999,31.994999,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,608,146,R36,1,Surface mount,/FPGA I{slash}O and clocks/FPGA_LED,6.368999,31.994999,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,609,146,R36,2,Surface mount,GND,7.008999,31.994999,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,610,147,R37,,Paste aperture,,15.999999,7.854999,270.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,611,147,R37,,Paste aperture,,15.999999,8.544999,270.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,612,147,R37,1,Surface mount,/Cable socket/CABLE_VREF,15.999999,7.879999,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,613,147,R37,2,Surface mount,'+1V5,15.999999,8.519999,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,614,148,R38,,Paste aperture,,12.954999,11.599999,180.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,615,148,R38,,Paste aperture,,13.644999,11.599999,180.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,616,148,R38,1,Surface mount,CABLE_CLK_P,13.619999,11.599999,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,617,148,R38,2,Surface mount,CABLE_CLK_N,12.979999,11.599999,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,618,149,R39,,Paste aperture,,13.154999,15.599999,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,619,149,R39,,Paste aperture,,13.844999,15.599999,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,620,149,R39,1,Surface mount,CABLE_CMDSYNC_P,13.179999,15.599999,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,621,149,R39,2,Surface mount,CABLE_CMDSYNC_N,13.819999,15.599999,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,622,150,R4,,Paste aperture,,15.199999,7.854999,270.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,623,150,R4,,Paste aperture,,15.199999,8.544999,270.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,624,150,R4,1,Surface mount,CABLE_5V,15.199999,7.879999,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,625,150,R4,2,Surface mount,CABLE_PRESENT,15.199999,8.519999,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,626,151,R40,,Paste aperture,,14.554999,9.499999,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,627,151,R40,,Paste aperture,,15.244999,9.499999,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,628,151,R40,1,Surface mount,CABLE_SYNC_P,14.579999,9.499999,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,629,151,R40,2,Surface mount,CABLE_SYNC_N,15.219999,9.499999,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,630,152,R41,,Paste aperture,,19.733999,25.294999,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,631,152,R41,,Paste aperture,,20.423999,25.294999,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,632,152,R41,1,Surface mount,A_CARD_PRESENT_N,19.758999,25.294999,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,633,152,R41,2,Surface mount,'+1V5,20.398999,25.294999,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,634,153,R42,,Paste aperture,,19.958959,20.079999,90.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,635,153,R42,,Paste aperture,,19.958959,20.769999,90.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,636,153,R42,1,Surface mount,A_CARD_PG,19.958959,20.744999,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,637,153,R42,2,Surface mount,'+1V5,19.958959,20.104999,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,638,154,R43,,Paste aperture,,10.254999,15.699999,180.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,639,154,R43,,Paste aperture,,10.944999,15.699999,180.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,640,154,R43,1,Surface mount,A_CARD_EN,10.919999,15.699999,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,641,154,R43,2,Surface mount,GND,10.279999,15.699999,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,642,155,R44,,Paste aperture,,11.899999,14.954999,90.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,643,155,R44,,Paste aperture,,11.899999,15.644999,90.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,644,155,R44,1,Surface mount,STIM_EN,11.899999,15.619999,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,645,155,R44,2,Surface mount,GND,11.899999,14.979999,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,646,156,R45,,Paste aperture,,19.958959,18.579999,90.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,647,156,R45,,Paste aperture,,19.958959,19.269999,90.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,648,156,R45,1,Surface mount,B_CARD_PRESENT_N,19.958959,19.244999,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,649,156,R45,2,Surface mount,'+1V5,19.958959,18.604999,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,650,157,R46,,Paste aperture,,16.134,31.994999,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,651,157,R46,,Paste aperture,,16.824,31.994999,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,652,157,R46,1,Surface mount,B_CARD_PG,16.159,31.994999,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,653,157,R46,2,Surface mount,'+1V5,16.799,31.994999,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,654,158,R47,,Paste aperture,,14.654999,15.699999,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,655,158,R47,,Paste aperture,,15.344999,15.699999,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,656,158,R47,1,Surface mount,B_CARD_EN,14.679999,15.699999,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,657,158,R47,2,Surface mount,GND,15.319999,15.699999,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,658,159,R48,,Paste aperture,,10.499999,11.954999,270.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,659,159,R48,,Paste aperture,,10.499999,12.644999,270.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,660,159,R48,1,Surface mount,/Radio/CELL_SENSE,10.499999,11.979999,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,661,159,R48,2,Surface mount,VCELL,10.499999,12.619999,270.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,662,160,R49,,Paste aperture,,11.854999,9.899999,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,663,160,R49,,Paste aperture,,12.544999,9.899999,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,664,160,R49,1,Surface mount,/Radio/CELL_SENSE,11.879999,9.899999,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,665,160,R49,2,Surface mount,GND,12.519999,9.899999,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,666,161,R5,,Paste aperture,,12.199999,13.454999,90.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,667,161,R5,,Paste aperture,,12.199999,14.144999,90.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,668,161,R5,1,Surface mount,CABLE_PRESENT,12.199999,14.119999,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,669,161,R5,2,Surface mount,GND,12.199999,13.479999,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,670,162,R50,,Paste aperture,,8.754999,15.699999,180.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,671,162,R50,,Paste aperture,,9.444999,15.699999,180.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,672,162,R50,1,Surface mount,STIM_START,9.419999,15.699999,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,673,162,R50,2,Surface mount,GND,8.779999,15.699999,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,674,163,R51,,Paste aperture,,10.354999,14.899999,180.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,675,163,R51,,Paste aperture,,11.044999,14.899999,180.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,676,163,R51,1,Surface mount,STIM_CHB,11.019999,14.899999,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,677,163,R51,2,Surface mount,GND,10.379999,14.899999,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,678,164,R52,,Paste aperture,,18.999999,14.854999,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,679,164,R52,,Paste aperture,,18.999999,15.544999,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,680,164,R52,1,Surface mount,STIM_PWR_EN,18.999999,14.879999,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,681,164,R52,2,Surface mount,GND,18.999999,15.519999,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,682,165,R53,,Paste aperture,,12.679998,10.784998,180.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,683,165,R53,,Paste aperture,,13.369998,10.784998,180.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,684,165,R53,1,Surface mount,VSYS,13.344998,10.784998,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,685,165,R53,2,Surface mount,Net-(U16-VIN),12.704998,10.784998,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,686,166,R54,1,Surface mount,/Stimulation supply/STIM_POS_12V,16.289999,14.899999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+radio-logic,V1,687,166,R54,2,Surface mount,Net-(U16-FBP),17.309999,14.899999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+radio-logic,V1,688,167,R55,1,Surface mount,Net-(U16-FBP),16.346665,12.723332,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+radio-logic,V1,689,167,R55,2,Surface mount,GND,15.326665,12.723332,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+radio-logic,V1,690,168,R56,1,Surface mount,/Stimulation supply/STIM_NEG_12V,13.578331,8.949165,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+radio-logic,V1,691,168,R56,2,Surface mount,Net-(U16-FBN),12.558331,8.949165,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+radio-logic,V1,692,169,R57,1,Surface mount,Net-(U16-FBN),1.654998,14.217498,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+radio-logic,V1,693,169,R57,2,Surface mount,Net-(U16-VREF),1.654998,13.197498,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+radio-logic,V1,694,170,R58,1,Surface mount,Net-(U17-SET),20.099998,15.754998,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+radio-logic,V1,695,170,R58,2,Surface mount,GND,20.099998,16.774998,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+radio-logic,V1,696,171,R59,1,Surface mount,Net-(U18-SET),12.074998,2.962498,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+radio-logic,V1,697,171,R59,2,Surface mount,GND,13.094998,2.962498,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+radio-logic,V1,698,172,R6,,Paste aperture,,6.562498,21.466248,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,699,172,R6,,Paste aperture,,6.562498,22.156248,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,700,172,R6,1,Surface mount,'+1V0,6.562498,21.491248,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,701,172,R6,2,Surface mount,Net-(U2-FB),6.562498,22.131248,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,702,173,R7,,Paste aperture,,6.574998,22.999998,90.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,703,173,R7,,Paste aperture,,6.574998,23.689998,90.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,704,173,R7,1,Surface mount,Net-(U2-FB),6.574998,23.664998,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,705,173,R7,2,Surface mount,GND,6.574998,23.024998,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,706,174,R8,,Paste aperture,,18.977498,26.974998,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,707,174,R8,,Paste aperture,,19.667498,26.974998,0.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,708,174,R8,1,Surface mount,'+1V8,19.002498,26.974998,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,709,174,R8,2,Surface mount,Net-(U3-FB),19.642498,26.974998,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,710,175,R9,,Paste aperture,,18.179164,27.129998,90.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,711,175,R9,,Paste aperture,,18.179164,27.819998,90.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,712,175,R9,1,Surface mount,Net-(U3-FB),18.179164,27.794998,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,713,175,R9,2,Surface mount,GND,18.179164,27.154998,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+radio-logic,V1,714,176,TP1,1,Surface mount,/FPGA configuration/FPGA_DONE,17.578999,22.794999,0.0,Front,F.Cu,Front,,,,Circle,1,1,0,0,,No,No
+radio-logic,V1,715,177,TP10,1,Surface mount,VDD10,20.399999,13.299999,0.0,Back,B.Cu,Back,,,,Circle,1,1,0,0,,No,No
+radio-logic,V1,716,178,TP11,1,Surface mount,VSS10,17.299999,5.799999,0.0,Back,B.Cu,Back,,,,Circle,1,1,0,0,,No,No
+radio-logic,V1,717,179,TP2,1,Surface mount,/FPGA configuration/FPGA_INIT_B,1.699999,21.294999,0.0,Front,F.Cu,Front,,,,Circle,1,1,0,0,,No,No
+radio-logic,V1,718,180,TP3,1,Surface mount,/FPGA configuration/FPGA_PROGRAM_B,19.678999,22.294999,0.0,Front,F.Cu,Front,,,,Circle,1,1,0,0,,No,No
+radio-logic,V1,719,181,TP4,1,Surface mount,/FPGA I{slash}O and clocks/FPGA_TP,6.988999,30.794999,0.0,Back,B.Cu,Back,,,,Circle,1,1,0,0,,No,No
+radio-logic,V1,720,182,TP5,1,Surface mount,Net-(U15-SWDCLK),10.399999,10.499999,0.0,Front,F.Cu,Front,,,,Circle,1,1,0,0,,No,No
+radio-logic,V1,721,183,TP6,1,Surface mount,Net-(U15-SWDIO),7.999999,13.899999,0.0,Front,F.Cu,Front,,,,Circle,1,1,0,0,,No,No
+radio-logic,V1,722,184,TP7,1,Surface mount,RADIO_RESET_N,5.399999,14.699999,0.0,Front,F.Cu,Front,,,,Circle,1,1,0,0,,No,No
+radio-logic,V1,723,185,TP8,1,Surface mount,'+1V8,3.299999,13.899999,0.0,Front,F.Cu,Front,,,,Circle,1,1,0,0,,No,No
+radio-logic,V1,724,186,TP9,1,Surface mount,GND,11.199999,8.399999,0.0,Front,F.Cu,Front,,,,Circle,1,1,0,0,,No,No
+radio-logic,V1,725,187,U1,1,Surface mount,GND,0.659999,18.674999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.67,0.3,0,0,0.05,No,No
+radio-logic,V1,726,187,U1,2,Surface mount,VSYS,0.659999,18.174999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.67,0.3,0,0,0.05,No,No
+radio-logic,V1,727,187,U1,3,Surface mount,CABLE_5V,0.659999,17.674999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.67,0.3,0,0,0.05,No,No
+radio-logic,V1,728,187,U1,4,Surface mount,Net-(U1-PR1),0.659999,17.174999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.67,0.3,0,0,0.05,No,No
+radio-logic,V1,729,187,U1,5,Surface mount,CABLE_5V,2.139999,17.174999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.67,0.3,0,0,0.05,No,No
+radio-logic,V1,730,187,U1,6,Surface mount,VCELL,2.139999,17.674999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.67,0.3,0,0,0.05,No,No
+radio-logic,V1,731,187,U1,7,Surface mount,VSYS,2.139999,18.174999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.67,0.3,0,0,0.05,No,No
+radio-logic,V1,732,187,U1,8,Surface mount,PWR_FROM_CABLE,2.139999,18.674999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.67,0.3,0,0,0.05,No,No
+radio-logic,V1,733,188,U10,A1,Surface mount,GND,15.684,30.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,734,188,U10,A10,Surface mount,unconnected-(U10C-MGTREFCLK1N_216-PadA10),11.184,30.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,735,188,U10,A11,Surface mount,GND,10.684,30.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,736,188,U10,A12,Surface mount,GNDADC,10.184,30.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,737,188,U10,A13,Surface mount,GNDADC,9.684,30.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,738,188,U10,A14,Surface mount,unconnected-(U10A-IO_L6P_T0_16-PadA14),9.184,30.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,739,188,U10,A15,Surface mount,unconnected-(U10A-IO_L6N_T0_VREF_16-PadA15),8.684,30.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,740,188,U10,A16,Surface mount,/FPGA I{slash}O and clocks/CLK_8M,8.184,30.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,741,188,U10,A17,Surface mount,/FPGA I{slash}O and clocks/FPGA_LED,7.684,30.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,742,188,U10,A18,Surface mount,/FPGA I{slash}O and clocks/FPGA_TP,7.184,30.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,743,188,U10,A19,Surface mount,GND,6.684,30.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,744,188,U10,A2,Surface mount,unconnected-(U10C-MGTPTXN1_216-PadA2),15.184,30.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,745,188,U10,A3,Surface mount,GND,14.684,30.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,746,188,U10,A4,Surface mount,GND,14.184,30.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,747,188,U10,A5,Surface mount,GND,13.684,30.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,748,188,U10,A6,Surface mount,GND,13.184,30.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,749,188,U10,A7,Surface mount,GND,12.684,30.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,750,188,U10,A8,Surface mount,Net-(U10C-MGTREFCLK0N_216),12.184,30.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,751,188,U10,A9,Surface mount,GND,11.684,30.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,752,188,U10,B1,Surface mount,MGTAVTT,15.684,30.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,753,188,U10,B10,Surface mount,unconnected-(U10C-MGTREFCLK1P_216-PadB10),11.184,30.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,754,188,U10,B11,Surface mount,GND,10.684,30.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,755,188,U10,B12,Surface mount,GNDADC,10.184,30.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,756,188,U10,B13,Surface mount,GNDADC,9.684,30.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,757,188,U10,B14,Surface mount,GND,9.184,30.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,758,188,U10,B15,Surface mount,RADIO_CS_N,8.684,30.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,759,188,U10,B16,Surface mount,RADIO_RESET_N,8.184,30.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,760,188,U10,B17,Surface mount,RADIO_SCK,7.684,30.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,761,188,U10,B18,Surface mount,STIM_PWR_EN,7.184,30.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,762,188,U10,B19,Surface mount,'+1V8,6.684,30.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,763,188,U10,B2,Surface mount,unconnected-(U10C-MGTPTXP1_216-PadB2),15.184,30.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,764,188,U10,B3,Surface mount,GND,14.684,30.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,765,188,U10,B4,Surface mount,GND,14.184,30.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,766,188,U10,B5,Surface mount,GND,13.684,30.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,767,188,U10,B6,Surface mount,GND,13.184,30.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,768,188,U10,B7,Surface mount,GND,12.684,30.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,769,188,U10,B8,Surface mount,Net-(U10C-MGTREFCLK0P_216),12.184,30.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,770,188,U10,B9,Surface mount,GND,11.684,30.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,771,188,U10,C1,Surface mount,MGTAVCC,15.684,29.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,772,188,U10,C10,Surface mount,GND,11.184,29.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,773,188,U10,C11,Surface mount,/FPGA configuration/FPGA_CCLK,10.684,29.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,774,188,U10,C12,Surface mount,GNDADC,10.184,29.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,775,188,U10,C13,Surface mount,Net-(U10F-VCCADC_0),9.684,29.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,776,188,U10,C14,Surface mount,'+1V8,9.184,29.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,777,188,U10,C15,Surface mount,RADIO_MISO,8.684,29.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,778,188,U10,C16,Surface mount,RADIO_READY,8.184,29.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,779,188,U10,C17,Surface mount,RADIO_MOSI,7.684,29.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,780,188,U10,C18,Surface mount,'+1V8,7.184,29.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,781,188,U10,C19,Surface mount,GND,6.684,29.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,782,188,U10,C2,Surface mount,GND,15.184,29.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,783,188,U10,C3,Surface mount,GND,14.684,29.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,784,188,U10,C4,Surface mount,GND,14.184,29.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,785,188,U10,C5,Surface mount,MGTAVTT,13.684,29.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,786,188,U10,C6,Surface mount,GND,13.184,29.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,787,188,U10,C7,Surface mount,Net-(U10D-MGTRREF_216),12.684,29.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,788,188,U10,C8,Surface mount,FPGA_TCK,12.184,29.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,789,188,U10,C9,Surface mount,'+1V8,11.684,29.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,790,188,U10,D1,Surface mount,GTP_TX0_N,15.684,29.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,791,188,U10,D17,Surface mount,unconnected-(U10A-IO_0_14-PadD17),7.684,29.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,792,188,U10,D18,Surface mount,FPGA_SPI_MOSI,7.184,29.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,793,188,U10,D19,Surface mount,FPGA_SPI_MISO,6.684,29.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,794,188,U10,D2,Surface mount,GTP_TX0_P,15.184,29.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,795,188,U10,D3,Surface mount,GND,14.684,29.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,796,188,U10,E1,Surface mount,MGTAVCC,15.684,28.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,797,188,U10,E17,Surface mount,GND,7.684,28.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,798,188,U10,E18,Surface mount,/FPGA I{slash}O and clocks/FPGA_PUDC_B,7.184,28.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,799,188,U10,E19,Surface mount,unconnected-(U10A-IO_L3N_T0_DQS_EMCCLK_14-PadE19),6.684,28.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,800,188,U10,E2,Surface mount,MGTAVTT,15.184,28.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,801,188,U10,E3,Surface mount,GND,14.684,28.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,802,188,U10,F1,Surface mount,GND,15.684,28.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,803,188,U10,F17,Surface mount,'+1V5,7.684,28.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,804,188,U10,F18,Surface mount,unconnected-(U10A-IO_L2N_T0_D03_14-PadF18),7.184,28.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,805,188,U10,F19,Surface mount,GND,6.684,28.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,806,188,U10,F2,Surface mount,GND,15.184,28.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,807,188,U10,F3,Surface mount,MGTAVCC,14.684,28.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,808,188,U10,G1,Surface mount,GND,15.684,27.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,809,188,U10,G10,Surface mount,'+1V0,11.184,27.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,810,188,U10,G11,Surface mount,GND,10.684,27.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,811,188,U10,G12,Surface mount,'+1V5,10.184,27.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,812,188,U10,G13,Surface mount,'+1V8,9.684,27.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,813,188,U10,G17,Surface mount,A_a_SPI_DINR,7.684,27.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,814,188,U10,G18,Surface mount,unconnected-(U10A-IO_L2P_T0_D02_14-PadG18),7.184,27.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,815,188,U10,G19,Surface mount,B_CARD_PG,6.684,27.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,816,188,U10,G2,Surface mount,unconnected-(U10B-IO_L1N_T0_AD4N_35-PadG2),15.184,27.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,817,188,U10,G3,Surface mount,unconnected-(U10B-IO_L1P_T0_AD4P_35-PadG3),14.684,27.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,818,188,U10,G7,Surface mount,MGTAVTT,12.684,27.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,819,188,U10,G8,Surface mount,GND,12.184,27.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,820,188,U10,G9,Surface mount,MGTAVCC,11.684,27.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,821,188,U10,H1,Surface mount,A_CARD_PRESENT_N,15.684,27.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,822,188,U10,H10,Surface mount,'+1V0,11.184,27.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,823,188,U10,H11,Surface mount,GND,10.684,27.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,824,188,U10,H12,Surface mount,GND,10.184,27.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,825,188,U10,H13,Surface mount,'+1V8,9.684,27.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,826,188,U10,H17,Surface mount,A_a_D4,7.684,27.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,827,188,U10,H18,Surface mount,GND,7.184,27.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,828,188,U10,H19,Surface mount,B_a_D7,6.684,27.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,829,188,U10,H2,Surface mount,unconnected-(U10B-IO_L2P_T0_AD12P_35-PadH2),15.184,27.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,830,188,U10,H3,Surface mount,'+1V5,14.684,27.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,831,188,U10,H7,Surface mount,GND,12.684,27.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,832,188,U10,H8,Surface mount,GND,12.184,27.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,833,188,U10,H9,Surface mount,MGTAVCC,11.684,27.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,834,188,U10,J1,Surface mount,B_CARD_PRESENT_N,15.684,26.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,835,188,U10,J10,Surface mount,'+1V0,11.184,26.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,836,188,U10,J11,Surface mount,GND,10.684,26.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,837,188,U10,J12,Surface mount,GND,10.184,26.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,838,188,U10,J13,Surface mount,'+1V8,9.684,26.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,839,188,U10,J17,Surface mount,A_SPI_CLK,7.684,26.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,840,188,U10,J18,Surface mount,B_b_D6,7.184,26.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,841,188,U10,J19,Surface mount,B_a_D8,6.684,26.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,842,188,U10,J2,Surface mount,B_a_SPI_DINR,15.184,26.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,843,188,U10,J3,Surface mount,B_SPI_LATCH,14.684,26.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,844,188,U10,J7,Surface mount,'+1V5,12.684,26.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,845,188,U10,J8,Surface mount,GND,12.184,26.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,846,188,U10,J9,Surface mount,GND,11.684,26.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,847,188,U10,K1,Surface mount,'+1V5,15.684,26.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,848,188,U10,K12,Surface mount,'+1V5,10.184,26.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,849,188,U10,K13,Surface mount,'+1V5,9.684,26.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,850,188,U10,K17,Surface mount,CABLE_CLK_N,7.684,26.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,851,188,U10,K18,Surface mount,CABLE_CMDSYNC_N,7.184,26.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,852,188,U10,K19,Surface mount,FPGA_SPI_CS_N,6.684,26.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,853,188,U10,K2,Surface mount,B_a_SPI_DINL,15.184,26.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,854,188,U10,K3,Surface mount,B_a_D4,14.684,26.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,855,188,U10,K7,Surface mount,'+1V5,12.684,26.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,856,188,U10,K8,Surface mount,GND,12.184,26.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,857,188,U10,L1,Surface mount,A_a_D8,15.684,25.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,858,188,U10,L10,Surface mount,'+1V0,11.184,25.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,859,188,U10,L11,Surface mount,GND,10.684,25.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,860,188,U10,L12,Surface mount,'+1V5,10.184,25.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,861,188,U10,L13,Surface mount,'+1V5,9.684,25.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,862,188,U10,L17,Surface mount,CABLE_CLK_P,7.684,25.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,863,188,U10,L18,Surface mount,CABLE_CMDSYNC_P,7.184,25.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,864,188,U10,L19,Surface mount,GND,6.684,25.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,865,188,U10,L2,Surface mount,A_b_D5,15.184,25.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,866,188,U10,L3,Surface mount,A_b_SYNC,14.684,25.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,867,188,U10,L7,Surface mount,'+1V5,12.684,25.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,868,188,U10,L8,Surface mount,GND,12.184,25.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,869,188,U10,L9,Surface mount,GND,11.684,25.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,870,188,U10,M1,Surface mount,A_b_D4,15.684,25.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,871,188,U10,M10,Surface mount,'+1V0,11.184,25.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,872,188,U10,M11,Surface mount,'+1V0,10.684,25.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,873,188,U10,M12,Surface mount,'+1V5,10.184,25.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,874,188,U10,M13,Surface mount,GND,9.684,25.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,875,188,U10,M17,Surface mount,'+1V5,7.684,25.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,876,188,U10,M18,Surface mount,A_a_CLK32,7.184,25.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,877,188,U10,M19,Surface mount,B_b_SPI_DINL,6.684,25.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,878,188,U10,M2,Surface mount,B_SPI_CLK,15.184,25.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,879,188,U10,M3,Surface mount,A_b_D6,14.684,25.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,880,188,U10,M7,Surface mount,'+1V5,12.684,25.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,881,188,U10,M8,Surface mount,'+1V5,12.184,25.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,882,188,U10,M9,Surface mount,GND,11.684,25.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,883,188,U10,N1,Surface mount,A_b_D3,15.684,24.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,884,188,U10,N10,Surface mount,'+1V0,11.184,24.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,885,188,U10,N11,Surface mount,'+1V0,10.684,24.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,886,188,U10,N12,Surface mount,GND,10.184,24.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,887,188,U10,N13,Surface mount,GND,9.684,24.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,888,188,U10,N17,Surface mount,B_b_CLK32,7.684,24.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,889,188,U10,N18,Surface mount,A_a_D3,7.184,24.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,890,188,U10,N19,Surface mount,A_a_SPI_DINL,6.684,24.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,891,188,U10,N2,Surface mount,B_a_D3,15.184,24.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,892,188,U10,N3,Surface mount,A_b_CLK32,14.684,24.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,893,188,U10,N7,Surface mount,'+1V5,12.684,24.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,894,188,U10,N8,Surface mount,'+1V5,12.184,24.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,895,188,U10,N9,Surface mount,GND,11.684,24.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,896,188,U10,P1,Surface mount,B_a_SYNC,15.684,24.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,897,188,U10,P17,Surface mount,B_b_D7,7.684,24.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,898,188,U10,P18,Surface mount,B_b_D8,7.184,24.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,899,188,U10,P19,Surface mount,CABLE_SYNC_P,6.684,24.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,900,188,U10,P2,Surface mount,GND,15.184,24.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,901,188,U10,P3,Surface mount,A_b_D8,14.684,24.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,902,188,U10,R1,Surface mount,'+1V5,15.684,23.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,903,188,U10,R17,Surface mount,'+1V5,7.684,23.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,904,188,U10,R18,Surface mount,A_a_D2,7.184,23.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,905,188,U10,R19,Surface mount,CABLE_SYNC_N,6.684,23.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,906,188,U10,R2,Surface mount,A_b_D7,15.184,23.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,907,188,U10,R3,Surface mount,B_a_D2,14.684,23.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,908,188,U10,T1,Surface mount,A_b_SPI_DINR,15.684,23.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,909,188,U10,T17,Surface mount,B_CLKH,7.684,23.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,910,188,U10,T18,Surface mount,B_b_READ,7.184,23.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,911,188,U10,T19,Surface mount,GND,6.684,23.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,912,188,U10,T2,Surface mount,A_CLKH,15.184,23.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,913,188,U10,T3,Surface mount,B_a_D1,14.684,23.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,914,188,U10,U1,Surface mount,CHIP_RESET,15.684,22.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,915,188,U10,U10,Surface mount,GND,11.184,22.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,916,188,U10,U11,Surface mount,/FPGA configuration/FPGA_INIT_B,10.684,22.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,917,188,U10,U12,Surface mount,/FPGA configuration/FPGA_DONE,10.184,22.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,918,188,U10,U13,Surface mount,'+1V5,9.684,22.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,919,188,U10,U14,Surface mount,B_CARD_SW,9.184,22.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,920,188,U10,U15,Surface mount,A_a_D5,8.684,22.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,921,188,U10,U16,Surface mount,A_a_D6,8.184,22.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,922,188,U10,U17,Surface mount,B_b_D1,7.684,22.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,923,188,U10,U18,Surface mount,A_a_D1,7.184,22.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,924,188,U10,U19,Surface mount,B_b_D5,6.684,22.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,925,188,U10,U2,Surface mount,A_b_READ,15.184,22.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,926,188,U10,U3,Surface mount,A_b_D1,14.684,22.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,927,188,U10,U4,Surface mount,STIM_START,14.184,22.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,928,188,U10,U5,Surface mount,B_CARD_EN,13.684,22.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,929,188,U10,U6,Surface mount,GND,13.184,22.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,930,188,U10,U7,Surface mount,STIM_CLK,12.684,22.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,931,188,U10,U8,Surface mount,STIM_CHB,12.184,22.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,932,188,U10,U9,Surface mount,GND,11.684,22.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,933,188,U10,V1,Surface mount,'+1V5,15.684,22.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,934,188,U10,V10,Surface mount,/FPGA configuration/FPGA_PROGRAM_B,11.184,22.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,935,188,U10,V11,Surface mount,GND,10.684,22.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,936,188,U10,V12,Surface mount,'+1V5,10.184,22.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,937,188,U10,V13,Surface mount,GT_EN,9.684,22.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,938,188,U10,V14,Surface mount,GT_PG,9.184,22.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,939,188,U10,V15,Surface mount,B_a_READ,8.684,22.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,940,188,U10,V16,Surface mount,B_b_D2,8.184,22.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,941,188,U10,V17,Surface mount,A_a_SYNC,7.684,22.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,942,188,U10,V18,Surface mount,GND,7.184,22.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,943,188,U10,V19,Surface mount,B_b_SYNC,6.684,22.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,944,188,U10,V2,Surface mount,A_b_SPI_DINL,15.184,22.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,945,188,U10,V3,Surface mount,A_b_D2,14.684,22.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,946,188,U10,V4,Surface mount,B_a_D6,14.184,22.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,947,188,U10,V5,Surface mount,B_a_D5,13.684,22.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,948,188,U10,V6,Surface mount,'+1V5,13.184,22.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,949,188,U10,V7,Surface mount,A_CARD_EN,12.684,22.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,950,188,U10,V8,Surface mount,STIM_EN,12.184,22.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,951,188,U10,V9,Surface mount,'+1V5,11.684,22.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,952,188,U10,W1,Surface mount,GND,15.684,21.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,953,188,U10,W10,Surface mount,FPGA_TDI,11.184,21.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,954,188,U10,W11,Surface mount,GND,10.684,21.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,955,188,U10,W12,Surface mount,GND,10.184,21.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,956,188,U10,W13,Surface mount,CABLE_PRESENT,9.684,21.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,957,188,U10,W14,Surface mount,PWR_FROM_CABLE,9.184,21.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,958,188,U10,W15,Surface mount,A_CARD_SW,8.684,21.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,959,188,U10,W16,Surface mount,B_b_D4,8.184,21.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,960,188,U10,W17,Surface mount,B_b_D3,7.684,21.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,961,188,U10,W18,Surface mount,A_SPI_LATCH,7.184,21.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,962,188,U10,W19,Surface mount,B_b_SPI_DINR,6.684,21.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,963,188,U10,W2,Surface mount,IMP_TEST,15.184,21.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,964,188,U10,W3,Surface mount,FE_RESET,14.684,21.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,965,188,U10,W4,Surface mount,A_a_READ,14.184,21.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,966,188,U10,W5,Surface mount,B_a_CLK32,13.684,21.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,967,188,U10,W6,Surface mount,A_a_D7,13.184,21.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,968,188,U10,W7,Surface mount,A_CARD_PG,12.684,21.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,969,188,U10,W8,Surface mount,FPGA_TDO,12.184,21.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,970,188,U10,W9,Surface mount,FPGA_TMS,11.684,21.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,971,189,U11,1,Surface mount,/FPGA configuration/FLASH_CS_N,3.999999,22.944999,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.35,0.8,0,0,0.035,No,No
+radio-logic,V1,972,189,U11,2,Surface mount,/FPGA configuration/FLASH_SO,3.199999,22.944999,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.35,0.8,0,0,0.035,No,No
+radio-logic,V1,973,189,U11,3,Surface mount,Net-(U11-WP#_{slash}_DQ2),2.399999,22.944999,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.35,0.8,0,0,0.035,No,No
+radio-logic,V1,974,189,U11,4,Surface mount,GND,1.599999,22.944999,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.35,0.8,0,0,0.035,No,No
+radio-logic,V1,975,189,U11,5,Surface mount,/FPGA configuration/FLASH_SI,1.599999,25.444999,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.35,0.8,0,0,0.035,No,No
+radio-logic,V1,976,189,U11,6,Surface mount,/FPGA configuration/FLASH_SCK,2.399999,25.444999,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.35,0.8,0,0,0.035,No,No
+radio-logic,V1,977,189,U11,7,Surface mount,Net-(U11-HOLD#_{slash}_DQ3),3.199999,25.444999,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.35,0.8,0,0,0.035,No,No
+radio-logic,V1,978,189,U11,8,Surface mount,'+1V8,3.999999,25.444999,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.35,0.8,0,0,0.035,No,No
+radio-logic,V1,979,190,U12,1,Surface mount,/FPGA configuration/FPGA_CCLK,3.099999,30.049999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.7,0.2,0,0,0.05,No,No
+radio-logic,V1,980,190,U12,10,Surface mount,/FPGA configuration/FLASH_SI,2.299999,28.499999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.2,0,0,0.05,No,No
+radio-logic,V1,981,190,U12,11,Surface mount,/FPGA configuration/FLASH_CS_N,2.699999,28.499999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.2,0,0,0.05,No,No
+radio-logic,V1,982,190,U12,12,Surface mount,/FPGA configuration/FLASH_SCK,3.099999,28.499999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.2,0,0,0.05,No,No
+radio-logic,V1,983,190,U12,13,Surface mount,'+1V8,3.699999,28.699999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.6,0,0,0.05,No,No
+radio-logic,V1,984,190,U12,14,Surface mount,'+1V5,3.699999,29.099999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.6,0,0,0.05,No,No
+radio-logic,V1,985,190,U12,15,Surface mount,'+1V5,3.699999,29.499999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.6,0,0,0.05,No,No
+radio-logic,V1,986,190,U12,16,Surface mount,'+1V5,3.699999,29.899999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.6,0,0,0.05,No,No
+radio-logic,V1,987,190,U12,2,Surface mount,FPGA_SPI_CS_N,2.699999,30.099999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.2,0,0,0.05,No,No
+radio-logic,V1,988,190,U12,3,Surface mount,FPGA_SPI_MOSI,2.299999,30.099999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.2,0,0,0.05,No,No
+radio-logic,V1,989,190,U12,4,Surface mount,FPGA_SPI_MISO,1.899999,30.099999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.2,0,0,0.05,No,No
+radio-logic,V1,990,190,U12,5,Surface mount,'+1V5,1.299999,29.899999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.6,0,0,0.05,No,No
+radio-logic,V1,991,190,U12,6,Surface mount,GND,1.299999,29.499999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.6,0,0,0.05,No,No
+radio-logic,V1,992,190,U12,7,Surface mount,GND,1.299999,29.099999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.6,0,0,0.05,No,No
+radio-logic,V1,993,190,U12,8,Surface mount,GND,1.299999,28.699999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.6,0,0,0.05,No,No
+radio-logic,V1,994,190,U12,9,Surface mount,/FPGA configuration/FLASH_SO,1.899999,28.499999,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.2,0,0,0.05,No,No
+radio-logic,V1,995,191,U13,1,Surface mount,CABLE_CLK_P,13.214999,12.599999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+radio-logic,V1,996,191,U13,10,Surface mount,CABLE_CLK_P,13.984999,12.599999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+radio-logic,V1,997,191,U13,2,Surface mount,CABLE_CLK_N,13.214999,13.099999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+radio-logic,V1,998,191,U13,3,Surface mount,GND,13.214999,13.599999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+radio-logic,V1,999,191,U13,4,Surface mount,CABLE_CMDSYNC_P,13.214999,14.099999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+radio-logic,V1,1000,191,U13,5,Surface mount,CABLE_CMDSYNC_N,13.214999,14.599999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+radio-logic,V1,1001,191,U13,6,Surface mount,CABLE_CMDSYNC_N,13.984999,14.599999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+radio-logic,V1,1002,191,U13,7,Surface mount,CABLE_CMDSYNC_P,13.984999,14.099999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+radio-logic,V1,1003,191,U13,8,Surface mount,GND,13.984999,13.599999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+radio-logic,V1,1004,191,U13,9,Surface mount,CABLE_CLK_N,13.984999,13.099999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+radio-logic,V1,1005,192,U14,1,Surface mount,CABLE_SYNC_P,14.599999,11.284999,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+radio-logic,V1,1006,192,U14,10,Surface mount,CABLE_SYNC_P,14.599999,10.514999,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+radio-logic,V1,1007,192,U14,2,Surface mount,CABLE_SYNC_N,15.099999,11.284999,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+radio-logic,V1,1008,192,U14,3,Surface mount,GND,15.599999,11.284999,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+radio-logic,V1,1009,192,U14,4,Surface mount,GND,16.099999,11.284999,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+radio-logic,V1,1010,192,U14,5,Surface mount,GND,16.599999,11.284999,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+radio-logic,V1,1011,192,U14,6,Surface mount,GND,16.599999,10.514999,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+radio-logic,V1,1012,192,U14,7,Surface mount,GND,16.099999,10.514999,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+radio-logic,V1,1013,192,U14,8,Surface mount,GND,15.599999,10.514999,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+radio-logic,V1,1014,192,U14,9,Surface mount,CABLE_SYNC_N,15.099999,10.514999,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+radio-logic,V1,1015,193,U15,,Paste aperture,,3.5375,7.0825,180.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,1016,193,U15,,Paste aperture,,3.5375,9.5075,180.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,1017,193,U15,,Paste aperture,,5.9625,7.0825,180.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,1018,193,U15,,Paste aperture,,5.9625,9.5075,180.0,,,,Front,,,,,,,,,No,No
+radio-logic,V1,1019,193,U15,A10,Surface mount,unconnected-(U15-AIN5{slash}P0.29-PadA10),4,5.045,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1020,193,U15,A12,Surface mount,/Radio/CELL_SENSE,4.5,5.045,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1021,193,U15,A14,Surface mount,unconnected-(U15-P1.15-PadA14),5,5.045,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1022,193,U15,A16,Surface mount,unconnected-(U15-P1.13-PadA16),5.5,5.045,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1023,193,U15,A18,Surface mount,unconnected-(U15-DEC2-PadA18),6,5.045,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1024,193,U15,A20,Surface mount,unconnected-(U15-P1.10-PadA20),6.5,5.045,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1025,193,U15,A22,Surface mount,'+1V8,7,5.045,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1026,193,U15,A23,Surface mount,Net-(U15-XC2),7.5,5.045,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1027,193,U15,A8,Surface mount,unconnected-(U15-AIN7{slash}P0.31-PadA8),3.5,5.045,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1028,193,U15,AA24,Surface mount,Net-(U15-SWDCLK),8,10.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1029,193,U15,AB2,Surface mount,unconnected-(U15-DCCH-PadAB2),2,10.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1030,193,U15,AC11,Surface mount,RADIO_CS_N,4.25,11.045,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1031,193,U15,AC13,Surface mount,RADIO_RESET_N,4.75,11.045,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1032,193,U15,AC15,Surface mount,unconnected-(U15-P0.19-PadAC15),5.25,11.045,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1033,193,U15,AC17,Surface mount,unconnected-(U15-P0.21-PadAC17),5.75,11.045,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1034,193,U15,AC19,Surface mount,unconnected-(U15-P0.23-PadAC19),6.25,11.045,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1035,193,U15,AC21,Surface mount,unconnected-(U15-P0.25-PadAC21),6.75,11.045,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1036,193,U15,AC24,Surface mount,Net-(U15-SWDIO),8,11.045,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1037,193,U15,AC5,Surface mount,unconnected-(U15-DECUSB-PadAC5),2.75,11.045,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1038,193,U15,AC9,Surface mount,RADIO_MOSI,3.75,11.045,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1039,193,U15,AD10,Surface mount,RADIO_MISO,4,11.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1040,193,U15,AD12,Surface mount,RADIO_READY,4.5,11.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1041,193,U15,AD14,Surface mount,'+1V8,5,11.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1042,193,U15,AD16,Surface mount,unconnected-(U15-P0.20-PadAD16),5.5,11.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1043,193,U15,AD18,Surface mount,unconnected-(U15-P0.22-PadAD18),6,11.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1044,193,U15,AD2,Surface mount,GND,2,11.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1045,193,U15,AD20,Surface mount,unconnected-(U15-P0.24-PadAD20),6.5,11.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1046,193,U15,AD22,Surface mount,unconnected-(U15-TRACEDATA0{slash}P1.00-PadAD22),7,11.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1047,193,U15,AD23,Surface mount,'+1V8,7.5,11.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1048,193,U15,AD4,Surface mount,unconnected-(U15-D--PadAD4),2.5,11.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1049,193,U15,AD6,Surface mount,unconnected-(U15-D+-PadAD6),3,11.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1050,193,U15,AD8,Surface mount,RADIO_SCK,3.5,11.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1051,193,U15,B1,Surface mount,'+1V8,1.5,5.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1052,193,U15,B11,Surface mount,unconnected-(U15-AIN4{slash}P0.28-PadB11),4.25,5.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1053,193,U15,B13,Surface mount,unconnected-(U15-AIN1{slash}P0.03-PadB13),4.75,5.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1054,193,U15,B15,Surface mount,unconnected-(U15-P1.14-PadB15),5.25,5.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1055,193,U15,B17,Surface mount,unconnected-(U15-P1.12-PadB17),5.75,5.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1056,193,U15,B19,Surface mount,unconnected-(U15-P1.11-PadB19),6.25,5.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1057,193,U15,B24,Surface mount,Net-(U15-XC1),8,5.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1058,193,U15,B3,Surface mount,unconnected-(U15-DCC-PadB3),2.25,5.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1059,193,U15,B5,Surface mount,Net-(U15-DEC4),2.75,5.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1060,193,U15,B7,Surface mount,GND,3.25,5.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1061,193,U15,B9,Surface mount,unconnected-(U15-AIN6{slash}P0.30-PadB9),3.75,5.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1062,193,U15,C1,Surface mount,Net-(U15-DEC1),1.5,6.045,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1063,193,U15,D2,Surface mount,unconnected-(U15-XL1{slash}P0.00-PadD2),2,6.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1064,193,U15,D23,Surface mount,Net-(U15-DEC3),7.5,6.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1065,193,U15,E24,Surface mount,Net-(U15-DEC4),8,6.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1066,193,U15,EP,Surface mount,GND,4.75,8.295,180.0,Front,F.Cu,Front,,,,Rectangle,4.85,4.85,0,0,,No,No
+radio-logic,V1,1067,193,U15,F2,Surface mount,unconnected-(U15-XL2{slash}P0.01-PadF2),2,6.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1068,193,U15,F23,Surface mount,GND,7.5,6.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1069,193,U15,G1,Surface mount,unconnected-(U15-P0.26-PadG1),1.5,7.045,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1070,193,U15,H2,Surface mount,unconnected-(U15-P0.27-PadH2),2,7.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1071,193,U15,H23,Surface mount,Net-(U15-ANT),7.5,7.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1072,193,U15,J1,Surface mount,unconnected-(U15-AIN2{slash}P0.04-PadJ1),1.5,7.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1073,193,U15,J24,Surface mount,unconnected-(U15-NFC2{slash}P0.10-PadJ24),8,7.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1074,193,U15,K2,Surface mount,unconnected-(U15-AIN3{slash}P0.05-PadK2),2,7.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1075,193,U15,L1,Surface mount,unconnected-(U15-P0.06-PadL1),1.5,8.045,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1076,193,U15,L24,Surface mount,unconnected-(U15-NFC1{slash}P0.09-PadL24),8,8.045,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1077,193,U15,M2,Surface mount,unconnected-(U15-TRACECLK{slash}P0.07-PadM2),2,8.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1078,193,U15,N1,Surface mount,unconnected-(U15-P0.08-PadN1),1.5,8.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1079,193,U15,N24,Surface mount,unconnected-(U15-DEC5-PadN24),8,8.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1080,193,U15,P2,Surface mount,unconnected-(U15-P1.08-PadP2),2,8.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1081,193,U15,P23,Surface mount,unconnected-(U15-P1.07-PadP23),7.5,8.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1082,193,U15,R1,Surface mount,unconnected-(U15-TRACEDATA3{slash}P1.09-PadR1),1.5,9.045,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1083,193,U15,R24,Surface mount,unconnected-(U15-P1.06-PadR24),8,9.045,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1084,193,U15,T2,Surface mount,unconnected-(U15-TRACEDATA2{slash}P0.11-PadT2),2,9.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1085,193,U15,T23,Surface mount,unconnected-(U15-P1.05-PadT23),7.5,9.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1086,193,U15,U1,Surface mount,unconnected-(U15-TRACEDATA1{slash}P0.12-PadU1),1.5,9.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1087,193,U15,U24,Surface mount,unconnected-(U15-P1.04-PadU24),8,9.545,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1088,193,U15,V23,Surface mount,unconnected-(U15-P1.03-PadV23),7.5,9.795,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1089,193,U15,W1,Surface mount,'+1V8,1.5,10.045,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1090,193,U15,W24,Surface mount,unconnected-(U15-P1.02-PadW24),8,10.045,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1091,193,U15,Y2,Surface mount,'+1V8,2,10.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1092,193,U15,Y23,Surface mount,unconnected-(U15-P1.01-PadY23),7.5,10.295,180.0,Front,F.Cu,Front,Front,,,Circle,0.25,0.25,0,0,,No,No
+radio-logic,V1,1093,194,U16,,Paste aperture,,8.874999,12.774999,180.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,1094,194,U16,,Paste aperture,,8.874999,14.024999,180.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,1095,194,U16,,Paste aperture,,10.124999,12.774999,180.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,1096,194,U16,,Paste aperture,,10.124999,14.024999,180.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,1097,194,U16,1,Surface mount,Net-(D2-A),11.449999,12.149999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.8,0.25,0,0,0.0625,No,No
+radio-logic,V1,1098,194,U16,10,Surface mount,STIM_PWR_EN,9.249999,15.349999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.0625,No,No
+radio-logic,V1,1099,194,U16,11,Surface mount,GND,8.749999,15.349999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.0625,No,No
+radio-logic,V1,1100,194,U16,12,Surface mount,unconnected-(U16-NC-Pad12),8.249999,15.349999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.0625,No,No
+radio-logic,V1,1101,194,U16,13,Surface mount,Net-(D3-K),7.549999,14.649999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.8,0.25,0,0,0.0625,No,No
+radio-logic,V1,1102,194,U16,14,Surface mount,Net-(D3-K),7.549999,14.149999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.8,0.25,0,0,0.0625,No,No
+radio-logic,V1,1103,194,U16,15,Surface mount,/Stimulation supply/STIM_NEG_12V,7.549999,13.649999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.8,0.25,0,0,0.0625,No,No
+radio-logic,V1,1104,194,U16,16,Surface mount,Net-(U16-FBN),7.549999,13.149999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.8,0.25,0,0,0.0625,No,No
+radio-logic,V1,1105,194,U16,17,Surface mount,Net-(U16-VREF),7.549999,12.649999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.8,0.25,0,0,0.0625,No,No
+radio-logic,V1,1106,194,U16,18,Surface mount,Net-(U16-CN),7.549999,12.149999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.8,0.25,0,0,0.0625,No,No
+radio-logic,V1,1107,194,U16,19,Surface mount,GND,8.249999,11.449999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.0625,No,No
+radio-logic,V1,1108,194,U16,2,Surface mount,GND,11.449999,12.649999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.8,0.25,0,0,0.0625,No,No
+radio-logic,V1,1109,194,U16,20,Surface mount,unconnected-(U16-NC-Pad20),8.749999,11.449999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.0625,No,No
+radio-logic,V1,1110,194,U16,21,Surface mount,Net-(U16-CP),9.249999,11.449999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.0625,No,No
+radio-logic,V1,1111,194,U16,22,Surface mount,Net-(U16-FBP),9.749999,11.449999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.0625,No,No
+radio-logic,V1,1112,194,U16,23,Surface mount,/Stimulation supply/STIM_POS_12V,10.249999,11.449999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.0625,No,No
+radio-logic,V1,1113,194,U16,24,Surface mount,Net-(D2-A),10.749999,11.449999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.0625,No,No
+radio-logic,V1,1114,194,U16,25,Surface mount,GND,9.499999,13.399999,180.0,Back,B.Cu,Back,,,,Rectangle,2.5,2.5,0,0,,No,No
+radio-logic,V1,1115,194,U16,3,Surface mount,GND,11.449999,13.149999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.8,0.25,0,0,0.0625,No,No
+radio-logic,V1,1116,194,U16,4,Surface mount,Net-(U16-VIN),11.449999,13.649999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.8,0.25,0,0,0.0625,No,No
+radio-logic,V1,1117,194,U16,5,Surface mount,VSYS,11.449999,14.149999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.8,0.25,0,0,0.0625,No,No
+radio-logic,V1,1118,194,U16,6,Surface mount,VSYS,11.449999,14.649999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.8,0.25,0,0,0.0625,No,No
+radio-logic,V1,1119,194,U16,7,Surface mount,unconnected-(U16-BSW-Pad7),10.749999,15.349999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.0625,No,No
+radio-logic,V1,1120,194,U16,8,Surface mount,STIM_PWR_EN,10.249999,15.349999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.0625,No,No
+radio-logic,V1,1121,194,U16,9,Surface mount,GND,9.749999,15.349999,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.8,0,0,0.0625,No,No
+radio-logic,V1,1122,195,U17,,Paste aperture,,13.404999,13.489999,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,1123,195,U17,,Paste aperture,,13.404999,14.309999,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,1124,195,U17,,Paste aperture,,14.594999,13.489999,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,1125,195,U17,,Paste aperture,,14.594999,14.309999,270.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,1126,195,U17,1,Surface mount,/Stimulation supply/STIM_POS_12V,12.999999,12.449999,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+radio-logic,V1,1127,195,U17,10,Surface mount,VDD10,12.999999,15.349999,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+radio-logic,V1,1128,195,U17,11,Surface mount,GND,13.999999,13.899999,270.0,Back,B.Cu,Back,,,,Rectangle,1.65,2.38,0,0,,No,No
+radio-logic,V1,1129,195,U17,2,Surface mount,/Stimulation supply/STIM_POS_12V,13.499999,12.449999,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+radio-logic,V1,1130,195,U17,3,Surface mount,STIM_PWR_EN,13.999999,12.449999,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+radio-logic,V1,1131,195,U17,4,Surface mount,unconnected-(U17-PG-Pad4),14.499999,12.449999,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+radio-logic,V1,1132,195,U17,5,Surface mount,GND,14.999999,12.449999,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+radio-logic,V1,1133,195,U17,6,Surface mount,/Stimulation supply/STIM_POS_12V,14.999999,15.349999,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+radio-logic,V1,1134,195,U17,7,Surface mount,Net-(U17-SET),14.499999,15.349999,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+radio-logic,V1,1135,195,U17,8,Surface mount,GND,13.999999,15.349999,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+radio-logic,V1,1136,195,U17,9,Surface mount,VDD10,13.499999,15.349999,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+radio-logic,V1,1137,196,U18,,Paste aperture,,9.489999,8.304999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,1138,196,U18,,Paste aperture,,9.489999,9.494999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,1139,196,U18,,Paste aperture,,10.309999,8.304999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,1140,196,U18,,Paste aperture,,10.309999,9.494999,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,1141,196,U18,1,Surface mount,/Stimulation supply/STIM_NEG_12V,8.449999,10.024999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+radio-logic,V1,1142,196,U18,10,Surface mount,VSS10,11.349999,9.124999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+radio-logic,V1,1143,196,U18,11,Surface mount,VSS10,11.349999,9.574999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+radio-logic,V1,1144,196,U18,12,Surface mount,VSS10,11.349999,10.024999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+radio-logic,V1,1145,196,U18,13,Surface mount,/Stimulation supply/STIM_NEG_12V,9.899999,8.899999,0.0,Back,B.Cu,Back,,,,Rectangle,1.65,2.38,0,0,,No,No
+radio-logic,V1,1146,196,U18,2,Surface mount,/Stimulation supply/STIM_NEG_12V,8.449999,9.574999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+radio-logic,V1,1147,196,U18,3,Surface mount,STIM_PWR_EN,8.449999,9.124999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+radio-logic,V1,1148,196,U18,4,Surface mount,unconnected-(U18-PG-Pad4),8.449999,8.674999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+radio-logic,V1,1149,196,U18,5,Surface mount,/Stimulation supply/STIM_NEG_12V,8.449999,8.224999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+radio-logic,V1,1150,196,U18,6,Surface mount,GND,8.449999,7.774999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+radio-logic,V1,1151,196,U18,7,Surface mount,unconnected-(U18-VIOC-Pad7),11.349999,7.774999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+radio-logic,V1,1152,196,U18,8,Surface mount,Net-(U18-SET),11.349999,8.224999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+radio-logic,V1,1153,196,U18,9,Surface mount,GND,11.349999,8.674999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+radio-logic,V1,1154,197,U2,1,Surface mount,VSYS,2.949999,26.932499,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+radio-logic,V1,1155,197,U2,2,Surface mount,GND,1.999999,26.932499,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+radio-logic,V1,1156,197,U2,3,Surface mount,Net-(U2-SW),1.049999,26.932499,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+radio-logic,V1,1157,197,U2,4,Surface mount,VSYS,1.049999,24.657499,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+radio-logic,V1,1158,197,U2,5,Surface mount,Net-(U2-FB),2.949999,24.657499,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+radio-logic,V1,1159,198,U3,1,Surface mount,Net-(U3-EN),18.212499,30.049999,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+radio-logic,V1,1160,198,U3,2,Surface mount,GND,18.212499,30.999999,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+radio-logic,V1,1161,198,U3,3,Surface mount,Net-(U3-SW),18.212499,31.949999,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+radio-logic,V1,1162,198,U3,4,Surface mount,VSYS,20.487499,31.949999,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+radio-logic,V1,1163,198,U3,5,Surface mount,Net-(U3-FB),20.487499,30.049999,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+radio-logic,V1,1164,199,U4,1,Surface mount,'+1V8,17.028999,26.957499,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+radio-logic,V1,1165,199,U4,2,Surface mount,GND,17.978999,26.957499,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+radio-logic,V1,1166,199,U4,3,Surface mount,'+1V8,18.928999,26.957499,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+radio-logic,V1,1167,199,U4,4,Surface mount,unconnected-(U4-NC-Pad4),18.928999,29.232499,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+radio-logic,V1,1168,199,U4,5,Surface mount,'+1V5,17.028999,29.232499,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+radio-logic,V1,1169,200,U5,,Paste aperture,,20.978999,20.695,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,1170,200,U5,,Paste aperture,,20.978999,21.495,0.0,,,,Back,,,,,,,,,No,No
+radio-logic,V1,1171,200,U5,1,Surface mount,MGTAVCC,20.091499,21.745,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.375,0.4,0,0,0.09375,No,No
+radio-logic,V1,1172,200,U5,2,Surface mount,Net-(U5-FB),20.091499,21.095,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.375,0.4,0,0,0.09375,No,No
+radio-logic,V1,1173,200,U5,3,Surface mount,GND,20.091499,20.445,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.375,0.4,0,0,0.09375,No,No
+radio-logic,V1,1174,200,U5,4,Surface mount,GT_EN,21.866499,20.445,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.375,0.4,0,0,0.09375,No,No
+radio-logic,V1,1175,200,U5,5,Surface mount,unconnected-(U5-DNC-Pad5),21.866499,21.095,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.375,0.4,0,0,0.09375,No,No
+radio-logic,V1,1176,200,U5,6,Surface mount,'+1V8,21.866499,21.745,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.375,0.4,0,0,0.09375,No,No
+radio-logic,V1,1177,200,U5,7,Surface mount,GND,20.978999,21.095,0.0,Back,B.Cu,Back,,,,Rectangle,1,1.6,0,0,,No,No
+radio-logic,V1,1178,201,U6,1,Surface mount,'+1V8,17.941499,25.144999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+radio-logic,V1,1179,201,U6,2,Surface mount,GND,17.941499,24.194999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+radio-logic,V1,1180,201,U6,3,Surface mount,MGTAVCC,17.941499,23.244999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+radio-logic,V1,1181,201,U6,4,Surface mount,unconnected-(U6-NC-Pad4),20.216499,23.244999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+radio-logic,V1,1182,201,U6,5,Surface mount,MGTAVTT,20.216499,25.144999,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+radio-logic,V1,1183,202,U7,1,Surface mount,CABLE_5V,18.162499,12.549999,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+radio-logic,V1,1184,202,U7,2,Surface mount,GND,18.162499,13.499999,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+radio-logic,V1,1185,202,U7,3,Surface mount,GT_EN,18.162499,14.449999,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+radio-logic,V1,1186,202,U7,4,Surface mount,unconnected-(U7-NC-Pad4),20.437499,14.449999,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+radio-logic,V1,1187,202,U7,5,Surface mount,'+3V3,20.437499,12.549999,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+radio-logic,V1,1188,203,U8,1,Surface mount,'+1V8,5.649999,23.332499,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+radio-logic,V1,1189,203,U8,2,Surface mount,GND,4.999999,23.332499,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+radio-logic,V1,1190,203,U8,3,Surface mount,A_CARD_SW,4.349999,23.332499,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+radio-logic,V1,1191,203,U8,4,Surface mount,unconnected-(U8-NC-Pad4),4.349999,21.657499,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+radio-logic,V1,1192,203,U8,5,Surface mount,V1P8_CARD_A,4.999999,21.657499,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+radio-logic,V1,1193,203,U8,6,Surface mount,V1P8_CARD_A,5.649999,21.657499,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+radio-logic,V1,1194,204,U9,1,Surface mount,'+1V8,2.249999,21.8325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+radio-logic,V1,1195,204,U9,2,Surface mount,GND,1.599999,21.8325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+radio-logic,V1,1196,204,U9,3,Surface mount,B_CARD_SW,0.949999,21.8325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+radio-logic,V1,1197,204,U9,4,Surface mount,unconnected-(U9-NC-Pad4),0.949999,20.1575,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+radio-logic,V1,1198,204,U9,5,Surface mount,V1P8_CARD_B,1.599999,20.1575,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+radio-logic,V1,1199,204,U9,6,Surface mount,V1P8_CARD_B,2.249999,20.1575,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+radio-logic,V1,1200,205,Y1,1,Surface mount,'+3V3,5.099999,26.894999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.9,1.1,0,0,,No,No
+radio-logic,V1,1201,205,Y1,2,Surface mount,unconnected-(Y1-NC-Pad2),3.899999,26.894999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.9,1.1,0,0,,No,No
+radio-logic,V1,1202,205,Y1,3,Surface mount,GND,2.699999,26.894999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.9,1.1,0,0,,No,No
+radio-logic,V1,1203,205,Y1,4,Surface mount,Net-(Y1-OUTP),2.699999,28.494999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.9,1.1,0,0,,No,No
+radio-logic,V1,1204,205,Y1,5,Surface mount,Net-(Y1-OUTN),3.899999,28.494999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.9,1.1,0,0,,No,No
+radio-logic,V1,1205,205,Y1,6,Surface mount,'+3V3,5.099999,28.494999,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.9,1.1,0,0,,No,No
+radio-logic,V1,1206,206,Y2,1,Surface mount,'+1V8,4.049999,30.094999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.8,0,0,0.12,No,No
+radio-logic,V1,1207,206,Y2,2,Surface mount,GND,4.049999,31.494999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.8,0,0,0.12,No,No
+radio-logic,V1,1208,206,Y2,3,Surface mount,/FPGA I{slash}O and clocks/CLK_8M,5.149999,31.494999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.8,0,0,0.12,No,No
+radio-logic,V1,1209,206,Y2,4,Surface mount,'+1V8,5.149999,30.094999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.8,0,0,0.12,No,No
+radio-logic,V1,1210,207,Y3,1,Surface mount,Net-(U15-XC2),10.149999,4.599999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.8,0,0,0.2,No,No
+radio-logic,V1,1211,207,Y3,2,Surface mount,GND,10.149999,5.999999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.8,0,0,0.2,No,No
+radio-logic,V1,1212,207,Y3,3,Surface mount,Net-(U15-XC1),11.249999,5.999999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.8,0,0,0.2,No,No
+radio-logic,V1,1213,207,Y3,4,Surface mount,GND,11.249999,4.599999,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.8,0,0,0.2,No,No

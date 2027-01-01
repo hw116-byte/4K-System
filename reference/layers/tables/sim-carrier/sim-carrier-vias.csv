@@ -1,0 +1,780 @@
+﻿Board,Revision,Via index,Net,X mm,Y mm,Via type,Start layer,End layer,Drill mm,Vias at XY on net,F.Cu land mm,In1.Cu land mm,In2.Cu land mm,In3.Cu land mm,In4.Cu land mm,In5.Cu land mm,In6.Cu land mm,B.Cu land mm
+sim-carrier,V2,0,'+12V,58.826,29.7,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,1,'+12V,58.826,30.4,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,2,'+12V,63.426,14.4,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,3,'+12V,63.426,15.6,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,4,'+12V,64.426,14.4,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,5,'+12V,64.426,15.6,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,6,'+12V,68.926,39.349999,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,7,GND,0.826,40.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,8,GND,1.011,31.4,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,9,GND,1.411,31,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,10,GND,2.026,40.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,11,GND,2.026,42.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,12,GND,2.036,37.98,Through via,F.Cu,B.Cu,0.15,1,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36
+sim-carrier,V2,13,GND,2.216,33.36,Through via,F.Cu,B.Cu,0.15,1,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36
+sim-carrier,V2,14,GND,2.246,25.57,Through via,F.Cu,B.Cu,0.15,1,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36
+sim-carrier,V2,15,GND,2.556,32.97,Through via,F.Cu,B.Cu,0.15,1,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36
+sim-carrier,V2,16,GND,2.696,31.83,Through via,F.Cu,B.Cu,0.15,1,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36
+sim-carrier,V2,17,GND,3.626,19,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,18,GND,3.626,41,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,19,GND,3.921,22.6,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,20,GND,3.921,23,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,21,GND,4.826,41,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,22,GND,5.066,22.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,23,GND,5.626,41,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,24,GND,6.026,42.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,25,GND,6.211,22.6,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,26,GND,6.211,23,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,27,GND,6.726,41.1,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,28,GND,7.166,39.23,Through via,F.Cu,B.Cu,0.15,1,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36
+sim-carrier,V2,29,GND,7.226,40.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,30,GND,7.226,42.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,31,GND,7.626,19,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,32,GND,8.116,21.73,Through via,F.Cu,B.Cu,0.15,1,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36
+sim-carrier,V2,33,GND,8.826,41.1,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,34,GND,8.826,43,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,35,GND,10.426,40.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,36,GND,10.426,42.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,37,GND,13.226,36.31,Through via,F.Cu,B.Cu,0.15,1,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36
+sim-carrier,V2,38,GND,13.926,44.05,Through via,F.Cu,B.Cu,0.15,1,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36
+sim-carrier,V2,39,GND,13.976,31.4,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,40,GND,14.826,45.26,Through via,F.Cu,B.Cu,0.15,1,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36
+sim-carrier,V2,41,GND,15.576,24.8,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,42,GND,15.626,46.06,Through via,F.Cu,B.Cu,0.15,1,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36
+sim-carrier,V2,43,GND,17.926,36.77,Through via,F.Cu,B.Cu,0.15,1,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36
+sim-carrier,V2,44,GND,18.206,42.8,Through via,F.Cu,B.Cu,0.15,1,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36
+sim-carrier,V2,45,GND,18.426,18.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,46,GND,21.626,18.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,47,GND,21.626,57.8,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,48,GND,21.626,61,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,49,GND,21.626,68.98,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,50,GND,21.626,72.5,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,51,GND,21.676,55.22,Through via,F.Cu,B.Cu,0.15,1,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36
+sim-carrier,V2,52,GND,22.301,57.125,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,53,GND,22.301,57.775,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,54,GND,22.301,60.95,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,55,GND,23.626,18.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,56,GND,23.851,48.875,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,57,GND,25.451,48.25,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,58,GND,25.451,48.875,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,59,GND,25.451,49.5,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,60,GND,25.451,57.775,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,61,GND,25.451,66.025,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,62,GND,25.726,68.9,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,63,GND,25.826,72.5,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,64,GND,28.406,64.24,Through via,F.Cu,B.Cu,0.15,1,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36
+sim-carrier,V2,65,GND,28.826,58.69,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,66,GND,28.826,62.39,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,67,GND,28.826,66.09,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,68,GND,28.826,69.79,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,69,GND,32.226,1.85,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,70,GND,32.476,79.3,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,71,GND,32.476,80.9,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,72,GND,33.676,55.54,Through via,F.Cu,B.Cu,0.15,1,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36
+sim-carrier,V2,73,GND,34.226,53.07,Through via,F.Cu,B.Cu,0.15,1,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36
+sim-carrier,V2,74,GND,34.826,78.525,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,75,GND,34.826,81.675,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,76,GND,34.986,11.675,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,77,GND,35.626,58.69,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,78,GND,35.626,62.39,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,79,GND,35.626,66.09,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,80,GND,35.626,69.79,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,81,GND,35.726,36.2,Through via,F.Cu,B.Cu,0.15,1,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36
+sim-carrier,V2,82,GND,36.751,78.525,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,83,GND,36.751,81.675,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,84,GND,37.056,32.95,Through via,F.Cu,B.Cu,0.15,1,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36
+sim-carrier,V2,85,GND,37.226,72.4,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,86,GND,37.426,77,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,87,GND,38.651,78.525,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,88,GND,38.651,81.675,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,89,GND,38.726,36.2,Through via,F.Cu,B.Cu,0.15,1,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36
+sim-carrier,V2,90,GND,39.226,63.5,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,91,GND,39.826,58.8,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,92,GND,39.876,38.7,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,93,GND,40.126,41.3,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,94,GND,40.126,60.75,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,95,GND,40.276,50.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,96,GND,40.551,78.4,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,97,GND,40.551,81.675,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,98,GND,40.726,47.25,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,99,GND,41.026,64,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,100,GND,41.126,67.3,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,101,GND,41.826,35.2,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,102,GND,41.826,61.8,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,103,GND,41.976,32.9,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,104,GND,42.336,22.82,Through via,F.Cu,B.Cu,0.15,1,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36
+sim-carrier,V2,105,GND,42.426,1.85,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,106,GND,42.451,78.525,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,107,GND,42.451,81.675,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,108,GND,42.576,46.8,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,109,GND,42.726,44.05,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,110,GND,43.226,67.3,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,111,GND,43.326,39.8,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,112,GND,43.326,40.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,113,GND,43.726,40.2,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,114,GND,44.126,39.8,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,115,GND,44.126,40.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,116,GND,44.226,70.5,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,117,GND,44.336,74.55,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,118,GND,44.351,78.525,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,119,GND,44.351,81.675,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,120,GND,44.476,41.65,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,121,GND,44.686,73.925,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,122,GND,45.176,39.45,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,123,GND,45.176,40.45,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,124,GND,45.176,40.95,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,125,GND,45.476,62,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,126,GND,45.476,63.5,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,127,GND,45.476,65,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,128,GND,45.626,12.6,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,129,GND,45.806,71.4,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,130,GND,45.826,70.5,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,131,GND,46.026,44.9,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,132,GND,46.026,46.35,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,133,GND,46.126,14.8,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,134,GND,46.276,78.525,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,135,GND,46.276,81.675,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,136,GND,46.976,62,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,137,GND,46.976,63.5,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,138,GND,46.976,65,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,139,GND,47.186,73.44,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,140,GND,47.326,14.8,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,141,GND,47.826,72.4,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,142,GND,48.026,49.45,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,143,GND,48.126,70.5,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,144,GND,48.176,78.525,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,145,GND,48.176,81.675,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,146,GND,48.476,62,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,147,GND,48.476,63.5,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,148,GND,48.476,65,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,149,GND,48.526,72.2,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,150,GND,49.426,74.6,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,151,GND,49.526,57.27,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,152,GND,49.576,58.4,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,153,GND,49.976,23.825,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,154,GND,50.076,78.525,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,155,GND,50.076,81.675,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,156,GND,50.626,66.9,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,157,GND,51.426,70.45,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,158,GND,51.926,49.9,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,159,GND,51.976,78.525,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,160,GND,51.976,81.675,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,161,GND,52.126,74.5,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,162,GND,52.326,67.5,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,163,GND,53.126,23.525,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,164,GND,53.126,26.8,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,165,GND,53.126,63.975,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,166,GND,53.226,29.45,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,167,GND,53.226,30.15,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,168,GND,53.226,33.8,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,169,GND,53.606,58.8,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,170,GND,53.876,78.525,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,171,GND,53.876,81.675,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,172,GND,54.025999,15.8,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,173,GND,54.025999,17,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,174,GND,54.426,70,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,175,GND,55.026,61.2,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,176,GND,55.376,24.05,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,177,GND,55.376,24.95,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,178,GND,55.801,78.525,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,179,GND,55.801,81.675,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,180,GND,56.126,77,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,181,GND,56.151,21.9,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,182,GND,56.276,24.05,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,183,GND,56.276,24.95,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,184,GND,56.626,58,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,185,GND,56.626,67,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,186,GND,56.801,21.9,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,187,GND,57.526,27.85,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,188,GND,57.876,64.33,Through via,F.Cu,B.Cu,0.15,1,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36
+sim-carrier,V2,189,GND,58.151,79.3,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,190,GND,58.151,80.9,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,191,GND,59.626,66.7,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,192,GND,60.126,60.6,Through via,F.Cu,B.Cu,0.15,1,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36
+sim-carrier,V2,193,GND,61.426,63.025,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,194,GND,62.361,79.4,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,195,GND,63.626,64.975,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,196,GND,64.356,48.17,Through via,F.Cu,B.Cu,0.15,1,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36
+sim-carrier,V2,197,GND,64.501,70.85,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,198,GND,65.266,70.15,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,199,GND,66.156,49.92,Through via,F.Cu,B.Cu,0.15,1,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36
+sim-carrier,V2,200,GND,67.666,67.3,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,201,GND,68.826,38.22,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,202,GND,69.126,71,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,203,GND,69.201,49.775,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,204,GND,69.201,58.65,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,205,GND,69.201,66.875,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,206,GND,69.201,67.375,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,207,GND,71.326,16.5,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,208,GND,71.326,22.8,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,209,GND,71.326,26.2,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,210,GND,72.351,49.775,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,211,GND,72.351,58.65,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,212,GND,72.351,66.925,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,213,GND,72.351,67.525,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,214,GND,72.526,51.68,Through via,F.Cu,B.Cu,0.15,1,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36
+sim-carrier,V2,215,GND,72.526,61.2,Through via,F.Cu,B.Cu,0.15,1,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36
+sim-carrier,V2,216,GND,72.526,63.74,Through via,F.Cu,B.Cu,0.15,1,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36
+sim-carrier,V2,217,GND,72.826,37.705279,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,218,GND,72.826,38.975279,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,219,GND,72.826,40.245279,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,220,'+3V3,20.226,27.95,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,221,'+3V3,22.426,25.4,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,222,'+1V5,22.276,58.7,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,223,'+1V5,22.276,59.95,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,224,'+1V5,23.076,58.4,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,225,'+1V5,23.076,59.05,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,226,'+1V5,23.076,59.65,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,227,'+1V5,23.076,60.3,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,228,'+1V5,67.676,65.65,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,229,'+1V5,68.626,68.2,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,230,'+1V5,69.976,68.2,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,231,'+1V5,72.726,68.185279,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,232,'+1V5,72.726,68.820279,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,233,/XEM_Power_USB/USBJTAG_5V_FILTERED,52.226,62.25,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,234,/XEM_Power_USB/USBJTAG_5V_FILTERED,54.526,62.9,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,235,Net-(C16-Pad1),39.201,76.4,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,236,Net-(C16-Pad1),39.726,78.325,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,237,Net-(C16-Pad1),40.501,76.275,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,238,Net-(C16-Pad1),41.776,78.325,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,239,Net-(C16-Pad1),52.651,78.325,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,240,Net-(C16-Pad1),53.451,76.275,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,241,/XEM_Power_USB/USBJTAG_3.3V_PHY,48.751,68.35,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,242,/XEM_Power_USB/USBJTAG_3.3V_PHY,49.126,73.775,Through via,F.Cu,B.Cu,0.3,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,243,/XEM_Power_USB/XEM_1.8V,22.026,46.97,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,244,/XEM_Power_USB/XEM_1.8V,22.026,47.605,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,245,/XEM_Power_USB/XEM_1.8V,22.026,48.24,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,246,/XEM_Power_USB/+12V_RAW,33.226,8.8,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,247,/XEM_Power_USB/+12V_RAW,33.226,9.9,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,248,/XEM_Power_USB/+12V_RAW,34.326,8.8,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,249,/XEM_Power_USB/+12V_RAW,34.326,9.9,Through via,F.Cu,B.Cu,0.3,1,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6
+sim-carrier,V2,250,Net-(J4-CC1),48.226,76.55,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,251,Net-(J4-CC1),50.676,74.225,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,252,USB_D_P,46.226,74.6,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,253,USB_D_P,47.226,74.6,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,254,USB_D_N,46.726,74,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,255,USB_D_N,47.726,74,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,256,Net-(J4-CC2),43.251,74.3,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,257,Net-(J4-CC2),45.226,74.85,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,258,ASIC8_DATA5,1.411,23.8,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,259,ASIC8_DATA5,23.07599,53.319999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,260,ASIC8_DATA5,33.476,53.4375,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,261,ASIC6_DATA8,3.521,24.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,262,ASIC6_DATA8,3.921,24.2,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,263,ASIC6_DATA8,24.676,50.144999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,264,ASIC6_DATA8,32.826,44.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,265,ASIC8_CLK32MHz_Out,1.011,24.2,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,266,ASIC8_CLK32MHz_Out,23.07599,55.224999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,267,ASIC8_CLK32MHz_Out,33.176,55.5425,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,268,ASIC6_DATA7,3.921,24.6,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,269,ASIC6_DATA7,4.321,24.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,270,ASIC6_DATA7,23.07599,50.779999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,271,ASIC6_DATA7,31.726,50.5475,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,272,ASIC8_SYNC,1.411,24.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,273,ASIC8_SYNC,24.676,55.224999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,274,ASIC8_SYNC,32.876,55.225,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,275,ASIC6_DATA6,3.521,25,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,276,ASIC6_DATA6,3.921,25,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,277,ASIC6_DATA6,24.676,50.779999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,278,ASIC6_DATA6,32.076,50.18,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,279,ASIC8_SPI_DR,1.011,25,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,280,ASIC8_SPI_DR,41.226,34.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,281,ASIC8_SPI_DR,66.026,55.4,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,282,ASIC6_DATA5,3.921,25.4,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,283,ASIC6_DATA5,4.321,25.4,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,284,ASIC6_DATA5,24.676,51.414999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,285,ASIC6_DATA5,31.376,50.915,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,286,ASIC8_SPI_DL,1.411,25.4,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,287,ASIC8_SPI_DL,24.676,55.859999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,288,ASIC8_SPI_DL,32.576,55.86,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,289,ASIC6_CLK32MHz_Out,3.521,25.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,290,ASIC6_CLK32MHz_Out,3.921,25.8,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,291,ASIC6_CLK32MHz_Out,24.676,52.049999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,292,ASIC6_CLK32MHz_Out,31.026,51.65,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,293,ASIC8_READ,1.411,22.2,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,294,ASIC8_READ,23.07599,50.144999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,295,ASIC8_READ,34.676,49.8125,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,296,ASIC8_DATA4,1.011,25.8,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,297,ASIC8_DATA4,23.07599,55.859999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,298,ASIC8_DATA4,32.276,56.1775,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,299,ASIC6_SYNC,3.921,26.2,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,300,ASIC6_SYNC,4.321,26.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,301,ASIC6_SYNC,23.07599,52.049999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,302,ASIC6_SYNC,30.676,52.0175,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,303,ASIC8_DATA3,1.411,26.2,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,304,ASIC8_DATA3,23.07599,56.494999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,305,ASIC8_DATA3,31.976,56.8125,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,306,STIM_CHIP4_SPI_DR,3.521,26.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,307,STIM_CHIP4_SPI_DR,3.921,26.6,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,308,STIM_CHIP4_SPI_DR,61.626,53,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,309,ASIC8_DATA2,1.011,26.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,310,ASIC8_DATA2,24.676,56.494999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,311,ASIC8_DATA2,31.676,56.495,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,312,STIM_CHIP4_SPI_DL,3.921,27,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,313,STIM_CHIP4_SPI_DL,4.321,27,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,314,STIM_CHIP4_SPI_DL,58.426,51.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,315,STIM_CHIP4_SPI_DL,69.226,41,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,316,STIM_CHIP4_SPI_DL,70.826,40.6,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,317,ASIC8_DATA1,1.411,27,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,318,ASIC8_DATA1,24.676,57.129999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,319,ASIC8_DATA1,31.376,57.13,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,320,ASIC6_DATA4,3.521,27.4,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,321,ASIC6_DATA4,3.921,27.4,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,322,ASIC6_DATA4,23.07599,53.954999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,323,ASIC6_DATA4,28.776,54.1725,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,324,ASIC7_READ,1.011,27.4,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,325,ASIC7_READ,24.026,58.2,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,326,ASIC6_DATA3,3.921,27.8,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,327,ASIC6_DATA3,4.321,27.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,328,ASIC6_DATA3,24.676,53.954999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,329,ASIC6_DATA3,29.976,53.805,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,330,ASIC7_DATA8,1.411,27.8,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,331,ASIC7_DATA8,24.676,59.034999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,332,ASIC7_DATA8,31.076,58.235,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,333,ASIC6_DATA2,3.521,28.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,334,ASIC6_DATA2,3.921,28.2,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,335,ASIC6_DATA2,24.676,54.589999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,336,ASIC6_DATA2,28.426,54.54,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,337,ASIC7_DATA7,1.011,28.2,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,338,ASIC7_DATA7,24.676,59.669999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,339,ASIC7_DATA7,30.776,59.97,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,340,ASIC6_DATA1,3.921,28.6,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,341,ASIC6_DATA1,4.321,28.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,342,ASIC6_DATA1,23.07599,54.589999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,343,ASIC6_DATA1,29.626,54.8575,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,344,ASIC5_READ,3.521,29,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,345,ASIC5_READ,3.921,29,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,346,ASIC5_READ,5.226,29,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,347,ASIC5_READ,5.626,35,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,348,ASIC5_READ,14.426,40.2,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,349,ASIC5_READ,22.426,51,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,350,ASIC5_READ,24.026,59.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,351,ASIC5_READ,24.026,60.2,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,352,ASIC5_DATA8,3.921,29.4,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,353,ASIC5_DATA8,4.321,29.4,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,354,ASIC5_DATA8,24.676,60.939999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,355,ASIC5_DATA8,29.276,60.94,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,356,ASIC5_DATA7,3.521,29.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,357,ASIC5_DATA7,3.921,29.8,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,358,ASIC5_DATA7,4.826,29.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,359,ASIC5_DATA7,10.426,35.8,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,360,ASIC5_DATA7,14.426,39.4,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,361,ASIC5_DATA7,22.426,50.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,362,ASIC5_DATA7,24.676,57.75,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,363,ASIC5_DATA7,24.676,62.844999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,364,ASIC5_DATA7,27.626,62.6,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,365,ASIC5_DATA7,28.826,60.6,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,366,ASIC8_DATA8,1.011,22.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,367,ASIC8_DATA8,23.07599,51.414999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,368,ASIC8_DATA8,34.376,51.2825,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,369,ASIC5_DATA6,3.921,30.2,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,370,ASIC5_DATA6,4.321,30.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,371,ASIC5_DATA6,23.07599,62.844999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,372,ASIC5_DATA6,26.426,60.6,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,373,ASIC5_DATA6,26.826,62.6,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,374,ASIC5_DATA6,28.026,60.6,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,375,ASIC5_DATA6,28.426,57.8,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,376,ASIC5_DATA6,28.826,57.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,377,ASIC5_DATA5,3.521,30.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,378,ASIC5_DATA5,3.921,30.6,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,379,ASIC5_DATA5,24.676,63.479999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,380,ASIC5_DATA5,28.076,63.28,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,381,ASIC5_CLK32MHz_Out,3.921,31,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,382,ASIC5_CLK32MHz_Out,4.321,31,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,383,ASIC5_CLK32MHz_Out,24.676,64.114999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,384,ASIC5_CLK32MHz_Out,27.326,64.015,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,385,ASIC5_SYNC,3.521,31.4,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,386,ASIC5_SYNC,3.921,31.4,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,387,ASIC5_SYNC,23.07599,64.114999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,388,ASIC5_SYNC,26.976,64.3825,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,389,STIM_CHB_SHARED,3.921,31.8,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,390,STIM_CHB_SHARED,6.211,31.8,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,391,STIM_CHB_SHARED,6.611,31.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,392,STIM_CHB_SHARED,7.776,39.2,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,393,STIM_CHB_SHARED,8.026,37.8,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,394,STIM_CHB_SHARED,8.026,38.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,395,STIM_CHB_SHARED,36.426,31.8,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,396,STIM_EN_SHARED,3.921,32.2,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,397,STIM_EN_SHARED,5.811,32.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,398,STIM_EN_SHARED,6.211,32.2,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,399,STIM_EN_SHARED,71.57599,51.040279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,400,STIM_CLK_SHARED,3.226,36.2,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,401,STIM_CLK_SHARED,3.921,32.6,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,402,STIM_CLK_SHARED,4.426,32.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,403,STIM_CLK_SHARED,4.426,35,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,404,STIM_CLK_SHARED,5.676,39.2,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,405,STIM_CLK_SHARED,6.211,32.6,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,406,STIM_CLK_SHARED,6.611,32.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,407,STIM_CLK_SHARED,36.426,32.6,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,408,STIM_START_SHARED,3.921,33,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,409,STIM_START_SHARED,5.811,33,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,410,STIM_START_SHARED,6.211,33,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,411,STIM_START_SHARED,24.676,53.319999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,412,STIM_START_SHARED,26.426,38.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,413,STIM_START_SHARED,30.326,53.07,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,414,STIM_START_SHARED,33.226,38.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,415,STIM_CHIP3_SPI_DR,3.921,33.4,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,416,STIM_CHIP3_SPI_DR,4.321,33.4,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,417,STIM_CHIP3_SPI_DR,25.626,33,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,418,STIM_CHIP3_SPI_DR,33.226,33,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,419,STIM_CHIP3_SPI_DR,54.026,53,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,420,STIM_CHIP3_SPI_DR,64.426,64.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,421,STIM_CHIP3_SPI_DR,64.826,64.2,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,422,ASIC7_DATA6,1.411,33.4,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,423,ASIC7_DATA6,21.626,58.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,424,ASIC7_DATA6,21.626,60.2,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,425,STIM_CHIP3_SPI_DL,3.521,33.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,426,STIM_CHIP3_SPI_DL,3.921,33.8,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,427,STIM_CHIP3_SPI_DL,18.426,36.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,428,STIM_CHIP3_SPI_DL,19.226,38.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,429,STIM_CHIP3_SPI_DL,23.076,48.85,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,430,STIM_CHIP3_SPI_DL,24.676,66,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,431,STIM_CHIP3_SPI_DL,45.626,65.8,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,432,ASIC8_DATA7,1.411,23,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,433,ASIC8_DATA7,24.676,52.684999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,434,ASIC8_DATA7,34.076,52.385,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,435,ASIC7_DATA5,1.011,33.8,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,436,ASIC7_DATA5,24.676,61.574999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,437,ASIC7_DATA5,30.476,61.575,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,438,BOARD3_SPI_LATCH,2.026,36.6,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,439,BOARD3_SPI_LATCH,2.026,37,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,440,BOARD3_SPI_LATCH,2.826,34.6,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,441,BOARD3_SPI_LATCH,3.576,39.2,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,442,BOARD3_SPI_LATCH,3.921,34.2,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,443,BOARD3_SPI_LATCH,4.321,34.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,444,BOARD3_SPI_LATCH,24.026,33,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,445,BOARD3_SPI_LATCH,34.026,33,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,446,BOARD3_SPI_LATCH,54.826,53,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,447,BOARD3_SPI_LATCH,66.426,66.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,448,BOARD3_SPI_LATCH,66.826,66.2,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,449,ASIC7_CLK32MHz_Out,1.411,34.2,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,450,ASIC7_CLK32MHz_Out,23.626,62.2,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,451,BOARD3_SPI_CLK,2.526,39.2,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,452,BOARD3_SPI_CLK,3.521,34.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,453,BOARD3_SPI_CLK,3.921,34.6,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,454,BOARD3_SPI_CLK,13.626,36.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,455,BOARD3_SPI_CLK,17.626,42.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,456,BOARD3_SPI_CLK,22.026,55.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,457,BOARD3_SPI_CLK,64.426,69,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,458,BOARD3_SPI_CLK,66.426,67,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,459,ASIC7_SYNC,1.011,34.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,460,ASIC7_SYNC,24.676,62.209999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,461,ASIC7_SYNC,30.176,61.96,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,462,FE_RESET_SHARED,3.921,35,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,463,FE_RESET_SHARED,6.211,35,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,464,FE_RESET_SHARED,6.611,35,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,465,FE_RESET_SHARED,36.426,35,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,466,ASIC7_SPI_DR,1.411,35,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,467,ASIC7_SPI_DR,4.826,38.2,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,468,ASIC7_SPI_DR,9.626,38.2,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,469,ASIC7_SPI_DR,14.026,42.6,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,470,ASIC7_SPI_DR,23.626,46.2,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,471,ASIC7_SPI_DR,27.226,47,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,472,ASIC7_SPI_DR,28.826,48.6,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,473,ASIC7_SPI_DR,62.426,61.8,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,474,IMP_TST_SHARED,3.921,35.4,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,475,IMP_TST_SHARED,5.811,35.4,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,476,IMP_TST_SHARED,6.211,35.4,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,477,IMP_TST_SHARED,71.57599,56.755279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,478,ASIC7_SPI_DL,1.011,35.4,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,479,ASIC7_SPI_DL,12.026,42.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,480,ASIC7_SPI_DL,17.226,44.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,481,ASIC7_SPI_DL,37.226,48.2,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,482,ASIC7_SPI_DL,55.226,60.6,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,483,ASIC7_SPI_DL,61.226,61.4,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,484,BOARD3_CLK,3.076,20,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,485,BOARD3_CLK,3.521,23.4,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,486,BOARD3_CLK,3.921,23.4,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,487,BOARD3_CLK,52.026,32.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,488,BOARD3_CLK,52.426,33,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,489,ASIC7_8_TOP_SPI_LATCH,1.411,35.8,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,490,ASIC7_8_TOP_SPI_LATCH,1.476,39.2,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,491,ASIC7_8_TOP_SPI_LATCH,15.626,46.6,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,492,ASIC7_8_TOP_SPI_LATCH,20.426,46.6,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,493,ASIC7_8_TOP_SPI_LATCH,20.826,46.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,494,ASIC7_8_TOP_SPI_LATCH,25.226,46.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,495,ASIC7_8_TOP_SPI_LATCH,26.426,46.6,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,496,ASIC7_8_TOP_SPI_LATCH,28.826,49.4,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,497,ASIC7_8_TOP_SPI_LATCH,62.826,63,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,498,CHIP_RESET_SHARED,3.921,36.2,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,499,CHIP_RESET_SHARED,5.811,36.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,500,CHIP_RESET_SHARED,6.211,36.2,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,501,CHIP_RESET_SHARED,34.026,36.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,502,CHIP_RESET_SHARED,53.226,53,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,503,CHIP_RESET_SHARED,60.426,60.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,504,CHIP_RESET_SHARED,60.826,60.2,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,505,ASIC7_8_TOP_SPI_CLK,1.011,36.2,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,506,ASIC7_8_TOP_SPI_CLK,2.426,33.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,507,ASIC7_8_TOP_SPI_CLK,2.426,35.4,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,508,ASIC7_8_TOP_SPI_CLK,26.426,35.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,509,ASIC7_8_TOP_SPI_CLK,35.226,36.2,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,510,ASIC7_8_TOP_SPI_CLK,56.426,58.6,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,511,ASIC7_8_TOP_SPI_CLK,59.626,60.6,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,512,ASIC5_DATA4,3.921,36.6,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,513,ASIC5_DATA4,4.321,36.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,514,ASIC5_DATA4,23.07599,66.654999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,515,ASIC5_DATA4,26.626,66.9725,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,516,ASIC7_DATA4,1.411,36.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,517,ASIC7_DATA4,23.07599,63.479999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,518,ASIC7_DATA4,29.876,63.6475,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,519,ASIC5_DATA3,3.521,37,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,520,ASIC5_DATA3,3.921,37,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,521,ASIC5_DATA3,23.07599,67.289999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,522,ASIC5_DATA3,26.276,67.6075,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,523,ASIC7_DATA3,1.011,37,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,524,ASIC7_DATA3,24.676,64.749999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,525,ASIC7_DATA3,29.576,64.75,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,526,ASIC5_DATA2,3.921,37.4,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,527,ASIC5_DATA2,4.321,37.4,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,528,ASIC5_DATA2,23.07599,67.924999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,529,ASIC5_DATA2,25.926,68.2425,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,530,ASIC7_DATA2,1.411,37.4,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,531,ASIC7_DATA2,23.07599,64.749999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,532,ASIC7_DATA2,29.276,65.0675,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,533,ASIC5_DATA1,3.521,37.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,534,ASIC5_DATA1,3.921,37.8,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,535,ASIC5_DATA1,21.226,48.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,536,ASIC5_DATA1,23.626,68.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,537,ASIC8_DATA6,1.011,23.4,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,538,ASIC8_DATA6,23.07599,52.684999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,539,ASIC8_DATA6,33.776,52.7025,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,540,ASIC7_DATA1,1.011,37.8,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,541,ASIC7_DATA1,23.07599,65.384999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,542,ASIC7_DATA1,25.926,65.385,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,543,ASIC6_READ,3.921,23.8,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,544,ASIC6_READ,4.321,23.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,545,ASIC6_READ,23.07599,49.509999,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,546,ASIC6_READ,26.426,47.4,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,547,ASIC6_READ,27.226,48.2,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,548,ASIC6_READ,32.826,45.4,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,549,ASIC4_READ,8.921,22.2,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,550,ASIC4_READ,16.176,15.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,551,ASIC4_READ,66.726,47.230279,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,552,ASIC4_READ,71.57599,47.230279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,553,ASIC2_READ,6.211,23.8,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,554,ASIC2_READ,6.611,23.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,555,ASIC2_READ,36.426,23.8,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,556,ASIC4_CLK32MHz_Out,8.921,24.2,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,557,ASIC4_CLK32MHz_Out,16.826,17.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,558,ASIC4_CLK32MHz_Out,66.726,51.675279,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,559,ASIC4_CLK32MHz_Out,71.57599,51.675279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,560,ASIC2_DATA8,5.811,24.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,561,ASIC2_DATA8,6.211,24.2,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,562,ASIC2_DATA8,71.57599,42.150279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,563,ASIC4_SYNC,8.921,24.6,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,564,ASIC4_SYNC,16.176,18.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,565,ASIC4_SYNC,66.726,52.310279,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,566,ASIC4_SYNC,71.57599,52.310279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,567,ASIC2_DATA7,6.211,24.6,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,568,ASIC2_DATA7,6.611,24.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,569,ASIC2_DATA7,71.57599,42.785279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,570,ASIC4_SPI_DR,8.921,25,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,571,ASIC4_SPI_DR,16.826,18.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,572,ASIC4_SPI_DR,66.726,52.945279,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,573,ASIC4_SPI_DR,71.57599,52.945279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,574,ASIC2_DATA6,5.811,25,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,575,ASIC2_DATA6,6.211,25,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,576,ASIC2_DATA6,36.426,25,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,577,ASIC4_SPI_DL,8.921,25.4,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,578,ASIC4_SPI_DL,16.176,19,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,579,ASIC4_SPI_DL,66.726,53.580279,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,580,ASIC4_SPI_DL,71.57599,53.580279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,581,ASIC2_DATA5,6.211,25.4,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,582,ASIC2_DATA5,6.611,25.4,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,583,ASIC2_DATA5,71.57599,43.420279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,584,ASIC4_DATA4,8.921,25.8,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,585,ASIC4_DATA4,16.826,19.4,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,586,ASIC4_DATA4,66.726,54.215279,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,587,ASIC4_DATA4,71.57599,54.215279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,588,ASIC2_CLK32MHz_Out,5.811,25.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,589,ASIC2_CLK32MHz_Out,6.211,25.8,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,590,ASIC2_CLK32MHz_Out,42.026,25.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,591,ASIC2_CLK32MHz_Out,64.026,47.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,592,ASIC2_CLK32MHz_Out,66.026,47.8,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,593,ASIC4_DATA3,8.921,26.2,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,594,ASIC4_DATA3,16.176,19.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,595,ASIC4_DATA3,66.726,54.850279,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,596,ASIC4_DATA3,71.57599,54.850279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,597,ASIC2_SYNC,6.211,26.2,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,598,ASIC2_SYNC,6.611,26.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,599,ASIC2_SYNC,36.426,26.2,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,600,ASIC4_DATA2,8.921,26.6,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,601,ASIC4_DATA2,16.826,20.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,602,ASIC4_DATA2,66.726,55.485279,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,603,ASIC4_DATA2,71.57599,55.485279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,604,STIM_CHIP2_SPI_DR,5.811,26.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,605,STIM_CHIP2_SPI_DR,6.211,26.6,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,606,STIM_CHIP2_SPI_DR,71.57599,44.055279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,607,ASIC4_DATA1,8.921,27,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,608,ASIC4_DATA1,16.176,20.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,609,ASIC4_DATA1,66.726,56.120279,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,610,ASIC4_DATA1,71.57599,56.120279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,611,STIM_CHIP2_SPI_DL,6.211,27,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,612,STIM_CHIP2_SPI_DL,6.611,27,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,613,STIM_CHIP2_SPI_DL,36.426,27,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,614,ASIC3_READ,8.921,27.4,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,615,ASIC3_READ,16.826,21,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,616,ASIC3_READ,66.726,59.295279,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,617,ASIC3_READ,71.57599,59.295279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,618,ASIC2_DATA4,5.811,27.4,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,619,ASIC2_DATA4,6.211,27.4,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,620,ASIC2_DATA4,71.57599,44.690279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,621,ASIC3_DATA8,8.921,27.8,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,622,ASIC3_DATA8,16.176,21.4,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,623,ASIC3_DATA8,28.826,22.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,624,ASIC3_DATA8,30.026,21.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,625,ASIC3_DATA8,60.826,52.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,626,ASIC3_DATA8,66.426,58.6,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,627,ASIC4_DATA8,8.921,22.6,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,628,ASIC4_DATA8,16.826,16.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,629,ASIC4_DATA8,66.726,47.865279,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,630,ASIC4_DATA8,71.57599,47.865279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,631,ASIC2_DATA3,6.211,27.8,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,632,ASIC2_DATA3,6.611,27.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,633,ASIC2_DATA3,36.426,27.8,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,634,ASIC3_DATA7,8.921,28.2,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,635,ASIC3_DATA7,16.826,21.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,636,ASIC3_DATA7,28.426,22.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,637,ASIC3_DATA7,31.626,22.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,638,ASIC3_DATA7,66.826,58.2,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35
+sim-carrier,V2,639,ASIC2_DATA2,5.811,28.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,640,ASIC2_DATA2,6.211,28.2,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,641,ASIC2_DATA2,71.57599,45.325279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,642,ASIC2_DATA1,6.211,28.6,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,643,ASIC2_DATA1,6.611,28.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,644,ASIC2_DATA1,71.57599,45.960279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,645,ASIC1_READ,5.811,29,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,646,ASIC1_READ,6.211,29,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,647,ASIC1_READ,36.426,29,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,648,ASIC1_DATA8,6.211,29.4,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,649,ASIC1_DATA8,6.611,29.4,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,650,ASIC1_DATA8,71.57599,46.595279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,651,ASIC1_DATA7,5.811,29.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,652,ASIC1_DATA7,6.211,29.8,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,653,ASIC1_DATA7,36.426,29.8,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,654,ASIC1_DATA6,6.211,30.2,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,655,ASIC1_DATA6,6.611,30.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,656,ASIC1_DATA6,36.426,30.2,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,657,ASIC1_DATA5,5.811,30.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,658,ASIC1_DATA5,6.211,30.6,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,659,ASIC1_DATA5,36.426,30.6,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,660,ASIC1_CLK32MHz_Out,6.211,31,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,661,ASIC1_CLK32MHz_Out,6.611,31,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,662,ASIC1_CLK32MHz_Out,36.426,31,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,663,ASIC1_SYNC,5.811,31.4,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,664,ASIC1_SYNC,6.211,31.4,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,665,ASIC1_SYNC,36.426,31.4,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,666,ASIC4_DATA7,8.921,23,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,667,ASIC4_DATA7,16.176,16.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,668,ASIC4_DATA7,66.726,48.500279,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,669,ASIC4_DATA7,71.57599,48.500279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,670,ASIC3_DATA6,8.921,33.4,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,671,ASIC3_DATA6,16.176,39,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,672,ASIC3_DATA6,71.57599,59.930279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,673,STIM_CHIP1_SPI_DR,6.211,33.4,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,674,STIM_CHIP1_SPI_DR,6.611,33.4,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,675,STIM_CHIP1_SPI_DR,36.426,33.4,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,676,ASIC3_DATA5,8.921,33.8,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,677,ASIC3_DATA5,16.826,39.4,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,678,ASIC3_DATA5,71.57599,60.565279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,679,STIM_CHIP1_SPI_DL,5.811,33.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,680,STIM_CHIP1_SPI_DL,6.211,33.8,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,681,STIM_CHIP1_SPI_DL,36.426,33.8,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,682,ASIC3_CLK32MHz_Out,8.921,34.2,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,683,ASIC3_CLK32MHz_Out,16.176,39.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,684,ASIC3_CLK32MHz_Out,71.57599,61.200279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,685,BOARD1_SPI_LATCH,6.211,34.2,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,686,BOARD1_SPI_LATCH,6.611,34.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,687,BOARD1_SPI_LATCH,36.426,34.2,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,688,ASIC3_SYNC,8.921,34.6,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,689,ASIC3_SYNC,16.826,40.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,690,ASIC3_SYNC,36.826,40.2,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,691,ASIC3_SYNC,55.626,59,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,692,ASIC3_SYNC,61.626,61,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,693,BOARD1_SPI_CLK,5.811,34.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,694,BOARD1_SPI_CLK,6.211,34.6,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,695,BOARD1_SPI_CLK,36.426,34.6,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,696,ASIC3_SPI_DR,8.921,35,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,697,ASIC3_SPI_DR,16.176,40.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,698,ASIC3_SPI_DR,71.57599,61.835279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,699,ASIC3_SPI_DL,8.921,35.4,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,700,ASIC3_SPI_DL,16.826,41,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,701,ASIC3_SPI_DL,71.57599,62.470279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,702,ASIC3_4_TOP_SPI_LATCH,8.921,35.8,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,703,ASIC3_4_TOP_SPI_LATCH,16.176,41.4,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,704,ASIC3_4_TOP_SPI_LATCH,71.57599,63.105279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,705,ASIC4_DATA6,8.921,23.4,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,706,ASIC4_DATA6,16.826,17,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,707,ASIC4_DATA6,66.726,49.135279,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,708,ASIC4_DATA6,71.57599,49.135279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,709,ASIC3_4_TOP_SPI_CLK,8.826,39.2,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,710,ASIC3_4_TOP_SPI_CLK,8.921,36.2,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,711,ASIC3_4_TOP_SPI_CLK,9.876,39.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,712,ASIC3_4_TOP_SPI_CLK,15.226,41.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,713,ASIC3_4_TOP_SPI_CLK,16.826,41.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,714,ASIC3_4_TOP_SPI_CLK,71.57599,63.740279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,715,ASIC3_DATA4,8.921,36.6,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,716,ASIC3_DATA4,16.176,42.2,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,717,ASIC3_DATA4,71.57599,64.375279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,718,ASIC1_DATA4,6.211,36.6,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,719,ASIC1_DATA4,6.611,36.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,720,ASIC1_DATA4,71.57599,57.390279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,721,ASIC3_DATA3,8.921,37,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,722,ASIC3_DATA3,16.826,42.6,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,723,ASIC3_DATA3,71.57599,65.010279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,724,ASIC1_DATA3,5.811,37,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,725,ASIC1_DATA3,6.211,37,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,726,ASIC1_DATA3,36.426,37,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,727,ASIC3_DATA2,8.921,37.4,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,728,ASIC3_DATA2,16.176,43,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,729,ASIC3_DATA2,71.57599,65.645279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,730,ASIC1_DATA2,6.211,37.4,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,731,ASIC1_DATA2,6.611,37.4,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,732,ASIC1_DATA2,71.57599,58.025279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,733,ASIC3_DATA1,8.921,37.8,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,734,ASIC3_DATA1,16.826,43.4,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,735,ASIC3_DATA1,71.57599,66.280279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,736,BOARD1_CLK,5.811,23.4,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,737,BOARD1_CLK,6.211,23.4,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,738,BOARD1_CLK,7.076,20,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,739,BOARD1_CLK,71.57599,41.515279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,740,ASIC1_DATA1,5.811,37.8,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,741,ASIC1_DATA1,6.211,37.8,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,742,ASIC1_DATA1,36.426,37.8,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,743,ASIC4_DATA5,8.921,23.8,Microvia,In6.Cu,B.Cu,0.1,1,,,,,,,0.26,0.26
+sim-carrier,V2,744,ASIC4_DATA5,16.176,17.4,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,745,ASIC4_DATA5,66.726,49.77,Buried via,In1.Cu,In6.Cu,0.15,1,,0.35,0.35,0.35,0.35,0.35,0.35,
+sim-carrier,V2,746,ASIC4_DATA5,71.57599,50.405279,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,,,
+sim-carrier,V2,747,XEM PG,66.626,70.35,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,748,JTAG_TCK_1.8V,21.626,71.734999,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,749,JTAG_TCK_1.8V,26.726,71.734999,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,750,JTAG_TCK_1.8V,28.826,70.59,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,751,JTAG_TDI_1.8V,22.226,71.099999,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,752,JTAG_TDI_1.8V,26.026,71.099999,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,753,JTAG_TDI_1.8V,28.826,66.89,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,754,JTAG_TMS_1.8V,21.626,70.464999,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,755,JTAG_TMS_1.8V,26.726,70.464999,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,756,JTAG_TMS_1.8V,28.826,63.19,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,757,JTAG_TDO_1.8V,22.226,69.829999,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,758,JTAG_TDO_1.8V,26.026,69.829999,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,759,JTAG_TDO_1.8V,28.826,59.49,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,760,/XEM_Power_USB/USBJTAG_EEDATA,51.751,63.6,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,761,/XEM_Power_USB/USBJTAG_EEDATA,56.951,63.6,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,762,/XEM_Power_USB/USBJTAG_EEDATA,57.726,58.625,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,763,Net-(U8-DO),55.926,62.525,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,764,Net-(U8-DO),56.026,60.7,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,765,Net-(U8-DO),58.326,60.2,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,766,/XEM_Power_USB/USBJTAG_EECS,52.501,64.35,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,767,/XEM_Power_USB/USBJTAG_EECS,55.926,65.475,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,768,/XEM_Power_USB/USBJTAG_EECLK,51.776,64.325,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,769,/XEM_Power_USB/USBJTAG_EECLK,54.326,63.625,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,770,/XEM_Power_USB/USBJTAG_EECLK,56.926,64.325,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,771,Net-(U3-ADBUS0_{slash}_TCK_{slash}_SK),35.626,70.59,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,772,Net-(U3-ADBUS0_{slash}_TCK_{slash}_SK),41.626,66.6,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,773,Net-(U3-ADBUS1_{slash}_TDI_{slash}_DO),35.626,66.89,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,774,Net-(U3-ADBUS1_{slash}_TDI_{slash}_DO),41.126,65.9,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,775,Net-(U3-ADBUS2_{slash}_TDO_{slash}_DI),35.626,59.49,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,776,Net-(U3-ADBUS2_{slash}_TDO_{slash}_DI),40.026,63.5,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,777,Net-(U3-ADBUS3_{slash}_TMS_{slash}_CS),35.626,63.19,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
+sim-carrier,V2,778,Net-(U3-ADBUS3_{slash}_TMS_{slash}_CS),41.626,64.6,Through via,F.Cu,B.Cu,0.25,1,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5

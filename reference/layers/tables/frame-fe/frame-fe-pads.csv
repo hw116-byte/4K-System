@@ -1,0 +1,1102 @@
+﻿Board,Revision,Pad index,Footprint index,Reference,Pad number,Type,Net,X mm,Y mm,Rotation deg,Copper face,Copper layers,Mask layers,Paste layers,Drill X mm,Drill Y mm,Copper shape,Land X mm,Land Y mm,Shape offset X mm,Shape offset Y mm,Corner radius mm,Do not populate,Excluded from BOM
+frame-fe,V18 · FPGA V29,0,0,C1,1,Surface mount,VIN_3V3,28.95,30.615,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-fe,V18 · FPGA V29,1,0,C1,2,Surface mount,GND,28.95,29.065,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-fe,V18 · FPGA V29,2,1,C10,1,Surface mount,VCCINT_1V0,39.23,21.86,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frame-fe,V18 · FPGA V29,3,1,C10,2,Surface mount,GND,41.13,21.86,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frame-fe,V18 · FPGA V29,4,2,C100,1,Surface mount,VCCAUX_1V8,40.2,32.33,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,5,2,C100,2,Surface mount,GND,39.73,32.33,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,6,3,C101,1,Surface mount,VCCO_1V5,28.62,37.72,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,7,3,C101,2,Surface mount,GND,29.58,37.72,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,8,4,C102,1,Surface mount,VIN_3V3,42.925,16.87,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-fe,V18 · FPGA V29,9,4,C102,2,Surface mount,GND,44.475,16.87,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-fe,V18 · FPGA V29,10,5,C103,1,Surface mount,VIN_3V3,38.28,16.355,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,11,5,C103,2,Surface mount,GND,38.28,15.885,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,12,6,C104,1,Surface mount,SWITCHED_3V3,28.6,16.525,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-fe,V18 · FPGA V29,13,6,C104,2,Surface mount,GND,28.6,14.975,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-fe,V18 · FPGA V29,14,7,C105,1,Surface mount,VCCO_1V5,36.595,26.9,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,15,7,C105,2,Surface mount,GND,36.125,26.9,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,16,8,C106,1,Surface mount,SWITCHED_3V3,36.125,31.7,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,17,8,C106,2,Surface mount,GND,36.595,31.7,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,18,9,C107,1,Surface mount,VCCO_1V5,30.7,30.655,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,19,9,C107,2,Surface mount,GND,31.17,30.655,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,20,10,C11,1,Surface mount,VCCINT_1V0,35.005,27.7,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,21,10,C11,2,Surface mount,GND,35.475,27.7,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,22,11,C12,1,Surface mount,VIN_3V3,24.71,21.415,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-fe,V18 · FPGA V29,23,11,C12,2,Surface mount,GND,26.26,21.415,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-fe,V18 · FPGA V29,24,12,C13,1,Surface mount,VCCAUX_1V8,25.025,17.37,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-fe,V18 · FPGA V29,25,12,C13,2,Surface mount,GND,26.575,17.37,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-fe,V18 · FPGA V29,26,13,C14,1,Surface mount,VCCAUX_1V8,28.785,18.1,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,27,13,C14,2,Surface mount,Net-(U3-FB),28.315,18.1,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,28,14,C15,1,Surface mount,VCCAUX_1V8,24.71,15.225,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frame-fe,V18 · FPGA V29,29,14,C15,2,Surface mount,GND,26.61,15.225,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frame-fe,V18 · FPGA V29,30,15,C16,1,Surface mount,VCCAUX_1V8,34.245,26.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,31,15,C16,2,Surface mount,GND,33.285,26.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,32,16,C17,1,Surface mount,VCCAUX_1V8,39.05,28.625,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,33,16,C17,2,Surface mount,GND,40.01,28.625,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,34,17,C18,1,Surface mount,VCCAUX_1V8,39.035,30.05,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,35,17,C18,2,Surface mount,GND,38.565,30.05,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,36,18,C19,1,Surface mount,VCCAUX_1V8,35.475,26.9,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,37,18,C19,2,Surface mount,GND,35.005,26.9,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,38,19,C2,1,Surface mount,VCCINT_1V0,24.665,31.91,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-fe,V18 · FPGA V29,39,19,C2,2,Surface mount,GND,26.215,31.91,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-fe,V18 · FPGA V29,40,20,C20,1,Surface mount,VCCAUX_1V8,40.555,29.86,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,41,20,C20,2,Surface mount,GND,40.085,29.86,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,42,21,C206,1,Surface mount,VIN_5V,42.6,19.43,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frame-fe,V18 · FPGA V29,43,21,C206,2,Surface mount,GND,44.5,19.43,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frame-fe,V18 · FPGA V29,44,22,C207,1,Surface mount,VIN_5V,41.6,17.4,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frame-fe,V18 · FPGA V29,45,22,C207,2,Surface mount,GND,39.7,17.4,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frame-fe,V18 · FPGA V29,46,23,C208,1,Surface mount,VIN_3V3,41.6,15.325,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frame-fe,V18 · FPGA V29,47,23,C208,2,Surface mount,GND,39.7,15.325,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frame-fe,V18 · FPGA V29,48,24,C209,1,Surface mount,VIN_5V,41.45,18.815,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,49,24,C209,2,Surface mount,GND,41.45,19.285,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,50,25,C21,1,Surface mount,VIN_3V3,28.95,36.435,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-fe,V18 · FPGA V29,51,25,C21,2,Surface mount,GND,28.95,34.885,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-fe,V18 · FPGA V29,52,26,C22,1,Surface mount,VCCO_1V5,24.665,37.78,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-fe,V18 · FPGA V29,53,26,C22,2,Surface mount,GND,26.215,37.78,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-fe,V18 · FPGA V29,54,27,C23,1,Surface mount,VCCO_1V5,29.45,32.485,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,55,27,C23,2,Surface mount,Net-(U4-FB),29.45,32.955,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,56,28,C24,1,Surface mount,VCCO_1V5,42.42,22.3,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,57,28,C24,2,Surface mount,GND,43.38,22.3,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,58,29,C25,1,Surface mount,VCCO_1V5,40.855,27.7,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,59,29,C25,2,Surface mount,GND,40.385,27.7,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,60,30,C26,1,Surface mount,VCCO_1V5,38.045,26.1,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,61,30,C26,2,Surface mount,GND,38.515,26.1,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,62,31,C27,1,Surface mount,VCCO_1V5,33.55,31.285,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,63,31,C27,2,Surface mount,GND,33.55,30.815,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,64,32,C28,1,Surface mount,VCCO_1V5,40.755,26.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,65,32,C28,2,Surface mount,GND,40.285,26.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,66,33,C29,1,Surface mount,VCCO_1V5,34.355,29.3,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,67,33,C29,2,Surface mount,GND,33.885,29.3,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,68,34,C3,1,Surface mount,VCCINT_1V0,28.8,26.615,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,69,34,C3,2,Surface mount,Net-(U2-FB),28.8,27.085,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,70,35,C30,1,Surface mount,VCCO_1V5,42.42,21.25,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,71,35,C30,2,Surface mount,GND,43.38,21.25,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,72,36,C31,1,Surface mount,VCCO_1V5,37.02,22.19,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,73,36,C31,2,Surface mount,GND,37.98,22.19,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,74,37,C32,1,Surface mount,VCCO_1V5,39.165,26.1,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,75,37,C32,2,Surface mount,GND,39.635,26.1,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,76,38,C33,1,Surface mount,VCCO_1V5,33.235,29.3,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,77,38,C33,2,Surface mount,GND,32.765,29.3,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,78,39,C34,1,Surface mount,VCCO_1V5,35.475,26.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,79,39,C34,2,Surface mount,GND,35.005,26.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,80,40,C35,1,Surface mount,VCCO_1V5,34.355,30.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,81,40,C35,2,Surface mount,GND,33.885,30.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,82,41,C36,1,Surface mount,VCCO_1V5,36.595,26.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,83,41,C36,2,Surface mount,GND,36.125,26.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,84,42,C37,1,Surface mount,VCCO_1V5,31.87,30.655,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,85,42,C37,2,Surface mount,GND,31.87,30.185,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,86,43,C38,1,Surface mount,VCCO_1V5,32.765,30.1,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,87,43,C38,2,Surface mount,GND,33.235,30.1,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,88,44,C39,1,Surface mount,VCCO_1V5,36.645,25.3,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,89,44,C39,2,Surface mount,GND,36.175,25.3,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,90,45,C4,1,Surface mount,VCCINT_1V0,43.35,18.58,0.0,Back,B.Cu,Back,,,,Rounded rectangle,1,1.45,0,0,0.25,Yes,No
+frame-fe,V18 · FPGA V29,91,45,C4,2,Surface mount,GND,45.25,18.58,0.0,Back,B.Cu,Back,,,,Rounded rectangle,1,1.45,0,0,0.25,Yes,No
+frame-fe,V18 · FPGA V29,92,46,C40,1,Surface mount,VCCO_1V5,37.775,25.3,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,93,46,C40,2,Surface mount,GND,37.305,25.3,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,94,47,C42,1,Surface mount,VCCO_1V5,24.71,15.225,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frame-fe,V18 · FPGA V29,95,47,C42,2,Surface mount,GND,26.61,15.225,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frame-fe,V18 · FPGA V29,96,48,C43,1,Surface mount,GND,35.515,38.13,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,97,48,C43,2,Surface mount,1V4_GTP_IN,35.515,37.17,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,98,49,C44,1,Surface mount,VIN_3V3,35.515,35.92,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,99,49,C44,2,Surface mount,GND,35.515,34.96,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,100,50,C45,1,Surface mount,MGTAVCC_1V0,40.445,37.66,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,101,50,C45,2,Surface mount,GND,40.445,38.62,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,102,51,C46,1,Surface mount,Net-(U5-SS),40.285,35.85,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,103,51,C46,2,Surface mount,GND,40.285,35.38,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,104,52,C47,1,Surface mount,GND,29.385,38.13,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,105,52,C47,2,Surface mount,1V4_GTP_IN,29.385,37.17,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,106,53,C48,1,Surface mount,VIN_3V3,29.385,35.92,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,107,53,C48,2,Surface mount,GND,29.385,34.96,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,108,54,C49,1,Surface mount,MGTAVTT_1V2,34.315,37.66,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,109,54,C49,2,Surface mount,GND,34.315,38.62,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,110,55,C5,1,Surface mount,VCCINT_1V0,38.595,30.84,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,111,55,C5,2,Surface mount,GND,38.125,30.84,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,112,56,C50,1,Surface mount,Net-(U6-SS),34.155,35.85,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,113,56,C50,2,Surface mount,GND,34.155,35.38,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,114,57,C51,1,Surface mount,MGTAVCC_1V0,33.885,27.7,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,115,57,C51,2,Surface mount,GND,34.355,27.7,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,116,58,C52,1,Surface mount,MGTAVCC_1V0,33.885,26.9,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,117,58,C52,2,Surface mount,GND,34.355,26.9,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,118,59,C53,1,Surface mount,MGTAVCC_1V0,33.885,25.3,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,119,59,C53,2,Surface mount,GND,34.355,25.3,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,120,60,C54,1,Surface mount,MGTAVTT_1V2,30.935,25.4,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,121,60,C54,2,Surface mount,GND,31.405,25.4,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,122,61,C55,1,Surface mount,MGTAVTT_1V2,30.935,26.44,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,123,61,C55,2,Surface mount,GND,31.405,26.44,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,124,62,C56,1,Surface mount,MGTAVTT_1V2,32.765,27.7,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,125,62,C56,2,Surface mount,GND,33.235,27.7,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,126,63,C57,1,Surface mount,VCCADC_1V8,36.125,30.1,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,127,63,C57,2,Surface mount,GNDADC_XADC,36.595,30.1,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,128,64,C58,1,Surface mount,VCCAUX_1V8,38.755,29.42,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,129,64,C58,2,Surface mount,GND,39.225,29.42,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,130,65,C59,1,Surface mount,VCCAUX_1V8,28.53,16.9,90.0,Back,B.Cu,Back,,,,Rounded rectangle,1,1.45,0,0,0.25,Yes,No
+frame-fe,V18 · FPGA V29,131,65,C59,2,Surface mount,GND,28.53,15,90.0,Back,B.Cu,Back,,,,Rounded rectangle,1,1.45,0,0,0.25,Yes,No
+frame-fe,V18 · FPGA V29,132,66,C6,1,Surface mount,VCCINT_1V0,35.475,29.3,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,133,66,C6,2,Surface mount,GND,35.005,29.3,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,134,67,C60,1,Surface mount,VCCAUX_1V8,37.085,21,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,135,67,C60,2,Surface mount,GND,36.615,21,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,136,68,C61,1,Surface mount,VCCO_1V5,35.73,20.82,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,137,68,C61,2,Surface mount,GND,34.77,20.82,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,138,69,C62,1,Surface mount,VCCAUX_1V8,40.195,33.3,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,139,69,C62,2,Surface mount,GND,39.725,33.3,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,140,70,C63,1,Surface mount,VCCO_1V5,40.855,26.9,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,141,70,C63,2,Surface mount,GND,40.385,26.9,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,142,71,C7,1,Surface mount,VCCINT_1V0,36.595,28.5,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,143,71,C7,2,Surface mount,GND,36.125,28.5,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,144,72,C75,1,Surface mount,VIN_3V3,41.81,18.325,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-fe,V18 · FPGA V29,145,72,C75,2,Surface mount,GND,41.81,19.875,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-fe,V18 · FPGA V29,146,73,C76,1,Surface mount,SWITCHED_3V3,42.925,15.3,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-fe,V18 · FPGA V29,147,73,C76,2,Surface mount,GND,44.475,15.3,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-fe,V18 · FPGA V29,148,74,C77,1,Surface mount,Net-(U10-SS),40.015,18.22,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,149,74,C77,2,Surface mount,GND,40.485,18.22,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,150,75,C78,1,Surface mount,OSC125_P,34.28,22.865,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,151,75,C78,2,Surface mount,GTP_REFCLK1_P,34.28,23.335,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,152,76,C79,1,Surface mount,OSC125_N,33.6,22.865,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,153,76,C79,2,Surface mount,GTP_REFCLK1_N,33.6,23.335,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,154,77,C8,1,Surface mount,VCCINT_1V0,37.085,29.35,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,155,77,C8,2,Surface mount,GND,36.615,29.35,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,156,78,C80,1,Surface mount,OSC125_3V3,24.415,18.45,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,157,78,C80,2,Surface mount,GND,24.885,18.45,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,158,79,C81,1,Surface mount,OSC125_3V3,24.415,19.13,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,159,79,C81,2,Surface mount,GND,24.885,19.13,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,160,80,C82,1,Surface mount,VIN_3V3,33.45,15.825,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,161,80,C82,2,Surface mount,GND,33.45,16.295,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,162,81,C83,1,Surface mount,VIN_3V3,31.5,17.726,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,163,81,C83,2,Surface mount,GND,31.5,17.256,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,164,82,C84,1,Surface mount,Net-(U12-CT),33.38,14.99,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,165,82,C84,2,Surface mount,GND,32.42,14.99,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,166,83,C85,1,Surface mount,VIN_3V3,28.95,25.375,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-fe,V18 · FPGA V29,167,83,C85,2,Surface mount,GND,28.95,23.825,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-fe,V18 · FPGA V29,168,84,C86,1,Surface mount,1V4_GTP_IN,24.665,26.67,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-fe,V18 · FPGA V29,169,84,C86,2,Surface mount,GND,26.215,26.67,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-fe,V18 · FPGA V29,170,85,C87,1,Surface mount,1V4_GTP_IN,28.8,21.375,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,171,85,C87,2,Surface mount,/FB_GTP_1V4,28.8,21.845,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,172,86,C88,1,Surface mount,/CLK25_VDD,30.665,31.48,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,173,86,C88,2,Surface mount,GND,31.135,31.48,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,174,87,C89,1,Surface mount,VCCINT_1V0,43.35,20.54,0.0,Back,B.Cu,Back,,,,Rounded rectangle,1,1.45,0,0,0.25,Yes,No
+frame-fe,V18 · FPGA V29,175,87,C89,2,Surface mount,GND,45.25,20.54,0.0,Back,B.Cu,Back,,,,Rounded rectangle,1,1.45,0,0,0.25,Yes,No
+frame-fe,V18 · FPGA V29,176,88,C9,1,Surface mount,VCCINT_1V0,36.125,27.7,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,177,88,C9,2,Surface mount,GND,36.595,27.7,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,178,89,C90,1,Surface mount,VCCINT_1V0,35.38,28.5,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,179,89,C90,2,Surface mount,GND,34.42,28.5,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,180,90,C91,1,Surface mount,VCCINT_1V0,35.005,30.9,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,181,90,C91,2,Surface mount,GND,35.475,30.9,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,182,91,C92,1,Surface mount,VCCINT_1V0,36.125,30.9,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,183,91,C92,2,Surface mount,GND,36.595,30.9,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,184,92,C93,1,Surface mount,VCCINT_1V0,37.885,33.3,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,185,92,C93,2,Surface mount,GND,38.355,33.3,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,186,93,C94,1,Surface mount,VCCAUX_1V8,40.665,30.87,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,187,93,C94,2,Surface mount,GND,39.705,30.87,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,188,94,C95,1,Surface mount,VCCAUX_1V8,37.375,31.9,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,189,94,C95,2,Surface mount,GND,37.375,30.94,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-fe,V18 · FPGA V29,190,95,C96,1,Surface mount,VCCAUX_1V8,40.255,31.7,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,191,95,C96,2,Surface mount,GND,39.785,31.7,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,192,96,C97,1,Surface mount,VCCAUX_1V8,38.045,26.9,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,193,96,C97,2,Surface mount,GND,38.515,26.9,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,194,97,C98,1,Surface mount,VCCAUX_1V8,39.135,31.75,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,195,97,C98,2,Surface mount,GND,38.665,31.75,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,196,98,C99,1,Surface mount,VCCAUX_1V8,37.715,28.5,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,197,98,C99,2,Surface mount,GND,37.245,28.5,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,198,99,FID1,,Surface mount,,12,3.85,0.0,Front,F.Cu,Front,,,,Circle,1,1,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,199,100,FID2,,Surface mount,,58,3.85,0.0,Front,F.Cu,Front,,,,Circle,1,1,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,200,101,FID3,,Surface mount,,12,66.15,0.0,Front,F.Cu,Front,,,,Circle,1,1,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,201,102,FID4,,Surface mount,,12,3.85,0.0,Back,B.Cu,Back,,,,Circle,1,1,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,202,103,FID5,,Surface mount,,58,3.85,0.0,Back,B.Cu,Back,,,,Circle,1,1,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,203,104,FID6,,Surface mount,,12,66.15,0.0,Back,B.Cu,Back,,,,Circle,1,1,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,204,105,J1,1,Surface mount,/ASIC6_DATA1,42.205,36.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,205,105,J1,10,Surface mount,/ASIC6_DATA6,45.285,35.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,206,105,J1,11,Surface mount,/ASIC8_DATA5,42.205,34.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,207,105,J1,12,Surface mount,/ASIC6_DATA5,45.285,34.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,208,105,J1,13,Surface mount,/ASIC8_CLK32MHz_Out,42.205,34.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,209,105,J1,14,Surface mount,GND,45.285,34.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,210,105,J1,15,Surface mount,GND,42.205,34.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,211,105,J1,16,Surface mount,/ASIC6_CLK32MHz_Out,45.285,34.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,212,105,J1,17,Surface mount,/ASIC8_SYNC,42.205,33.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,213,105,J1,18,Surface mount,/ASIC6_SYNC,45.285,33.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,214,105,J1,19,Surface mount,/ASIC8_SPI_DR,42.205,33.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,215,105,J1,2,Surface mount,BOARD3_CLK,45.285,36.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,216,105,J1,20,Surface mount,/STIM_CHIP4_SPI_DR,45.285,33.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,217,105,J1,21,Surface mount,/ASIC8_SPI_DL,42.205,32.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,218,105,J1,22,Surface mount,STIM_CHIP4_SPI_DL,45.285,32.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,219,105,J1,23,Surface mount,/ASIC8_DATA4,42.205,32.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,220,105,J1,24,Surface mount,/ASIC6_DATA4,45.285,32.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,221,105,J1,25,Surface mount,/ASIC8_DATA3,42.205,32.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,222,105,J1,26,Surface mount,/ASIC6_DATA3,45.285,32.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,223,105,J1,27,Surface mount,GND,42.205,31.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,224,105,J1,28,Surface mount,/ASIC6_DATA2,45.285,31.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,225,105,J1,29,Surface mount,/ASIC8_DATA2,42.205,31.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,226,105,J1,3,Surface mount,/ASIC8_READ,42.205,36.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,227,105,J1,30,Surface mount,GND,45.285,31.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,228,105,J1,31,Surface mount,/ASIC8_DATA1,42.205,30.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,229,105,J1,32,Surface mount,VIN_5V,45.285,30.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,230,105,J1,33,Surface mount,/ASIC7_READ,42.205,30.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,231,105,J1,34,Surface mount,GND,45.285,30.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,232,105,J1,35,Surface mount,/ASIC7_DATA8,42.205,30.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,233,105,J1,36,Surface mount,/BOARD3_SPI_LATCH,45.285,30.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,234,105,J1,37,Surface mount,/ASIC7_DATA7,42.205,29.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,235,105,J1,38,Surface mount,/ASIC2_DATA8,45.285,29.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,236,105,J1,39,Surface mount,/ASIC3_DATA7,42.205,29.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,237,105,J1,4,Surface mount,/ASIC6_READ,45.285,36.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,238,105,J1,40,Surface mount,/ASIC2_READ,45.285,29.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,239,105,J1,41,Surface mount,GND,42.205,28.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,240,105,J1,42,Surface mount,BOARD1_CLK,45.285,28.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,241,105,J1,43,Surface mount,/ASIC3_DATA8,42.205,28.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,242,105,J1,44,Surface mount,/ASIC4_DATA3,45.285,28.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,243,105,J1,45,Surface mount,/ASIC3_READ,42.205,28.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,244,105,J1,46,Surface mount,/ASIC4_DATA4,45.285,28.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,245,105,J1,47,Surface mount,/ASIC4_DATA1,42.205,27.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,246,105,J1,48,Surface mount,/ASIC4_SPI_DL,45.285,27.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,247,105,J1,49,Surface mount,/ASIC4_DATA2,42.205,27.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,248,105,J1,5,Surface mount,/ASIC8_DATA8,42.205,36.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,249,105,J1,50,Surface mount,GND,45.285,27.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,250,105,J1,51,Surface mount,/ASIC2_DATA2,42.205,26.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,251,105,J1,52,Surface mount,/ASIC4_SPI_DR,45.285,26.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,252,105,J1,53,Surface mount,/ASIC2_DATA3,42.205,26.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,253,105,J1,54,Surface mount,/ASIC4_SYNC,45.285,26.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,254,105,J1,55,Surface mount,/ASIC2_DATA4,42.205,26.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,255,105,J1,56,Surface mount,/ASIC4_CLK32MHz_Out,45.285,26.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,256,105,J1,57,Surface mount,/STIM_CHIP2_SPI_DL,42.205,25.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,257,105,J1,58,Surface mount,/ASIC4_DATA5,45.285,25.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,258,105,J1,59,Surface mount,STIM_CHIP2_SPI_DR,42.205,25.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,259,105,J1,6,Surface mount,/ASIC6_DATA8,45.285,36.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,260,105,J1,60,Surface mount,/ASIC4_DATA6,45.285,25.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,261,105,J1,61,Surface mount,/ASIC2_SYNC,42.205,24.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,262,105,J1,62,Surface mount,/ASIC4_DATA7,45.285,24.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,263,105,J1,63,Surface mount,/ASIC2_CLK32MHz_Out,42.205,24.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,264,105,J1,64,Surface mount,/ASIC4_DATA8,45.285,24.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,265,105,J1,65,Surface mount,/ASIC2_DATA5,42.205,24.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,266,105,J1,66,Surface mount,GND,45.285,24.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,267,105,J1,67,Surface mount,/ASIC2_DATA6,42.205,23.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,268,105,J1,68,Surface mount,/ASIC4_READ,45.285,23.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,269,105,J1,69,Surface mount,/ASIC2_DATA7,42.205,23.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,270,105,J1,7,Surface mount,/ASIC8_DATA7,42.205,35.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,271,105,J1,70,Surface mount,/ASIC2_DATA1,45.285,23.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,272,105,J1,8,Surface mount,/ASIC6_DATA7,45.285,35.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,273,105,J1,9,Surface mount,/ASIC8_DATA6,42.205,35.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,274,106,J2,1,Surface mount,STIM_CHB_SHARED,24.705,36.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,275,106,J2,10,Surface mount,/ASIC5_DATA5,27.785,35.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,276,106,J2,11,Surface mount,/ASIC5_DATA4,24.705,34.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,277,106,J2,12,Surface mount,/ASIC5_CLK32MHz_Out,27.785,34.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,278,106,J2,13,Surface mount,BOARD3_SPI_CLK,24.705,34.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,279,106,J2,14,Surface mount,GND,27.785,34.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,280,106,J2,15,Surface mount,GND,24.705,34.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,281,106,J2,16,Surface mount,/ASIC7_DATA1,27.785,34.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,282,106,J2,17,Surface mount,/STIM_CHIP3_SPI_DL,24.705,33.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,283,106,J2,18,Surface mount,/ASIC7_DATA2,27.785,33.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,284,106,J2,19,Surface mount,STIM_CHIP3_SPI_DR,24.705,33.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,285,106,J2,2,Surface mount,/ASIC5_READ,27.785,36.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,286,106,J2,20,Surface mount,/ASIC7_DATA3,27.785,33.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,287,106,J2,21,Surface mount,/ASIC1_DATA1,24.705,32.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,288,106,J2,22,Surface mount,/ASIC7_DATA4,27.785,32.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,289,106,J2,23,Surface mount,/ASIC3_DATA5,24.705,32.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,290,106,J2,24,Surface mount,/ASIC7_8_TOP_SPI_CLK,27.785,32.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,291,106,J2,25,Surface mount,/ASIC3_CLK32MHz_Out,24.705,32.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,292,106,J2,26,Surface mount,/ASIC7_8_TOP_SPI_LATCH,27.785,32.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,293,106,J2,27,Surface mount,GND,24.705,31.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,294,106,J2,28,Surface mount,/ASIC7_SPI_DL,27.785,31.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,295,106,J2,29,Surface mount,/ASIC3_SYNC,24.705,31.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,296,106,J2,3,Surface mount,/ASIC5_SYNC,24.705,36.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,297,106,J2,30,Surface mount,/ASIC7_SPI_DR,27.785,31.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,298,106,J2,31,Surface mount,/ASIC3_SPI_DR,24.705,30.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,299,106,J2,32,Surface mount,/ASIC7_SYNC,27.785,30.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,300,106,J2,33,Surface mount,/ASIC3_SPI_DL,24.705,30.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,301,106,J2,34,Surface mount,GND,27.785,30.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,302,106,J2,35,Surface mount,/ASIC3_4_TOP_SPI_LATCH,24.705,30.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,303,106,J2,36,Surface mount,/ASIC7_CLK32MHz_Out,27.785,30.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,304,106,J2,37,Surface mount,/ASIC3_4_TOP_SPI_CLK,24.705,29.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,305,106,J2,38,Surface mount,/ASIC7_DATA5,27.785,29.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,306,106,J2,39,Surface mount,/ASIC3_DATA4,24.705,29.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,307,106,J2,4,Surface mount,/ASIC5_DATA8,27.785,36.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,308,106,J2,40,Surface mount,/ASIC7_DATA6,27.785,29.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,309,106,J2,41,Surface mount,GND,24.705,28.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,310,106,J2,42,Surface mount,/ASIC3_DATA6,27.785,28.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,311,106,J2,43,Surface mount,/ASIC3_DATA3,24.705,28.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,312,106,J2,44,Surface mount,/STIM_CHIP1_SPI_DR,27.785,28.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,313,106,J2,45,Surface mount,/ASIC3_DATA2,24.705,28.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,314,106,J2,46,Surface mount,/STIM_CHIP1_SPI_DL,27.785,28.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,315,106,J2,47,Surface mount,/ASIC3_DATA1,24.705,27.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,316,106,J2,48,Surface mount,BOARD1_SPI_LATCH,27.785,27.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,317,106,J2,49,Surface mount,/ASIC1_READ,24.705,27.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,318,106,J2,5,Surface mount,/ASIC5_DATA1,24.705,36.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,319,106,J2,50,Surface mount,GND,27.785,27.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,320,106,J2,51,Surface mount,/ASIC1_DATA8,24.705,26.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,321,106,J2,52,Surface mount,BOARD1_SPI_CLK,27.785,26.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,322,106,J2,53,Surface mount,/ASIC1_DATA7,24.705,26.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,323,106,J2,54,Surface mount,/FE_RESET_SHARED,27.785,26.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,324,106,J2,55,Surface mount,/ASIC1_DATA6,24.705,26.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,325,106,J2,56,Surface mount,/IMP_TST_SHARED,27.785,26.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,326,106,J2,57,Surface mount,/ASIC1_DATA5,24.705,25.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,327,106,J2,58,Surface mount,CHIP_RESET_SHARED,27.785,25.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,328,106,J2,59,Surface mount,/ASIC1_CLK32MHz_Out,24.705,25.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,329,106,J2,6,Surface mount,/ASIC5_DATA7,27.785,36.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,330,106,J2,60,Surface mount,/ASIC1_DATA4,27.785,25.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,331,106,J2,61,Surface mount,/ASIC1_SYNC,24.705,24.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,332,106,J2,62,Surface mount,/ASIC1_DATA3,27.785,24.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,333,106,J2,63,Surface mount,STIM_EN_SHARED,24.705,24.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,334,106,J2,64,Surface mount,/ASIC1_DATA2,27.785,24.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,335,106,J2,65,Surface mount,STIM_CLK_SHARED,24.705,24.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,336,106,J2,66,Surface mount,GND,27.785,24.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,337,106,J2,67,Surface mount,STIM_START_SHARED,24.705,23.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,338,106,J2,68,Surface mount,VIN_3V3,27.785,23.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,339,106,J2,69,Surface mount,VIN_3V3,24.705,23.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,340,106,J2,7,Surface mount,/ASIC5_DATA2,24.705,35.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,341,106,J2,70,Surface mount,VIN_3V3,27.785,23.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,342,106,J2,8,Surface mount,/ASIC5_DATA6,27.785,35.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,343,106,J2,9,Surface mount,/ASIC5_DATA3,24.705,35.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,344,107,J3,1,Surface mount,CABLE_TARGET_SENSE,32.2,20.555,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+frame-fe,V18 · FPGA V29,345,107,J3,10,Surface mount,GND,34,19.33,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1,0,0,,No,No
+frame-fe,V18 · FPGA V29,346,107,J3,11,Surface mount,/CABLE_CMDSYNC_N,34.2,20.555,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+frame-fe,V18 · FPGA V29,347,107,J3,12,Surface mount,/CABLE_SYNC_P,34.4,19.33,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1,0,0,,No,No
+frame-fe,V18 · FPGA V29,348,107,J3,13,Surface mount,GND,34.6,20.555,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+frame-fe,V18 · FPGA V29,349,107,J3,14,Surface mount,/CABLE_SYNC_N,34.8,19.33,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1,0,0,,No,No
+frame-fe,V18 · FPGA V29,350,107,J3,15,Surface mount,FPGA_JTAG_TDI,35,20.555,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+frame-fe,V18 · FPGA V29,351,107,J3,16,Surface mount,GND,35.2,19.33,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1,0,0,,No,No
+frame-fe,V18 · FPGA V29,352,107,J3,17,Surface mount,FPGA_JTAG_TCK,35.4,20.555,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+frame-fe,V18 · FPGA V29,353,107,J3,18,Surface mount,FPGA_JTAG_TDO,35.6,19.33,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1,0,0,,No,No
+frame-fe,V18 · FPGA V29,354,107,J3,19,Surface mount,VIN_5V,35.8,20.555,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+frame-fe,V18 · FPGA V29,355,107,J3,2,Surface mount,FPGA_JTAG_TMS,32.4,19.33,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1,0,0,,No,No
+frame-fe,V18 · FPGA V29,356,107,J3,3,Surface mount,GTP_TX0_N,32.6,20.555,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+frame-fe,V18 · FPGA V29,357,107,J3,4,Surface mount,GND,32.8,19.33,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1,0,0,,No,No
+frame-fe,V18 · FPGA V29,358,107,J3,5,Surface mount,GTP_TX0_P,33,20.555,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+frame-fe,V18 · FPGA V29,359,107,J3,6,Surface mount,/CABLE_CLK_P,33.2,19.33,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1,0,0,,No,No
+frame-fe,V18 · FPGA V29,360,107,J3,7,Surface mount,GND,33.4,20.555,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+frame-fe,V18 · FPGA V29,361,107,J3,8,Surface mount,/CABLE_CLK_N,33.6,19.33,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1,0,0,,No,No
+frame-fe,V18 · FPGA V29,362,107,J3,9,Surface mount,/CABLE_CMDSYNC_P,33.8,20.555,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+frame-fe,V18 · FPGA V29,363,107,J3,SH,Plated through hole,GND,30.9,15.78,180.0,Front and back,F.Cu | In1.Cu | In6.Cu | In8.Cu | In10.Cu | In12.Cu | B.Cu,Front and back,Front,0.65,1.7,Oval,1.5,2.55,0,0,,No,No
+frame-fe,V18 · FPGA V29,364,107,J3,SH,Plated through hole,GND,30.9,19.14,180.0,Front and back,F.Cu | In1.Cu | In6.Cu | In8.Cu | In10.Cu | In12.Cu | B.Cu,Front and back,Front,0.65,1.7,Oval,1.5,2.55,0,0,,No,No
+frame-fe,V18 · FPGA V29,365,107,J3,SH,Plated through hole,GND,37.1,15.78,180.0,Front and back,F.Cu | In1.Cu | In6.Cu | In8.Cu | In10.Cu | In12.Cu | B.Cu,Front and back,Front,0.65,1.7,Oval,1.5,2.55,0,0,,No,No
+frame-fe,V18 · FPGA V29,366,107,J3,SH,Plated through hole,GND,37.1,19.14,180.0,Front and back,F.Cu | In1.Cu | In6.Cu | In8.Cu | In10.Cu | In12.Cu | B.Cu,Front and back,Front,0.65,1.7,Oval,1.5,2.55,0,0,,No,No
+frame-fe,V18 · FPGA V29,367,108,L1,1,Surface mount,VCCAUX_1V8,37.32,27.375,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.25,0.3,0,0,,No,No
+frame-fe,V18 · FPGA V29,368,108,L1,2,Surface mount,VCCADC_1V8,37.32,26.825,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.25,0.3,0,0,,No,No
+frame-fe,V18 · FPGA V29,369,109,L2,1,Surface mount,GND,34.3,31.475,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.25,0.3,0,0,,No,No
+frame-fe,V18 · FPGA V29,370,109,L2,2,Surface mount,GNDADC_XADC,34.3,30.925,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.25,0.3,0,0,,No,No
+frame-fe,V18 · FPGA V29,371,110,L3,1,Surface mount,VCCAUX_1V8,31.945,31.48,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.25,0.3,0,0,,No,No
+frame-fe,V18 · FPGA V29,372,110,L3,2,Surface mount,/CLK25_VDD,32.495,31.48,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.25,0.3,0,0,,No,No
+frame-fe,V18 · FPGA V29,373,111,L4,1,Surface mount,SWITCHED_3V3,24.825,20.2,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.25,0.3,0,0,,No,No
+frame-fe,V18 · FPGA V29,374,111,L4,2,Surface mount,OSC125_3V3,25.375,20.2,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.25,0.3,0,0,,No,No
+frame-fe,V18 · FPGA V29,375,112,MB1,,Non-plated hole,,25.1,13.76,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-fe,V18 · FPGA V29,376,112,MB1,,Non-plated hole,,26.05,13.76,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-fe,V18 · FPGA V29,377,112,MB1,,Non-plated hole,,27,13.76,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-fe,V18 · FPGA V29,378,112,MB1,,Non-plated hole,,27.95,13.76,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-fe,V18 · FPGA V29,379,112,MB1,,Non-plated hole,,28.9,13.76,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-fe,V18 · FPGA V29,380,113,MB2,,Non-plated hole,,46.539999,15.4,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-fe,V18 · FPGA V29,381,113,MB2,,Non-plated hole,,46.539999,16.35,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-fe,V18 · FPGA V29,382,113,MB2,,Non-plated hole,,46.539999,17.3,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-fe,V18 · FPGA V29,383,113,MB2,,Non-plated hole,,46.539999,18.25,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-fe,V18 · FPGA V29,384,113,MB2,,Non-plated hole,,46.539999,19.2,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-fe,V18 · FPGA V29,385,114,MB3,,Non-plated hole,,23.47,31.1,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-fe,V18 · FPGA V29,386,114,MB3,,Non-plated hole,,23.47,32.05,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-fe,V18 · FPGA V29,387,114,MB3,,Non-plated hole,,23.47,33,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-fe,V18 · FPGA V29,388,114,MB3,,Non-plated hole,,23.47,33.95,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-fe,V18 · FPGA V29,389,114,MB3,,Non-plated hole,,23.47,34.9,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-fe,V18 · FPGA V29,390,115,MB4,,Non-plated hole,,46.539999,29.285,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-fe,V18 · FPGA V29,391,115,MB4,,Non-plated hole,,46.539999,30.475,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-fe,V18 · FPGA V29,392,115,MB4,,Non-plated hole,,46.539999,31.665,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-fe,V18 · FPGA V29,393,115,MB4,,Non-plated hole,,46.539999,32.855,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-fe,V18 · FPGA V29,394,116,R1,1,Surface mount,VCCINT_1V0,27.4,26.575,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,395,116,R1,2,Surface mount,Net-(U2-FB),27.4,27.125,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,396,117,R10,1,Surface mount,MGTAVCC_1V0,40.285,36.955,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,397,117,R10,2,Surface mount,Net-(U5-FB),40.285,36.405,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,398,118,R11,1,Surface mount,Net-(U5-FB),40.885,36.395,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,399,118,R11,2,Surface mount,GND,40.885,35.845,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,400,119,R13,1,Surface mount,MGTAVTT_1V2,34.155,36.955,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,401,119,R13,2,Surface mount,Net-(U6-FB),34.155,36.405,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,402,120,R14,1,Surface mount,Net-(U6-FB),34.755,36.395,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,403,120,R14,2,Surface mount,GND,34.755,35.845,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,404,121,R16,1,Surface mount,MGTAVTT_1V2,34.9,21.915,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,405,121,R16,2,Surface mount,Net-(U1E-MGTRREF_216),34.9,22.465,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,406,122,R17,1,Surface mount,VCCAUX_1V8,31.445,27.43,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,407,122,R17,2,Surface mount,FPGA_PROGRAM_B,30.895,27.43,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,408,123,R18,1,Surface mount,VCCAUX_1V8,31.445,28.46,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,409,123,R18,2,Surface mount,FPGA_INIT_B,30.895,28.46,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,410,124,R19,1,Surface mount,VCCO_1V5,32.975,21.95,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,411,124,R19,2,Surface mount,FPGA_QSPI_CS_N,33.525,21.95,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,412,125,R2,1,Surface mount,Net-(U2-FB),28.1,27.125,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,413,125,R2,2,Surface mount,GND,28.1,26.575,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,414,126,R20,1,Surface mount,VCCAUX_1V8,40.1,24.675,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,415,126,R20,2,Surface mount,FLASH_WP_N_1V8,40.1,24.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,416,127,R21,1,Surface mount,VCCAUX_1V8,38.8,18.795,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,417,127,R21,2,Surface mount,FLASH_HOLD_N_1V8,38.8,19.345,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,418,128,R22,1,Surface mount,VCCAUX_1V8,38.5,25.075,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,419,128,R22,2,Surface mount,FLASH_CS_N_1V8,38.5,24.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,420,129,R25,1,Surface mount,VCCO_1V5,40.92,28.625,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,421,129,R25,2,Surface mount,FPGA_PUDC_B,40.92,29.175,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,422,130,R27,1,Surface mount,VCCAUX_1V8,31.98,19.725,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,423,130,R27,2,Surface mount,CABLE_TARGET_SENSE,31.98,20.275,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,424,131,R3,1,Surface mount,VIN_3V3,25.882,18.907,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,425,131,R3,2,Surface mount,PG_CORE_1V0,25.882,19.457,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,426,132,R37,1,Surface mount,Net-(U10-ILIM),38.42,17.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,427,132,R37,2,Surface mount,GND,38.42,17.375,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,428,133,R38,1,Surface mount,VCCAUX_1V8,39.72,27.175,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,429,133,R38,2,Surface mount,FPGA_DONE,39.72,27.725,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,430,134,R4,1,Surface mount,VCCAUX_1V8,28.525,18.8,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,431,134,R4,2,Surface mount,Net-(U3-FB),27.975,18.8,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,432,135,R41,1,Surface mount,1V4_GTP_IN,27.4,21.335,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,433,135,R41,2,Surface mount,/FB_GTP_1V4,27.4,21.885,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,434,136,R42,1,Surface mount,/FB_GTP_1V4,28.1,21.885,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,435,136,R42,2,Surface mount,GND,28.1,21.335,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,436,137,R43,1,Surface mount,VIN_3V3,28.775,27.86,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,437,137,R43,2,Surface mount,PG_GTP_1V4,29.325,27.86,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,438,138,R44,,Paste aperture,,33.36,32.955,90.0,,,,Back,,,,,,,,,No,No
+frame-fe,V18 · FPGA V29,439,138,R44,,Paste aperture,,33.36,33.645,90.0,,,,Back,,,,,,,,,No,No
+frame-fe,V18 · FPGA V29,440,138,R44,1,Surface mount,/CLK25_RAW,33.36,33.62,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+frame-fe,V18 · FPGA V29,441,138,R44,2,Surface mount,CLK25_PL,33.36,32.98,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+frame-fe,V18 · FPGA V29,442,139,R45,1,Surface mount,VCCAUX_1V8,30.67,22.21,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-fe,V18 · FPGA V29,443,139,R45,2,Surface mount,FLASH_READY_SENSE,30.67,21.19,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-fe,V18 · FPGA V29,444,140,R46,1,Surface mount,FLASH_READY_SENSE,31.55,21.125,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,445,140,R46,2,Surface mount,GND,31.55,21.675,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,446,141,R47,1,Surface mount,VIN_3V3,32.175,16.05,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,447,141,R47,2,Surface mount,BOOT_RESET_N,32.725,16.05,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,448,142,R48,1,Surface mount,VCCO_1V5,32.25,21.675,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,449,142,R48,2,Surface mount,FLASH_TRANSLATOR_OE_N,32.25,22.225,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,450,143,R49,1,Surface mount,VCCAUX_1V8,33.755,24.55,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,451,143,R49,2,Surface mount,FPGA_QSPI_CCLK,34.305,24.55,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,452,144,R5,1,Surface mount,Net-(U3-FB),27.975,19.5,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,453,144,R5,2,Surface mount,GND,28.525,19.5,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,454,145,R50,1,Surface mount,VCCO_1V5,34.25,21.675,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,455,145,R50,2,Surface mount,FPGA_QSPI_DQ0,34.25,22.225,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,456,146,R51,1,Surface mount,FLASH_DQ1_1V8,39.4,24.125,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,457,146,R51,2,Surface mount,GND,39.4,24.675,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,458,147,R52,1,Surface mount,FLASH_SCK_1V8,39.5,19.345,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,459,147,R52,2,Surface mount,GND,39.5,18.795,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,460,148,R53,1,Surface mount,VCCAUX_1V8,40.5,18.795,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,461,148,R53,2,Surface mount,FLASH_DQ0_1V8,40.5,19.345,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,462,149,R54,1,Surface mount,FPGA_QSPI_DQ1,35.83,22.525,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,463,149,R54,2,Surface mount,GND,35.83,21.975,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,464,150,R55,1,Surface mount,Net-(U3-FB),27.975,20.2,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,465,150,R55,2,Surface mount,GND,28.525,20.2,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,466,151,R57,1,Surface mount,EN_GTPWR_3V3,34.735,34.3,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,467,151,R57,2,Surface mount,GND,34.185,34.3,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,468,152,R58,1,Surface mount,VCCO_1V5,39.05,33.625,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,469,152,R58,2,Surface mount,EN_GTPWR_1V5,39.05,33.075,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,470,153,R59,1,Surface mount,VIN_3V3,45.64,18.725,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,471,153,R59,2,Surface mount,/FB_VIN_3V3,45.64,19.275,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,472,154,R60,1,Surface mount,/FB_VIN_3V3,45.64,19.975,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,473,154,R60,2,Surface mount,GND,45.64,20.525,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,474,155,R61,1,Surface mount,/CABLE_CLK_P,40.94,33.6265,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,475,155,R61,2,Surface mount,/CABLE_CLK_N,40.94,34.1765,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,476,156,R62,1,Surface mount,/CABLE_CMDSYNC_P,40.94,32.225,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,477,156,R62,2,Surface mount,/CABLE_CMDSYNC_N,40.94,32.775,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,478,157,R63,,Paste aperture,,34.16,32.755,270.0,,,,Back,,,,,,,,,No,No
+frame-fe,V18 · FPGA V29,479,157,R63,,Paste aperture,,34.16,33.445,270.0,,,,Back,,,,,,,,,No,No
+frame-fe,V18 · FPGA V29,480,157,R63,1,Surface mount,CLK25_PL,34.16,32.78,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+frame-fe,V18 · FPGA V29,481,157,R63,2,Surface mount,GND,34.16,33.42,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+frame-fe,V18 · FPGA V29,482,158,R64,1,Surface mount,/CABLE_SYNC_P,37.72,24.1,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,483,158,R64,2,Surface mount,/CABLE_SYNC_N,37.72,24.65,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,484,159,R66,1,Surface mount,VIN_3V3,29.105,24.3,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,485,159,R66,2,Surface mount,PG_AUX_1V8,29.655,24.3,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,486,160,R7,1,Surface mount,VCCO_1V5,27.53,31.84,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.5,0.6,0,0,,No,No
+frame-fe,V18 · FPGA V29,487,160,R7,2,Surface mount,Net-(U4-FB),27.53,32.84,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.5,0.6,0,0,,No,No
+frame-fe,V18 · FPGA V29,488,161,R8,1,Surface mount,Net-(U4-FB),28.57,32.84,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.5,0.6,0,0,,No,No
+frame-fe,V18 · FPGA V29,489,161,R8,2,Surface mount,GND,28.57,31.84,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.5,0.6,0,0,,No,No
+frame-fe,V18 · FPGA V29,490,162,R9,1,Surface mount,VIN_3V3,27.925,38.61,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,491,162,R9,2,Surface mount,BOOT_RAILS_PG_3V3,27.375,38.61,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frame-fe,V18 · FPGA V29,492,163,TH1,,Non-plated hole,,5,5,0.0,,,Front and back,,2,2,,,,,,,No,Yes
+frame-fe,V18 · FPGA V29,493,164,TH2,,Non-plated hole,,65,5,0.0,,,Front and back,,2,2,,,,,,,No,Yes
+frame-fe,V18 · FPGA V29,494,165,TH3,,Non-plated hole,,5,65,0.0,,,Front and back,,2,2,,,,,,,No,Yes
+frame-fe,V18 · FPGA V29,495,166,TH4,,Non-plated hole,,65,65,0.0,,,Front and back,,2,2,,,,,,,No,Yes
+frame-fe,V18 · FPGA V29,496,167,TP1,1,Surface mount,GND,39.5,38.62,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,497,168,TP10,1,Surface mount,BOOT_RAILS_PG_3V3,28.95,38.61,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,498,169,TP11,1,Surface mount,FPGA_INIT_B,30.8,38.62,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,499,170,TP12,1,Surface mount,FPGA_DONE,39.02,27.7,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,500,171,TP13,1,Surface mount,GND,40.5,38.62,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,501,172,TP14,1,Surface mount,VIN_5V,38.915,18.83,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,502,173,TP15,1,Surface mount,GND,40.75,19.67,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,503,174,TP16,1,Surface mount,1V4_GTP_IN,29.168,22.456,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,504,175,TP17,1,Surface mount,GND,30.749,22.549,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,505,176,TP18,1,Surface mount,GND,24.6,33,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,506,177,TP19,1,Surface mount,PG_AUX_1V8,25.579,32.984,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,507,178,TP2,1,Surface mount,VIN_3V3,27.57,37.7,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,508,179,TP20,1,Surface mount,GND,29.9,38.6,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,509,180,TP21,1,Surface mount,GND,36.7,38.6,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,510,181,TP22,1,Surface mount,GND,38.28,15.245,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,511,182,TP23,1,Surface mount,PG_CORE_1V0,39.379,17.941,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,512,183,TP24,1,Surface mount,OSC125_3V3,25.82,20.9,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,513,184,TP25,1,Surface mount,FLASH_DQ0_1V8,41.45,20.912,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,514,185,TP26,1,Surface mount,GND,42.2,21.2,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,515,186,TP27,1,Surface mount,GND,25,21.3,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,516,187,TP28,1,Surface mount,BOOT_RESET_N,30.58,23.75,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,517,188,TP29,1,Surface mount,/ASIC2_CLK32MHz_Out,40.863,24.5,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,518,189,TP3,1,Surface mount,SWITCHED_3V3,29.24,17.55,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,519,190,TP30,1,Surface mount,FPGA_QSPI_CCLK,35.059,25.239,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,520,191,TP31,1,Surface mount,GND,40.036,25.311,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,521,192,TP32,1,Surface mount,GND,32.025,25.4,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,522,193,TP33,1,Surface mount,/ASIC2_SYNC,40.985,25.395,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,523,194,TP34,1,Surface mount,CHIP_RESET_SHARED,28.98,25.7,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,524,195,TP35,1,Surface mount,FPGA_PROGRAM_B,32.129,26.391,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,525,196,TP36,1,Surface mount,GND,29.39,26.99,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,526,197,TP37,1,Surface mount,VCCADC_1V8,38.12,29.374,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,527,198,TP38,1,Surface mount,/ASIC7_DATA5,29.6,29.7,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,528,199,TP39,1,Surface mount,GND,31.282,29.662,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,529,200,TP4,1,Surface mount,VCCINT_1V0,41.12,20.5,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,530,201,TP40,1,Surface mount,GND,35.475,30.24,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,531,202,TP41,1,Surface mount,/ASIC7_SYNC,28.972,30.348,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,532,203,TP42,1,Surface mount,/ASIC7_8_TOP_SPI_LATCH,28.977,31.278,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,533,204,TP43,1,Surface mount,/ASIC7_8_TOP_SPI_CLK,28.971,32.189,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,534,205,TP44,1,Surface mount,CLK25_PL,33.463,32.237,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,535,206,TP45,1,Surface mount,EN_GTPWR_1V5,38.479,32.559,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,536,207,TP46,1,Surface mount,GND,38.355,33.94,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,537,208,TP47,1,Surface mount,/ASIC8_DATA5,41.001,35.084,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,538,209,TP48,1,Plated through hole,VIN_3V3,26.82,39.42,0.0,Front and back,F.Cu | In3.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,539,210,TP49,1,Plated through hole,BOOT_RAILS_PG_3V3,28.6,39.42,0.0,Front and back,F.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,540,211,TP5,1,Surface mount,VCCAUX_1V8,29.22,20,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,541,212,TP50,1,Plated through hole,GND,29.9,39.42,0.0,Front and back,F.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,542,213,TP51,1,Plated through hole,FPGA_INIT_B,31.2,39.42,0.0,Front and back,F.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,543,214,TP52,1,Plated through hole,VCCO_1V5,35.6,39.42,0.0,Front and back,F.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,544,215,TP53,1,Plated through hole,GND,36.9,39.42,0.0,Front and back,F.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,545,216,TP54,1,Plated through hole,VCCAUX_1V8,38.2,39.42,0.0,Front and back,F.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,546,217,TP55,1,Plated through hole,GND,38.8,14,0.0,Front and back,F.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,547,218,TP56,1,Plated through hole,VIN_5V,40.65,14,0.0,Front and back,F.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,548,219,TP6,1,Surface mount,VCCO_1V5,35.8,38.62,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,549,220,TP7,1,Surface mount,MGTAVCC_1V0,41.42,38.62,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,550,221,TP8,1,Surface mount,MGTAVTT_1V2,34.02,38.62,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,551,222,TP9,1,Surface mount,VCCAUX_1V8,38.35,38.62,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-fe,V18 · FPGA V29,552,223,U1,A1,Surface mount,GND,30.92,23.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,553,223,U1,A10,Surface mount,unconnected-(U1B-L5N_T0_AD9N-PadA10),38.12,23.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,554,223,U1,A11,Surface mount,GND,38.92,23.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,555,223,U1,A12,Surface mount,unconnected-(U1B-L7N_T1_AD2N-PadA12),39.72,23.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,556,223,U1,A13,Surface mount,unconnected-(U1B-L8P_T1_AD10P-PadA13),40.52,23.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,557,223,U1,A14,Surface mount,/ASIC2_DATA7,41.32,23.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,558,223,U1,A15,Surface mount,/ASIC2_DATA6,42.12,23.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,559,223,U1,A16,Surface mount,VCCO_1V5,42.92,23.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,560,223,U1,A17,Surface mount,/ASIC2_DATA1,43.72,23.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,561,223,U1,A18,Surface mount,GND,44.52,23.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,562,223,U1,A2,Surface mount,MGTAVTT_1V2,31.72,23.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,563,223,U1,A3,Surface mount,GND,32.52,23.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,564,223,U1,A4,Surface mount,GND,33.32,23.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,565,223,U1,A5,Surface mount,GND,34.12,23.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,566,223,U1,A6,Surface mount,Net-(U1E-MGTRREF_216),34.92,23.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,567,223,U1,A7,Surface mount,GND,35.72,23.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,568,223,U1,A8,Surface mount,GND,36.52,23.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,569,223,U1,A9,Surface mount,/CABLE_SYNC_N,37.32,23.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,570,223,U1,B1,Surface mount,unconnected-(U1D-MGTPTXN3_216-PadB1),30.92,24.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,571,223,U1,B10,Surface mount,STIM_START_SHARED,38.12,24.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,572,223,U1,B11,Surface mount,STIM_CLK_SHARED,38.92,24.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,573,223,U1,B12,Surface mount,unconnected-(U1B-L7P_T1_AD2P-PadB12),39.72,24.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,574,223,U1,B13,Surface mount,VCCO_1V5,40.52,24.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,575,223,U1,B14,Surface mount,/ASIC2_DATA5,41.32,24.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,576,223,U1,B15,Surface mount,/ASIC2_SYNC,42.12,24.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,577,223,U1,B16,Surface mount,/ASIC4_READ,42.92,24.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,578,223,U1,B17,Surface mount,/ASIC4_DATA8,43.72,24.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,579,223,U1,B18,Surface mount,GND,44.52,24.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,580,223,U1,B2,Surface mount,unconnected-(U1D-MGTPTXP3_216-PadB2),31.72,24.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,581,223,U1,B3,Surface mount,GND,32.52,24.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,582,223,U1,B4,Surface mount,MGTAVCC_1V0,33.32,24.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,583,223,U1,B5,Surface mount,GTP_REFCLK1_N,34.12,24.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,584,223,U1,B6,Surface mount,GTP_REFCLK1_P,34.92,24.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,585,223,U1,B7,Surface mount,GND,35.72,24.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,586,223,U1,B8,Surface mount,GND,36.52,24.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,587,223,U1,B9,Surface mount,/CABLE_SYNC_P,37.32,24.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,588,223,U1,C1,Surface mount,MGTAVTT_1V2,30.92,25.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,589,223,U1,C10,Surface mount,VCCO_1V5,38.12,25.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,590,223,U1,C11,Surface mount,/STIM_CHIP1_SPI_DL,38.92,25.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,591,223,U1,C12,Surface mount,unconnected-(U1B-L6N_T0_VREF-PadC12),39.72,25.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,592,223,U1,C13,Surface mount,unconnected-(U1B-L11N_T1_SRCC-PadC13),40.52,25.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,593,223,U1,C14,Surface mount,/STIM_CHIP2_SPI_DL,41.32,25.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,594,223,U1,C15,Surface mount,GND,42.12,25.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,595,223,U1,C16,Surface mount,STIM_CHIP2_SPI_DR,42.92,25.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,596,223,U1,C17,Surface mount,/ASIC4_DATA7,43.72,25.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,597,223,U1,C18,Surface mount,/ASIC4_DATA6,44.52,25.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,598,223,U1,C2,Surface mount,GND,31.72,25.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,599,223,U1,C3,Surface mount,GND,32.52,25.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,600,223,U1,C4,Surface mount,GND,33.32,25.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,601,223,U1,C5,Surface mount,MGTAVCC_1V0,34.12,25.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,602,223,U1,C6,Surface mount,GND,34.92,25.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,603,223,U1,C7,Surface mount,GND,35.72,25.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,604,223,U1,C8,Surface mount,/IMP_TST_SHARED,36.52,25.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,605,223,U1,C9,Surface mount,CHIP_RESET_SHARED,37.32,25.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,606,223,U1,D1,Surface mount,unconnected-(U1D-MGTPTXN2_216-PadD1),30.92,26.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,607,223,U1,D10,Surface mount,BOARD1_SPI_CLK,38.12,26.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,608,223,U1,D11,Surface mount,BOARD1_SPI_LATCH,38.92,26.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,609,223,U1,D12,Surface mount,GND,39.72,26.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,610,223,U1,D13,Surface mount,/ASIC2_CLK32MHz_Out,40.52,26.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,611,223,U1,D14,Surface mount,/ASIC3_DATA7,41.32,26.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,612,223,U1,D15,Surface mount,/ASIC2_DATA4,42.12,26.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,613,223,U1,D16,Surface mount,/ASIC2_DATA3,42.92,26.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,614,223,U1,D17,Surface mount,VCCO_1V5,43.72,26.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,615,223,U1,D18,Surface mount,/ASIC4_DATA5,44.52,26.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,616,223,U1,D2,Surface mount,unconnected-(U1D-MGTPTXP2_216-PadD2),31.72,26.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,617,223,U1,D3,Surface mount,GND,32.52,26.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,618,223,U1,D4,Surface mount,GND,33.32,26.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,619,223,U1,D5,Surface mount,unconnected-(U1D-MGTREFCLK0N_216-PadD5),34.12,26.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,620,223,U1,D6,Surface mount,unconnected-(U1D-MGTREFCLK0P_216-PadD6),34.92,26.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,621,223,U1,D7,Surface mount,GND,35.72,26.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,622,223,U1,D8,Surface mount,/FE_RESET_SHARED,36.52,26.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,623,223,U1,D9,Surface mount,/ASIC3_DATA6,37.32,26.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,624,223,U1,E1,Surface mount,MGTAVTT_1V2,30.92,26.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,625,223,U1,E10,Surface mount,VCCAUX_1V8,38.12,26.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,626,223,U1,E11,Surface mount,VCCAUX_1V8,38.92,26.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,627,223,U1,E12,Surface mount,GND,39.72,26.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,628,223,U1,E13,Surface mount,/ASIC4_DATA2,40.52,26.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,629,223,U1,E14,Surface mount,VCCO_1V5,41.32,26.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,630,223,U1,E15,Surface mount,/ASIC2_DATA2,42.12,26.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,631,223,U1,E16,Surface mount,/ASIC4_CLK32MHz_Out,42.92,26.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,632,223,U1,E17,Surface mount,/ASIC4_SYNC,43.72,26.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,633,223,U1,E18,Surface mount,/ASIC4_SPI_DR,44.52,26.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,634,223,U1,E2,Surface mount,GND,31.72,26.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,635,223,U1,E3,Surface mount,GND,32.52,26.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,636,223,U1,E4,Surface mount,GND,33.32,26.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,637,223,U1,E5,Surface mount,MGTAVCC_1V0,34.12,26.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,638,223,U1,E6,Surface mount,GND,34.92,26.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,639,223,U1,E7,Surface mount,GND,35.72,26.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,640,223,U1,E8,Surface mount,FPGA_QSPI_CCLK,36.52,26.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,641,223,U1,E9,Surface mount,GND,37.32,26.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,642,223,U1,F1,Surface mount,unconnected-(U1D-MGTPTXN1_216-PadF1),30.92,27.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,643,223,U1,F10,Surface mount,GND,38.12,27.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,644,223,U1,F11,Surface mount,VCCINT_1V0,38.92,27.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,645,223,U1,F12,Surface mount,FPGA_DONE,39.72,27.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,646,223,U1,F13,Surface mount,GND,40.52,27.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,647,223,U1,F14,Surface mount,/ASIC3_READ,41.32,27.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,648,223,U1,F15,Surface mount,/ASIC4_DATA1,42.12,27.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,649,223,U1,F16,Surface mount,GND,42.92,27.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,650,223,U1,F17,Surface mount,/ASIC4_DATA4,43.72,27.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,651,223,U1,F18,Surface mount,/ASIC4_SPI_DL,44.52,27.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,652,223,U1,F2,Surface mount,unconnected-(U1D-MGTPTXP1_216-PadF2),31.72,27.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,653,223,U1,F3,Surface mount,MGTAVTT_1V2,32.52,27.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,654,223,U1,F4,Surface mount,GND,33.32,27.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,655,223,U1,F5,Surface mount,MGTAVCC_1V0,34.12,27.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,656,223,U1,F6,Surface mount,GND,34.92,27.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,657,223,U1,F7,Surface mount,VCCINT_1V0,35.72,27.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,658,223,U1,F8,Surface mount,FPGA_JTAG_TCK,36.52,27.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,659,223,U1,F9,Surface mount,VCCINT_1V0,37.32,27.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,660,223,U1,G1,Surface mount,GND,30.92,28.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,661,223,U1,G10,Surface mount,VCCINT_1V0,38.12,28.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,662,223,U1,G11,Surface mount,GND,38.92,28.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,663,223,U1,G12,Surface mount,VCCAUX_1V8,39.72,28.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,664,223,U1,G13,Surface mount,GND,40.52,28.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,665,223,U1,G14,Surface mount,/STIM_CHIP1_SPI_DR,41.32,28.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,666,223,U1,G15,Surface mount,/ASIC3_DATA8,42.12,28.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,667,223,U1,G16,Surface mount,BOARD1_CLK,42.92,28.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,668,223,U1,G17,Surface mount,/ASIC4_DATA3,43.72,28.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,669,223,U1,G18,Surface mount,VCCO_1V5,44.52,28.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,670,223,U1,G2,Surface mount,MGTAVTT_1V2,31.72,28.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,671,223,U1,G3,Surface mount,GND,32.52,28.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,672,223,U1,G4,Surface mount,GND,33.32,28.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,673,223,U1,G5,Surface mount,GND,34.12,28.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,674,223,U1,G6,Surface mount,GND,34.92,28.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,675,223,U1,G7,Surface mount,GND,35.72,28.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,676,223,U1,G8,Surface mount,VCCINT_1V0,36.52,28.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,677,223,U1,G9,Surface mount,GND,37.32,28.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,678,223,U1,H1,Surface mount,GTP_TX0_N,30.92,29.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,679,223,U1,H10,Surface mount,GND,38.12,29.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,680,223,U1,H11,Surface mount,VCCINT_1V0,38.92,29.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,681,223,U1,H12,Surface mount,GND,39.72,29.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,682,223,U1,H13,Surface mount,VCCAUX_1V8,40.52,29.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,683,223,U1,H14,Surface mount,unconnected-(U1B-IO25-PadH14),41.32,29.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,684,223,U1,H15,Surface mount,VCCO_1V5,42.12,29.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,685,223,U1,H16,Surface mount,/ASIC7_DATA7,42.92,29.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,686,223,U1,H17,Surface mount,/ASIC2_DATA8,43.72,29.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,687,223,U1,H18,Surface mount,/ASIC2_READ,44.52,29.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,688,223,U1,H2,Surface mount,GTP_TX0_P,31.72,29.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,689,223,U1,H3,Surface mount,GND,32.52,29.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,690,223,U1,H4,Surface mount,GND,33.32,29.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,691,223,U1,H5,Surface mount,GND,34.12,29.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,692,223,U1,H6,Surface mount,GND,34.92,29.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,693,223,U1,H7,Surface mount,VCCINT_1V0,35.72,29.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,694,223,U1,H8,Surface mount,GND,36.52,29.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,695,223,U1,H9,Surface mount,VCCINT_1V0,37.32,29.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,696,223,U1,J1,Surface mount,GND,30.92,30.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,697,223,U1,J10,Surface mount,VCCADC_1V8,38.12,30.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,698,223,U1,J11,Surface mount,GND,38.92,30.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,699,223,U1,J12,Surface mount,VCCINT_1V0,39.72,30.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,700,223,U1,J13,Surface mount,GND,40.52,30.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,701,223,U1,J14,Surface mount,unconnected-(U1A-L5P_T0_D06-PadJ14),41.32,30.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,702,223,U1,J15,Surface mount,unconnected-(U1A-L2P_T0_D02-PadJ15),42.12,30.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,703,223,U1,J16,Surface mount,unconnected-(U1A-L2N_T0_D03-PadJ16),42.92,30.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,704,223,U1,J17,Surface mount,GND,43.72,30.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,705,223,U1,J18,Surface mount,FPGA_PUDC_B,44.52,30.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,706,223,U1,J2,Surface mount,GND,31.72,30.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,707,223,U1,J3,Surface mount,GND,32.52,30.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,708,223,U1,J4,Surface mount,/ASIC1_DATA2,33.32,30.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,709,223,U1,J5,Surface mount,/ASIC1_SYNC,34.12,30.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,710,223,U1,J6,Surface mount,STIM_EN_SHARED,34.92,30.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,711,223,U1,J7,Surface mount,GND,35.72,30.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,712,223,U1,J8,Surface mount,VCCINT_1V0,36.52,30.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,713,223,U1,J9,Surface mount,GNDADC_XADC,37.32,30.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,714,223,U1,K1,Surface mount,/ASIC1_DATA4,30.92,30.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,715,223,U1,K10,Surface mount,GNDADC_XADC,38.12,30.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,716,223,U1,K11,Surface mount,VCCINT_1V0,38.92,30.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,717,223,U1,K12,Surface mount,GND,39.72,30.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,718,223,U1,K13,Surface mount,VCCAUX_1V8,40.52,30.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,719,223,U1,K14,Surface mount,GND,41.32,30.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,720,223,U1,K15,Surface mount,/ASIC8_DATA3,42.12,30.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,721,223,U1,K16,Surface mount,FPGA_QSPI_DQ0,42.92,30.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,722,223,U1,K17,Surface mount,/ASIC8_DATA2,43.72,30.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,723,223,U1,K18,Surface mount,/ASIC6_DATA2,44.52,30.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,724,223,U1,K2,Surface mount,/ASIC1_DATA3,31.72,30.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,725,223,U1,K3,Surface mount,/ASIC7_DATA5,32.52,30.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,726,223,U1,K4,Surface mount,GND,33.32,30.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,727,223,U1,K5,Surface mount,unconnected-(U1C-L1N_T0-PadK5),34.12,30.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,728,223,U1,K6,Surface mount,unconnected-(U1C-L1P_T0-PadK6),34.92,30.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,729,223,U1,K7,Surface mount,VCCINT_1V0,35.72,30.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,730,223,U1,K8,Surface mount,GND,36.52,30.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,731,223,U1,K9,Surface mount,GNDADC_XADC,37.32,30.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,732,223,U1,L1,Surface mount,GND,30.92,31.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,733,223,U1,L10,Surface mount,GNDADC_XADC,38.12,31.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,734,223,U1,L11,Surface mount,GND,38.92,31.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,735,223,U1,L12,Surface mount,VCCINT_1V0,39.72,31.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,736,223,U1,L13,Surface mount,GND,40.52,31.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,737,223,U1,L14,Surface mount,/ASIC8_DATA4,41.32,31.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,738,223,U1,L15,Surface mount,FPGA_QSPI_CS_N,42.12,31.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,739,223,U1,L16,Surface mount,VCCO_1V5,42.92,31.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,740,223,U1,L17,Surface mount,FPGA_QSPI_DQ1,43.72,31.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,741,223,U1,L18,Surface mount,/ASIC6_DATA3,44.52,31.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,742,223,U1,L2,Surface mount,/ASIC1_READ,31.72,31.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,743,223,U1,L3,Surface mount,/ASIC1_DATA8,32.52,31.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,744,223,U1,L4,Surface mount,/ASIC7_8_TOP_SPI_LATCH,33.32,31.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,745,223,U1,L5,Surface mount,/ASIC3_DATA1,34.12,31.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,746,223,U1,L6,Surface mount,VCCO_1V5,34.92,31.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,747,223,U1,L7,Surface mount,GND,35.72,31.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,748,223,U1,L8,Surface mount,VCCINT_1V0,36.52,31.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,749,223,U1,L9,Surface mount,GNDADC_XADC,37.32,31.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,750,223,U1,M1,Surface mount,/ASIC1_DATA5,30.92,32.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,751,223,U1,M10,Surface mount,GND,38.12,32.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,752,223,U1,M11,Surface mount,VCCINT_1V0,38.92,32.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,753,223,U1,M12,Surface mount,GND,39.72,32.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,754,223,U1,M13,Surface mount,VCCAUX_1V8,40.52,32.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,755,223,U1,M14,Surface mount,/CABLE_CMDSYNC_P,41.32,32.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,756,223,U1,M15,Surface mount,EN_GTPWR_1V5,42.12,32.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,757,223,U1,M16,Surface mount,/ASIC8_SPI_DL,42.92,32.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,758,223,U1,M17,Surface mount,/ASIC6_DATA4,43.72,32.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,759,223,U1,M18,Surface mount,GND,44.52,32.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,760,223,U1,M2,Surface mount,/ASIC7_SPI_DR,31.72,32.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,761,223,U1,M3,Surface mount,VCCO_1V5,32.52,32.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,762,223,U1,M4,Surface mount,/ASIC7_SPI_DL,33.32,32.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,763,223,U1,M5,Surface mount,/ASIC7_SYNC,34.12,32.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,764,223,U1,M6,Surface mount,/ASIC3_DATA2,34.92,32.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,765,223,U1,M7,Surface mount,VCCINT_1V0,35.72,32.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,766,223,U1,M8,Surface mount,GND,36.52,32.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,767,223,U1,M9,Surface mount,GND,37.32,32.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,768,223,U1,N1,Surface mount,/ASIC1_DATA6,30.92,33.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,769,223,U1,N10,Surface mount,VCCINT_1V0,38.12,33.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,770,223,U1,N11,Surface mount,GND,38.92,33.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,771,223,U1,N12,Surface mount,VCCINT_1V0,39.72,33.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,772,223,U1,N13,Surface mount,GND,40.52,33.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,773,223,U1,N14,Surface mount,/CABLE_CMDSYNC_N,41.32,33.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,774,223,U1,N15,Surface mount,GND,42.12,33.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,775,223,U1,N16,Surface mount,/ASIC8_SPI_DR,42.92,33.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,776,223,U1,N17,Surface mount,STIM_CHIP4_SPI_DL,43.72,33.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,777,223,U1,N18,Surface mount,/STIM_CHIP4_SPI_DR,44.52,33.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,778,223,U1,N2,Surface mount,/ASIC3_DATA3,31.72,33.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,779,223,U1,N3,Surface mount,/ASIC7_CLK32MHz_Out,32.52,33.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,780,223,U1,N4,Surface mount,/ASIC7_8_TOP_SPI_CLK,33.32,33.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,781,223,U1,N5,Surface mount,GND,34.12,33.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,782,223,U1,N6,Surface mount,/ASIC3_DATA4,34.92,33.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,783,223,U1,N7,Surface mount,GND,35.72,33.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,784,223,U1,N8,Surface mount,VCCINT_1V0,36.52,33.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,785,223,U1,N9,Surface mount,GND,37.32,33.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,786,223,U1,P1,Surface mount,/ASIC1_DATA7,30.92,34.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,787,223,U1,P10,Surface mount,FPGA_PROGRAM_B,38.12,34.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,788,223,U1,P11,Surface mount,VCCINT_1V0,38.92,34.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,789,223,U1,P12,Surface mount,GND,39.72,34.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,790,223,U1,P13,Surface mount,VCCAUX_1V8,40.52,34.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,791,223,U1,P14,Surface mount,/CABLE_CLK_P,41.32,34.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,792,223,U1,P15,Surface mount,/ASIC8_CLK32MHz_Out,42.12,34.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,793,223,U1,P16,Surface mount,/ASIC8_SYNC,42.92,34.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,794,223,U1,P17,Surface mount,VCCO_1V5,43.72,34.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,795,223,U1,P18,Surface mount,/ASIC6_SYNC,44.52,34.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,796,223,U1,P2,Surface mount,GND,31.72,34.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,797,223,U1,P3,Surface mount,/ASIC3_4_TOP_SPI_CLK,32.52,34.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,798,223,U1,P4,Surface mount,/ASIC3_CLK32MHz_Out,33.32,34.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,799,223,U1,P5,Surface mount,/ASIC7_DATA3,34.12,34.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,800,223,U1,P6,Surface mount,/ASIC7_DATA4,34.92,34.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,801,223,U1,P7,Surface mount,VCCO_1V5,35.72,34.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,802,223,U1,P8,Surface mount,GND,36.52,34.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,803,223,U1,P9,Surface mount,VCCINT_1V0,37.32,34.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,804,223,U1,R1,Surface mount,/ASIC7_DATA1,30.92,34.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,805,223,U1,R10,Surface mount,VCCAUX_1V8,38.12,34.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,806,223,U1,R11,Surface mount,GND,38.92,34.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,807,223,U1,R12,Surface mount,VCCAUX_1V8,39.72,34.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,808,223,U1,R13,Surface mount,/ASIC8_DATA5,40.52,34.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,809,223,U1,R14,Surface mount,VCCO_1V5,41.32,34.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,810,223,U1,R15,Surface mount,/CABLE_CLK_N,42.12,34.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,811,223,U1,R16,Surface mount,/ASIC6_CLK32MHz_Out,42.92,34.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,812,223,U1,R17,Surface mount,/ASIC6_DATA6,43.72,34.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,813,223,U1,R18,Surface mount,/ASIC6_DATA5,44.52,34.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,814,223,U1,R2,Surface mount,/ASIC1_CLK32MHz_Out,31.72,34.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,815,223,U1,R3,Surface mount,/ASIC5_CLK32MHz_Out,32.52,34.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,816,223,U1,R4,Surface mount,VCCO_1V5,33.32,34.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,817,223,U1,R5,Surface mount,/ASIC3_SPI_DL,34.12,34.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,818,223,U1,R6,Surface mount,/ASIC7_DATA2,34.92,34.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,819,223,U1,R7,Surface mount,/ASIC3_4_TOP_SPI_LATCH,35.72,34.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,820,223,U1,R8,Surface mount,FPGA_JTAG_TMS,36.52,34.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,821,223,U1,R9,Surface mount,GND,37.32,34.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,822,223,U1,T1,Surface mount,VCCO_1V5,30.92,35.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,823,223,U1,T10,Surface mount,FPGA_INIT_B,38.12,35.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,824,223,U1,T11,Surface mount,VCCO_1V5,38.92,35.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,825,223,U1,T12,Surface mount,/ASIC7_READ,39.72,35.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,826,223,U1,T13,Surface mount,unconnected-(U1A-L19N_T3_A09_D25_VREF-PadT13),40.52,35.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,827,223,U1,T14,Surface mount,CLK25_PL,41.32,35.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,828,223,U1,T15,Surface mount,/ASIC8_DATA6,42.12,35.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,829,223,U1,T16,Surface mount,GND,42.92,35.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,830,223,U1,T17,Surface mount,/ASIC6_DATA8,43.72,35.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,831,223,U1,T18,Surface mount,/ASIC6_DATA7,44.52,35.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,832,223,U1,T2,Surface mount,/ASIC3_DATA5,31.72,35.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,833,223,U1,T3,Surface mount,/ASIC3_SYNC,32.52,35.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,834,223,U1,T4,Surface mount,/ASIC5_DATA6,33.32,35.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,835,223,U1,T5,Surface mount,/ASIC5_DATA5,34.12,35.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,836,223,U1,T6,Surface mount,GND,34.92,35.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,837,223,U1,T7,Surface mount,/ASIC3_SPI_DR,35.72,35.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,838,223,U1,T8,Surface mount,FPGA_JTAG_TDO,36.52,35.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,839,223,U1,T9,Surface mount,FPGA_JTAG_TDI,37.32,35.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,840,223,U1,U1,Surface mount,/ASIC5_DATA2,30.92,36.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,841,223,U1,U10,Surface mount,unconnected-(U1A-IO25-PadU10),38.12,36.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,842,223,U1,U11,Surface mount,unconnected-(U1A-L23P_T3_A03_D19-PadU11),38.92,36.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,843,223,U1,U12,Surface mount,/ASIC8_DATA1,39.72,36.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,844,223,U1,U13,Surface mount,GND,40.52,36.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,845,223,U1,U14,Surface mount,/ASIC8_DATA7,41.32,36.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,846,223,U1,U15,Surface mount,/ASIC8_READ,42.12,36.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,847,223,U1,U16,Surface mount,/ASIC8_DATA8,42.92,36.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,848,223,U1,U17,Surface mount,/ASIC6_READ,43.72,36.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,849,223,U1,U18,Surface mount,VCCO_1V5,44.52,36.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,850,223,U1,U2,Surface mount,/ASIC1_DATA1,31.72,36.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,851,223,U1,U3,Surface mount,GND,32.52,36.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,852,223,U1,U4,Surface mount,/ASIC5_DATA3,33.32,36.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,853,223,U1,U5,Surface mount,/ASIC5_DATA4,34.12,36.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,854,223,U1,U6,Surface mount,/ASIC5_DATA7,34.92,36.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,855,223,U1,U7,Surface mount,/ASIC5_DATA8,35.72,36.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,856,223,U1,U8,Surface mount,VCCO_1V5,36.52,36.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,857,223,U1,U9,Surface mount,/ASIC7_DATA6,37.32,36.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,858,223,U1,V1,Surface mount,GND,30.92,37.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,859,223,U1,V10,Surface mount,GND,38.12,37.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,860,223,U1,V11,Surface mount,unconnected-(U1A-L23N_T3_A02_D18-PadV11),38.92,37.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,861,223,U1,V12,Surface mount,unconnected-(U1A-L21P_T3_DQS-PadV12),39.72,37.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,862,223,U1,V13,Surface mount,/ASIC7_DATA8,40.52,37.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,863,223,U1,V14,Surface mount,/BOARD3_SPI_LATCH,41.32,37.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,864,223,U1,V15,Surface mount,VCCO_1V5,42.12,37.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,865,223,U1,V16,Surface mount,/ASIC6_DATA1,42.92,37.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,866,223,U1,V17,Surface mount,BOARD3_CLK,43.72,37.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,867,223,U1,V18,Surface mount,GND,44.52,37.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,868,223,U1,V2,Surface mount,/ASIC5_SYNC,31.72,37.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,869,223,U1,V3,Surface mount,/ASIC5_READ,32.52,37.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,870,223,U1,V4,Surface mount,/ASIC5_DATA1,33.32,37.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,871,223,U1,V5,Surface mount,VCCO_1V5,34.12,37.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,872,223,U1,V6,Surface mount,STIM_CHIP3_SPI_DR,34.92,37.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,873,223,U1,V7,Surface mount,/STIM_CHIP3_SPI_DL,35.72,37.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,874,223,U1,V8,Surface mount,BOARD3_SPI_CLK,36.52,37.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,875,223,U1,V9,Surface mount,STIM_CHB_SHARED,37.32,37.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,876,224,U10,1,Surface mount,PG_CORE_1V0,39.55,16.65,0.0,Back,B.Cu,Back,Back,,,Chamfered rectangle,0.7,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,877,224,U10,10,Surface mount,SWITCHED_3V3,41.45,16.65,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.7,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,878,224,U10,11,Surface mount,VIN_3V3,40.7,17,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+frame-fe,V18 · FPGA V29,879,224,U10,12,Surface mount,unconnected-(U10-NC-Pad12),40.3,17,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+frame-fe,V18 · FPGA V29,880,224,U10,2,Surface mount,GND,39.55,16.25,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.7,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,881,224,U10,3,Surface mount,VIN_3V3,39.55,15.85,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.7,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,882,224,U10,4,Surface mount,Net-(U10-ILIM),39.55,15.45,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.7,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,883,224,U10,5,Surface mount,Net-(U10-SS),40.3,15.1,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+frame-fe,V18 · FPGA V29,884,224,U10,6,Surface mount,VIN_3V3,40.7,15.1,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+frame-fe,V18 · FPGA V29,885,224,U10,7,Surface mount,SWITCHED_3V3,41.45,15.45,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.7,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,886,224,U10,8,Surface mount,SWITCHED_3V3,41.45,15.85,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.7,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,887,224,U10,9,Surface mount,SWITCHED_3V3,41.45,16.25,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.7,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,888,225,U11,1,Surface mount,BOOT_RESET_N,33.4,17.76,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.33,0.27,0,0,0.0675,No,No
+frame-fe,V18 · FPGA V29,889,225,U11,2,Surface mount,GND,32.9,17.76,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.33,0.27,0,0,0.0675,No,No
+frame-fe,V18 · FPGA V29,890,225,U11,3,Surface mount,BOOT_RESET_N,32.4,17.76,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.33,0.27,0,0,0.0675,No,No
+frame-fe,V18 · FPGA V29,891,225,U11,4,Surface mount,FPGA_INIT_B,32.4,17.08,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.33,0.27,0,0,0.0675,No,No
+frame-fe,V18 · FPGA V29,892,225,U11,5,Surface mount,VIN_3V3,32.9,17.08,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.33,0.27,0,0,0.0675,No,No
+frame-fe,V18 · FPGA V29,893,225,U11,6,Surface mount,FPGA_PROGRAM_B,33.4,17.08,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.33,0.27,0,0,0.0675,No,No
+frame-fe,V18 · FPGA V29,894,226,U12,,Paste aperture,,34.5,16.1,90.0,,,,Back,,,,,,,,,No,No
+frame-fe,V18 · FPGA V29,895,226,U12,,Paste aperture,,35,16.1,90.0,,,,Back,,,,,,,,,No,No
+frame-fe,V18 · FPGA V29,896,226,U12,,Paste aperture,,35.5,16.05,90.0,,,,Back,,,,,,,,,No,No
+frame-fe,V18 · FPGA V29,897,226,U12,1,Surface mount,FLASH_READY_SENSE,35.5,16.05,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.9,0.35,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,898,226,U12,2,Surface mount,GND,35,16.1,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.8,0.35,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,899,226,U12,3,Surface mount,BOOT_RAILS_PG_3V3,34.5,16.1,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.8,0.35,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,900,226,U12,4,Surface mount,VIN_3V3,34.5,14.9,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.7,0.25,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,901,226,U12,5,Surface mount,Net-(U12-CT),35,14.9,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.7,0.25,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,902,226,U12,6,Surface mount,BOOT_RESET_N,35.5,14.9,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.7,0.25,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,903,227,U13,1,Surface mount,GND,27.15,22.9,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,904,227,U13,10,Surface mount,1V4_GTP_IN,25.35,25.325,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,905,227,U13,11,Surface mount,unconnected-(U13-NC-Pad11),25.8,25.2,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,906,227,U13,12,Surface mount,PG_GTP_1V4,26.25,25.2,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,907,227,U13,13,Surface mount,VIN_3V3,26.7,25.2,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,908,227,U13,14,Surface mount,VIN_3V3,27.15,25.2,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,909,227,U13,15,Surface mount,unconnected-(U13-SW-Pad15),27.3,24.3,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1.1,0,0,,No,No
+frame-fe,V18 · FPGA V29,910,227,U13,16,Surface mount,GND,27.3,23.8,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1.1,0,0,,No,No
+frame-fe,V18 · FPGA V29,911,227,U13,2,Surface mount,/FB_GTP_1V4,26.7,22.9,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,912,227,U13,3,Surface mount,1V4_GTP_IN,26.25,22.9,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,913,227,U13,4,Surface mount,EN_GTPWR_3V3,25.8,22.9,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,914,227,U13,5,Surface mount,unconnected-(U13-SW-Pad5),24.9,23.3,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.6,1.1,0,0,,No,No
+frame-fe,V18 · FPGA V29,915,227,U13,5,Surface mount,unconnected-(U13-SW-Pad5),25.35,22.775,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,916,227,U13,6,Surface mount,unconnected-(U13-SW-Pad5),24.9,22.775,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,917,227,U13,7,Surface mount,unconnected-(U13-SW-Pad5),24.45,22.775,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,918,227,U13,8,Surface mount,1V4_GTP_IN,24.45,25.325,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,919,227,U13,9,Surface mount,1V4_GTP_IN,24.9,24.8,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.6,1.1,0,0,,No,No
+frame-fe,V18 · FPGA V29,920,227,U13,9,Surface mount,1V4_GTP_IN,24.9,25.325,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,921,228,U14,1,Surface mount,unconnected-(U14-NC-Pad1),31.425,24.25,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.45,0.3,0,0,0.1,No,No
+frame-fe,V18 · FPGA V29,922,228,U14,2,Surface mount,BOOT_RESET_N,31.4,23.75,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.4,0.3,0,0,0.1,No,No
+frame-fe,V18 · FPGA V29,923,228,U14,3,Surface mount,GND,31.4,23.25,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.4,0.3,0,0,0.1,No,No
+frame-fe,V18 · FPGA V29,924,228,U14,4,Surface mount,FLASH_TRANSLATOR_OE_N,32,23.25,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.4,0.3,0,0,0.1,No,No
+frame-fe,V18 · FPGA V29,925,228,U14,5,Surface mount,,32,23.75,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.4,0.3,0,0,0.1,No,No
+frame-fe,V18 · FPGA V29,926,228,U14,6,Surface mount,VCCO_1V5,32,24.25,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.4,0.3,0,0,0.1,No,No
+frame-fe,V18 · FPGA V29,927,229,U15,1,Surface mount,VCCO_1V5,37.0125,32.9,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.675,0.35,0,0,0.0875,No,No
+frame-fe,V18 · FPGA V29,928,229,U15,2,Surface mount,GND,37.0125,33.4,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.675,0.35,0,0,0.0875,No,No
+frame-fe,V18 · FPGA V29,929,229,U15,3,Surface mount,EN_GTPWR_1V5,37.0125,33.9,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.675,0.35,0,0,0.0875,No,No
+frame-fe,V18 · FPGA V29,930,229,U15,4,Surface mount,EN_GTPWR_3V3,35.5875,33.9,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.675,0.35,0,0,0.0875,No,No
+frame-fe,V18 · FPGA V29,931,229,U15,5,Surface mount,VCCO_1V5,35.5875,33.4,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.675,0.35,0,0,0.0875,No,No
+frame-fe,V18 · FPGA V29,932,229,U15,6,Surface mount,SWITCHED_3V3,35.5875,32.9,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.675,0.35,0,0,0.0875,No,No
+frame-fe,V18 · FPGA V29,933,230,U16,1,Surface mount,GND,45.39,17.4,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,934,230,U16,10,Surface mount,VIN_3V3,42.965,15.6,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,935,230,U16,11,Surface mount,unconnected-(U16-NC-Pad11),43.09,16.05,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,936,230,U16,12,Surface mount,unconnected-(U16-PG-Pad12),43.09,16.5,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,937,230,U16,13,Surface mount,VIN_5V,43.09,16.95,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,938,230,U16,14,Surface mount,VIN_5V,43.09,17.4,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,939,230,U16,15,Surface mount,unconnected-(U16-SW-Pad15),43.99,17.55,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1.1,0,0,,No,No
+frame-fe,V18 · FPGA V29,940,230,U16,16,Surface mount,GND,44.49,17.55,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1.1,0,0,,No,No
+frame-fe,V18 · FPGA V29,941,230,U16,2,Surface mount,/FB_VIN_3V3,45.39,16.95,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,942,230,U16,3,Surface mount,VIN_3V3,45.39,16.5,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,943,230,U16,4,Surface mount,VIN_5V,45.39,16.05,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,944,230,U16,5,Surface mount,unconnected-(U16-SW-Pad5),44.99,15.15,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.6,1.1,0,0,,No,No
+frame-fe,V18 · FPGA V29,945,230,U16,5,Surface mount,unconnected-(U16-SW-Pad5),45.515,15.6,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,946,230,U16,6,Surface mount,unconnected-(U16-SW-Pad5),45.515,15.15,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,947,230,U16,7,Surface mount,unconnected-(U16-SW-Pad5),45.515,14.7,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,948,230,U16,8,Surface mount,VIN_3V3,42.965,14.7,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,949,230,U16,9,Surface mount,VIN_3V3,42.965,15.15,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,950,230,U16,9,Surface mount,VIN_3V3,43.49,15.15,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.6,1.1,0,0,,No,No
+frame-fe,V18 · FPGA V29,951,231,U17,1,Surface mount,/CABLE_CLK_P,33.685,18.9,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frame-fe,V18 · FPGA V29,952,231,U17,10,Surface mount,/CABLE_CLK_P,32.915,18.9,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frame-fe,V18 · FPGA V29,953,231,U17,2,Surface mount,/CABLE_CLK_N,33.685,19.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frame-fe,V18 · FPGA V29,954,231,U17,3,Surface mount,GND,33.685,19.9,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frame-fe,V18 · FPGA V29,955,231,U17,4,Surface mount,/CABLE_CMDSYNC_P,33.685,20.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frame-fe,V18 · FPGA V29,956,231,U17,5,Surface mount,/CABLE_CMDSYNC_N,33.685,20.9,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frame-fe,V18 · FPGA V29,957,231,U17,6,Surface mount,/CABLE_CMDSYNC_N,32.915,20.9,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frame-fe,V18 · FPGA V29,958,231,U17,7,Surface mount,/CABLE_CMDSYNC_P,32.915,20.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frame-fe,V18 · FPGA V29,959,231,U17,8,Surface mount,GND,32.915,19.9,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frame-fe,V18 · FPGA V29,960,231,U17,9,Surface mount,/CABLE_CLK_N,32.915,19.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frame-fe,V18 · FPGA V29,961,232,U18,1,Surface mount,/CABLE_SYNC_P,34.735,19.31,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frame-fe,V18 · FPGA V29,962,232,U18,10,Surface mount,/CABLE_SYNC_P,35.505,19.31,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frame-fe,V18 · FPGA V29,963,232,U18,2,Surface mount,/CABLE_SYNC_N,34.735,18.81,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frame-fe,V18 · FPGA V29,964,232,U18,3,Surface mount,GND,34.735,18.31,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frame-fe,V18 · FPGA V29,965,232,U18,4,Surface mount,GND,34.735,17.81,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frame-fe,V18 · FPGA V29,966,232,U18,5,Surface mount,GND,34.735,17.31,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frame-fe,V18 · FPGA V29,967,232,U18,6,Surface mount,GND,35.505,17.31,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frame-fe,V18 · FPGA V29,968,232,U18,7,Surface mount,GND,35.505,17.81,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frame-fe,V18 · FPGA V29,969,232,U18,8,Surface mount,GND,35.505,18.31,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frame-fe,V18 · FPGA V29,970,232,U18,9,Surface mount,/CABLE_SYNC_N,35.505,18.81,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frame-fe,V18 · FPGA V29,971,233,U2,1,Surface mount,GND,27.15,28.14,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,972,233,U2,10,Surface mount,VCCINT_1V0,25.35,30.565,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,973,233,U2,11,Surface mount,unconnected-(U2-NC-Pad11),25.8,30.44,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,974,233,U2,12,Surface mount,PG_CORE_1V0,26.25,30.44,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,975,233,U2,13,Surface mount,VIN_3V3,26.7,30.44,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,976,233,U2,14,Surface mount,VIN_3V3,27.15,30.44,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,977,233,U2,15,Surface mount,unconnected-(U2-SW-Pad15),27.3,29.54,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1.1,0,0,,No,No
+frame-fe,V18 · FPGA V29,978,233,U2,16,Surface mount,GND,27.3,29.04,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1.1,0,0,,No,No
+frame-fe,V18 · FPGA V29,979,233,U2,2,Surface mount,Net-(U2-FB),26.7,28.14,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,980,233,U2,3,Surface mount,VCCINT_1V0,26.25,28.14,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,981,233,U2,4,Surface mount,VIN_3V3,25.8,28.14,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,982,233,U2,5,Surface mount,unconnected-(U2-SW-Pad5),24.9,28.54,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.6,1.1,0,0,,No,No
+frame-fe,V18 · FPGA V29,983,233,U2,5,Surface mount,unconnected-(U2-SW-Pad5),25.35,28.015,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,984,233,U2,6,Surface mount,unconnected-(U2-SW-Pad5),24.9,28.015,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,985,233,U2,7,Surface mount,unconnected-(U2-SW-Pad5),24.45,28.015,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,986,233,U2,8,Surface mount,VCCINT_1V0,24.45,30.565,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,987,233,U2,9,Surface mount,VCCINT_1V0,24.9,30.04,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.6,1.1,0,0,,No,No
+frame-fe,V18 · FPGA V29,988,233,U2,9,Surface mount,VCCINT_1V0,24.9,30.565,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,989,234,U3,1,Surface mount,GND,26.95,19.65,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,990,234,U3,10,Surface mount,VCCAUX_1V8,24.525,17.85,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,991,234,U3,11,Surface mount,unconnected-(U3-NC-Pad11),24.65,18.3,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,992,234,U3,12,Surface mount,PG_AUX_1V8,24.65,18.75,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,993,234,U3,13,Surface mount,VIN_3V3,24.65,19.2,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,994,234,U3,14,Surface mount,VIN_3V3,24.65,19.65,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,995,234,U3,15,Surface mount,unconnected-(U3-SW-Pad15),25.55,19.8,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1.1,0,0,,No,No
+frame-fe,V18 · FPGA V29,996,234,U3,16,Surface mount,GND,26.05,19.8,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1.1,0,0,,No,No
+frame-fe,V18 · FPGA V29,997,234,U3,2,Surface mount,Net-(U3-FB),26.95,19.2,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,998,234,U3,3,Surface mount,VCCAUX_1V8,26.95,18.75,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,999,234,U3,4,Surface mount,PG_CORE_1V0,26.95,18.3,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,1000,234,U3,5,Surface mount,unconnected-(U3-SW-Pad5),26.55,17.4,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.6,1.1,0,0,,No,No
+frame-fe,V18 · FPGA V29,1001,234,U3,5,Surface mount,unconnected-(U3-SW-Pad5),27.075,17.85,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,1002,234,U3,6,Surface mount,unconnected-(U3-SW-Pad5),27.075,17.4,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,1003,234,U3,7,Surface mount,unconnected-(U3-SW-Pad5),27.075,16.95,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,1004,234,U3,8,Surface mount,VCCAUX_1V8,24.525,16.95,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,1005,234,U3,9,Surface mount,VCCAUX_1V8,24.525,17.4,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,1006,234,U3,9,Surface mount,VCCAUX_1V8,25.05,17.4,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.6,1.1,0,0,,No,No
+frame-fe,V18 · FPGA V29,1007,235,U4,1,Surface mount,GND,27.15,34.01,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,1008,235,U4,10,Surface mount,VCCO_1V5,25.35,36.435,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,1009,235,U4,11,Surface mount,unconnected-(U4-NC-Pad11),25.8,36.31,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,1010,235,U4,12,Surface mount,BOOT_RAILS_PG_3V3,26.25,36.31,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,1011,235,U4,13,Surface mount,VIN_3V3,26.7,36.31,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,1012,235,U4,14,Surface mount,VIN_3V3,27.15,36.31,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,1013,235,U4,15,Surface mount,unconnected-(U4-SW-Pad15),27.3,35.41,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1.1,0,0,,No,No
+frame-fe,V18 · FPGA V29,1014,235,U4,16,Surface mount,GND,27.3,34.91,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1.1,0,0,,No,No
+frame-fe,V18 · FPGA V29,1015,235,U4,2,Surface mount,Net-(U4-FB),26.7,34.01,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,1016,235,U4,3,Surface mount,VCCO_1V5,26.25,34.01,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,1017,235,U4,4,Surface mount,PG_AUX_1V8,25.8,34.01,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,1018,235,U4,5,Surface mount,unconnected-(U4-SW-Pad5),24.9,34.41,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.6,1.1,0,0,,No,No
+frame-fe,V18 · FPGA V29,1019,235,U4,5,Surface mount,unconnected-(U4-SW-Pad5),25.35,33.885,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,1020,235,U4,6,Surface mount,unconnected-(U4-SW-Pad5),24.9,33.885,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,1021,235,U4,7,Surface mount,unconnected-(U4-SW-Pad5),24.45,33.885,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,1022,235,U4,8,Surface mount,VCCO_1V5,24.45,36.435,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,1023,235,U4,9,Surface mount,VCCO_1V5,24.9,35.91,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.6,1.1,0,0,,No,No
+frame-fe,V18 · FPGA V29,1024,235,U4,9,Surface mount,VCCO_1V5,24.9,36.435,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frame-fe,V18 · FPGA V29,1025,236,U5,,Paste aperture,,37.5675,35.62,0.0,,,,Back,,,,,,,,,No,No
+frame-fe,V18 · FPGA V29,1026,236,U5,,Paste aperture,,37.5675,36.42,0.0,,,,Back,,,,,,,,,No,No
+frame-fe,V18 · FPGA V29,1027,236,U5,,Paste aperture,,37.5675,37.22,0.0,,,,Back,,,,,,,,,No,No
+frame-fe,V18 · FPGA V29,1028,236,U5,,Paste aperture,,38.3925,35.62,0.0,,,,Back,,,,,,,,,No,No
+frame-fe,V18 · FPGA V29,1029,236,U5,,Paste aperture,,38.3925,36.42,0.0,,,,Back,,,,,,,,,No,No
+frame-fe,V18 · FPGA V29,1030,236,U5,,Paste aperture,,38.3925,37.22,0.0,,,,Back,,,,,,,,,No,No
+frame-fe,V18 · FPGA V29,1031,236,U5,1,Surface mount,1V4_GTP_IN,36.505,37.42,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frame-fe,V18 · FPGA V29,1032,236,U5,10,Surface mount,MGTAVCC_1V0,39.455,37.42,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frame-fe,V18 · FPGA V29,1033,236,U5,11,Surface mount,GND,37.73,34.87,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.28,0.7,0,0,,No,No
+frame-fe,V18 · FPGA V29,1034,236,U5,11,Surface mount,GND,37.73,37.97,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.28,0.7,0,0,,No,No
+frame-fe,V18 · FPGA V29,1035,236,U5,11,Surface mount,GND,37.98,36.42,0.0,Back,B.Cu,Back,,,,Rectangle,1.65,2.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,1036,236,U5,11,Surface mount,GND,38.23,34.87,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.28,0.7,0,0,,No,No
+frame-fe,V18 · FPGA V29,1037,236,U5,11,Surface mount,GND,38.23,37.97,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.28,0.7,0,0,,No,No
+frame-fe,V18 · FPGA V29,1038,236,U5,2,Surface mount,1V4_GTP_IN,36.505,36.92,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frame-fe,V18 · FPGA V29,1039,236,U5,3,Surface mount,BOOT_RAILS_PG_3V3,36.505,36.42,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frame-fe,V18 · FPGA V29,1040,236,U5,4,Surface mount,VIN_3V3,36.505,35.92,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frame-fe,V18 · FPGA V29,1041,236,U5,5,Surface mount,PG_GTP_1V4,36.505,35.42,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frame-fe,V18 · FPGA V29,1042,236,U5,6,Surface mount,GND,39.455,35.42,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frame-fe,V18 · FPGA V29,1043,236,U5,7,Surface mount,Net-(U5-SS),39.455,35.92,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frame-fe,V18 · FPGA V29,1044,236,U5,8,Surface mount,Net-(U5-FB),39.455,36.42,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frame-fe,V18 · FPGA V29,1045,236,U5,9,Surface mount,MGTAVCC_1V0,39.455,36.92,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frame-fe,V18 · FPGA V29,1046,237,U6,,Paste aperture,,31.4375,35.62,0.0,,,,Back,,,,,,,,,No,No
+frame-fe,V18 · FPGA V29,1047,237,U6,,Paste aperture,,31.4375,36.42,0.0,,,,Back,,,,,,,,,No,No
+frame-fe,V18 · FPGA V29,1048,237,U6,,Paste aperture,,31.4375,37.22,0.0,,,,Back,,,,,,,,,No,No
+frame-fe,V18 · FPGA V29,1049,237,U6,,Paste aperture,,32.2625,35.62,0.0,,,,Back,,,,,,,,,No,No
+frame-fe,V18 · FPGA V29,1050,237,U6,,Paste aperture,,32.2625,36.42,0.0,,,,Back,,,,,,,,,No,No
+frame-fe,V18 · FPGA V29,1051,237,U6,,Paste aperture,,32.2625,37.22,0.0,,,,Back,,,,,,,,,No,No
+frame-fe,V18 · FPGA V29,1052,237,U6,1,Surface mount,1V4_GTP_IN,30.375,37.42,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frame-fe,V18 · FPGA V29,1053,237,U6,10,Surface mount,MGTAVTT_1V2,33.325,37.42,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frame-fe,V18 · FPGA V29,1054,237,U6,11,Surface mount,GND,31.6,34.87,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.28,0.7,0,0,,No,No
+frame-fe,V18 · FPGA V29,1055,237,U6,11,Surface mount,GND,31.6,37.97,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.28,0.7,0,0,,No,No
+frame-fe,V18 · FPGA V29,1056,237,U6,11,Surface mount,GND,31.85,36.42,0.0,Back,B.Cu,Back,,,,Rectangle,1.65,2.4,0,0,,No,No
+frame-fe,V18 · FPGA V29,1057,237,U6,11,Surface mount,GND,32.1,34.87,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.28,0.7,0,0,,No,No
+frame-fe,V18 · FPGA V29,1058,237,U6,11,Surface mount,GND,32.1,37.97,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.28,0.7,0,0,,No,No
+frame-fe,V18 · FPGA V29,1059,237,U6,2,Surface mount,1V4_GTP_IN,30.375,36.92,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frame-fe,V18 · FPGA V29,1060,237,U6,3,Surface mount,unconnected-(U6-PG-Pad3),30.375,36.42,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frame-fe,V18 · FPGA V29,1061,237,U6,4,Surface mount,VIN_3V3,30.375,35.92,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frame-fe,V18 · FPGA V29,1062,237,U6,5,Surface mount,BOOT_RAILS_PG_3V3,30.375,35.42,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frame-fe,V18 · FPGA V29,1063,237,U6,6,Surface mount,GND,33.325,35.42,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frame-fe,V18 · FPGA V29,1064,237,U6,7,Surface mount,Net-(U6-SS),33.325,35.92,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frame-fe,V18 · FPGA V29,1065,237,U6,8,Surface mount,Net-(U6-FB),33.325,36.42,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frame-fe,V18 · FPGA V29,1066,237,U6,9,Surface mount,MGTAVTT_1V2,33.325,36.92,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frame-fe,V18 · FPGA V29,1067,238,U7,1,Surface mount,FLASH_CS_N_1V8,38.08,22.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.35,0.8,0,0,0.035,No,No
+frame-fe,V18 · FPGA V29,1068,238,U7,2,Surface mount,FLASH_DQ1_1V8,38.08,22.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.35,0.8,0,0,0.035,No,No
+frame-fe,V18 · FPGA V29,1069,238,U7,3,Surface mount,FLASH_WP_N_1V8,38.08,21.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.35,0.8,0,0,0.035,No,No
+frame-fe,V18 · FPGA V29,1070,238,U7,4,Surface mount,GND,38.08,20.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.35,0.8,0,0,0.035,No,No
+frame-fe,V18 · FPGA V29,1071,238,U7,5,Surface mount,FLASH_DQ0_1V8,40.58,20.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.35,0.8,0,0,0.035,No,No
+frame-fe,V18 · FPGA V29,1072,238,U7,6,Surface mount,FLASH_SCK_1V8,40.58,21.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.35,0.8,0,0,0.035,No,No
+frame-fe,V18 · FPGA V29,1073,238,U7,7,Surface mount,FLASH_HOLD_N_1V8,40.58,22.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.35,0.8,0,0,0.035,No,No
+frame-fe,V18 · FPGA V29,1074,238,U7,8,Surface mount,VCCAUX_1V8,40.58,22.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.35,0.8,0,0,0.035,No,No
+frame-fe,V18 · FPGA V29,1075,239,U8,1,Surface mount,FPGA_QSPI_CCLK,35.28,23.75,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.7,0.2,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,1076,239,U8,10,Surface mount,FLASH_DQ0_1V8,36.83,22.95,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.2,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,1077,239,U8,11,Surface mount,FLASH_CS_N_1V8,36.83,23.35,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.2,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,1078,239,U8,12,Surface mount,FLASH_SCK_1V8,36.83,23.75,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.2,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,1079,239,U8,13,Surface mount,VCCAUX_1V8,36.63,24.35,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.6,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,1080,239,U8,14,Surface mount,VCCO_1V5,36.23,24.35,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.6,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,1081,239,U8,15,Surface mount,VCCO_1V5,35.83,24.35,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.6,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,1082,239,U8,16,Surface mount,VCCO_1V5,35.43,24.35,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.6,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,1083,239,U8,2,Surface mount,FPGA_QSPI_CS_N,35.23,23.35,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.2,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,1084,239,U8,3,Surface mount,FPGA_QSPI_DQ0,35.23,22.95,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.2,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,1085,239,U8,4,Surface mount,FPGA_QSPI_DQ1,35.23,22.55,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.2,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,1086,239,U8,5,Surface mount,VCCO_1V5,35.43,21.95,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.6,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,1087,239,U8,6,Surface mount,GND,35.83,21.95,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.6,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,1088,239,U8,7,Surface mount,FLASH_TRANSLATOR_OE_N,36.23,21.95,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.6,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,1089,239,U8,8,Surface mount,GND,36.63,21.95,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.6,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,1090,239,U8,9,Surface mount,FLASH_DQ1_1V8,36.83,22.55,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.2,0,0,0.05,No,No
+frame-fe,V18 · FPGA V29,1091,240,Y1,1,Surface mount,OSC125_3V3,27,19,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.9,1.1,0,0,,No,No
+frame-fe,V18 · FPGA V29,1092,240,Y1,2,Surface mount,unconnected-(Y1-NC-Pad2),28.2,19,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.9,1.1,0,0,,No,No
+frame-fe,V18 · FPGA V29,1093,240,Y1,3,Surface mount,GND,29.4,19,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.9,1.1,0,0,,No,No
+frame-fe,V18 · FPGA V29,1094,240,Y1,4,Surface mount,OSC125_P,29.4,20.6,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.9,1.1,0,0,,No,No
+frame-fe,V18 · FPGA V29,1095,240,Y1,5,Surface mount,OSC125_N,28.2,20.6,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.9,1.1,0,0,,No,No
+frame-fe,V18 · FPGA V29,1096,240,Y1,6,Surface mount,OSC125_3V3,27,20.6,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.9,1.1,0,0,,No,No
+frame-fe,V18 · FPGA V29,1097,241,Y2,1,Surface mount,/CLK25_VDD,30.85,32.57,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.8,0,0,0.12,No,No
+frame-fe,V18 · FPGA V29,1098,241,Y2,2,Surface mount,GND,32.25,32.57,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.8,0,0,0.12,No,No
+frame-fe,V18 · FPGA V29,1099,241,Y2,3,Surface mount,/CLK25_RAW,32.25,33.67,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.8,0,0,0.12,No,No
+frame-fe,V18 · FPGA V29,1100,241,Y2,4,Surface mount,/CLK25_VDD,30.85,33.67,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.8,0,0,0.12,No,No

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Explore the SC512 OASIS drawing, isolate each drawing layer and look up all 512 device channels in the separate contact map.">
+<title>SC512 · Probe drawing and channels · Neural Hardware</title>
+<link rel="icon" type="image/svg+xml" href="../../assets/mark.svg">
+<link rel="stylesheet" href="../../layers/layers.css?v=5">
+<link rel="stylesheet" href="probe.css?v=5">
+<script type="module" src="inspect.mjs?v=5"></script>
+</head>
+<body>
+<svg class="symbols" width="0" height="0" aria-hidden="true">
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+ <symbol id="cross" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+ <symbol id="fold" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+ <symbol id="copy-mark" viewBox="0 0 24 24"><path d="M6 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v2"/><rect x="8" y="8" width="13" height="13" rx="2"/></symbol>
+ <symbol id="layer-symbol" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5zM2 12l10 5 10-5M2 16l10 5 10-5"/></symbol>
+ <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+ <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+ <symbol id="restore" viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5M8 20H3v-5M7 9h10v6H7z"/></symbol>
+ <symbol id="aim" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/></symbol>
+ <symbol id="magnify" viewBox="0 0 24 24"><circle cx="10.4" cy="10.4" r="6.9"/><path d="m15.5 15.5 5.5 5.5"/></symbol>
+ <symbol id="marks" viewBox="0 0 24 24"><path d="M2 4h10l10 10-8 8L2 10z"/><circle cx="7.5" cy="8.1" r="1.2"/></symbol>
+ <symbol id="expand" viewBox="0 0 24 24"><path d="M3.5 9V4h5m7 0h5v5m0 6v5h-5m-7 0h-5v-5"/></symbol>
+ <symbol id="shrink" viewBox="0 0 24 24"><path d="M3.5 9h5V4m7 0v5h5m0 6h-5v5m-7 0v-5h-5"/></symbol>
+ <symbol id="measure" viewBox="0 0 24 24"><path d="m3 15 12-12 6 6L9 21zM6 12l3 3m1-7 2.5 2.5M14 5l3 3"/></symbol>
+ <symbol id="rotate" viewBox="0 0 24 24"><path d="M5 8a8 8 0 1 1-.6 6M5 3v5h5"/></symbol>
+ <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+ <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.3"/></symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+</svg>
+<a class="skip" href="#rail">Skip to inspection details</a>
+<header class="top">
+ <a aria-label="Neural Hardware" class="brand" href="../../../"><img src="../../assets/mark.svg" alt="" width="25" height="25"><span>Neural Hardware</span></a>
+ <div id="sources" role="group" aria-label="Data source">
+  <button data-source="drawing" aria-pressed="true">Drawing</button>
+  <button data-source="channels" aria-pressed="false">Channel map</button>
+ </div>
+ <div class="top-end"><button class="icon" id="about" title="About the sources" aria-label="About the sources" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#info"/></svg></button><a class="done" href="../">Done</a></div>
+</header>
+<main>
+ <section id="stage" aria-label="SC512 drawing">
+  <div class="intro">
+   <div><h1>SC512 probe</h1><p id="description">Loading the drawing…</p></div>
+   <div class="tools">
+    <button class="icon" id="share-link" aria-label="Copy link to this view" title="Copy link"><svg aria-hidden="true"><use href="#copy-mark"/></svg></button>
+    <button class="icon" id="wide" aria-pressed="false" aria-label="Expand viewer" title="Expand viewer"><svg aria-hidden="true"><use href="#expand"/></svg></button>
+   </div>
+  </div>
+  <div class="mode" id="zones" role="group" aria-label="Drawing region">
+   <button data-zone="probe">Probe</button><button data-zone="pads">Pads</button><button data-zone="fan">Fan-out</button>
+   <button data-zone="shanks">Shanks</button><button data-zone="sites">Sites</button>
+  </div>
+  <div class="mode" id="shanks" hidden role="group" aria-label="Select a shank">
+   <button data-shank="0">All shanks</button><button data-shank="1">1</button><button data-shank="2">2</button><button data-shank="3">3</button><button data-shank="4">4</button>
+  </div>
+  <div id="drawing">
+   <canvas id="plan" tabindex="0" aria-label="Probe layout" aria-describedby="hint" aria-keyshortcuts="ArrowUp ArrowDown ArrowLeft ArrowRight Home + - R M"></canvas>
+   <div class="ruler" hidden></div><div class="measure" hidden></div>
+   <div id="waiting" role="status">Reading geometry…</div>
+   <noscript>Open the <a href="../../../presentation/library/sc512-probe/downloads/SC512_device.oas">OASIS drawing</a> or <a href="../contacts.csv">channel file</a> directly.</noscript>
+  </div>
+  <div id="toast" role="status" hidden></div>
+  <div class="bottom">
+   <div id="selection" aria-live="polite" hidden>
+    <div><b></b><small></small></div>
+    <button class="icon" id="focus-shape" aria-label="Zoom to selection" title="Zoom to selection"><svg aria-hidden="true"><use href="#aim"/></svg></button>
+    <button class="icon" id="dismiss" aria-label="Clear selection" title="Clear selection"><svg aria-hidden="true"><use href="#cross"/></svg></button>
+   </div>
+   <div id="controls">
+    <div class="bar"><button class="icon" id="rotate-view" title="Rotate 90° (R)" aria-label="Rotate 90 degrees"><svg aria-hidden="true"><use href="#rotate"/></svg></button></div>
+    <div class="bar"><button class="icon" id="out" title="Zoom out" aria-label="Zoom out"><svg aria-hidden="true"><use href="#minus"/></svg></button>
+     <button class="icon" id="fit" title="Fit view (Home)" aria-label="Fit view"><svg aria-hidden="true"><use href="#restore"/></svg></button>
+     <button class="icon" id="in" title="Zoom in" aria-label="Zoom in"><svg aria-hidden="true"><use href="#plus"/></svg></button></div>
+    <div class="bar"><button id="meter" aria-label="Measure between two points" aria-pressed="false" title="Measure between two points (M)"><svg aria-hidden="true"><use href="#measure"/></svg><span>Measure</span></button></div>
+   </div>
+   <p id="hint">Select a feature. Drag to pan. Scroll to zoom.</p>
+  </div>
+ </section>
+ <aside id="rail" tabindex="-1" aria-label="Inspection details">
+  <div id="scroll">
+   <section id="drawing-index" aria-labelledby="view-name">
+    <div class="overview">
+     <h2 id="view-name">Probe outline</h2><strong id="dimensions"></strong><p id="detail"></p>
+     <div class="jumps" id="jumps"></div>
+    </div>
+    <div id="features" hidden>
+     <div class="subheading"><h2>Selected feature</h2><button id="clear-shape">Clear</button></div>
+     <dl id="feature-facts"></dl>
+     <div id="coincident"></div>
+    </div>
+    <div class="subheading"><h2>Drawing layers <small>18</small></h2><button id="restore-layers">Reset</button></div>
+    <div class="layer-groups" role="group" aria-label="Layer sets"><button id="set-probe">Probe</button><button id="set-file">All layers</button><button id="fit-file">Fit full file</button></div>
+    <label class="zero"><input type="checkbox" id="guides"> Show zero-width paths</label>
+    <p class="small" id="layer-help">Choose a name to isolate a layer. Use the circles to combine layers.</p>
+    <div id="layers" aria-describedby="layer-help"></div>
+    <p class="small last">Numbers are OASIS layer IDs. Each has datatype 0. Names describe the shapes. Feature numbers follow the viewer’s spatial order. Color and drawing order are illustrative.</p>
+   </section>
+   <section id="channel-index" aria-label="Device channel lookup" hidden>
+    <div class="overview">
+     <h2>Contact lookup</h2>
+     <form id="lookup">
+      <label>Contact ID<input id="contact" inputmode="numeric" autocomplete="off" type="text" maxlength="5" placeholder="1–516"></label>
+      <label>Device channel<input id="channel" inputmode="numeric" autocomplete="off" type="text" maxlength="5" placeholder="0–511"></label>
+     </form>
+     <p id="explain" role="status"></p>
+     <div class="jumps" id="lookup-tools"><button id="center" disabled>Focus on contact</button><button id="clear">Clear</button></div>
+    </div>
+    <div class="subheading"><h2 id="channel-title">All contacts</h2><button id="sort">Sort by channel</button></div>
+    <div class="channel-head"><span>Contact</span><span>Channel</span><span>Shank</span><span>X, Y (µm)</span></div>
+    <div id="contacts"></div>
+   </section>
+  </div>
+  <footer id="downloads"><a id="file" download href="../../../presentation/library/sc512-probe/downloads/SC512_device.oas">OASIS drawing</a><a id="table" download href="../contacts.csv">Channel CSV</a></footer>
+ </aside>
+</main>
+<dialog id="sources-note" aria-labelledby="notes-title">
+ <div class="dialog-head"><h2 id="notes-title">Two coordinate systems</h2><button class="icon close" aria-label="Close"><svg aria-hidden="true"><use href="#cross"/></svg></button></div>
+ <section><h3>Device drawing</h3>
+ <p>The OASIS file uses a 1 nm grid. The probe outline on layer 10 spans 3.23996 × 14.780575 mm. The file also contains geometry beyond that outline. Choose “Fit full file” to see its extent.</p>
+ <p>KLayout 0.30.14 expands the drawing to 13,240 shapes across 18 layers. It resolves path ends and joins on the original grid. The 206 zero-width paths appear as thin guides only when enabled. These layer numbers do not specify materials or thicknesses.</p>
+ <a href="../../../presentation/library/sc512-probe/downloads/SC512_device.oas" download>SC512_device.oas <svg aria-hidden="true"><use href="#down"/></svg></a></section>
+ <section><h3>Channel map</h3>
+ <p>The coordinate export contains 512 circular contacts, 20 µm across. Device channels run from 0 to 511. Contact IDs 66, 195, 323 and 452 are absent. Shanks 1–4 correspond to source indices 0–3.</p>
+ <p>Layer 12 has 129 small openings per shank, each 9 µm across. The channel map has 128 entries per shank and uses a different pitch. Channel labels stay on the coordinate map. The viewer cannot establish a bond assignment between the files.</p>
+ <a href="../../../presentation/library/sc512-probe/downloads/NET-EBL-4-512.json" download>NET-EBL-4-512.json <svg aria-hidden="true"><use href="#down"/></svg></a></section>
+ <section><h3>Inspection tools</h3>
+ <p>Coordinates increase to the right and up in the unrotated file. The view can rotate for a closer fit. Measurements use the original axes. Select two points to measure a straight line. A label distinguishes a snapped center from a cursor position.</p>
+ <p>Use the arrows to pan, + and − to zoom, R to rotate, M to measure and Home to fit the view. Press Escape to clear a selection.</p></section>
+</dialog>
+<dialog id="link-dialog" aria-labelledby="link-title"><div class="dialog-head"><h2 id="link-title">Link to this view</h2><button class="icon close" aria-label="Close"><svg aria-hidden="true"><use href="#cross"/></svg></button></div><input id="url" aria-label="Link to this view" readonly></dialog>
+</body>
+</html>

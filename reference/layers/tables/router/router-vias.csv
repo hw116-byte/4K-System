@@ -1,0 +1,397 @@
+﻿Board,Revision,Via index,Net,X mm,Y mm,Via type,Start layer,End layer,Drill mm,Vias at XY on net,F.Cu land mm,In1.Cu land mm,In2.Cu land mm,In3.Cu land mm,In4.Cu land mm,B.Cu land mm
+router,V6,0,/ASIC_VDD_CGEN,2.195,7.985,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,1,/ASIC_VDD_CGEN,2.195,10.085,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,2,/ASIC_VDD_CGEN,2.595,13.035,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,3,/ASIC_VDD_CGEN,2.935,1.765,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,4,/ASIC_VDD_CGEN,2.965,13.345,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,5,/ASIC_VDD_CGEN,3.328,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,6,/ASIC_VDD_CGEN,3.328,1.585,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,7,/ASIC_VDD_CGEN,3.328,1.935,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,8,/ASIC_VDD_CGEN,3.328,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,9,/ASIC_VDD_CGEN,3.328,11.135,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,10,/ASIC_VDD_CGEN,3.328,11.425,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,11,/ASIC_VDD_CGEN,3.328,11.855,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,12,/ASIC_VDD_CGEN,3.328,13.17,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,13,/ASIC8_DATA5,4.928,16.25,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,14,/ASIC6_DATA8,5.328,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,15,/ASIC6_DATA8,5.328,12.79,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,16,/ASIC6_DATA8,5.328,13.52,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,17,/ASIC8_CLK32MHz_Out,5.328,16.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,18,/ASIC6_DATA7,5.728,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,19,/ASIC6_DATA7,5.728,11.69,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,20,/ASIC6_DATA7,5.728,13.17,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,21,/ASIC8_SYNC,5.728,16.25,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,22,/ASIC6_DATA6,6.128,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,23,/ASIC6_DATA6,6.128,12.24,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,24,/ASIC6_DATA6,6.128,13.52,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,25,/ASIC8_SPI_DR,6.128,16.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,26,/ASIC6_DATA5,6.528,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,27,/ASIC6_DATA5,6.528,12.79,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,28,/ASIC6_DATA5,6.528,13.17,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,29,/ASIC8_SPI_DL,6.528,16.25,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,30,/ASIC6_CLK32MHz_Out,6.928,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,31,/ASIC6_CLK32MHz_Out,6.928,11.69,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,32,/ASIC6_CLK32MHz_Out,6.928,13.52,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,33,/ASIC8_READ,3.328,16.25,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,34,/ASIC8_DATA4,6.928,16.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,35,/ASIC6_SYNC,7.328,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,36,/ASIC6_SYNC,7.328,12.24,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,37,/ASIC6_SYNC,7.328,13.17,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,38,/ASIC8_DATA3,7.328,16.25,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,39,/STIM_CHIP4_SPI_DR,7.728,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,40,/STIM_CHIP4_SPI_DR,7.728,12.79,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,41,/STIM_CHIP4_SPI_DR,7.728,13.52,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,42,/ASIC8_DATA2,7.728,16.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,43,/STIM_CHIP4_SPI_DL,8.128,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,44,/STIM_CHIP4_SPI_DL,8.128,11.69,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,45,/STIM_CHIP4_SPI_DL,8.128,13.17,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,46,/ASIC8_DATA1,8.128,16.25,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,47,/ASIC6_DATA4,8.528,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,48,/ASIC6_DATA4,8.528,12.24,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,49,/ASIC6_DATA4,8.528,13.52,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,50,/ASIC7_READ,8.528,16.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,51,/ASIC6_DATA3,8.928,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,52,/ASIC6_DATA3,8.928,12.79,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,53,/ASIC6_DATA3,8.928,13.17,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,54,GND,0.545,0.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,55,GND,0.545,1.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,56,GND,0.545,2.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,57,GND,0.545,3.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,58,GND,0.545,4.335,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,59,GND,0.545,7.585,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,60,GND,0.545,8.585,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,61,GND,0.545,9.585,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,62,GND,0.545,10.585,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,63,GND,0.545,11.585,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,64,GND,0.545,12.585,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,65,GND,0.545,13.585,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,66,GND,0.545,14.585,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,67,GND,0.545,15.585,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,68,GND,0.545,16.585,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,69,GND,1.345,0.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,70,GND,2.145,0.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,71,GND,2.945,0.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,72,GND,3.728,1.753,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,73,GND,3.728,2.485,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,74,GND,3.728,3.135,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,75,GND,3.728,3.785,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,76,GND,3.728,4.885,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,77,GND,3.728,5.885,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,78,GND,3.728,6.885,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,79,GND,3.728,7.885,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,80,GND,3.728,9.185,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,81,GND,3.728,9.605,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,82,GND,3.728,10.025,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,83,GND,3.728,10.445,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,84,GND,3.728,10.925,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,85,GND,3.728,11.425,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,86,GND,3.728,13.015,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,87,GND,3.728,13.52,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,88,GND,3.728,14.185,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,89,GND,3.728,14.605,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,90,GND,3.728,15.105,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,91,GND,3.728,15.525,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,92,GND,3.745,0.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,93,GND,4.128,1.753,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,94,GND,4.128,2.485,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,95,GND,4.128,3.135,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,96,GND,4.128,3.785,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,97,GND,4.128,4.885,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,98,GND,4.128,5.885,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,99,GND,4.128,6.885,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,100,GND,4.128,7.885,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,101,GND,4.128,9.185,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,102,GND,4.128,9.605,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,103,GND,4.128,10.025,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,104,GND,4.128,10.445,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,105,GND,4.128,10.925,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,106,GND,4.128,11.425,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,107,GND,4.128,12.085,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,108,GND,4.128,13.17,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,109,GND,4.128,14.185,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,110,GND,4.128,14.605,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,111,GND,4.128,15.105,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,112,GND,4.128,15.525,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,113,GND,4.545,0.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,114,GND,5.345,0.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,115,GND,5.545,14.635,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,116,GND,5.545,15.085,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,117,GND,6.145,0.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,118,GND,6.945,0.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,119,GND,7.145,14.635,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,120,GND,7.145,15.085,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,121,GND,7.745,0.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,122,GND,8.545,0.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,123,GND,8.745,14.635,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,124,GND,8.745,15.085,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,125,GND,9.345,0.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,126,GND,10.145,0.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,127,GND,10.945,0.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,128,GND,11.745,0.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,129,GND,12.128,15.55,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,130,GND,12.128,16.25,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,131,GND,12.128,16.95,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,132,GND,12.49,3.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,133,GND,12.49,5.435,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,134,GND,12.49,6.185,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,135,GND,12.49,6.935,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,136,GND,12.49,7.635,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,137,GND,12.49,9.485,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,138,GND,12.528,15.2,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,139,GND,12.528,15.9,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,140,GND,12.528,16.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,141,GND,12.545,0.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,142,GND,13.345,0.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,143,GND,14.145,0.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,144,GND,14.945,0.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,145,GND,15.745,0.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,146,GND,16.545,0.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,147,GND,17.345,0.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,148,GND,18.145,0.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,149,GND,18.945,0.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,150,GND,19.695,13.235,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,151,GND,19.695,16.435,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,152,GND,19.745,0.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,153,GND,19.895,2.485,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,154,GND,19.895,3.135,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,155,GND,19.895,3.785,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,156,GND,19.895,9.235,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,157,GND,19.895,9.885,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,158,GND,19.895,10.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,159,GND,19.895,11.485,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,160,GND,20.495,2.485,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,161,GND,20.495,3.135,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,162,GND,20.495,3.785,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,163,GND,20.495,11.485,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,164,GND,20.545,0.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,165,GND,21.345,0.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,166,GND,22.095,1.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,167,GND,22.095,2.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,168,GND,22.095,3.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,169,GND,22.095,4.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,170,GND,22.095,5.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,171,GND,22.095,6.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,172,GND,22.145,0.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,173,/ASIC7_DATA8,8.928,16.25,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,174,/ASIC6_DATA2,9.328,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,175,/ASIC6_DATA2,9.328,11.69,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,176,/ASIC6_DATA2,9.328,13.52,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,177,/ASIC7_DATA7,9.328,16.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,178,/ASIC6_DATA1,9.728,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,179,/ASIC6_DATA1,9.728,12.76,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,180,/ASIC6_DATA1,9.728,13.17,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,181,/ASIC_DVDD_J5,9.728,15.55,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,182,/ASIC_DVDD_J5,9.728,16.25,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,183,/ASIC_DVDD_J5,9.728,16.95,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,184,/ASIC5_READ,10.128,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,185,/ASIC5_READ,10.128,12.215,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,186,/ASIC5_READ,10.128,13.52,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,187,/ASIC_VDD10_J5,10.128,15.2,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,188,/ASIC_VDD10_J5,10.128,15.9,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,189,/ASIC_VDD10_J5,10.128,16.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,190,/ASIC5_DATA8,10.528,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,191,/ASIC5_DATA8,10.528,12.765,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,192,/ASIC5_DATA8,10.528,13.17,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,193,/ASIC_VDD_DRIVER_J5,10.528,15.55,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,194,/ASIC_VDD_DRIVER_J5,10.528,16.25,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,195,/ASIC_VDD_DRIVER_J5,10.528,16.95,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,196,/ASIC5_DATA7,10.928,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,197,/ASIC5_DATA7,10.928,13,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,198,/ASIC5_DATA7,10.928,13.52,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,199,/ASIC8_DATA8,3.728,16.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,200,/ASIC_REF_VCM_J5,10.928,15.2,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,201,/ASIC_REF_VCM_J5,10.928,15.9,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,202,/ASIC_REF_VCM_J5,10.928,16.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,203,/ASIC5_DATA6,11.152,12.085,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,204,/ASIC5_DATA6,11.328,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,205,/ASIC5_DATA6,11.328,13.17,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,206,/AGND,11.328,15.55,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,207,/AGND,11.328,16.25,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,208,/AGND,11.328,16.95,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,209,/AGND,11.528,5.585,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,210,/AGND,11.528,6.235,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,211,/AGND,11.528,6.885,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,212,/AGND,11.528,7.535,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,213,/AGND,11.528,14.185,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,214,/AGND,11.528,14.785,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,215,/AGND,11.728,15.2,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,216,/AGND,11.728,15.9,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,217,/AGND,11.728,16.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,218,/AGND,20.545,15.035,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,219,/AGND,20.545,15.72,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,220,/AGND,21.045,15.285,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,221,/AGND,21.225,8.935,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,222,/AGND,21.225,10.335,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,223,/AGND,21.225,11.785,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,224,/AGND,21.225,12.885,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,225,/AGND,21.345,16.305,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,226,/AGND,21.645,8.935,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,227,/AGND,21.645,10.335,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,228,/AGND,21.645,15.285,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,229,/AGND,21.645,16.305,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,230,/AGND,22.025,11.785,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,231,/AGND,22.025,12.885,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,232,/ASIC5_DATA5,11.728,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,233,/ASIC5_DATA5,11.728,13.52,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,234,/ASIC5_DATA5,11.883,12.085,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,235,/ASIC5_CLK32MHz_Out,12.128,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,236,/ASIC5_CLK32MHz_Out,12.128,12.76,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,237,/ASIC5_CLK32MHz_Out,12.128,13.17,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,238,/ASIC5_SYNC,12.528,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,239,/ASIC5_SYNC,12.528,12.995,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,240,/ASIC5_SYNC,12.528,13.52,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,241,/STIM_CHB_SHARED,12.928,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,242,/STIM_CHB_SHARED,12.928,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,243,/STIM_CHB_SHARED,12.928,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,244,/STIM_CHB_SHARED,12.928,11.69,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,245,/STIM_CHB_SHARED,12.928,13.17,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,246,/ASIC_VDD_FE_J5,12.928,15.55,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,247,/ASIC_VDD_FE_J5,12.928,16.25,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,248,/ASIC_VDD_FE_J5,12.928,16.95,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,249,/STIM_EN_SHARED,13.328,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,250,/STIM_EN_SHARED,13.328,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,251,/STIM_EN_SHARED,13.328,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,252,/STIM_EN_SHARED,13.328,12.24,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,253,/STIM_EN_SHARED,13.328,13.52,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,254,/ASIC_REF_VDD_J5,13.328,15.2,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,255,/ASIC_REF_VDD_J5,13.328,15.9,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,256,/ASIC_REF_VDD_J5,13.328,16.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,257,/STIM_CLK_SHARED,13.728,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,258,/STIM_CLK_SHARED,13.728,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,259,/STIM_CLK_SHARED,13.728,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,260,/STIM_CLK_SHARED,13.728,12.79,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,261,/STIM_CLK_SHARED,13.728,13.17,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,262,/ASIC_VSS10_J5,13.728,15.55,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,263,/ASIC_VSS10_J5,13.728,16.25,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,264,/ASIC_VSS10_J5,13.728,16.95,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,265,/STIM_START_SHARED,14.128,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,266,/STIM_START_SHARED,14.128,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,267,/STIM_START_SHARED,14.128,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,268,/STIM_START_SHARED,14.128,11.69,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,269,/STIM_START_SHARED,14.128,13.52,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,270,/ASIC_VDD_ADC_J5,14.128,15.2,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,271,/ASIC_VDD_ADC_J5,14.128,15.9,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,272,/ASIC_VDD_ADC_J5,14.128,16.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,273,/STIM_CHIP3_SPI_DR,14.528,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,274,/STIM_CHIP3_SPI_DR,14.528,12.24,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,275,/STIM_CHIP3_SPI_DR,14.528,13.17,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,276,/ASIC7_DATA6,14.528,16.25,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,277,/STIM_CHIP3_SPI_DL,14.928,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,278,/STIM_CHIP3_SPI_DL,14.928,12.79,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,279,/STIM_CHIP3_SPI_DL,14.928,13.52,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,280,/ASIC8_DATA7,4.128,16.25,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,281,/ASIC7_DATA5,14.928,16.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,282,/BOARD3_SPI_LATCH,15.328,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,283,/BOARD3_SPI_LATCH,15.328,11.69,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,284,/BOARD3_SPI_LATCH,15.328,13.17,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,285,/ASIC7_CLK32MHz_Out,15.328,16.25,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,286,/BOARD3_SPI_CLK,15.728,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,287,/BOARD3_SPI_CLK,15.728,12.24,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,288,/BOARD3_SPI_CLK,15.728,13.52,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,289,/ASIC7_SYNC,15.728,16.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,290,/FE_RESET_SHARED,16.128,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,291,/FE_RESET_SHARED,16.128,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,292,/FE_RESET_SHARED,16.128,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,293,/FE_RESET_SHARED,16.128,12.79,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,294,/FE_RESET_SHARED,16.128,13.17,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,295,/ASIC7_SPI_DR,16.128,16.25,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,296,/IMP_TST_SHARED,16.528,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,297,/IMP_TST_SHARED,16.528,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,298,/IMP_TST_SHARED,16.528,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,299,/IMP_TST_SHARED,16.528,11.69,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,300,/IMP_TST_SHARED,16.528,13.52,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,301,/ASIC7_SPI_DL,16.528,16.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,302,/ASIC_AC_IN,16.928,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,303,/ASIC_AC_IN,16.928,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,304,/ASIC_AC_IN,16.928,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,305,/ASIC_AC_IN,16.928,12.24,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,306,/ASIC_AC_IN,16.928,13.17,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,307,/ASIC_AC_IN,19.945,7.485,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,308,/BOARD3_CLK,4.528,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,309,/BOARD3_CLK,4.528,11.69,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,310,/BOARD3_CLK,4.528,13.52,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,311,/ASIC7_8_TOP_SPI_LATCH,16.928,16.25,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,312,/CHIP_RESET_SHARED,17.328,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,313,/CHIP_RESET_SHARED,17.328,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,314,/CHIP_RESET_SHARED,17.328,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,315,/CHIP_RESET_SHARED,17.328,12.79,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,316,/CHIP_RESET_SHARED,17.328,13.52,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,317,/ASIC7_8_TOP_SPI_CLK,17.328,16.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,318,/ASIC5_DATA4,17.728,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,319,/ASIC5_DATA4,17.728,11.69,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,320,/ASIC5_DATA4,17.728,13.17,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,321,/ASIC7_DATA4,17.728,16.25,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,322,/ASIC5_DATA3,18.128,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,323,/ASIC5_DATA3,18.128,12.24,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,324,/ASIC5_DATA3,18.128,13.52,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,325,/ASIC7_DATA3,18.128,16.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,326,/ASIC5_DATA2,18.528,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,327,/ASIC5_DATA2,18.528,12.79,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,328,/ASIC5_DATA2,18.528,13.17,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,329,/ASIC7_DATA2,18.528,16.25,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,330,/ASIC5_DATA1,18.928,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,331,/ASIC5_DATA1,18.928,11.69,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,332,/ASIC5_DATA1,18.928,13.52,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,333,/ASIC8_DATA6,4.528,16.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,334,/ASIC7_DATA1,18.928,16.6,Through via,F.Cu,B.Cu,0.15,1,0.35,0.35,0.35,0.35,0.35,0.35
+router,V6,335,/ASIC6_READ,4.928,1.985,Microvia,F.Cu,In1.Cu,0.1,1,0.26,0.26,,,,
+router,V6,336,/ASIC6_READ,4.928,12.24,Buried via,In1.Cu,In4.Cu,0.15,1,,0.35,0.35,0.35,0.35,
+router,V6,337,/ASIC6_READ,4.928,13.17,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,338,/ASIC2_DATA8,5.328,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,339,/ASIC2_DATA8,5.328,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,340,/ASIC2_DATA7,5.728,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,341,/ASIC2_DATA7,5.728,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,342,/ASIC2_DATA6,6.128,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,343,/ASIC2_DATA6,6.128,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,344,/ASIC2_DATA5,6.528,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,345,/ASIC2_DATA5,6.528,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,346,/ASIC2_CLK32MHz_Out,6.928,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,347,/ASIC2_CLK32MHz_Out,6.928,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,348,/ASIC2_SYNC,7.328,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,349,/ASIC2_SYNC,7.328,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,350,/STIM_CHIP2_SPI_DR,7.728,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,351,/STIM_CHIP2_SPI_DR,7.728,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,352,/STIM_CHIP2_SPI_DL,8.128,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,353,/STIM_CHIP2_SPI_DL,8.128,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,354,/ASIC2_DATA4,8.528,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,355,/ASIC2_DATA4,8.528,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,356,/ASIC2_DATA3,8.928,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,357,/ASIC2_DATA3,8.928,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,358,/ASIC2_DATA2,9.328,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,359,/ASIC2_DATA2,9.328,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,360,/ASIC2_DATA1,9.728,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,361,/ASIC2_DATA1,9.728,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,362,/ASIC1_READ,10.128,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,363,/ASIC1_READ,10.128,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,364,/ASIC1_DATA8,10.528,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,365,/ASIC1_DATA8,10.528,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,366,/ASIC1_DATA7,10.928,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,367,/ASIC1_DATA7,10.928,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,368,/ASIC1_DATA6,11.328,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,369,/ASIC1_DATA6,11.328,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,370,/ASIC1_DATA5,11.728,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,371,/ASIC1_DATA5,11.728,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,372,/ASIC1_CLK32MHz_Out,12.128,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,373,/ASIC1_CLK32MHz_Out,12.128,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,374,/ASIC1_SYNC,12.528,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,375,/ASIC1_SYNC,12.528,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,376,/STIM_CHIP1_SPI_DR,14.528,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,377,/STIM_CHIP1_SPI_DR,14.528,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,378,/STIM_CHIP1_SPI_DL,14.928,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,379,/STIM_CHIP1_SPI_DL,14.928,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,380,/BOARD1_SPI_LATCH,15.328,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,381,/BOARD1_SPI_LATCH,15.328,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,382,/BOARD1_SPI_CLK,15.728,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,383,/BOARD1_SPI_CLK,15.728,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,384,/BOARD1_CLK,4.528,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,385,/BOARD1_CLK,4.528,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,386,/ASIC1_DATA4,17.728,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,387,/ASIC1_DATA4,17.728,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,388,/ASIC1_DATA3,18.128,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,389,/ASIC1_DATA3,18.128,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,390,/ASIC1_DATA2,18.528,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,391,/ASIC1_DATA2,18.528,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,392,/ASIC1_DATA1,18.928,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,393,/ASIC1_DATA1,18.928,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,394,/ASIC2_READ,4.928,1.485,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26
+router,V6,395,/ASIC2_READ,4.928,11.255,Microvia,In4.Cu,B.Cu,0.1,1,,,,,0.26,0.26

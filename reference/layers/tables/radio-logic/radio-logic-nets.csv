@@ -1,0 +1,250 @@
+﻿Board,Revision,Net,Footprints with copper pads,Copper pads,Vias,Track segments,Zone layers,Zone layers with fill,Copper graphics,Copper layers with geometry
+radio-logic,V1,'+1V0,14,21,65,58,1,1,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,'+1V5,38,64,185,104,1,1,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,'+1V8,42,55,161,131,2,2,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,'+3V3,4,5,21,31,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,/Cable socket/CABLE_VREF,2,2,6,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu
+radio-logic,V1,/FPGA configuration/FLASH_CS_N,3,3,11,9,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,/FPGA configuration/FLASH_SCK,3,3,6,9,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,/FPGA configuration/FLASH_SI,3,3,8,7,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,/FPGA configuration/FLASH_SO,3,3,10,26,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,/FPGA configuration/FPGA_CCLK,3,3,8,22,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,/FPGA configuration/FPGA_DONE,3,3,6,22,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu
+radio-logic,V1,/FPGA configuration/FPGA_INIT_B,3,3,14,26,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,/FPGA configuration/FPGA_PROGRAM_B,3,3,12,14,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,/FPGA I{slash}O and clocks/CLK_8M,2,2,2,7,0,0,0,F.Cu | In1.Cu
+radio-logic,V1,/FPGA I{slash}O and clocks/FPGA_LED,3,3,4,12,0,0,0,F.Cu | In1.Cu
+radio-logic,V1,/FPGA I{slash}O and clocks/FPGA_PUDC_B,2,2,2,6,0,0,0,F.Cu | In1.Cu
+radio-logic,V1,/FPGA I{slash}O and clocks/FPGA_TP,2,2,5,9,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,/Radio/CELL_SENSE,4,4,2,10,0,0,0,F.Cu | In1.Cu
+radio-logic,V1,/Stimulation supply/STIM_NEG_12V,8,11,5,53,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,/Stimulation supply/STIM_POS_12V,8,10,0,41,0,0,0,B.Cu
+radio-logic,V1,A_a_CLK32,2,2,6,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu
+radio-logic,V1,A_a_D1,2,2,0,0,0,0,0,F.Cu
+radio-logic,V1,A_a_D2,2,2,0,0,0,0,0,F.Cu
+radio-logic,V1,A_a_D3,2,2,2,5,0,0,0,F.Cu | In1.Cu
+radio-logic,V1,A_a_D4,2,2,7,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu
+radio-logic,V1,A_a_D5,2,2,7,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu
+radio-logic,V1,A_a_D6,2,2,7,9,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu
+radio-logic,V1,A_a_D7,2,2,0,7,0,0,0,F.Cu
+radio-logic,V1,A_a_D8,2,2,6,14,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu
+radio-logic,V1,A_a_READ,2,2,0,0,0,0,0,F.Cu
+radio-logic,V1,A_a_SPI_DINL,2,2,0,0,0,0,0,F.Cu
+radio-logic,V1,A_a_SPI_DINR,2,2,7,18,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu
+radio-logic,V1,A_a_SYNC,2,2,2,8,0,0,0,F.Cu | In1.Cu
+radio-logic,V1,A_b_CLK32,2,2,6,7,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu
+radio-logic,V1,A_b_D1,2,2,7,7,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu
+radio-logic,V1,A_b_D2,2,2,0,0,0,0,0,F.Cu
+radio-logic,V1,A_b_D3,2,2,2,13,0,0,0,F.Cu | In1.Cu
+radio-logic,V1,A_b_D4,2,2,6,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu
+radio-logic,V1,A_b_D5,2,2,2,10,0,0,0,F.Cu | In1.Cu
+radio-logic,V1,A_b_D6,2,2,9,15,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu
+radio-logic,V1,A_b_D7,2,2,0,0,0,0,0,F.Cu
+radio-logic,V1,A_b_D8,2,2,10,13,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu
+radio-logic,V1,A_b_READ,2,2,0,0,0,0,0,F.Cu
+radio-logic,V1,A_b_SPI_DINL,2,2,6,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu
+radio-logic,V1,A_b_SPI_DINR,2,2,6,15,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu
+radio-logic,V1,A_b_SYNC,2,2,10,16,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu
+radio-logic,V1,A_CARD_EN,3,3,2,15,0,0,0,F.Cu | In1.Cu
+radio-logic,V1,A_CARD_PG,3,3,2,14,0,0,0,F.Cu | In1.Cu
+radio-logic,V1,A_CARD_PRESENT_N,3,3,8,20,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu
+radio-logic,V1,A_CARD_SW,2,2,0,0,0,0,0,F.Cu | B.Cu
+radio-logic,V1,A_CLKH,2,2,6,9,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu
+radio-logic,V1,A_SPI_CLK,2,2,10,15,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,A_SPI_LATCH,2,2,0,5,0,0,0,F.Cu
+radio-logic,V1,B_a_CLK32,2,2,6,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,B_a_D1,2,2,0,0,0,0,0,F.Cu | B.Cu
+radio-logic,V1,B_a_D2,2,2,6,21,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,B_a_D3,2,2,0,0,0,0,0,F.Cu | B.Cu
+radio-logic,V1,B_a_D4,2,2,8,13,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,B_a_D5,2,2,0,0,0,0,0,F.Cu | B.Cu
+radio-logic,V1,B_a_D6,2,2,0,0,0,0,0,F.Cu | B.Cu
+radio-logic,V1,B_a_D7,2,2,6,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,B_a_D8,2,2,6,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,B_a_READ,2,2,6,9,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,B_a_SPI_DINL,2,2,6,13,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,B_a_SPI_DINR,2,2,6,13,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,B_a_SYNC,2,2,13,14,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,B_b_CLK32,2,2,8,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,B_b_D1,2,2,6,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,B_b_D2,2,2,0,0,0,0,0,F.Cu | B.Cu
+radio-logic,V1,B_b_D3,2,2,5,7,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,B_b_D4,2,2,5,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,B_b_D5,2,2,5,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,B_b_D6,2,2,6,16,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,B_b_D7,2,2,8,9,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,B_b_D8,2,2,5,7,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,B_b_READ,2,2,6,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,B_b_SPI_DINL,2,2,6,15,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,B_b_SPI_DINR,2,2,6,7,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,B_b_SYNC,2,2,6,7,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,B_CARD_EN,3,3,12,17,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,B_CARD_PG,3,3,16,26,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,B_CARD_PRESENT_N,3,3,8,23,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,B_CARD_SW,2,2,12,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,B_CLKH,2,2,8,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,B_SPI_CLK,2,2,11,18,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,B_SPI_LATCH,2,2,6,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,CABLE_5V,7,8,19,45,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,CABLE_CLK_N,4,5,15,43,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,CABLE_CLK_P,4,5,12,28,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu
+radio-logic,V1,CABLE_CMDSYNC_N,4,5,12,34,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,CABLE_CMDSYNC_P,4,5,8,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu
+radio-logic,V1,CABLE_PRESENT,3,3,6,15,0,0,0,F.Cu | In1.Cu
+radio-logic,V1,CABLE_SYNC_N,4,5,6,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu
+radio-logic,V1,CABLE_SYNC_P,4,5,2,12,0,0,0,F.Cu | In1.Cu
+radio-logic,V1,CHIP_RESET,3,3,14,23,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,FE_RESET,3,3,16,31,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,FPGA_SPI_CS_N,3,3,11,15,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,FPGA_SPI_MISO,3,3,8,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,FPGA_SPI_MOSI,3,3,6,9,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,FPGA_TCK,2,2,6,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu
+radio-logic,V1,FPGA_TDI,2,2,0,0,0,0,0,F.Cu
+radio-logic,V1,FPGA_TDO,2,2,0,0,0,0,0,F.Cu
+radio-logic,V1,FPGA_TMS,2,2,0,0,0,0,0,F.Cu
+radio-logic,V1,GND,149,281,590,72,2,2,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,GNDADC,3,7,33,45,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,GT_EN,4,4,12,27,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,GT_PG,2,2,0,0,0,0,0,F.Cu
+radio-logic,V1,GTP_TX0_N,2,2,6,9,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu
+radio-logic,V1,GTP_TX0_P,2,2,6,13,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu
+radio-logic,V1,IMP_TEST,3,3,14,32,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,MGTAVCC,8,12,34,35,1,1,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,MGTAVTT,8,11,35,27,1,1,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,Net-(AE1-FEED),3,3,0,8,0,0,0,F.Cu
+radio-logic,V1,Net-(D1-A),2,2,0,3,0,0,0,F.Cu
+radio-logic,V1,Net-(D1-K),2,2,10,7,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu
+radio-logic,V1,Net-(D2-A),3,4,4,10,0,0,0,In10.Cu | B.Cu
+radio-logic,V1,Net-(D3-K),3,4,2,11,0,0,0,In10.Cu | B.Cu
+radio-logic,V1,Net-(U1-PR1),3,3,6,8,0,0,0,In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,Net-(U10C-MGTREFCLK0N_216),2,2,5,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,Net-(U10C-MGTREFCLK0P_216),2,2,6,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,Net-(U10D-MGTRREF_216),2,2,6,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,Net-(U10F-VCCADC_0),3,3,11,15,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,Net-(U11-HOLD#_{slash}_DQ3),2,2,2,2,0,0,0,F.Cu | In1.Cu
+radio-logic,V1,Net-(U11-WP#_{slash}_DQ2),2,2,2,3,0,0,0,F.Cu | In1.Cu
+radio-logic,V1,Net-(U15-ANT),3,3,0,14,0,0,0,F.Cu
+radio-logic,V1,Net-(U15-DEC1),2,2,5,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,Net-(U15-DEC3),2,2,6,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,Net-(U15-DEC4),2,3,10,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,Net-(U15-SWDCLK),2,2,2,1,0,0,0,F.Cu | In1.Cu
+radio-logic,V1,Net-(U15-SWDIO),2,2,2,1,0,0,0,F.Cu | In1.Cu
+radio-logic,V1,Net-(U15-XC1),3,3,2,6,0,0,0,F.Cu | In1.Cu
+radio-logic,V1,Net-(U15-XC2),3,3,4,6,0,0,0,F.Cu | In1.Cu
+radio-logic,V1,Net-(U16-CN),2,2,6,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,Net-(U16-CP),2,2,5,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,Net-(U16-FBN),4,4,8,15,0,0,0,In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,Net-(U16-FBP),4,4,11,15,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,Net-(U16-VIN),3,3,6,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,Net-(U16-VREF),3,3,8,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,Net-(U17-SET),3,3,7,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,Net-(U18-SET),3,3,2,6,0,0,0,In10.Cu | B.Cu
+radio-logic,V1,Net-(U2-FB),3,3,2,13,0,0,0,In10.Cu | B.Cu
+radio-logic,V1,Net-(U2-SW),2,2,2,3,0,0,0,In10.Cu | B.Cu
+radio-logic,V1,Net-(U3-EN),3,3,2,6,0,0,0,F.Cu | In1.Cu
+radio-logic,V1,Net-(U3-FB),4,4,4,12,0,0,0,F.Cu | In1.Cu
+radio-logic,V1,Net-(U3-SW),2,2,5,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,Net-(U5-FB),3,3,5,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,Net-(Y1-OUTN),2,2,6,21,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,Net-(Y1-OUTP),2,2,6,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,PWR_FROM_CABLE,3,3,5,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,RADIO_CS_N,2,2,7,23,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu
+radio-logic,V1,RADIO_MISO,2,2,11,14,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,RADIO_MOSI,2,2,8,17,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu
+radio-logic,V1,RADIO_READY,2,2,12,24,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu
+radio-logic,V1,RADIO_RESET_N,3,3,8,21,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu
+radio-logic,V1,RADIO_SCK,2,2,0,0,0,0,0,F.Cu
+radio-logic,V1,STIM_CHB,4,4,14,15,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,STIM_CLK,3,3,12,15,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,STIM_EN,4,4,12,16,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,STIM_PWR_EN,5,6,15,39,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,STIM_START,4,4,11,15,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,unconnected-(AE1-PCB_Trace-Pad2),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(J2-Pad36),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(J2-Pad37),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(J2-Pad38),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(J2-Pad42),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(J3-Pad36),1,1,0,0,0,0,0,B.Cu
+radio-logic,V1,unconnected-(J3-Pad37),1,1,0,0,0,0,0,B.Cu
+radio-logic,V1,unconnected-(J3-Pad38),1,1,0,0,0,0,0,B.Cu
+radio-logic,V1,unconnected-(J3-Pad42),1,1,0,0,0,0,0,B.Cu
+radio-logic,V1,unconnected-(U10A-IO_0_14-PadD17),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U10A-IO_L2N_T0_D03_14-PadF18),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U10A-IO_L2P_T0_D02_14-PadG18),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U10A-IO_L3N_T0_DQS_EMCCLK_14-PadE19),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U10A-IO_L6N_T0_VREF_16-PadA15),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U10A-IO_L6P_T0_16-PadA14),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U10B-IO_L1N_T0_AD4N_35-PadG2),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U10B-IO_L1P_T0_AD4P_35-PadG3),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U10B-IO_L2P_T0_AD12P_35-PadH2),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U10C-MGTPTXN1_216-PadA2),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U10C-MGTPTXP1_216-PadB2),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U10C-MGTREFCLK1N_216-PadA10),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U10C-MGTREFCLK1P_216-PadB10),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-AIN1{slash}P0.03-PadB13),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-AIN2{slash}P0.04-PadJ1),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-AIN3{slash}P0.05-PadK2),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-AIN4{slash}P0.28-PadB11),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-AIN5{slash}P0.29-PadA10),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-AIN6{slash}P0.30-PadB9),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-AIN7{slash}P0.31-PadA8),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-D+-PadAD6),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-D--PadAD4),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-DCC-PadB3),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-DCCH-PadAB2),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-DEC2-PadA18),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-DEC5-PadN24),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-DECUSB-PadAC5),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-NFC1{slash}P0.09-PadL24),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-NFC2{slash}P0.10-PadJ24),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-P0.06-PadL1),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-P0.08-PadN1),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-P0.19-PadAC15),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-P0.20-PadAD16),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-P0.21-PadAC17),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-P0.22-PadAD18),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-P0.23-PadAC19),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-P0.24-PadAD20),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-P0.25-PadAC21),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-P0.26-PadG1),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-P0.27-PadH2),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-P1.01-PadY23),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-P1.02-PadW24),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-P1.03-PadV23),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-P1.04-PadU24),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-P1.05-PadT23),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-P1.06-PadR24),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-P1.07-PadP23),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-P1.08-PadP2),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-P1.10-PadA20),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-P1.11-PadB19),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-P1.12-PadB17),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-P1.13-PadA16),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-P1.14-PadB15),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-P1.15-PadA14),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-TRACECLK{slash}P0.07-PadM2),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-TRACEDATA0{slash}P1.00-PadAD22),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-TRACEDATA1{slash}P0.12-PadU1),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-TRACEDATA2{slash}P0.11-PadT2),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-TRACEDATA3{slash}P1.09-PadR1),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-XL1{slash}P0.00-PadD2),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U15-XL2{slash}P0.01-PadF2),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U16-BSW-Pad7),1,1,0,0,0,0,0,B.Cu
+radio-logic,V1,unconnected-(U16-NC-Pad12),1,1,0,0,0,0,0,B.Cu
+radio-logic,V1,unconnected-(U16-NC-Pad20),1,1,0,0,0,0,0,B.Cu
+radio-logic,V1,unconnected-(U17-PG-Pad4),1,1,0,0,0,0,0,B.Cu
+radio-logic,V1,unconnected-(U18-PG-Pad4),1,1,0,0,0,0,0,B.Cu
+radio-logic,V1,unconnected-(U18-VIOC-Pad7),1,1,0,0,0,0,0,B.Cu
+radio-logic,V1,unconnected-(U4-NC-Pad4),1,1,0,0,0,0,0,B.Cu
+radio-logic,V1,unconnected-(U5-DNC-Pad5),1,1,0,0,0,0,0,B.Cu
+radio-logic,V1,unconnected-(U6-NC-Pad4),1,1,0,0,0,0,0,B.Cu
+radio-logic,V1,unconnected-(U7-NC-Pad4),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,unconnected-(U8-NC-Pad4),1,1,0,0,0,0,0,B.Cu
+radio-logic,V1,unconnected-(U9-NC-Pad4),1,1,0,0,0,0,0,B.Cu
+radio-logic,V1,unconnected-(Y1-NC-Pad2),1,1,0,0,0,0,0,F.Cu
+radio-logic,V1,V1P8_CARD_A,3,7,14,39,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,V1P8_CARD_B,3,7,5,28,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,VCELL,4,5,8,22,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,VDD10,5,6,7,32,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,VSS10,6,8,9,36,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu
+radio-logic,V1,VSYS,13,16,48,21,1,1,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | In9.Cu | In10.Cu | B.Cu

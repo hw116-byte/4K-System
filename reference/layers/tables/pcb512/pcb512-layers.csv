@@ -1,0 +1,22 @@
+﻿Board,Revision,Order,Layer,Layer name,Ply,Kind,Type,Material,Thickness mm,Front depth mm,Back depth mm,Relative permittivity,Loss tangent,Copper pad lands,Via lands,Track segments,Filled zone layers,Copper graphics
+pcb512,Single-chip carrier,1,F.Mask,F.Mask,,mask,Top Solder Mask,,0.01,0,0.01,,,,,,,
+pcb512,Single-chip carrier,2,F.Cu,F.Cu,,copper,copper,,0.035,0.01,0.045,,,276,316,340,16,0
+pcb512,Single-chip carrier,3,dielectric 1,,,dielectric,prepreg,FR4,0.1,0.045,0.145,4.5,0.02,,,,,
+pcb512,Single-chip carrier,4,In1.Cu,In1.Cu,,copper,copper,,0.035,0.145,0.18,,,1,316,0,1,0
+pcb512,Single-chip carrier,5,dielectric 2,,,dielectric,core,FR4,0.1825,0.18,0.3625,4.5,0.02,,,,,
+pcb512,Single-chip carrier,6,In2.Cu,In2.Cu,,copper,copper,,0.035,0.3625,0.3975,,,1,316,11,1,0
+pcb512,Single-chip carrier,7,dielectric 3,,,dielectric,prepreg,FR4,0.1,0.3975,0.4975,4.5,0.02,,,,,
+pcb512,Single-chip carrier,8,In3.Cu,In3.Cu,,copper,copper,,0.035,0.4975,0.5325,,,1,316,0,1,0
+pcb512,Single-chip carrier,9,dielectric 4,,,dielectric,core,FR4,0.1825,0.5325,0.715,4.5,0.02,,,,,
+pcb512,Single-chip carrier,10,In4.Cu,In4.Cu,,copper,copper,,0.035,0.715,0.75,,,1,316,0,1,0
+pcb512,Single-chip carrier,11,dielectric 5,,,dielectric,prepreg,FR4,0.1,0.75,0.85,4.5,0.02,,,,,
+pcb512,Single-chip carrier,12,In5.Cu,In5.Cu,,copper,copper,,0.035,0.85,0.885,,,1,316,0,3,0
+pcb512,Single-chip carrier,13,dielectric 6,,,dielectric,core,FR4,0.1825,0.885,1.0675,4.5,0.02,,,,,
+pcb512,Single-chip carrier,14,In6.Cu,In6.Cu,,copper,copper,,0.035,1.0675,1.1025,,,1,316,0,3,0
+pcb512,Single-chip carrier,15,dielectric 7,,,dielectric,prepreg,FR4,0.1,1.1025,1.2025,4.5,0.02,,,,,
+pcb512,Single-chip carrier,16,In7.Cu,In7.Cu,,copper,copper,,0.035,1.2025,1.2375,,,1,316,0,1,0
+pcb512,Single-chip carrier,17,dielectric 8,,,dielectric,core,FR4,0.1825,1.2375,1.42,4.5,0.02,,,,,
+pcb512,Single-chip carrier,18,In8.Cu,In8.Cu,,copper,copper,,0.035,1.42,1.455,,,1,316,0,1,0
+pcb512,Single-chip carrier,19,dielectric 9,,,dielectric,prepreg,FR4,0.1,1.455,1.555,4.5,0.02,,,,,
+pcb512,Single-chip carrier,20,B.Cu,B.Cu,,copper,copper,,0.035,1.555,1.59,,,55,316,107,18,0
+pcb512,Single-chip carrier,21,B.Mask,B.Mask,,mask,Bottom Solder Mask,,0.01,1.59,1.6,,,,,,,

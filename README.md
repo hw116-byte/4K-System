@@ -19,13 +19,19 @@
 
 The three 4K G-chip configurations each use four dual-chip ASIC boards. Channel counts describe the designs. Confirm the revision on each board and use the linked evidence to distinguish CAD inspection from bench validation.
 
-### Inspect a connected system in 3D
+### Explore the assemblies in 3D
 
-[4K Headstage A](https://hw116-byte.github.io/4K-System/systems/4k-a/3d/) · [4K Headstage B](https://hw116-byte.github.io/4K-System/systems/4k-b/3d/) · [Three-site](https://hw116-byte.github.io/4K-System/systems/three-site/3d/)
+[4K Headstage A](https://hw116-byte.github.io/4K-System/systems/4k-a/3d/) · [4K Headstage B](https://hw116-byte.github.io/4K-System/systems/4k-b/3d/) · [Three-site](https://hw116-byte.github.io/4K-System/systems/three-site/3d/) · [Direct 4K](https://hw116-byte.github.io/4K-System/systems/direct-4k/3d/) · [Direct 512](https://hw116-byte.github.io/4K-System/systems/direct-512/3d/) · [Wireless 2K](https://hw116-byte.github.io/4K-System/systems/wireless-2k/3d/)
 
-Follow the XEM8310 and HDMI Extension Board V48 from P3 (J612) through the dedicated Type D cable to J3 on Frontend FPGA V29. Choose **Headstage** and **Separate** to reveal the inner PCBs. Select a board in the model or the list to see its revision, mating connectors and documentation. Each custom PCB also has front, back and interactive copper views. The copy button shares a link to the selected view.
+Choose **Separate** to see the inner boards. Select a PCB to check its revision, mating connectors, drawings and layout. For the XEM8310 designs, follow the dedicated Type D cable from P3 (J612) on HDMI Extension Board V48 to J3 on Frontend FPGA V29.
 
-The XEM8310 model is simplified. The cable path, flex bends and exploded spacing are illustrative. The models omit the bonded G-chips and probes. Use the drawings and bench measurements for fit and electrical checks.
+### Follow a signal in website V4
+
+- Open the [signal map](https://hw116-byte.github.io/4K-System/reference/pins/#signal-map) to choose an assembly, device and D1–D8 or READ. Select a contact to see its position. **Trace in 3D** shows the boards on the path. **Layout** highlights the named net in the native PCB. **Print map** puts the selected path and the complete controller pin table on one page.
+- [Compare A and B](https://hw116-byte.github.io/4K-System/systems/?left=a&right=b&chip=8&line=D1#signal-comparison) to see why the two D1 assignments differ. [Frontend J1.1](https://hw116-byte.github.io/4K-System/reference/frontend/?find=J1.1&list=pins&detail=pin#contacts) is labeled ASIC6_DATA1 on V29. It reaches ASIC 8 D1 through V51 in A and ASIC 6 D1 through V22 and V6 in B.
+- Press **/** to search the catalog. A device query such as **ASIC 8 D1** finds system assignments. A printed net such as **ASIC8_DATA1** finds board layouts.
+
+The models use nominal CAD positions. The XEM8310 is simplified. Direct views omit the XEM8305. Cable routing, flex bends and separated spacing are illustrative. Bonded chips and probes are omitted. Three-site V5 is a proposed assembly, and the Wireless 2K logic board has 22 open connections. Verify fit, continuity and electrical performance on hardware.
 
 ### Further review
 

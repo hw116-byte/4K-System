@@ -1,0 +1,253 @@
+﻿Board,Revision,Pad index,Footprint index,Reference,Pad number,Type,Net,X mm,Y mm,Rotation deg,Copper face,Copper layers,Mask layers,Paste layers,Drill X mm,Drill Y mm,Copper shape,Land X mm,Land Y mm,Shape offset X mm,Shape offset Y mm,Corner radius mm,Do not populate,Excluded from BOM
+site-flex,V4,0,0,C1,,Paste aperture,,9.17,7.505,270.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,1,0,C1,,Paste aperture,,9.17,8.195,270.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,2,0,C1,1,Surface mount,VDD_FE,9.17,7.53,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,3,0,C1,2,Surface mount,AGND,9.17,8.17,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,4,1,C2,,Paste aperture,,8.25,7.505,270.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,5,1,C2,,Paste aperture,,8.25,8.195,270.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,6,1,C2,1,Surface mount,REF_VDD,8.25,7.53,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,7,1,C2,2,Surface mount,AGND,8.25,8.17,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,8,2,C3,,Paste aperture,,2.875,8.31,180.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,9,2,C3,,Paste aperture,,3.565,8.31,180.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,10,2,C3,1,Surface mount,REF_VCM,3.54,8.31,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,11,2,C3,2,Surface mount,AGND,2.9,8.31,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,12,3,C4,,Paste aperture,,6.385,13.25,0.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,13,3,C4,,Paste aperture,,7.075,13.25,0.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,14,3,C4,1,Surface mount,VDD_CGEN,6.41,13.25,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,15,3,C4,2,Surface mount,AGND,7.05,13.25,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,16,4,C5,,Paste aperture,,2.235,7.61,0.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,17,4,C5,,Paste aperture,,2.925,7.61,0.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,18,4,C5,1,Surface mount,VDD_ADC,2.26,7.61,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,19,4,C5,2,Surface mount,AGND,2.9,7.61,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,20,5,C6,,Paste aperture,,10.025,7.55,0.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,21,5,C6,,Paste aperture,,10.715,7.55,0.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,22,5,C6,1,Surface mount,VDD_DRIVER,10.05,7.55,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,23,5,C6,2,Surface mount,AGND,10.69,7.55,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,24,6,C7,,Paste aperture,,7.8,9.05,180.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,25,6,C7,,Paste aperture,,8.49,9.05,180.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,26,6,C7,1,Surface mount,DVDD,8.465,9.05,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,27,6,C7,2,Surface mount,GND,7.825,9.05,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,28,7,H1,,Non-plated hole,,6.4,112.55,0.0,,,Front and back,,0.8,0.8,,,,,,,No,Yes
+site-flex,V4,29,8,J1,1,Surface mount,D1,1.6,3.21,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,30,8,J1,10,Surface mount,VDD_ADC,3.2,6.29,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,31,8,J1,11,Surface mount,AC_IN,3.6,3.21,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,32,8,J1,12,Surface mount,REF_VCM,3.6,6.29,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,33,8,J1,13,Surface mount,IMP_TEST,4,3.21,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,34,8,J1,14,Surface mount,VDD_FE,4,6.29,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,35,8,J1,15,Surface mount,FE_RESET,4.4,3.21,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,36,8,J1,16,Surface mount,REF_VDD,4.4,6.29,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,37,8,J1,17,Surface mount,SPI_CLK,4.8,3.21,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,38,8,J1,18,Surface mount,AGND,4.8,6.29,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,39,8,J1,19,Surface mount,SPI_LATCH,5.2,3.21,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,40,8,J1,2,Surface mount,CLKH_C,1.6,6.29,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,41,8,J1,20,Surface mount,AGND,5.2,6.29,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,42,8,J1,21,Surface mount,SPI_DINL,5.6,3.21,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,43,8,J1,22,Surface mount,GND,5.6,6.29,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,44,8,J1,23,Surface mount,SPI_DINR,6,3.21,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,45,8,J1,24,Surface mount,GND,6,6.29,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,46,8,J1,25,Surface mount,VDD_CGEN,6.4,3.21,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,47,8,J1,26,Surface mount,GND,6.4,6.29,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,48,8,J1,27,Surface mount,LOCK_GND,6.8,3.21,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,49,8,J1,28,Surface mount,GND,6.8,6.29,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,50,8,J1,29,Surface mount,STIM_START,7.2,3.21,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,51,8,J1,3,Surface mount,D2,2,3.21,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,52,8,J1,30,Surface mount,AGND,7.2,6.29,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,53,8,J1,31,Surface mount,STIM_CLK,7.6,3.21,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,54,8,J1,32,Surface mount,unconnected-(J1-Pin_32-Pad32),7.6,6.29,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,55,8,J1,33,Surface mount,STIM_EN,8,3.21,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,56,8,J1,34,Surface mount,REF_VDD,8,6.29,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,57,8,J1,35,Surface mount,GND,8.4,3.21,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,58,8,J1,36,Surface mount,DVDD,8.4,6.29,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,59,8,J1,37,Surface mount,SYNC,8.8,3.21,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,60,8,J1,38,Surface mount,DVDD,8.8,6.29,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,61,8,J1,39,Surface mount,CLK32,9.2,3.21,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,62,8,J1,4,Surface mount,AGND,2,6.29,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,63,8,J1,40,Surface mount,VDD_FE,9.2,6.29,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,64,8,J1,41,Surface mount,D5,9.6,3.21,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,65,8,J1,42,Surface mount,VADC_BACK,9.6,6.29,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,66,8,J1,43,Surface mount,D6,10,3.21,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,67,8,J1,44,Surface mount,VDD_DRIVER,10,6.29,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,68,8,J1,45,Surface mount,D7,10.4,3.21,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,69,8,J1,46,Surface mount,VSS10_C,10.4,6.29,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,70,8,J1,47,Surface mount,D8,10.8,3.21,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,71,8,J1,48,Surface mount,AGND,10.8,6.29,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,72,8,J1,49,Surface mount,READ,11.2,3.21,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,73,8,J1,5,Surface mount,D3,2.4,3.21,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,74,8,J1,50,Surface mount,unconnected-(J1-Pin_50-Pad50),11.2,6.29,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,75,8,J1,6,Surface mount,VDD10_C,2.4,6.29,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,76,8,J1,7,Surface mount,D4,2.8,3.21,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,77,8,J1,8,Surface mount,VDD_DRIVER,2.8,6.29,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,78,8,J1,9,Surface mount,CHIP_RESET,3.2,3.21,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,79,9,J2,1,Surface mount,AC_IN,4.86,99.95,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,80,9,J2,10,Surface mount,D6,7.94,101.55,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,81,9,J2,11,Surface mount,D3,4.86,101.95,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,82,9,J2,12,Surface mount,D7,7.94,101.95,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,83,9,J2,13,Surface mount,D2,4.86,102.35,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,84,9,J2,14,Surface mount,D8,7.94,102.35,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,85,9,J2,15,Surface mount,D1,4.86,102.75,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,86,9,J2,16,Surface mount,READ,7.94,102.75,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,87,9,J2,17,Surface mount,CLKH,4.86,103.15,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,88,9,J2,18,Surface mount,STIM_EN,7.94,103.15,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,89,9,J2,19,Surface mount,FE_RESET,4.86,103.55,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,90,9,J2,2,Surface mount,SYNC,7.94,99.95,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,91,9,J2,20,Surface mount,STIM_CLK,7.94,103.55,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,92,9,J2,21,Surface mount,SPI_CLK,4.86,103.95,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,93,9,J2,22,Surface mount,STIM_START,7.94,103.95,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,94,9,J2,23,Surface mount,SPI_LATCH,4.86,104.35,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,95,9,J2,24,Surface mount,AGND,7.94,104.35,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,96,9,J2,25,Surface mount,SPI_DINL,4.86,104.75,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,97,9,J2,26,Surface mount,GND,7.94,104.75,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,98,9,J2,27,Surface mount,SPI_DINR,4.86,105.15,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,99,9,J2,28,Surface mount,VDD_CGEN,7.94,105.15,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,100,9,J2,29,Surface mount,REF_VDD,4.86,105.55,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,101,9,J2,3,Surface mount,IMP_TEST,4.86,100.35,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,102,9,J2,30,Surface mount,GND,7.94,105.55,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,103,9,J2,31,Surface mount,GND,4.86,105.95,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,104,9,J2,32,Surface mount,GND,7.94,105.95,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,105,9,J2,33,Surface mount,VDD_FE,4.86,106.35,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,106,9,J2,34,Surface mount,AGND,7.94,106.35,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,107,9,J2,35,Surface mount,VDD_FE,4.86,106.75,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,108,9,J2,36,Surface mount,AGND,7.94,106.75,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,109,9,J2,37,Surface mount,REF_VCM,4.86,107.15,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,110,9,J2,38,Surface mount,DVDD,7.94,107.15,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,111,9,J2,39,Surface mount,ADC_LINK,4.86,107.55,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,112,9,J2,4,Surface mount,unconnected-(J2-Pin_4-Pad4),7.94,100.35,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,113,9,J2,40,Surface mount,DVDD,7.94,107.55,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,114,9,J2,41,Surface mount,ADC_LINK,4.86,107.95,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,115,9,J2,42,Surface mount,AGND,7.94,107.95,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,116,9,J2,43,Surface mount,VDD_DRIVER,4.86,108.35,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,117,9,J2,44,Surface mount,unconnected-(J2-Pin_44-Pad44),7.94,108.35,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,118,9,J2,45,Surface mount,unconnected-(J2-Pin_45-Pad45),4.86,108.75,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,119,9,J2,46,Surface mount,VSS10,7.94,108.75,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,120,9,J2,47,Surface mount,VDD10,4.86,109.15,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,121,9,J2,48,Surface mount,AGND,7.94,109.15,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,122,9,J2,49,Surface mount,AGND,4.86,109.55,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,123,9,J2,5,Surface mount,unconnected-(J2-Pin_5-Pad5),4.86,100.75,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,124,9,J2,50,Surface mount,VDD_ADC,7.94,109.55,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,125,9,J2,6,Surface mount,CLK32,7.94,100.75,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,126,9,J2,7,Surface mount,CHIP_RESET,4.86,101.15,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,127,9,J2,8,Surface mount,D5,7.94,101.15,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,128,9,J2,9,Surface mount,D4,4.86,101.55,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+site-flex,V4,129,10,Q1,1,Surface mount,LOCK_GND,10.2625,10.7,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-flex,V4,130,10,Q1,2,Surface mount,Net-(Q1A-B1),10.2625,10.05,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-flex,V4,131,10,Q1,3,Surface mount,/Direct/CP,10.2625,9.4,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-flex,V4,132,10,Q1,4,Surface mount,VADC_BACK,11.9375,9.4,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-flex,V4,133,10,Q1,5,Surface mount,Net-(Q1B-B2),11.9375,10.05,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-flex,V4,134,10,Q1,6,Surface mount,/Direct/CN,11.9375,10.7,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-flex,V4,135,11,Q2,1,Surface mount,VSS10,9.4525,13.94,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-flex,V4,136,11,Q2,2,Surface mount,Net-(Q2NMOS-G),9.4525,13.29,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-flex,V4,137,11,Q2,3,Surface mount,Net-(Q2PMOS-D),9.4525,12.64,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-flex,V4,138,11,Q2,4,Surface mount,AGND,11.1275,12.64,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-flex,V4,139,11,Q2,5,Surface mount,Net-(Q2PMOS-G),11.1275,13.29,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-flex,V4,140,11,Q2,6,Surface mount,VSS10_C,11.1275,13.94,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-flex,V4,141,12,Q3,1,Surface mount,AGND,0.83,12.0125,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-flex,V4,142,12,Q3,2,Surface mount,Net-(Q3NMOS-G),1.48,12.0125,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-flex,V4,143,12,Q3,3,Surface mount,VDD10_C,2.13,12.0125,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-flex,V4,144,12,Q3,4,Surface mount,VDD10,2.13,13.6875,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-flex,V4,145,12,Q3,5,Surface mount,Net-(Q3PMOS-G),1.48,13.6875,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-flex,V4,146,12,Q3,6,Surface mount,Net-(Q3NMOS-D),0.83,13.6875,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-flex,V4,147,13,R1,,Paste aperture,,0.52,7.505,270.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,148,13,R1,,Paste aperture,,0.52,8.195,270.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,149,13,R1,1,Surface mount,CLKH_C,0.52,7.53,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,150,13,R1,2,Surface mount,GND,0.52,8.17,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,151,14,R10,,Paste aperture,,2.96,13.655,90.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,152,14,R10,,Paste aperture,,2.96,14.345,90.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,153,14,R10,1,Surface mount,Net-(Q3PMOS-G),2.96,14.32,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,154,14,R10,2,Surface mount,/Direct/CN,2.96,13.68,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,155,15,R11,,Paste aperture,,8.49,13.345,90.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,156,15,R11,,Paste aperture,,8.49,14.035,90.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,157,15,R11,1,Surface mount,VSS10,8.49,14.01,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,158,15,R11,2,Surface mount,Net-(Q2NMOS-G),8.49,13.37,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,159,16,R12,,Paste aperture,,10.455,14.74,0.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,160,16,R12,,Paste aperture,,11.145,14.74,0.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,161,16,R12,1,Surface mount,Net-(Q2NMOS-G),10.48,14.74,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,162,16,R12,2,Surface mount,/Direct/CP,11.12,14.74,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,163,17,R13,,Paste aperture,,1.22,7.505,90.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,164,17,R13,,Paste aperture,,1.22,8.195,90.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,165,17,R13,1,Surface mount,CLKH,1.22,8.17,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,166,17,R13,2,Surface mount,CLKH_C,1.22,7.53,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,167,18,R14,,Paste aperture,,0.52,9.905,270.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,168,18,R14,,Paste aperture,,0.52,10.595,270.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,169,18,R14,1,Surface mount,VDD10_C,0.52,9.93,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,170,18,R14,2,Surface mount,Net-(Q3NMOS-D),0.52,10.57,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,171,19,R15,,Paste aperture,,7.795,12.64,0.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,172,19,R15,,Paste aperture,,8.485,12.64,0.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,173,19,R15,1,Surface mount,VSS10_C,7.82,12.64,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,174,19,R15,2,Surface mount,Net-(Q2PMOS-D),8.46,12.64,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,175,20,R16,,Paste aperture,,2.96,12.255,270.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,176,20,R16,,Paste aperture,,2.96,12.945,270.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,177,20,R16,1,Surface mount,Net-(Q3NMOS-G),2.96,12.28,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,178,20,R16,2,Surface mount,/Direct/CN,2.96,12.92,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,179,21,R17,,Paste aperture,,12.18,12.805,270.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,180,21,R17,,Paste aperture,,12.18,13.495,270.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,181,21,R17,1,Surface mount,Net-(Q2PMOS-G),12.18,12.83,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,182,21,R17,2,Surface mount,/Direct/CP,12.18,13.47,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,183,22,R2,,Paste aperture,,1.22,9.905,270.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,184,22,R2,,Paste aperture,,1.22,10.595,270.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,185,22,R2,1,Surface mount,VDD10_C,1.22,9.93,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,186,22,R2,2,Surface mount,AGND,1.22,10.57,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,187,23,R21,,Paste aperture,,2.21,9.025,90.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,188,23,R21,,Paste aperture,,2.21,9.715,90.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,189,23,R21,1,Surface mount,CHIP_RESET,2.21,9.69,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,190,23,R21,2,Surface mount,VDD_DRIVER,2.21,9.05,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,191,24,R22,,Paste aperture,,4.72,10.025,90.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,192,24,R22,,Paste aperture,,4.72,10.715,90.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,193,24,R22,1,Surface mount,IMP_TEST,4.72,10.69,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,194,24,R22,2,Surface mount,GND,4.72,10.05,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,195,25,R23,,Paste aperture,,4.72,8.605,270.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,196,25,R23,,Paste aperture,,4.72,9.295,270.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,197,25,R23,1,Surface mount,FE_RESET,4.72,8.63,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,198,25,R23,2,Surface mount,GND,4.72,9.27,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,199,26,R24,,Paste aperture,,5.44,9.525,90.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,200,26,R24,,Paste aperture,,5.44,10.215,90.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,201,26,R24,1,Surface mount,SPI_CLK,5.44,10.19,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,202,26,R24,2,Surface mount,GND,5.44,9.55,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,203,27,R25,,Paste aperture,,5.42,8.105,270.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,204,27,R25,,Paste aperture,,5.42,8.795,270.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,205,27,R25,1,Surface mount,SPI_LATCH,5.42,8.13,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,206,27,R25,2,Surface mount,GND,5.42,8.77,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,207,28,R26,,Paste aperture,,6.24,9.525,90.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,208,28,R26,,Paste aperture,,6.24,10.215,90.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,209,28,R26,1,Surface mount,SPI_DINL,6.24,10.19,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,210,28,R26,2,Surface mount,GND,6.24,9.55,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,211,29,R27,,Paste aperture,,6.27,8.105,270.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,212,29,R27,,Paste aperture,,6.27,8.795,270.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,213,29,R27,1,Surface mount,SPI_DINR,6.27,8.13,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,214,29,R27,2,Surface mount,GND,6.27,8.77,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,215,30,R28,,Paste aperture,,7.04,10.025,90.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,216,30,R28,,Paste aperture,,7.04,10.715,90.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,217,30,R28,1,Surface mount,STIM_START,7.04,10.69,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,218,30,R28,2,Surface mount,GND,7.04,10.05,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,219,31,R29,,Paste aperture,,7.74,9.754999,90.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,220,31,R29,,Paste aperture,,7.74,10.444999,90.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,221,31,R29,1,Surface mount,STIM_CLK,7.74,10.419999,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,222,31,R29,2,Surface mount,GND,7.74,9.779999,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,223,32,R3,,Paste aperture,,11.435,7.55,0.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,224,32,R3,,Paste aperture,,12.125,7.55,0.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,225,32,R3,1,Surface mount,VSS10_C,11.46,7.55,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,226,32,R3,2,Surface mount,AGND,12.1,7.55,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,227,33,R30,,Paste aperture,,8.44,10.135,90.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,228,33,R30,,Paste aperture,,8.44,10.825,90.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,229,33,R30,1,Surface mount,STIM_EN,8.44,10.8,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,230,33,R30,2,Surface mount,GND,8.44,10.16,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,231,34,R5,,Paste aperture,,9.3,9.405,270.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,232,34,R5,,Paste aperture,,9.3,10.095,270.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,233,34,R5,1,Surface mount,VADC_BACK,9.3,9.43,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,234,34,R5,2,Surface mount,Net-(Q1A-B1),9.3,10.07,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,235,35,R6,,Paste aperture,,9.3,10.805,270.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,236,35,R6,,Paste aperture,,9.3,11.495,270.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,237,35,R6,1,Surface mount,Net-(Q1A-B1),9.3,10.83,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,238,35,R6,2,Surface mount,LOCK_GND,9.3,11.47,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,239,36,R7,,Paste aperture,,10.595,11.5,180.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,240,36,R7,,Paste aperture,,11.285,11.5,180.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,241,36,R7,1,Surface mount,Net-(Q1B-B2),11.26,11.5,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,242,36,R7,2,Surface mount,LOCK_GND,10.62,11.5,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,243,37,R8,,Paste aperture,,11.605,8.57,180.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,244,37,R8,,Paste aperture,,12.295,8.57,180.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,245,37,R8,1,Surface mount,VADC_BACK,12.27,8.57,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,246,37,R8,2,Surface mount,Net-(Q1B-B2),11.63,8.57,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,247,38,R9,,Paste aperture,,1.46,14.68,180.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,248,38,R9,,Paste aperture,,2.15,14.68,180.0,,,,Back,,,,,,,,,No,No
+site-flex,V4,249,38,R9,1,Surface mount,VDD10,2.125,14.68,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,250,38,R9,2,Surface mount,Net-(Q3PMOS-G),1.485,14.68,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-flex,V4,251,39,TP1,1,Surface mount,AGND,10.95,1.5,90.0,Back,B.Cu,Back,,,,Rounded rectangle,1.5,2.5,0,0,0.15,No,Yes

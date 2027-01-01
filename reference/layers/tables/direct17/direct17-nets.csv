@@ -1,0 +1,296 @@
+﻿Board,Revision,Net,Footprints with copper pads,Copper pads,Vias,Track segments,Zone layers,Zone layers with fill,Copper graphics,Copper layers with geometry
+direct17,V17,'+12V,12,21,7,8,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,'+1V5,7,13,13,28,1,1,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,'+3V3,32,38,2,59,1,1,0,In6.Cu | B.Cu
+direct17,V17,/ASIC_Rails/ASIC_EN_SRC,3,3,0,9,0,0,0,B.Cu
+direct17,V17,/ASIC_Rails/CAPP,3,4,0,5,0,0,0,B.Cu
+direct17,V17,/ASIC_Rails/EN_ASIC_RAILS,14,14,14,30,0,0,0,In6.Cu | B.Cu
+direct17,V17,/ASIC_Rails/RAMPN,2,2,0,2,0,0,0,B.Cu
+direct17,V17,/ASIC_Rails/RAMPP,2,2,0,3,0,0,0,B.Cu
+direct17,V17,/ASIC_Rails/STIM_NEG_12V,5,5,0,12,0,0,0,B.Cu
+direct17,V17,/ASIC_Rails/STIM_POS_12V,4,4,0,10,0,0,0,B.Cu
+direct17,V17,/ASIC_Rails/STIM_PRE_NEG,4,7,0,18,1,1,0,B.Cu
+direct17,V17,/ASIC_Rails/STIM_PRE_POS,4,6,0,10,1,1,0,B.Cu
+direct17,V17,/ASIC_Rails/SW_N,3,4,0,4,0,0,0,B.Cu
+direct17,V17,/ASIC_Rails/SW_P,3,3,0,4,0,0,0,B.Cu
+direct17,V17,/Router_Interface/ASIC_AC_IN,2,2,2,1,0,0,0,In6.Cu | B.Cu
+direct17,V17,/XEM_Power_USB/+12V_RAW,5,7,4,13,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,/XEM_Power_USB/+12V_SW_GATE,5,5,0,11,0,0,0,B.Cu
+direct17,V17,/XEM_Power_USB/FB_BUCK,4,4,0,4,0,0,0,B.Cu
+direct17,V17,/XEM_Power_USB/SW_OFF,2,2,0,3,0,0,0,B.Cu
+direct17,V17,/XEM_Power_USB/SW_ON,2,2,0,3,0,0,0,B.Cu
+direct17,V17,/XEM_Power_USB/USBJTAG_1.8V_ANALOG,2,2,0,3,0,0,0,B.Cu
+direct17,V17,/XEM_Power_USB/USBJTAG_1.8V_CORE,2,2,0,3,0,0,0,B.Cu
+direct17,V17,/XEM_Power_USB/USBJTAG_3.3V,23,29,0,8,1,1,0,B.Cu
+direct17,V17,/XEM_Power_USB/USBJTAG_3.3V_PHY,4,4,2,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,/XEM_Power_USB/USBJTAG_3.3V_PLL,4,4,0,11,0,0,0,B.Cu
+direct17,V17,/XEM_Power_USB/USBJTAG_5V_FILTERED,4,4,2,16,1,1,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,/XEM_Power_USB/USBJTAG_EECLK,3,3,3,14,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,/XEM_Power_USB/USBJTAG_EECS,3,3,2,9,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,/XEM_Power_USB/USBJTAG_EEDATA,3,3,3,16,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,/XEM_Power_USB/XEM_1.8V,10,12,3,4,1,1,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,AGND,56,67,104,41,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC1_CLK32MHz_Out,2,2,4,14,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC1_DATA1,2,2,4,16,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC1_DATA2,2,2,4,14,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC1_DATA3,2,2,4,16,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC1_DATA4,2,2,4,14,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC1_DATA5,2,2,4,17,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC1_DATA6,2,2,8,26,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC1_DATA7,2,2,6,17,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC1_DATA8,2,2,4,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC1_READ,2,2,7,27,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC1_SYNC,2,2,4,17,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC2_CLK32MHz_Out,2,2,4,18,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC2_DATA1,2,2,4,15,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC2_DATA2,2,2,4,15,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC2_DATA3,2,2,4,16,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC2_DATA4,2,2,4,20,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC2_DATA5,2,2,4,17,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC2_DATA6,2,2,4,18,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC2_DATA7,2,2,4,16,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC2_DATA8,2,2,4,16,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC2_READ,2,2,6,20,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC2_SYNC,2,2,4,19,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC3_4_TOP_SPI_CLK,3,3,7,31,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC3_4_TOP_SPI_LATCH,3,3,9,35,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC3_CLK32MHz_Out,2,2,2,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC3_DATA1,2,2,6,9,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC3_DATA2,2,2,5,16,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC3_DATA3,2,2,6,19,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC3_DATA4,2,2,4,25,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC3_DATA5,2,2,3,16,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC3_DATA6,2,2,3,18,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC3_DATA7,2,2,7,16,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC3_DATA8,2,2,7,19,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC3_READ,2,2,2,13,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC3_SPI_DL,2,2,6,27,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC3_SPI_DR,2,2,8,22,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC3_SYNC,2,2,7,20,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC4_CLK32MHz_Out,2,2,3,14,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC4_DATA1,2,2,3,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC4_DATA2,2,2,3,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC4_DATA3,2,2,3,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC4_DATA4,2,2,3,14,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC4_DATA5,2,2,3,14,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC4_DATA6,2,2,3,16,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC4_DATA7,2,2,3,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC4_DATA8,2,2,3,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC4_READ,2,2,3,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC4_SPI_DL,2,2,3,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC4_SPI_DR,2,2,3,16,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC4_SYNC,2,2,3,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC5_CLK32MHz_Out,2,2,3,16,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC5_DATA1,2,2,3,22,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC5_DATA2,2,2,3,18,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC5_DATA3,2,2,3,16,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC5_DATA4,2,2,3,15,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC5_DATA5,2,2,3,16,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC5_DATA6,2,2,3,16,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC5_DATA7,2,2,3,17,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC5_DATA8,2,2,3,16,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC5_READ,2,2,3,17,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC5_SYNC,2,2,3,16,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC6_CLK32MHz_Out,2,2,5,24,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC6_DATA1,2,2,3,18,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC6_DATA2,2,2,3,18,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC6_DATA3,2,2,3,18,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC6_DATA4,2,2,3,18,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC6_DATA5,2,2,3,22,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC6_DATA6,2,2,3,22,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC6_DATA7,2,2,3,22,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC6_DATA8,2,2,3,22,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC6_READ,2,2,3,22,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC6_SYNC,2,2,3,24,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC7_8_TOP_SPI_CLK,3,3,6,14,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC7_8_TOP_SPI_LATCH,3,3,5,20,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC7_CLK32MHz_Out,2,2,3,14,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC7_DATA1,2,2,3,13,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC7_DATA2,2,2,3,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC7_DATA3,2,2,3,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC7_DATA4,2,2,3,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC7_DATA5,2,2,3,14,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC7_DATA6,2,2,3,14,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC7_DATA7,2,2,5,19,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC7_DATA8,2,2,6,17,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC7_READ,2,2,4,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC7_SPI_DL,2,2,3,14,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC7_SPI_DR,2,2,3,14,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC7_SYNC,2,2,5,16,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC8_CLK32MHz_Out,2,2,4,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC8_DATA1,2,2,4,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC8_DATA2,2,2,4,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC8_DATA3,2,2,4,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC8_DATA4,2,2,4,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC8_DATA5,2,2,4,9,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC8_DATA6,2,2,4,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC8_DATA7,2,2,4,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC8_DATA8,2,2,4,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC8_READ,2,2,4,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC8_SPI_DL,2,2,4,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC8_SPI_DR,2,2,4,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC8_SYNC,2,2,4,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC_DVDD,8,8,6,25,1,1,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC_REF_VCM,8,9,6,26,1,1,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC_REF_VDD,7,8,6,22,1,1,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC_VDD10,7,8,12,28,1,1,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC_VDD_ADC,7,7,5,22,1,1,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC_VDD_CGEN,6,6,0,15,1,1,0,B.Cu
+direct17,V17,ASIC_VDD_DRIVER,7,7,6,24,1,1,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC_VDD_FE,7,8,6,22,1,1,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,ASIC_VSS10,8,10,10,29,1,1,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,BOARD1_CLK,3,3,5,20,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,BOARD1_SPI_CLK,3,3,8,39,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,BOARD1_SPI_LATCH,3,3,11,43,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,BOARD3_CLK,3,3,4,24,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,BOARD3_SPI_CLK,3,3,6,35,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,BOARD3_SPI_LATCH,3,3,6,24,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,CHIP_RESET_SHARED,4,4,11,30,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,FE_RESET_SHARED,4,4,5,33,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,GND,107,190,275,272,11,11,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,IMP_TST_SHARED,4,4,6,22,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,JTAG_TCK_1.8V,2,2,3,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,JTAG_TDI_1.8V,2,2,3,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,JTAG_TDO_1.8V,2,2,3,7,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,JTAG_TMS_1.8V,2,2,3,7,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,Net-(C16-Pad1),3,6,6,25,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,Net-(D13-A),2,2,0,6,0,0,0,B.Cu
+direct17,V17,Net-(D2-A),2,2,0,1,0,0,0,B.Cu
+direct17,V17,Net-(D3-A),2,2,0,1,0,0,0,B.Cu
+direct17,V17,Net-(D4-A),2,2,0,4,0,0,0,B.Cu
+direct17,V17,Net-(J4-CC1),2,2,2,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,Net-(J4-CC2),2,2,2,7,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,Net-(MC2-GNDADC),1,2,0,1,0,0,0,F.Cu
+direct17,V17,Net-(U1-EN),2,2,0,2,0,0,0,B.Cu
+direct17,V17,Net-(U1-SS),2,2,0,2,0,0,0,B.Cu
+direct17,V17,Net-(U1-SW1),3,5,0,5,1,1,0,B.Cu
+direct17,V17,Net-(U1-VBST),2,2,0,2,0,0,0,B.Cu
+direct17,V17,Net-(U1-VREG5),2,2,0,2,0,0,0,B.Cu
+direct17,V17,Net-(U12-SET),3,3,0,7,0,0,0,B.Cu
+direct17,V17,Net-(U16-SET),3,3,0,7,0,0,0,B.Cu
+direct17,V17,Net-(U18-SET),3,3,0,14,0,0,0,B.Cu
+direct17,V17,Net-(U19-SET),3,3,0,8,0,0,0,B.Cu
+direct17,V17,Net-(U20-SET),3,3,0,8,0,0,0,B.Cu
+direct17,V17,Net-(U3-ADBUS0_{slash}_TCK_{slash}_SK),2,2,2,7,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,Net-(U3-ADBUS1_{slash}_TDI_{slash}_DO),2,2,2,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,Net-(U3-ADBUS2_{slash}_TDO_{slash}_DI),2,2,2,7,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,Net-(U3-ADBUS3_{slash}_TMS_{slash}_CS),2,2,2,7,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,Net-(U3-OSCI),3,3,0,5,0,0,0,B.Cu
+direct17,V17,Net-(U3-OSCO),3,3,0,6,0,0,0,B.Cu
+direct17,V17,Net-(U3-REF),2,2,0,2,0,0,0,B.Cu
+direct17,V17,Net-(U3-~{RESET}),3,3,0,3,0,0,0,B.Cu
+direct17,V17,Net-(U8-DO),3,3,3,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,STIM_CHB_SHARED,4,4,7,25,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,STIM_CHIP1_SPI_DL,2,2,7,32,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,STIM_CHIP1_SPI_DR,2,2,7,21,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,STIM_CHIP2_SPI_DL,2,2,5,20,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,STIM_CHIP2_SPI_DR,2,2,3,20,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,STIM_CHIP3_SPI_DL,2,2,3,18,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,STIM_CHIP3_SPI_DR,2,2,3,14,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,STIM_CHIP4_SPI_DL,2,2,3,20,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,STIM_CHIP4_SPI_DR,2,2,3,18,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,STIM_CLK_SHARED,4,4,8,36,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,STIM_EN_SHARED,4,4,8,34,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,STIM_START_SHARED,4,4,9,31,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,unconnected-(J3-Pad3),1,1,0,0,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,unconnected-(J4-SBU1-PadA8),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(J4-SBU2-PadB8),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(MC1-RESERVED1-Pad87),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC1-VREF_64-Pad89),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC2-B85_L3P-Pad19),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC2-B85_L7P_HDGC-Pad22),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC2-DXN-Pad80),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC2-DXP-Pad78),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC2-REFCLK0N_226-Pad4),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC2-REFCLK0P_226-Pad2),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC2-VBATT-Pad8),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC2-VCCADC-Pad18),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC2-XADC_VN-Pad10),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC2-XADC_VP-Pad12),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_RXN0_224-Pad78),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_RXN0_225-Pad48),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_RXN0_226-Pad24),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_RXN1_224-Pad72),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_RXN1_225-Pad42),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_RXN1_226-Pad18),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_RXN2_224-Pad66),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_RXN2_225-Pad36),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_RXN2_226-Pad12),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_RXN3_224-Pad60),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_RXN3_225-Pad30),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_RXN3_226-Pad6),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_RXP0_224-Pad76),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_RXP0_225-Pad46),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_RXP0_226-Pad22),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_RXP1_224-Pad70),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_RXP1_225-Pad40),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_RXP1_226-Pad16),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_RXP2_224-Pad64),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_RXP2_225-Pad34),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_RXP2_226-Pad10),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_RXP3_224-Pad58),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_RXP3_225-Pad28),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_RXP3_226-Pad4),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_TXN0_224-Pad77),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_TXN0_225-Pad47),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_TXN0_226-Pad23),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_TXN1_224-Pad71),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_TXN1_225-Pad41),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_TXN1_226-Pad17),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_TXN2_224-Pad65),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_TXN2_225-Pad35),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_TXN2_226-Pad11),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_TXN3_224-Pad59),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_TXN3_225-Pad29),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_TXN3_226-Pad5),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_TXP0_224-Pad75),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_TXP0_225-Pad45),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_TXP0_226-Pad21),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_TXP1_224-Pad69),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_TXP1_225-Pad39),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_TXP1_226-Pad15),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_TXP2_224-Pad63),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_TXP2_225-Pad33),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_TXP2_226-Pad9),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_TXP3_224-Pad57),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_TXP3_225-Pad27),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-MGT_TXP3_226-Pad3),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-REFCLK0N_224-Pad53),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-REFCLK0N_225-Pad54),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-REFCLK0P_224-Pad51),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(MC3-REFCLK0P_225-Pad52),1,1,0,0,0,0,0,F.Cu
+direct17,V17,unconnected-(U1-PG-Pad5),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U11-VPP-Pad14),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U12-PG-Pad4),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U13-NC-Pad4),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U14-NC-Pad4),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U15-NC-Pad4),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U16-PG-Pad4),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U17-NC-Pad4),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U18-PG-Pad4),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U19-PG-Pad4),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U2-NC-Pad2),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U2-NC-Pad5),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U20-PG-Pad4),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U20-VIOC-Pad7),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U21-NC-Pad1),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U3-ACBUS0_{slash}_GPIOH0-Pad21),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U3-ACBUS1_{slash}_GPIOH1-Pad25),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U3-ACBUS2_{slash}_GPIOH2-Pad26),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U3-ACBUS3_{slash}_GPIOH3-Pad27),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U3-ACBUS4_{slash}_GPIOH4-Pad28),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U3-ACBUS5_{slash}_GPIOH5-Pad29),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U3-ACBUS6_{slash}_GPIOH6-Pad30),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U3-ACBUS7_{slash}_GPIOH7-Pad31),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U3-ACBUS8-Pad32),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U3-ACBUS9-Pad33),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U3-ADBUS4_{slash}_GPIOL0-Pad17),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U3-ADBUS5_{slash}_GPIOL1-Pad18),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U3-ADBUS6_{slash}_GPIOL2-Pad19),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U3-ADBUS7_{slash}_GPIOL3-Pad20),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U8-NC-Pad6),1,1,0,0,0,0,0,B.Cu
+direct17,V17,unconnected-(U8-NC-Pad7),1,1,0,0,0,0,0,B.Cu
+direct17,V17,USB_D_N,2,3,2,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,USB_D_P,2,3,2,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu
+direct17,V17,USBJTAG_5V_IN,5,8,0,16,1,1,0,B.Cu
+direct17,V17,XEM PG,4,4,3,17,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | B.Cu

@@ -1,0 +1,10 @@
+﻿Board,Revision,Order,Layer,Layer name,Ply,Kind,Type,Material,Thickness mm,Front depth mm,Back depth mm,Relative permittivity,Loss tangent,Copper pad lands,Via lands,Track segments,Filled zone layers,Copper graphics
+sim-routing,V2,1,F.Mask,F.Mask,,mask,Top Solder Mask,,0.01,0,0.01,,,,,,,
+sim-routing,V2,2,F.Cu,F.Cu,,copper,copper,,0.035,0.01,0.045,,,160,192,0,1,0
+sim-routing,V2,3,dielectric 1,,,dielectric,prepreg,7628,0.2104,0.045,0.2554,4.4,0.02,,,,,
+sim-routing,V2,4,In1.Cu,In1.GND,,copper,copper,,0.0152,0.2554,0.2706,,,0,64,0,1,0
+sim-routing,V2,5,dielectric 2,,,dielectric,core,FR4,1.065,0.2706,1.3356,4.6,0.02,,,,,
+sim-routing,V2,6,In2.Cu,In2.GND,,copper,copper,,0.0152,1.3356,1.3508,,,0,64,0,1,0
+sim-routing,V2,7,dielectric 3,,,dielectric,prepreg,7628,0.2104,1.3508,1.5612,4.4,0.02,,,,,
+sim-routing,V2,8,B.Cu,B.Cu,,copper,copper,,0.035,1.5612,1.5962,,,160,192,0,1,0
+sim-routing,V2,9,B.Mask,B.Mask,,mask,Bottom Solder Mask,,0.01,1.5962,1.6062,,,,,,,

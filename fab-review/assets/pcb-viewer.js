@@ -31,11 +31,74 @@ function getLayers(){return nativeViewer?[...nativeViewer.layers.in_ui_order()].
 function updatePresets(){const layers=getLayers();for(const b of document.querySelectorAll('[data-preset]')){const expected=b.dataset.preset==='routes'?board.defaults:b.dataset.preset==='front'?['F.Cu']:b.dataset.preset==='back'?['B.Cu']:[...nativeViewer.document.layers].filter(l=>l.canonical_name.endsWith('.Cu')).map(l=>l.canonical_name);b.classList.toggle('active',layers.length===expected.length&&layers.every(l=>expected.includes(l)));}}
 function choosePreset(name){if(!nativeViewer)return;const layers=name==='routes'?board.defaults:name==='front'?['F.Cu']:name==='back'?['B.Cu']:nativeViewer.document.layers.filter(l=>l.canonical_name.endsWith('.Cu')).map(l=>l.canonical_name);setLayers(layers);}
 function planes(value){$('planes').checked=Boolean(value);if(nativeViewer){nativeViewer.zone_opacity=value?.38:0;nativeViewer.draw();}}
-function clearNet(){selectedNet='';if(nativeViewer){nativeViewer.layers.overlay.clear();nativeViewer.draw();}$('clear-net').hidden=true;status(board.title+' · native KiCad file');}
+// Fit the actual native geometry. Tracks and vias have painted bounding boxes.
+// Pads share a footprint box, so use the KiCad footprint transform for their centers.
+// Never infer a trace between two assigned contacts.
+let focus=null;
+function netWindow(number){
+ const viewer=nativeViewer;
+ let left=Infinity,top=Infinity,right=-Infinity,bottom=-Infinity;
+ const include=(x,y,w,h)=>{
+  if(![x,y,w,h].every(Number.isFinite))return;
+  left=Math.min(left,x);right=Math.max(right,x+w);
+  top=Math.min(top,y);bottom=Math.max(bottom,y+h);
+ };
+ for(const layer of viewer.layers.in_order()){
+  if(!layer.name.endsWith('.Cu')&&!layer.name.includes('Via'))continue;
+  for(const box of layer.bboxes.values()){
+   if(box.context?.net===number)include(box.x,box.y,box.w,box.h);
+  }
+ }
+ for(const f of viewer.document.footprints){
+  const at=f.at.position,theta=-(f.at.rotation||0)*Math.PI/180;
+  const c=Math.cos(theta),s=Math.sin(theta);
+  for(const pad of f.pads){
+   if(pad.net?.number!==number)continue;
+   const {x,y}=pad.at.position,r=Math.hypot(pad.size.x,pad.size.y)/2;
+   include(at.x+c*x-s*y-r,at.y+s*x+c*y-r,r*2,r*2);
+  }
+ }
+ if(!Number.isFinite(left))return null;
+ const bounds=viewer.layers.by_name('Edge.Cuts').bbox.copy();
+ const margin=Math.max(.55,Math.max(right-left,bottom-top)*.13);
+ const w=Math.max(3.8,right-left+2*margin),h=Math.max(3.8,bottom-top+2*margin);
+ Object.assign(bounds,{x:(left+right-w)/2,y:(top+bottom-h)/2,w,h});
+ return bounds;
+}
+function restoreFocus(){
+ if(!focus)return;
+ const old=focus;focus=null;
+ for(const [layer,opacity] of old.opacity)layer.opacity=opacity;
+ setLayers(old.previous);
+}
+function focusNet(name){
+ if(!nativeViewer||!name)return false;
+ const found=nativeViewer.document.nets.find(n=>n.name===name);
+ if(!found||!found.number)return false;
+ const bounds=netWindow(found.number);
+ if(!focus){
+  focus={previous:getLayers(),opacity:new Map()};
+  for(const layer of nativeViewer.layers.in_order()){
+   if(layer===nativeViewer.layers.overlay||layer.name==='Edge.Cuts'||!layer.graphics||layer.opacity===0)continue;
+   focus.opacity.set(layer,layer.opacity);
+   layer.opacity=layer.name.includes('BBVia')?.017:layer.name.includes('Via')?.09:
+    layer.name.includes('Pads')?.23:layer.name.includes('Silk')?.09:.14;
+  }
+ }
+ focus.name=name;
+ choosePreset('all');
+ nativeViewer.highlight_net(found.number);
+ cancelInitialFit();
+ if(bounds)nativeViewer.viewport.camera.bbox=bounds;
+ else nativeViewer.zoom_to_board();
+ nativeViewer.draw();
+ return selectedNet===name;
+}
+function clearNet(){if(focus){restoreFocus();fit()}selectedNet='';if(nativeViewer){nativeViewer.layers.overlay.clear();nativeViewer.draw();}$('clear-net').hidden=true;status(board.title+' · native KiCad file');}
 function highlight(net){if(!nativeViewer)return;if(!net){clearNet();return;}const found=nativeViewer.document.nets.find(n=>n.name===net);if(found)nativeViewer.highlight_net(found.number);}
 function reset(){clearNet();if(nativeViewer.viewport.camera.flipped)nativeViewer.flip_view();$('references').checked=true;planes(Boolean(board.initialPlanes));choosePreset('routes');fit();}
-function state(){return {loaded:diagnostics.ready,ready:diagnostics.ready,renderer:'KiCanvas native KiCad',theme:'kicad',canvasBackground:'#101b2b',revision:board?.revision,sourceSHA256:diagnostics.sourceHash,visibleLayers:getLayers(),layers:getLayers(),planes:$('planes').checked,references:$('references').checked,selectedNet,counts:diagnostics.nativeCounts,zoom:nativeViewer?.viewport.camera.zoom,flipped:nativeViewer?.viewport.camera.flipped};}
-const api=window.nativePcbViewer={getState:state,setLayers,choosePreset,planes,highlight,selectNet:highlight,clearNet,zoom,fit,reset,flip:()=>nativeViewer?.flip_view(),activity:name=>boardApp?.change_activity(name)};
+function state(){return {loaded:diagnostics.ready,ready:diagnostics.ready,renderer:'KiCanvas native KiCad',theme:'kicad',canvasBackground:'#101b2b',revision:board?.revision,sourceSHA256:diagnostics.sourceHash,visibleLayers:getLayers(),layers:getLayers(),planes:$('planes').checked,references:$('references').checked,selectedNet,focused:focus?.name||'',counts:diagnostics.nativeCounts,zoom:nativeViewer?.viewport.camera.zoom,flipped:nativeViewer?.viewport.camera.flipped};}
+const api=window.nativePcbViewer={getState:state,setLayers,choosePreset,planes,highlight,selectNet:highlight,focusNet,clearNet,zoom,fit,reset,flip:()=>nativeViewer?.flip_view(),activity:name=>boardApp?.change_activity(name)};
 window.fpgaViewer=api;
 async function load(){
  const r=await fetch('board.json?v='+(new URLSearchParams(location.search).get('v')||'1'));if(!r.ok)throw Error('Board identity unavailable');board=await r.json();document.title=board.title+' · native KiCad view';$('board-title').textContent=board.title;diagnostics.board=board.revision;
@@ -52,8 +115,8 @@ async function load(){
  nativeElement.update_theme=()=>{updateNativeTheme();const background=nativeViewer.theme.background.constructor.from_css('#101b2b');nativeViewer.theme={...nativeViewer.theme,background};nativeViewer.renderer.background_color=background;if(nativeViewer.renderer.gl)nativeViewer.renderer.gl.clearColor(...background.to_array());};
  nativeElement.theme='kicad';nativeElement.update_theme();nativeViewer.paint();nativeViewer.page_opacity=0;nativeViewer.grid_opacity=.18;planes(Boolean(board.initialPlanes));choosePreset('routes');
  const sidebar=inside(embed.shadowRoot,'kc-ui-activity-side-bar');if(sidebar)sidebar.collapsed=true;await document.fonts.ready;requestInitialFit();
- const originalHighlight=nativeViewer.highlight_net.bind(nativeViewer);nativeViewer.highlight_net=number=>{selectedNet=doc.nets[number]?.name||'';originalHighlight(number);$('clear-net').hidden=!selectedNet;status(selectedNet||board.title+' · native KiCad file');};
- $('canvas-host').setAttribute('aria-busy','false');status(board.title+' · native KiCad file');diagnostics.ready=true;document.documentElement.dataset.viewerReady='true';window.dispatchEvent(new Event('fpga-viewer-ready'));document.dispatchEvent(new CustomEvent('pcbviewer:ready',{detail:diagnostics}));parent.postMessage({type:'native-pcb-ready',revision:board.revision,state:state()},location.origin);
+ const originalHighlight=nativeViewer.highlight_net.bind(nativeViewer);nativeViewer.highlight_net=number=>{selectedNet=doc.nets.find(n=>n.number===number)?.name||'';if(focus&&focus.name!==selectedNet)restoreFocus();originalHighlight(number);$('clear-net').hidden=!selectedNet;status(selectedNet||board.title+' · native KiCad file');};
+ $('canvas-host').setAttribute('aria-busy','false');status(board.title+' · native KiCad file');diagnostics.ready=true;if(params.has('net')&&!focusNet(params.get('net')))status('Net unavailable on this board');document.documentElement.dataset.viewerReady='true';window.dispatchEvent(new Event('fpga-viewer-ready'));document.dispatchEvent(new CustomEvent('pcbviewer:ready',{detail:diagnostics}));parent.postMessage({type:'native-pcb-ready',revision:board.revision,state:state()},location.origin);
 }
 for(const b of document.querySelectorAll('[data-preset]'))b.onclick=()=>choosePreset(b.dataset.preset);
 $('planes').onchange=()=>planes($('planes').checked);$('references').onchange=()=>setLayers(getLayers());$('fit').onclick=fit;$('zoom-in').onclick=()=>zoom(1.35);$('zoom-out').onclick=()=>zoom(1/1.35);$('flip').onclick=()=>nativeViewer?.flip_view();$('clear-net').onclick=clearNet;for(const [id,activity]of [['layers','layers'],['parts','footprints'],['nets','nets']])$(id).onclick=()=>boardApp?.change_activity(activity);
@@ -64,7 +127,8 @@ load().catch(error=>{diagnostics.error=String(error.message);$('load-error').hid
 // Keep presentation navigation available while the native viewer has focus.
 window.addEventListener('keydown', event => {
  const tag=event.target?.tagName?.toLowerCase();
- if (['input','textarea','select'].includes(tag) || event.target?.isContentEditable) return;
+ if (event.defaultPrevented || ['input','textarea','select'].includes(tag) || event.target?.isContentEditable ||
+     event.composedPath().some(el=>el.matches?.('input,textarea,select'))) return;
  if (!['ArrowLeft','ArrowRight','PageUp','PageDown','Escape'].includes(event.key)) return;
  if (parent!==window) {
   parent.postMessage({type:'native-pcb-key',key:event.key},location.origin);

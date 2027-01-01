@@ -1,0 +1,1073 @@
+﻿Board,Revision,Pad index,Footprint index,Reference,Pad number,Type,Net,X mm,Y mm,Rotation deg,Copper face,Copper layers,Mask layers,Paste layers,Drill X mm,Drill Y mm,Copper shape,Land X mm,Land Y mm,Shape offset X mm,Shape offset Y mm,Corner radius mm,Do not populate,Excluded from BOM
+frontend27,V27 · Frame V16,0,0,C1,1,Surface mount,VIN_3V3,5.24,16.615,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frontend27,V27 · Frame V16,1,0,C1,2,Surface mount,GND,5.24,15.065,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frontend27,V27 · Frame V16,2,1,C10,1,Surface mount,VCCINT_1V0,15.52,7.86,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frontend27,V27 · Frame V16,3,1,C10,2,Surface mount,GND,17.42,7.86,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frontend27,V27 · Frame V16,4,2,C100,1,Surface mount,VCCAUX_1V8,16.49,18.33,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,5,2,C100,2,Surface mount,GND,16.02,18.33,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,6,3,C101,1,Surface mount,VCCO_1V5,4.91,23.72,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,7,3,C101,2,Surface mount,GND,5.87,23.72,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,8,4,C102,1,Surface mount,VIN_3V3,19.215,2.87,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frontend27,V27 · Frame V16,9,4,C102,2,Surface mount,GND,20.765,2.87,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frontend27,V27 · Frame V16,10,5,C103,1,Surface mount,VIN_3V3,14.57,2.355,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,11,5,C103,2,Surface mount,GND,14.57,1.885,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,12,6,C104,1,Surface mount,SWITCHED_3V3,4.89,2.525,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frontend27,V27 · Frame V16,13,6,C104,2,Surface mount,GND,4.89,0.975,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frontend27,V27 · Frame V16,14,7,C105,1,Surface mount,VCCO_1V5,12.885,12.9,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,15,7,C105,2,Surface mount,GND,12.415,12.9,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,16,8,C106,1,Surface mount,SWITCHED_3V3,12.415,17.7,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,17,8,C106,2,Surface mount,GND,12.885,17.7,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,18,9,C107,1,Surface mount,VCCO_1V5,6.99,16.655,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,19,9,C107,2,Surface mount,GND,7.46,16.655,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,20,10,C11,1,Surface mount,VCCINT_1V0,11.295,13.7,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,21,10,C11,2,Surface mount,GND,11.765,13.7,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,22,11,C12,1,Surface mount,VIN_3V3,1,7.415,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frontend27,V27 · Frame V16,23,11,C12,2,Surface mount,GND,2.55,7.415,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frontend27,V27 · Frame V16,24,12,C13,1,Surface mount,VCCAUX_1V8,1.315,3.37,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frontend27,V27 · Frame V16,25,12,C13,2,Surface mount,GND,2.865,3.37,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frontend27,V27 · Frame V16,26,13,C14,1,Surface mount,VCCAUX_1V8,5.075,4.1,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,27,13,C14,2,Surface mount,Net-(U3-FB),4.605,4.1,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,28,14,C15,1,Surface mount,VCCAUX_1V8,1,1.225,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frontend27,V27 · Frame V16,29,14,C15,2,Surface mount,GND,2.9,1.225,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frontend27,V27 · Frame V16,30,15,C16,1,Surface mount,VCCAUX_1V8,10.535,12.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,31,15,C16,2,Surface mount,GND,9.575,12.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,32,16,C17,1,Surface mount,VCCAUX_1V8,15.34,14.625,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,33,16,C17,2,Surface mount,GND,16.3,14.625,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,34,17,C18,1,Surface mount,VCCAUX_1V8,15.325,16.05,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,35,17,C18,2,Surface mount,GND,14.855,16.05,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,36,18,C19,1,Surface mount,VCCAUX_1V8,11.765,12.9,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,37,18,C19,2,Surface mount,GND,11.295,12.9,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,38,19,C2,1,Surface mount,VCCINT_1V0,0.955,17.91,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frontend27,V27 · Frame V16,39,19,C2,2,Surface mount,GND,2.505,17.91,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frontend27,V27 · Frame V16,40,20,C20,1,Surface mount,VCCAUX_1V8,16.845,15.86,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,41,20,C20,2,Surface mount,GND,16.375,15.86,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,42,21,C206,1,Surface mount,VIN_5V,18.89,5.43,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frontend27,V27 · Frame V16,43,21,C206,2,Surface mount,GND,20.79,5.43,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frontend27,V27 · Frame V16,44,22,C207,1,Surface mount,VIN_5V,17.89,3.3,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frontend27,V27 · Frame V16,45,22,C207,2,Surface mount,GND,15.99,3.3,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frontend27,V27 · Frame V16,46,23,C208,1,Surface mount,VIN_3V3,17.89,1.225,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frontend27,V27 · Frame V16,47,23,C208,2,Surface mount,GND,15.99,1.225,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frontend27,V27 · Frame V16,48,24,C209,1,Surface mount,VIN_5V,17.74,4.815,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,49,24,C209,2,Surface mount,GND,17.74,5.285,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,50,25,C21,1,Surface mount,VIN_3V3,5.24,22.435,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frontend27,V27 · Frame V16,51,25,C21,2,Surface mount,GND,5.24,20.885,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frontend27,V27 · Frame V16,52,26,C22,1,Surface mount,VCCO_1V5,0.955,23.78,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frontend27,V27 · Frame V16,53,26,C22,2,Surface mount,GND,2.505,23.78,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frontend27,V27 · Frame V16,54,27,C23,1,Surface mount,VCCO_1V5,5.74,18.485,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,55,27,C23,2,Surface mount,Net-(U4-FB),5.74,18.955,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,56,28,C24,1,Surface mount,VCCO_1V5,18.71,8.3,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,57,28,C24,2,Surface mount,GND,19.67,8.3,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,58,29,C25,1,Surface mount,VCCO_1V5,17.145,13.7,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,59,29,C25,2,Surface mount,GND,16.675,13.7,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,60,30,C26,1,Surface mount,VCCO_1V5,14.335,12.1,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,61,30,C26,2,Surface mount,GND,14.805,12.1,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,62,31,C27,1,Surface mount,VCCO_1V5,9.84,17.285,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,63,31,C27,2,Surface mount,GND,9.84,16.815,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,64,32,C28,1,Surface mount,VCCO_1V5,17.045,12.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,65,32,C28,2,Surface mount,GND,16.575,12.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,66,33,C29,1,Surface mount,VCCO_1V5,10.645,15.3,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,67,33,C29,2,Surface mount,GND,10.175,15.3,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,68,34,C3,1,Surface mount,VCCINT_1V0,5.09,12.615,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,69,34,C3,2,Surface mount,Net-(U2-FB),5.09,13.085,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,70,35,C30,1,Surface mount,VCCO_1V5,18.71,7.25,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,71,35,C30,2,Surface mount,GND,19.67,7.25,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,72,36,C31,1,Surface mount,VCCO_1V5,13.31,8.19,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,73,36,C31,2,Surface mount,GND,14.27,8.19,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,74,37,C32,1,Surface mount,VCCO_1V5,15.455,12.1,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,75,37,C32,2,Surface mount,GND,15.925,12.1,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,76,38,C33,1,Surface mount,VCCO_1V5,9.525,15.3,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,77,38,C33,2,Surface mount,GND,9.055,15.3,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,78,39,C34,1,Surface mount,VCCO_1V5,11.765,12.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,79,39,C34,2,Surface mount,GND,11.295,12.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,80,40,C35,1,Surface mount,VCCO_1V5,10.645,16.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,81,40,C35,2,Surface mount,GND,10.175,16.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,82,41,C36,1,Surface mount,VCCO_1V5,12.885,12.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,83,41,C36,2,Surface mount,GND,12.415,12.1,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,84,42,C37,1,Surface mount,VCCO_1V5,8.16,16.655,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,85,42,C37,2,Surface mount,GND,8.16,16.185,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,86,43,C38,1,Surface mount,VCCO_1V5,9.055,16.1,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,87,43,C38,2,Surface mount,GND,9.525,16.1,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,88,44,C39,1,Surface mount,VCCO_1V5,12.935,11.3,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,89,44,C39,2,Surface mount,GND,12.465,11.3,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,90,45,C4,1,Surface mount,VCCINT_1V0,19.64,4.58,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,Yes,No
+frontend27,V27 · Frame V16,91,45,C4,2,Surface mount,GND,21.54,4.58,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,Yes,No
+frontend27,V27 · Frame V16,92,46,C40,1,Surface mount,VCCO_1V5,14.065,11.3,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,93,46,C40,2,Surface mount,GND,13.595,11.3,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,94,47,C42,1,Surface mount,VCCO_1V5,1,1.225,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frontend27,V27 · Frame V16,95,47,C42,2,Surface mount,GND,2.9,1.225,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frontend27,V27 · Frame V16,96,48,C43,1,Surface mount,GND,11.805,24.13,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,97,48,C43,2,Surface mount,1V4_GTP_IN,11.805,23.17,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,98,49,C44,1,Surface mount,VIN_3V3,11.805,21.92,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,99,49,C44,2,Surface mount,GND,11.805,20.96,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,100,50,C45,1,Surface mount,MGTAVCC_1V0,16.735,23.66,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,101,50,C45,2,Surface mount,GND,16.735,24.62,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,102,51,C46,1,Surface mount,Net-(U5-SS),16.575,21.85,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,103,51,C46,2,Surface mount,GND,16.575,21.38,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,104,52,C47,1,Surface mount,GND,5.675,24.13,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,105,52,C47,2,Surface mount,1V4_GTP_IN,5.675,23.17,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,106,53,C48,1,Surface mount,VIN_3V3,5.675,21.92,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,107,53,C48,2,Surface mount,GND,5.675,20.96,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,108,54,C49,1,Surface mount,MGTAVTT_1V2,10.605,23.66,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,109,54,C49,2,Surface mount,GND,10.605,24.62,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,110,55,C5,1,Surface mount,VCCINT_1V0,14.885,16.84,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,111,55,C5,2,Surface mount,GND,14.415,16.84,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,112,56,C50,1,Surface mount,Net-(U6-SS),10.445,21.85,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,113,56,C50,2,Surface mount,GND,10.445,21.38,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,114,57,C51,1,Surface mount,MGTAVCC_1V0,10.175,13.7,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,115,57,C51,2,Surface mount,GND,10.645,13.7,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,116,58,C52,1,Surface mount,MGTAVCC_1V0,10.175,12.9,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,117,58,C52,2,Surface mount,GND,10.645,12.9,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,118,59,C53,1,Surface mount,MGTAVCC_1V0,10.175,11.3,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,119,59,C53,2,Surface mount,GND,10.645,11.3,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,120,60,C54,1,Surface mount,MGTAVTT_1V2,7.225,11.4,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,121,60,C54,2,Surface mount,GND,7.695,11.4,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,122,61,C55,1,Surface mount,MGTAVTT_1V2,7.225,12.44,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,123,61,C55,2,Surface mount,GND,7.695,12.44,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,124,62,C56,1,Surface mount,MGTAVTT_1V2,9.055,13.7,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,125,62,C56,2,Surface mount,GND,9.525,13.7,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,126,63,C57,1,Surface mount,VCCADC_1V8,12.415,16.1,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,127,63,C57,2,Surface mount,GNDADC_XADC,12.885,16.1,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,128,64,C58,1,Surface mount,VCCAUX_1V8,15.045,15.42,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,129,64,C58,2,Surface mount,GND,15.515,15.42,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,130,65,C59,1,Surface mount,VCCAUX_1V8,4.82,2.9,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,Yes,No
+frontend27,V27 · Frame V16,131,65,C59,2,Surface mount,GND,4.82,1,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,Yes,No
+frontend27,V27 · Frame V16,132,66,C6,1,Surface mount,VCCINT_1V0,11.765,15.3,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,133,66,C6,2,Surface mount,GND,11.295,15.3,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,134,67,C60,1,Surface mount,VCCAUX_1V8,13.375,7,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,135,67,C60,2,Surface mount,GND,12.905,7,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,136,68,C61,1,Surface mount,VCCO_1V5,12.02,6.82,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,137,68,C61,2,Surface mount,GND,11.06,6.82,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,138,69,C62,1,Surface mount,VCCAUX_1V8,16.485,19.3,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,139,69,C62,2,Surface mount,GND,16.015,19.3,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,140,70,C63,1,Surface mount,VCCO_1V5,17.145,12.9,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,141,70,C63,2,Surface mount,GND,16.675,12.9,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,142,71,C7,1,Surface mount,VCCINT_1V0,12.885,14.5,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,143,71,C7,2,Surface mount,GND,12.415,14.5,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,144,72,C75,1,Surface mount,VIN_3V3,18.1,4.325,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frontend27,V27 · Frame V16,145,72,C75,2,Surface mount,GND,18.1,5.875,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frontend27,V27 · Frame V16,146,73,C76,1,Surface mount,SWITCHED_3V3,19.215,1.3,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frontend27,V27 · Frame V16,147,73,C76,2,Surface mount,GND,20.765,1.3,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frontend27,V27 · Frame V16,148,74,C77,1,Surface mount,Net-(U10-SS),16.305,4.22,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,149,74,C77,2,Surface mount,GND,16.775,4.22,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,150,75,C78,1,Surface mount,OSC125_P,10.57,8.865,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,151,75,C78,2,Surface mount,GTP_REFCLK1_P,10.57,9.335,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,152,76,C79,1,Surface mount,OSC125_N,9.89,8.865,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,153,76,C79,2,Surface mount,GTP_REFCLK1_N,9.89,9.335,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,154,77,C8,1,Surface mount,VCCINT_1V0,13.375,15.35,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,155,77,C8,2,Surface mount,GND,12.905,15.35,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,156,78,C80,1,Surface mount,OSC125_3V3,0.705,4.45,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,157,78,C80,2,Surface mount,GND,1.175,4.45,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,158,79,C81,1,Surface mount,OSC125_3V3,0.705,5.13,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,159,79,C81,2,Surface mount,GND,1.175,5.13,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,160,80,C82,1,Surface mount,VIN_3V3,9.74,1.825,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,161,80,C82,2,Surface mount,GND,9.74,2.295,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,162,81,C83,1,Surface mount,VIN_3V3,7.79,3.726,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,163,81,C83,2,Surface mount,GND,7.79,3.256,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,164,82,C84,1,Surface mount,Net-(U12-CT),9.67,0.99,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,165,82,C84,2,Surface mount,GND,8.71,0.99,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,166,83,C85,1,Surface mount,VIN_3V3,5.24,11.375,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frontend27,V27 · Frame V16,167,83,C85,2,Surface mount,GND,5.24,9.825,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frontend27,V27 · Frame V16,168,84,C86,1,Surface mount,1V4_GTP_IN,0.955,12.67,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frontend27,V27 · Frame V16,169,84,C86,2,Surface mount,GND,2.505,12.67,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frontend27,V27 · Frame V16,170,85,C87,1,Surface mount,1V4_GTP_IN,5.09,7.375,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,171,85,C87,2,Surface mount,/FB_GTP_1V4,5.09,7.845,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,172,86,C88,1,Surface mount,/CLK25_VDD,6.955,17.48,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,173,86,C88,2,Surface mount,GND,7.425,17.48,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,174,87,C89,1,Surface mount,VCCINT_1V0,19.64,6.54,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,Yes,No
+frontend27,V27 · Frame V16,175,87,C89,2,Surface mount,GND,21.54,6.54,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,Yes,No
+frontend27,V27 · Frame V16,176,88,C9,1,Surface mount,VCCINT_1V0,12.415,13.7,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,177,88,C9,2,Surface mount,GND,12.885,13.7,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,178,89,C90,1,Surface mount,VCCINT_1V0,11.67,14.5,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,179,89,C90,2,Surface mount,GND,10.71,14.5,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,180,90,C91,1,Surface mount,VCCINT_1V0,11.295,16.9,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,181,90,C91,2,Surface mount,GND,11.765,16.9,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,182,91,C92,1,Surface mount,VCCINT_1V0,12.415,16.9,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,183,91,C92,2,Surface mount,GND,12.885,16.9,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,184,92,C93,1,Surface mount,VCCINT_1V0,14.175,19.3,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,185,92,C93,2,Surface mount,GND,14.645,19.3,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,186,93,C94,1,Surface mount,VCCAUX_1V8,16.955,16.87,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,187,93,C94,2,Surface mount,GND,15.995,16.87,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,188,94,C95,1,Surface mount,VCCAUX_1V8,13.665,17.9,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,189,94,C95,2,Surface mount,GND,13.665,16.94,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frontend27,V27 · Frame V16,190,95,C96,1,Surface mount,VCCAUX_1V8,16.545,17.7,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,191,95,C96,2,Surface mount,GND,16.075,17.7,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,192,96,C97,1,Surface mount,VCCAUX_1V8,14.335,12.9,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,193,96,C97,2,Surface mount,GND,14.805,12.9,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,194,97,C98,1,Surface mount,VCCAUX_1V8,15.425,17.75,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,195,97,C98,2,Surface mount,GND,14.955,17.75,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,196,98,C99,1,Surface mount,VCCAUX_1V8,14.005,14.5,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,197,98,C99,2,Surface mount,GND,13.535,14.5,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,198,99,J1,1,Surface mount,/ASIC6_DATA1,18.495,22.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,199,99,J1,10,Surface mount,/ASIC6_DATA6,21.575,21.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,200,99,J1,11,Surface mount,/ASIC8_DATA5,18.495,20.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,201,99,J1,12,Surface mount,/ASIC6_DATA5,21.575,20.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,202,99,J1,13,Surface mount,/ASIC8_CLK32MHz_Out,18.495,20.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,203,99,J1,14,Surface mount,GND,21.575,20.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,204,99,J1,15,Surface mount,GND,18.495,20.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,205,99,J1,16,Surface mount,/ASIC6_CLK32MHz_Out,21.575,20.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,206,99,J1,17,Surface mount,/ASIC8_SYNC,18.495,19.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,207,99,J1,18,Surface mount,/ASIC6_SYNC,21.575,19.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,208,99,J1,19,Surface mount,/ASIC8_SPI_DR,18.495,19.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,209,99,J1,2,Surface mount,BOARD3_CLK,21.575,22.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,210,99,J1,20,Surface mount,/STIM_CHIP4_SPI_DR,21.575,19.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,211,99,J1,21,Surface mount,/ASIC8_SPI_DL,18.495,18.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,212,99,J1,22,Surface mount,STIM_CHIP4_SPI_DL,21.575,18.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,213,99,J1,23,Surface mount,/ASIC8_DATA4,18.495,18.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,214,99,J1,24,Surface mount,/ASIC6_DATA4,21.575,18.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,215,99,J1,25,Surface mount,/ASIC8_DATA3,18.495,18.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,216,99,J1,26,Surface mount,/ASIC6_DATA3,21.575,18.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,217,99,J1,27,Surface mount,GND,18.495,17.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,218,99,J1,28,Surface mount,/ASIC6_DATA2,21.575,17.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,219,99,J1,29,Surface mount,/ASIC8_DATA2,18.495,17.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,220,99,J1,3,Surface mount,/ASIC8_READ,18.495,22.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,221,99,J1,30,Surface mount,GND,21.575,17.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,222,99,J1,31,Surface mount,/ASIC8_DATA1,18.495,16.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,223,99,J1,32,Surface mount,VIN_5V,21.575,16.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,224,99,J1,33,Surface mount,/ASIC7_READ,18.495,16.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,225,99,J1,34,Surface mount,GND,21.575,16.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,226,99,J1,35,Surface mount,/ASIC7_DATA8,18.495,16.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,227,99,J1,36,Surface mount,/BOARD3_SPI_LATCH,21.575,16.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,228,99,J1,37,Surface mount,/ASIC7_DATA7,18.495,15.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,229,99,J1,38,Surface mount,/ASIC2_DATA8,21.575,15.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,230,99,J1,39,Surface mount,/ASIC3_DATA7,18.495,15.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,231,99,J1,4,Surface mount,/ASIC6_READ,21.575,22.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,232,99,J1,40,Surface mount,/ASIC2_READ,21.575,15.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,233,99,J1,41,Surface mount,GND,18.495,14.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,234,99,J1,42,Surface mount,BOARD1_CLK,21.575,14.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,235,99,J1,43,Surface mount,/ASIC3_DATA8,18.495,14.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,236,99,J1,44,Surface mount,/ASIC4_DATA3,21.575,14.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,237,99,J1,45,Surface mount,/ASIC3_READ,18.495,14.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,238,99,J1,46,Surface mount,/ASIC4_DATA4,21.575,14.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,239,99,J1,47,Surface mount,/ASIC4_DATA1,18.495,13.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,240,99,J1,48,Surface mount,/ASIC4_SPI_DL,21.575,13.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,241,99,J1,49,Surface mount,/ASIC4_DATA2,18.495,13.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,242,99,J1,5,Surface mount,/ASIC8_DATA8,18.495,22.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,243,99,J1,50,Surface mount,GND,21.575,13.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,244,99,J1,51,Surface mount,/ASIC2_DATA2,18.495,12.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,245,99,J1,52,Surface mount,/ASIC4_SPI_DR,21.575,12.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,246,99,J1,53,Surface mount,/ASIC2_DATA3,18.495,12.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,247,99,J1,54,Surface mount,/ASIC4_SYNC,21.575,12.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,248,99,J1,55,Surface mount,/ASIC2_DATA4,18.495,12.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,249,99,J1,56,Surface mount,/ASIC4_CLK32MHz_Out,21.575,12.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,250,99,J1,57,Surface mount,/STIM_CHIP2_SPI_DL,18.495,11.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,251,99,J1,58,Surface mount,/ASIC4_DATA5,21.575,11.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,252,99,J1,59,Surface mount,STIM_CHIP2_SPI_DR,18.495,11.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,253,99,J1,6,Surface mount,/ASIC6_DATA8,21.575,22.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,254,99,J1,60,Surface mount,/ASIC4_DATA6,21.575,11.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,255,99,J1,61,Surface mount,/ASIC2_SYNC,18.495,10.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,256,99,J1,62,Surface mount,/ASIC4_DATA7,21.575,10.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,257,99,J1,63,Surface mount,/ASIC2_CLK32MHz_Out,18.495,10.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,258,99,J1,64,Surface mount,/ASIC4_DATA8,21.575,10.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,259,99,J1,65,Surface mount,/ASIC2_DATA5,18.495,10.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,260,99,J1,66,Surface mount,GND,21.575,10.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,261,99,J1,67,Surface mount,/ASIC2_DATA6,18.495,9.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,262,99,J1,68,Surface mount,/ASIC4_READ,21.575,9.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,263,99,J1,69,Surface mount,/ASIC2_DATA7,18.495,9.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,264,99,J1,7,Surface mount,/ASIC8_DATA7,18.495,21.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,265,99,J1,70,Surface mount,/ASIC2_DATA1,21.575,9.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,266,99,J1,8,Surface mount,/ASIC6_DATA7,21.575,21.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,267,99,J1,9,Surface mount,/ASIC8_DATA6,18.495,21.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,268,100,J2,1,Surface mount,STIM_CHB_SHARED,0.995,22.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,269,100,J2,10,Surface mount,/ASIC5_DATA5,4.075,21.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,270,100,J2,11,Surface mount,/ASIC5_DATA4,0.995,20.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,271,100,J2,12,Surface mount,/ASIC5_CLK32MHz_Out,4.075,20.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,272,100,J2,13,Surface mount,BOARD3_SPI_CLK,0.995,20.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,273,100,J2,14,Surface mount,GND,4.075,20.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,274,100,J2,15,Surface mount,GND,0.995,20.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,275,100,J2,16,Surface mount,/ASIC7_DATA1,4.075,20.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,276,100,J2,17,Surface mount,/STIM_CHIP3_SPI_DL,0.995,19.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,277,100,J2,18,Surface mount,/ASIC7_DATA2,4.075,19.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,278,100,J2,19,Surface mount,STIM_CHIP3_SPI_DR,0.995,19.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,279,100,J2,2,Surface mount,/ASIC5_READ,4.075,22.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,280,100,J2,20,Surface mount,/ASIC7_DATA3,4.075,19.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,281,100,J2,21,Surface mount,/ASIC1_DATA1,0.995,18.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,282,100,J2,22,Surface mount,/ASIC7_DATA4,4.075,18.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,283,100,J2,23,Surface mount,/ASIC3_DATA5,0.995,18.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,284,100,J2,24,Surface mount,/ASIC7_8_TOP_SPI_CLK,4.075,18.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,285,100,J2,25,Surface mount,/ASIC3_CLK32MHz_Out,0.995,18.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,286,100,J2,26,Surface mount,/ASIC7_8_TOP_SPI_LATCH,4.075,18.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,287,100,J2,27,Surface mount,GND,0.995,17.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,288,100,J2,28,Surface mount,/ASIC7_SPI_DL,4.075,17.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,289,100,J2,29,Surface mount,/ASIC3_SYNC,0.995,17.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,290,100,J2,3,Surface mount,/ASIC5_SYNC,0.995,22.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,291,100,J2,30,Surface mount,/ASIC7_SPI_DR,4.075,17.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,292,100,J2,31,Surface mount,/ASIC3_SPI_DR,0.995,16.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,293,100,J2,32,Surface mount,/ASIC7_SYNC,4.075,16.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,294,100,J2,33,Surface mount,/ASIC3_SPI_DL,0.995,16.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,295,100,J2,34,Surface mount,GND,4.075,16.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,296,100,J2,35,Surface mount,/ASIC3_4_TOP_SPI_LATCH,0.995,16.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,297,100,J2,36,Surface mount,/ASIC7_CLK32MHz_Out,4.075,16.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,298,100,J2,37,Surface mount,/ASIC3_4_TOP_SPI_CLK,0.995,15.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,299,100,J2,38,Surface mount,/ASIC7_DATA5,4.075,15.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,300,100,J2,39,Surface mount,/ASIC3_DATA4,0.995,15.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,301,100,J2,4,Surface mount,/ASIC5_DATA8,4.075,22.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,302,100,J2,40,Surface mount,/ASIC7_DATA6,4.075,15.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,303,100,J2,41,Surface mount,GND,0.995,14.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,304,100,J2,42,Surface mount,/ASIC3_DATA6,4.075,14.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,305,100,J2,43,Surface mount,/ASIC3_DATA3,0.995,14.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,306,100,J2,44,Surface mount,/STIM_CHIP1_SPI_DR,4.075,14.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,307,100,J2,45,Surface mount,/ASIC3_DATA2,0.995,14.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,308,100,J2,46,Surface mount,/STIM_CHIP1_SPI_DL,4.075,14.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,309,100,J2,47,Surface mount,/ASIC3_DATA1,0.995,13.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,310,100,J2,48,Surface mount,BOARD1_SPI_LATCH,4.075,13.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,311,100,J2,49,Surface mount,/ASIC1_READ,0.995,13.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,312,100,J2,5,Surface mount,/ASIC5_DATA1,0.995,22.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,313,100,J2,50,Surface mount,GND,4.075,13.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,314,100,J2,51,Surface mount,/ASIC1_DATA8,0.995,12.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,315,100,J2,52,Surface mount,BOARD1_SPI_CLK,4.075,12.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,316,100,J2,53,Surface mount,/ASIC1_DATA7,0.995,12.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,317,100,J2,54,Surface mount,/FE_RESET_SHARED,4.075,12.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,318,100,J2,55,Surface mount,/ASIC1_DATA6,0.995,12.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,319,100,J2,56,Surface mount,/IMP_TST_SHARED,4.075,12.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,320,100,J2,57,Surface mount,/ASIC1_DATA5,0.995,11.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,321,100,J2,58,Surface mount,CHIP_RESET_SHARED,4.075,11.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,322,100,J2,59,Surface mount,/ASIC1_CLK32MHz_Out,0.995,11.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,323,100,J2,6,Surface mount,/ASIC5_DATA7,4.075,22.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,324,100,J2,60,Surface mount,/ASIC1_DATA4,4.075,11.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,325,100,J2,61,Surface mount,/ASIC1_SYNC,0.995,10.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,326,100,J2,62,Surface mount,/ASIC1_DATA3,4.075,10.87,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,327,100,J2,63,Surface mount,STIM_EN_SHARED,0.995,10.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,328,100,J2,64,Surface mount,/ASIC1_DATA2,4.075,10.47,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,329,100,J2,65,Surface mount,STIM_CLK_SHARED,0.995,10.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,330,100,J2,66,Surface mount,GND,4.075,10.07,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,331,100,J2,67,Surface mount,STIM_START_SHARED,0.995,9.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,332,100,J2,68,Surface mount,VIN_3V3,4.075,9.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,333,100,J2,69,Surface mount,VIN_3V3,0.995,9.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,334,100,J2,7,Surface mount,/ASIC5_DATA2,0.995,21.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,335,100,J2,70,Surface mount,VIN_3V3,4.075,9.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,336,100,J2,8,Surface mount,/ASIC5_DATA6,4.075,21.67,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,337,100,J2,9,Surface mount,/ASIC5_DATA3,0.995,21.27,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frontend27,V27 · Frame V16,338,101,J3,1,Surface mount,CABLE_TARGET_SENSE,8.49,6.555,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+frontend27,V27 · Frame V16,339,101,J3,10,Surface mount,GND,10.29,5.33,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1,0,0,,No,No
+frontend27,V27 · Frame V16,340,101,J3,11,Surface mount,/CABLE_CMDSYNC_N,10.49,6.555,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+frontend27,V27 · Frame V16,341,101,J3,12,Surface mount,/CABLE_SYNC_P,10.69,5.33,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1,0,0,,No,No
+frontend27,V27 · Frame V16,342,101,J3,13,Surface mount,GND,10.89,6.555,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+frontend27,V27 · Frame V16,343,101,J3,14,Surface mount,/CABLE_SYNC_N,11.09,5.33,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1,0,0,,No,No
+frontend27,V27 · Frame V16,344,101,J3,15,Surface mount,FPGA_JTAG_TDI,11.29,6.555,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+frontend27,V27 · Frame V16,345,101,J3,16,Surface mount,GND,11.49,5.33,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1,0,0,,No,No
+frontend27,V27 · Frame V16,346,101,J3,17,Surface mount,FPGA_JTAG_TCK,11.69,6.555,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+frontend27,V27 · Frame V16,347,101,J3,18,Surface mount,FPGA_JTAG_TDO,11.89,5.33,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1,0,0,,No,No
+frontend27,V27 · Frame V16,348,101,J3,19,Surface mount,VIN_5V,12.09,6.555,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+frontend27,V27 · Frame V16,349,101,J3,2,Surface mount,FPGA_JTAG_TMS,8.69,5.33,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1,0,0,,No,No
+frontend27,V27 · Frame V16,350,101,J3,3,Surface mount,GTP_TX0_N,8.89,6.555,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+frontend27,V27 · Frame V16,351,101,J3,4,Surface mount,GND,9.09,5.33,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1,0,0,,No,No
+frontend27,V27 · Frame V16,352,101,J3,5,Surface mount,GTP_TX0_P,9.29,6.555,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+frontend27,V27 · Frame V16,353,101,J3,6,Surface mount,/CABLE_CLK_P,9.49,5.33,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1,0,0,,No,No
+frontend27,V27 · Frame V16,354,101,J3,7,Surface mount,GND,9.69,6.555,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+frontend27,V27 · Frame V16,355,101,J3,8,Surface mount,/CABLE_CLK_N,9.89,5.33,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1,0,0,,No,No
+frontend27,V27 · Frame V16,356,101,J3,9,Surface mount,/CABLE_CMDSYNC_P,10.09,6.555,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,0.85,0,0,,No,No
+frontend27,V27 · Frame V16,357,101,J3,SH,Plated through hole,GND,7.19,1.78,180.0,Front and back,F.Cu | In1.Cu | In6.Cu | In8.Cu | In10.Cu | In12.Cu | B.Cu,Front and back,Front,0.65,1.7,Oval,1.5,2.55,0,0,,No,No
+frontend27,V27 · Frame V16,358,101,J3,SH,Plated through hole,GND,7.19,5.14,180.0,Front and back,F.Cu | In1.Cu | In6.Cu | In8.Cu | In10.Cu | In12.Cu | B.Cu,Front and back,Front,0.65,1.7,Oval,1.5,2.55,0,0,,No,No
+frontend27,V27 · Frame V16,359,101,J3,SH,Plated through hole,GND,13.39,1.78,180.0,Front and back,F.Cu | In1.Cu | In6.Cu | In8.Cu | In10.Cu | In12.Cu | B.Cu,Front and back,Front,0.65,1.7,Oval,1.5,2.55,0,0,,No,No
+frontend27,V27 · Frame V16,360,101,J3,SH,Plated through hole,GND,13.39,5.14,180.0,Front and back,F.Cu | In1.Cu | In6.Cu | In8.Cu | In10.Cu | In12.Cu | B.Cu,Front and back,Front,0.65,1.7,Oval,1.5,2.55,0,0,,No,No
+frontend27,V27 · Frame V16,361,102,L1,1,Surface mount,VCCAUX_1V8,13.61,13.375,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.25,0.3,0,0,,No,No
+frontend27,V27 · Frame V16,362,102,L1,2,Surface mount,VCCADC_1V8,13.61,12.825,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.25,0.3,0,0,,No,No
+frontend27,V27 · Frame V16,363,103,L2,1,Surface mount,GND,10.59,17.475,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.25,0.3,0,0,,No,No
+frontend27,V27 · Frame V16,364,103,L2,2,Surface mount,GNDADC_XADC,10.59,16.925,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.25,0.3,0,0,,No,No
+frontend27,V27 · Frame V16,365,104,L3,1,Surface mount,VCCAUX_1V8,8.235,17.48,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.25,0.3,0,0,,No,No
+frontend27,V27 · Frame V16,366,104,L3,2,Surface mount,/CLK25_VDD,8.785,17.48,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.25,0.3,0,0,,No,No
+frontend27,V27 · Frame V16,367,105,L4,1,Surface mount,SWITCHED_3V3,1.115,6.2,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.25,0.3,0,0,,No,No
+frontend27,V27 · Frame V16,368,105,L4,2,Surface mount,OSC125_3V3,1.665,6.2,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.25,0.3,0,0,,No,No
+frontend27,V27 · Frame V16,369,106,R1,1,Surface mount,VCCINT_1V0,3.69,12.575,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,370,106,R1,2,Surface mount,Net-(U2-FB),3.69,13.125,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,371,107,R10,1,Surface mount,MGTAVCC_1V0,16.575,22.955,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,372,107,R10,2,Surface mount,Net-(U5-FB),16.575,22.405,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,373,108,R11,1,Surface mount,Net-(U5-FB),17.175,22.395,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,374,108,R11,2,Surface mount,GND,17.175,21.845,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,375,109,R13,1,Surface mount,MGTAVTT_1V2,10.445,22.955,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,376,109,R13,2,Surface mount,Net-(U6-FB),10.445,22.405,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,377,110,R14,1,Surface mount,Net-(U6-FB),11.045,22.395,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,378,110,R14,2,Surface mount,GND,11.045,21.845,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,379,111,R16,1,Surface mount,MGTAVTT_1V2,11.19,7.915,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,380,111,R16,2,Surface mount,Net-(U1E-MGTRREF_216),11.19,8.465,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,381,112,R17,1,Surface mount,VCCAUX_1V8,7.735,13.43,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,382,112,R17,2,Surface mount,FPGA_PROGRAM_B,7.185,13.43,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,383,113,R18,1,Surface mount,VCCAUX_1V8,7.735,14.46,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,384,113,R18,2,Surface mount,FPGA_INIT_B,7.185,14.46,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,385,114,R19,1,Surface mount,VCCO_1V5,9.265,7.95,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,386,114,R19,2,Surface mount,FPGA_QSPI_CS_N,9.815,7.95,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,387,115,R2,1,Surface mount,Net-(U2-FB),4.39,13.125,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,388,115,R2,2,Surface mount,GND,4.39,12.575,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,389,116,R20,1,Surface mount,VCCAUX_1V8,16.39,10.675,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,390,116,R20,2,Surface mount,FLASH_WP_N_1V8,16.39,10.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,391,117,R21,1,Surface mount,VCCAUX_1V8,15.09,4.795,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,392,117,R21,2,Surface mount,FLASH_HOLD_N_1V8,15.09,5.345,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,393,118,R22,1,Surface mount,VCCAUX_1V8,14.79,11.075,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,394,118,R22,2,Surface mount,FLASH_CS_N_1V8,14.79,10.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,395,119,R25,1,Surface mount,VCCO_1V5,17.21,14.625,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,396,119,R25,2,Surface mount,FPGA_PUDC_B,17.21,15.175,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,397,120,R27,1,Surface mount,VCCAUX_1V8,8.27,5.725,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,398,120,R27,2,Surface mount,CABLE_TARGET_SENSE,8.27,6.275,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,399,121,R3,1,Surface mount,VIN_3V3,2.172,4.907,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,400,121,R3,2,Surface mount,PG_CORE_1V0,2.172,5.457,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,401,122,R37,1,Surface mount,Net-(U10-ILIM),14.71,3.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,402,122,R37,2,Surface mount,GND,14.71,3.375,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,403,123,R38,1,Surface mount,VCCAUX_1V8,16.01,13.175,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,404,123,R38,2,Surface mount,FPGA_DONE,16.01,13.725,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,405,124,R4,1,Surface mount,VCCAUX_1V8,4.815,4.8,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,406,124,R4,2,Surface mount,Net-(U3-FB),4.265,4.8,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,407,125,R41,1,Surface mount,1V4_GTP_IN,3.69,7.335,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,408,125,R41,2,Surface mount,/FB_GTP_1V4,3.69,7.885,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,409,126,R42,1,Surface mount,/FB_GTP_1V4,4.39,7.885,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,410,126,R42,2,Surface mount,GND,4.39,7.335,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,411,127,R43,1,Surface mount,VIN_3V3,5.065,13.86,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,412,127,R43,2,Surface mount,PG_GTP_1V4,5.615,13.86,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,413,128,R44,,Paste aperture,,9.65,18.955,90.0,,,,Back,,,,,,,,,No,No
+frontend27,V27 · Frame V16,414,128,R44,,Paste aperture,,9.65,19.645,90.0,,,,Back,,,,,,,,,No,No
+frontend27,V27 · Frame V16,415,128,R44,1,Surface mount,/CLK25_RAW,9.65,19.62,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+frontend27,V27 · Frame V16,416,128,R44,2,Surface mount,CLK25_PL,9.65,18.98,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+frontend27,V27 · Frame V16,417,129,R45,1,Surface mount,VCCAUX_1V8,6.96,8.21,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frontend27,V27 · Frame V16,418,129,R45,2,Surface mount,FLASH_READY_SENSE,6.96,7.19,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frontend27,V27 · Frame V16,419,130,R46,1,Surface mount,FLASH_READY_SENSE,7.84,7.125,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,420,130,R46,2,Surface mount,GND,7.84,7.675,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,421,131,R47,1,Surface mount,VIN_3V3,8.465,2.05,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,422,131,R47,2,Surface mount,BOOT_RESET_N,9.015,2.05,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,423,132,R48,1,Surface mount,VCCO_1V5,8.54,7.675,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,424,132,R48,2,Surface mount,FLASH_TRANSLATOR_OE_N,8.54,8.225,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,425,133,R49,1,Surface mount,VCCAUX_1V8,10.045,10.55,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,426,133,R49,2,Surface mount,FPGA_QSPI_CCLK,10.595,10.55,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,427,134,R5,1,Surface mount,Net-(U3-FB),4.265,5.5,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,428,134,R5,2,Surface mount,GND,4.815,5.5,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,429,135,R50,1,Surface mount,VCCO_1V5,10.54,7.675,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,430,135,R50,2,Surface mount,FPGA_QSPI_DQ0,10.54,8.225,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,431,136,R51,1,Surface mount,FLASH_DQ1_1V8,15.69,10.125,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,432,136,R51,2,Surface mount,GND,15.69,10.675,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,433,137,R52,1,Surface mount,FLASH_SCK_1V8,15.79,5.345,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,434,137,R52,2,Surface mount,GND,15.79,4.795,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,435,138,R53,1,Surface mount,VCCAUX_1V8,16.79,4.795,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,436,138,R53,2,Surface mount,FLASH_DQ0_1V8,16.79,5.345,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,437,139,R54,1,Surface mount,FPGA_QSPI_DQ1,12.12,8.525,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,438,139,R54,2,Surface mount,GND,12.12,7.975,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,439,140,R55,1,Surface mount,Net-(U3-FB),4.265,6.2,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,440,140,R55,2,Surface mount,GND,4.815,6.2,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,441,141,R57,1,Surface mount,EN_GTPWR_3V3,11.025,20.3,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,442,141,R57,2,Surface mount,GND,10.475,20.3,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,443,142,R58,1,Surface mount,VCCO_1V5,15.34,19.625,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,444,142,R58,2,Surface mount,EN_GTPWR_1V5,15.34,19.075,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,445,143,R59,1,Surface mount,VIN_3V3,21.93,4.725,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,446,143,R59,2,Surface mount,/FB_VIN_3V3,21.93,5.275,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,447,144,R60,1,Surface mount,/FB_VIN_3V3,21.93,5.975,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,448,144,R60,2,Surface mount,GND,21.93,6.525,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,449,145,R61,1,Surface mount,/CABLE_CLK_P,17.23,19.6265,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,450,145,R61,2,Surface mount,/CABLE_CLK_N,17.23,20.1765,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,451,146,R62,1,Surface mount,/CABLE_CMDSYNC_P,17.23,18.225,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,452,146,R62,2,Surface mount,/CABLE_CMDSYNC_N,17.23,18.775,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,453,147,R63,,Paste aperture,,10.45,18.755,270.0,,,,Back,,,,,,,,,No,No
+frontend27,V27 · Frame V16,454,147,R63,,Paste aperture,,10.45,19.445,270.0,,,,Back,,,,,,,,,No,No
+frontend27,V27 · Frame V16,455,147,R63,1,Surface mount,CLK25_PL,10.45,18.78,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+frontend27,V27 · Frame V16,456,147,R63,2,Surface mount,GND,10.45,19.42,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+frontend27,V27 · Frame V16,457,148,R64,1,Surface mount,/CABLE_SYNC_P,14.01,10.1,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,458,148,R64,2,Surface mount,/CABLE_SYNC_N,14.01,10.65,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,459,149,R66,1,Surface mount,VIN_3V3,5.395,10.3,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,460,149,R66,2,Surface mount,PG_AUX_1V8,5.945,10.3,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,461,150,R7,1,Surface mount,VCCO_1V5,3.82,17.84,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.5,0.6,0,0,,No,No
+frontend27,V27 · Frame V16,462,150,R7,2,Surface mount,Net-(U4-FB),3.82,18.84,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.5,0.6,0,0,,No,No
+frontend27,V27 · Frame V16,463,151,R8,1,Surface mount,Net-(U4-FB),4.86,18.84,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.5,0.6,0,0,,No,No
+frontend27,V27 · Frame V16,464,151,R8,2,Surface mount,GND,4.86,17.84,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.5,0.6,0,0,,No,No
+frontend27,V27 · Frame V16,465,152,R9,1,Surface mount,VIN_3V3,4.215,24.61,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,466,152,R9,2,Surface mount,BOOT_RAILS_PG_3V3,3.665,24.61,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.25,0.3,0,0,0.0625,No,No
+frontend27,V27 · Frame V16,467,153,TP1,1,Surface mount,GND,15.79,24.62,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,468,154,TP10,1,Surface mount,BOOT_RAILS_PG_3V3,5.24,24.61,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,469,155,TP11,1,Surface mount,FPGA_INIT_B,7.09,24.62,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,470,156,TP12,1,Surface mount,FPGA_DONE,15.31,13.7,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,471,157,TP13,1,Surface mount,GND,16.79,24.62,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,472,158,TP14,1,Surface mount,VIN_5V,17.04,5.66,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,473,159,TP15,1,Surface mount,GND,20.45,7.25,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,474,160,TP16,1,Surface mount,1V4_GTP_IN,5.458,8.456,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,475,161,TP17,1,Surface mount,GND,7.039,8.549,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,476,162,TP18,1,Surface mount,GND,0.89,19,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,477,163,TP19,1,Surface mount,PG_AUX_1V8,1.869,18.984,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,478,164,TP2,1,Surface mount,VIN_3V3,3.86,23.7,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,479,165,TP20,1,Surface mount,GND,6.19,24.6,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,480,166,TP21,1,Surface mount,GND,12.99,24.6,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,481,167,TP22,1,Surface mount,GND,14.57,1.245,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,482,168,TP23,1,Surface mount,PG_CORE_1V0,15.669,3.941,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,483,169,TP24,1,Surface mount,OSC125_3V3,2.11,6.9,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,484,170,TP25,1,Surface mount,FLASH_DQ0_1V8,17.74,6.912,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,485,171,TP26,1,Surface mount,GND,18.49,7.2,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,486,172,TP27,1,Surface mount,GND,1.29,7.3,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,487,173,TP28,1,Surface mount,BOOT_RESET_N,6.87,9.75,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,488,174,TP29,1,Surface mount,/ASIC2_CLK32MHz_Out,17.153,10.5,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,489,175,TP3,1,Surface mount,SWITCHED_3V3,5.51,4.95,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,490,176,TP30,1,Surface mount,FPGA_QSPI_CCLK,11.349,11.239,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,491,177,TP31,1,Surface mount,GND,16.326,11.311,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,492,178,TP32,1,Surface mount,GND,8.315,11.4,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,493,179,TP33,1,Surface mount,/ASIC2_SYNC,17.275,11.395,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,494,180,TP34,1,Surface mount,CHIP_RESET_SHARED,5.27,11.7,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,495,181,TP35,1,Surface mount,FPGA_PROGRAM_B,8.419,12.391,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,496,182,TP36,1,Surface mount,GND,5.68,12.99,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,497,183,TP37,1,Surface mount,VCCADC_1V8,14.41,15.374,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,498,184,TP38,1,Surface mount,/ASIC7_DATA5,5.89,15.7,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,499,185,TP39,1,Surface mount,GND,7.572,15.662,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,500,186,TP4,1,Surface mount,VCCINT_1V0,17.41,6.5,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,501,187,TP40,1,Surface mount,GND,11.765,16.24,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,502,188,TP41,1,Surface mount,/ASIC7_SYNC,5.262,16.348,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,503,189,TP42,1,Surface mount,/ASIC7_8_TOP_SPI_LATCH,5.267,17.278,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,504,190,TP43,1,Surface mount,/ASIC7_8_TOP_SPI_CLK,5.261,18.189,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,505,191,TP44,1,Surface mount,CLK25_PL,9.753,18.237,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,506,192,TP45,1,Surface mount,EN_GTPWR_1V5,14.769,18.559,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,507,193,TP46,1,Surface mount,GND,14.645,19.94,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,508,194,TP47,1,Surface mount,/ASIC8_DATA5,17.291,21.084,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,509,195,TP48,1,Plated through hole,VIN_3V3,3.11,25.42,0.0,Front and back,F.Cu | In3.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frontend27,V27 · Frame V16,510,196,TP49,1,Plated through hole,BOOT_RAILS_PG_3V3,4.89,25.42,0.0,Front and back,F.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frontend27,V27 · Frame V16,511,197,TP5,1,Surface mount,VCCAUX_1V8,5.51,6,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,512,198,TP50,1,Plated through hole,GND,6.19,25.42,0.0,Front and back,F.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frontend27,V27 · Frame V16,513,199,TP51,1,Plated through hole,FPGA_INIT_B,7.49,25.42,0.0,Front and back,F.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frontend27,V27 · Frame V16,514,200,TP52,1,Plated through hole,VCCO_1V5,11.89,25.42,0.0,Front and back,F.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frontend27,V27 · Frame V16,515,201,TP53,1,Plated through hole,GND,13.19,25.42,0.0,Front and back,F.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frontend27,V27 · Frame V16,516,202,TP54,1,Plated through hole,VCCAUX_1V8,14.49,25.42,0.0,Front and back,F.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frontend27,V27 · Frame V16,517,203,TP55,1,Plated through hole,GND,15.79,25.42,0.0,Front and back,F.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frontend27,V27 · Frame V16,518,204,TP56,1,Plated through hole,VIN_5V,18.99,25.42,0.0,Front and back,F.Cu | In7.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frontend27,V27 · Frame V16,519,205,TP6,1,Surface mount,VCCO_1V5,12.09,24.62,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,520,206,TP7,1,Surface mount,MGTAVCC_1V0,17.71,24.62,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,521,207,TP8,1,Surface mount,MGTAVTT_1V2,10.31,24.62,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,522,208,TP9,1,Surface mount,VCCAUX_1V8,14.64,24.62,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frontend27,V27 · Frame V16,523,209,U1,A1,Surface mount,GND,7.21,9.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,524,209,U1,A10,Surface mount,unconnected-(U1B-L5N_T0_AD9N-PadA10),14.41,9.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,525,209,U1,A11,Surface mount,GND,15.21,9.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,526,209,U1,A12,Surface mount,unconnected-(U1B-L7N_T1_AD2N-PadA12),16.01,9.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,527,209,U1,A13,Surface mount,unconnected-(U1B-L8P_T1_AD10P-PadA13),16.81,9.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,528,209,U1,A14,Surface mount,/ASIC2_DATA7,17.61,9.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,529,209,U1,A15,Surface mount,/ASIC2_DATA6,18.41,9.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,530,209,U1,A16,Surface mount,VCCO_1V5,19.21,9.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,531,209,U1,A17,Surface mount,/ASIC2_DATA1,20.01,9.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,532,209,U1,A18,Surface mount,GND,20.81,9.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,533,209,U1,A2,Surface mount,MGTAVTT_1V2,8.01,9.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,534,209,U1,A3,Surface mount,GND,8.81,9.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,535,209,U1,A4,Surface mount,GND,9.61,9.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,536,209,U1,A5,Surface mount,GND,10.41,9.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,537,209,U1,A6,Surface mount,Net-(U1E-MGTRREF_216),11.21,9.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,538,209,U1,A7,Surface mount,GND,12.01,9.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,539,209,U1,A8,Surface mount,GND,12.81,9.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,540,209,U1,A9,Surface mount,/CABLE_SYNC_N,13.61,9.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,541,209,U1,B1,Surface mount,unconnected-(U1D-MGTPTXN3_216-PadB1),7.21,10.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,542,209,U1,B10,Surface mount,STIM_START_SHARED,14.41,10.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,543,209,U1,B11,Surface mount,STIM_CLK_SHARED,15.21,10.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,544,209,U1,B12,Surface mount,unconnected-(U1B-L7P_T1_AD2P-PadB12),16.01,10.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,545,209,U1,B13,Surface mount,VCCO_1V5,16.81,10.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,546,209,U1,B14,Surface mount,/ASIC2_DATA5,17.61,10.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,547,209,U1,B15,Surface mount,/ASIC2_SYNC,18.41,10.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,548,209,U1,B16,Surface mount,/ASIC4_READ,19.21,10.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,549,209,U1,B17,Surface mount,/ASIC4_DATA8,20.01,10.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,550,209,U1,B18,Surface mount,GND,20.81,10.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,551,209,U1,B2,Surface mount,unconnected-(U1D-MGTPTXP3_216-PadB2),8.01,10.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,552,209,U1,B3,Surface mount,GND,8.81,10.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,553,209,U1,B4,Surface mount,MGTAVCC_1V0,9.61,10.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,554,209,U1,B5,Surface mount,GTP_REFCLK1_N,10.41,10.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,555,209,U1,B6,Surface mount,GTP_REFCLK1_P,11.21,10.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,556,209,U1,B7,Surface mount,GND,12.01,10.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,557,209,U1,B8,Surface mount,GND,12.81,10.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,558,209,U1,B9,Surface mount,/CABLE_SYNC_P,13.61,10.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,559,209,U1,C1,Surface mount,MGTAVTT_1V2,7.21,11.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,560,209,U1,C10,Surface mount,VCCO_1V5,14.41,11.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,561,209,U1,C11,Surface mount,/STIM_CHIP1_SPI_DL,15.21,11.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,562,209,U1,C12,Surface mount,unconnected-(U1B-L6N_T0_VREF-PadC12),16.01,11.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,563,209,U1,C13,Surface mount,unconnected-(U1B-L11N_T1_SRCC-PadC13),16.81,11.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,564,209,U1,C14,Surface mount,/STIM_CHIP2_SPI_DL,17.61,11.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,565,209,U1,C15,Surface mount,GND,18.41,11.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,566,209,U1,C16,Surface mount,STIM_CHIP2_SPI_DR,19.21,11.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,567,209,U1,C17,Surface mount,/ASIC4_DATA7,20.01,11.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,568,209,U1,C18,Surface mount,/ASIC4_DATA6,20.81,11.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,569,209,U1,C2,Surface mount,GND,8.01,11.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,570,209,U1,C3,Surface mount,GND,8.81,11.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,571,209,U1,C4,Surface mount,GND,9.61,11.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,572,209,U1,C5,Surface mount,MGTAVCC_1V0,10.41,11.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,573,209,U1,C6,Surface mount,GND,11.21,11.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,574,209,U1,C7,Surface mount,GND,12.01,11.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,575,209,U1,C8,Surface mount,/IMP_TST_SHARED,12.81,11.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,576,209,U1,C9,Surface mount,CHIP_RESET_SHARED,13.61,11.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,577,209,U1,D1,Surface mount,unconnected-(U1D-MGTPTXN2_216-PadD1),7.21,12.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,578,209,U1,D10,Surface mount,BOARD1_SPI_CLK,14.41,12.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,579,209,U1,D11,Surface mount,BOARD1_SPI_LATCH,15.21,12.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,580,209,U1,D12,Surface mount,GND,16.01,12.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,581,209,U1,D13,Surface mount,/ASIC2_CLK32MHz_Out,16.81,12.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,582,209,U1,D14,Surface mount,/ASIC3_DATA7,17.61,12.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,583,209,U1,D15,Surface mount,/ASIC2_DATA4,18.41,12.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,584,209,U1,D16,Surface mount,/ASIC2_DATA3,19.21,12.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,585,209,U1,D17,Surface mount,VCCO_1V5,20.01,12.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,586,209,U1,D18,Surface mount,/ASIC4_DATA5,20.81,12.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,587,209,U1,D2,Surface mount,unconnected-(U1D-MGTPTXP2_216-PadD2),8.01,12.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,588,209,U1,D3,Surface mount,GND,8.81,12.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,589,209,U1,D4,Surface mount,GND,9.61,12.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,590,209,U1,D5,Surface mount,unconnected-(U1D-MGTREFCLK0N_216-PadD5),10.41,12.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,591,209,U1,D6,Surface mount,unconnected-(U1D-MGTREFCLK0P_216-PadD6),11.21,12.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,592,209,U1,D7,Surface mount,GND,12.01,12.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,593,209,U1,D8,Surface mount,/FE_RESET_SHARED,12.81,12.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,594,209,U1,D9,Surface mount,/ASIC3_DATA6,13.61,12.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,595,209,U1,E1,Surface mount,MGTAVTT_1V2,7.21,12.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,596,209,U1,E10,Surface mount,VCCAUX_1V8,14.41,12.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,597,209,U1,E11,Surface mount,VCCAUX_1V8,15.21,12.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,598,209,U1,E12,Surface mount,GND,16.01,12.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,599,209,U1,E13,Surface mount,/ASIC4_DATA2,16.81,12.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,600,209,U1,E14,Surface mount,VCCO_1V5,17.61,12.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,601,209,U1,E15,Surface mount,/ASIC2_DATA2,18.41,12.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,602,209,U1,E16,Surface mount,/ASIC4_CLK32MHz_Out,19.21,12.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,603,209,U1,E17,Surface mount,/ASIC4_SYNC,20.01,12.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,604,209,U1,E18,Surface mount,/ASIC4_SPI_DR,20.81,12.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,605,209,U1,E2,Surface mount,GND,8.01,12.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,606,209,U1,E3,Surface mount,GND,8.81,12.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,607,209,U1,E4,Surface mount,GND,9.61,12.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,608,209,U1,E5,Surface mount,MGTAVCC_1V0,10.41,12.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,609,209,U1,E6,Surface mount,GND,11.21,12.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,610,209,U1,E7,Surface mount,GND,12.01,12.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,611,209,U1,E8,Surface mount,FPGA_QSPI_CCLK,12.81,12.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,612,209,U1,E9,Surface mount,GND,13.61,12.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,613,209,U1,F1,Surface mount,unconnected-(U1D-MGTPTXN1_216-PadF1),7.21,13.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,614,209,U1,F10,Surface mount,GND,14.41,13.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,615,209,U1,F11,Surface mount,VCCINT_1V0,15.21,13.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,616,209,U1,F12,Surface mount,FPGA_DONE,16.01,13.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,617,209,U1,F13,Surface mount,GND,16.81,13.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,618,209,U1,F14,Surface mount,/ASIC3_READ,17.61,13.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,619,209,U1,F15,Surface mount,/ASIC4_DATA1,18.41,13.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,620,209,U1,F16,Surface mount,GND,19.21,13.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,621,209,U1,F17,Surface mount,/ASIC4_DATA4,20.01,13.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,622,209,U1,F18,Surface mount,/ASIC4_SPI_DL,20.81,13.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,623,209,U1,F2,Surface mount,unconnected-(U1D-MGTPTXP1_216-PadF2),8.01,13.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,624,209,U1,F3,Surface mount,MGTAVTT_1V2,8.81,13.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,625,209,U1,F4,Surface mount,GND,9.61,13.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,626,209,U1,F5,Surface mount,MGTAVCC_1V0,10.41,13.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,627,209,U1,F6,Surface mount,GND,11.21,13.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,628,209,U1,F7,Surface mount,VCCINT_1V0,12.01,13.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,629,209,U1,F8,Surface mount,FPGA_JTAG_TCK,12.81,13.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,630,209,U1,F9,Surface mount,VCCINT_1V0,13.61,13.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,631,209,U1,G1,Surface mount,GND,7.21,14.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,632,209,U1,G10,Surface mount,VCCINT_1V0,14.41,14.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,633,209,U1,G11,Surface mount,GND,15.21,14.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,634,209,U1,G12,Surface mount,VCCAUX_1V8,16.01,14.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,635,209,U1,G13,Surface mount,GND,16.81,14.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,636,209,U1,G14,Surface mount,/STIM_CHIP1_SPI_DR,17.61,14.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,637,209,U1,G15,Surface mount,/ASIC3_DATA8,18.41,14.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,638,209,U1,G16,Surface mount,BOARD1_CLK,19.21,14.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,639,209,U1,G17,Surface mount,/ASIC4_DATA3,20.01,14.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,640,209,U1,G18,Surface mount,VCCO_1V5,20.81,14.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,641,209,U1,G2,Surface mount,MGTAVTT_1V2,8.01,14.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,642,209,U1,G3,Surface mount,GND,8.81,14.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,643,209,U1,G4,Surface mount,GND,9.61,14.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,644,209,U1,G5,Surface mount,GND,10.41,14.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,645,209,U1,G6,Surface mount,GND,11.21,14.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,646,209,U1,G7,Surface mount,GND,12.01,14.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,647,209,U1,G8,Surface mount,VCCINT_1V0,12.81,14.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,648,209,U1,G9,Surface mount,GND,13.61,14.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,649,209,U1,H1,Surface mount,GTP_TX0_N,7.21,15.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,650,209,U1,H10,Surface mount,GND,14.41,15.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,651,209,U1,H11,Surface mount,VCCINT_1V0,15.21,15.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,652,209,U1,H12,Surface mount,GND,16.01,15.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,653,209,U1,H13,Surface mount,VCCAUX_1V8,16.81,15.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,654,209,U1,H14,Surface mount,unconnected-(U1B-IO25-PadH14),17.61,15.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,655,209,U1,H15,Surface mount,VCCO_1V5,18.41,15.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,656,209,U1,H16,Surface mount,/ASIC7_DATA7,19.21,15.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,657,209,U1,H17,Surface mount,/ASIC2_DATA8,20.01,15.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,658,209,U1,H18,Surface mount,/ASIC2_READ,20.81,15.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,659,209,U1,H2,Surface mount,GTP_TX0_P,8.01,15.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,660,209,U1,H3,Surface mount,GND,8.81,15.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,661,209,U1,H4,Surface mount,GND,9.61,15.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,662,209,U1,H5,Surface mount,GND,10.41,15.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,663,209,U1,H6,Surface mount,GND,11.21,15.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,664,209,U1,H7,Surface mount,VCCINT_1V0,12.01,15.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,665,209,U1,H8,Surface mount,GND,12.81,15.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,666,209,U1,H9,Surface mount,VCCINT_1V0,13.61,15.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,667,209,U1,J1,Surface mount,GND,7.21,16.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,668,209,U1,J10,Surface mount,VCCADC_1V8,14.41,16.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,669,209,U1,J11,Surface mount,GND,15.21,16.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,670,209,U1,J12,Surface mount,VCCINT_1V0,16.01,16.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,671,209,U1,J13,Surface mount,GND,16.81,16.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,672,209,U1,J14,Surface mount,unconnected-(U1A-L5P_T0_D06-PadJ14),17.61,16.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,673,209,U1,J15,Surface mount,unconnected-(U1A-L2P_T0_D02-PadJ15),18.41,16.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,674,209,U1,J16,Surface mount,unconnected-(U1A-L2N_T0_D03-PadJ16),19.21,16.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,675,209,U1,J17,Surface mount,GND,20.01,16.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,676,209,U1,J18,Surface mount,FPGA_PUDC_B,20.81,16.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,677,209,U1,J2,Surface mount,GND,8.01,16.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,678,209,U1,J3,Surface mount,GND,8.81,16.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,679,209,U1,J4,Surface mount,/ASIC1_DATA2,9.61,16.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,680,209,U1,J5,Surface mount,/ASIC1_SYNC,10.41,16.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,681,209,U1,J6,Surface mount,STIM_EN_SHARED,11.21,16.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,682,209,U1,J7,Surface mount,GND,12.01,16.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,683,209,U1,J8,Surface mount,VCCINT_1V0,12.81,16.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,684,209,U1,J9,Surface mount,GNDADC_XADC,13.61,16.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,685,209,U1,K1,Surface mount,/ASIC1_DATA4,7.21,16.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,686,209,U1,K10,Surface mount,GNDADC_XADC,14.41,16.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,687,209,U1,K11,Surface mount,VCCINT_1V0,15.21,16.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,688,209,U1,K12,Surface mount,GND,16.01,16.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,689,209,U1,K13,Surface mount,VCCAUX_1V8,16.81,16.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,690,209,U1,K14,Surface mount,GND,17.61,16.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,691,209,U1,K15,Surface mount,/ASIC8_DATA3,18.41,16.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,692,209,U1,K16,Surface mount,FPGA_QSPI_DQ0,19.21,16.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,693,209,U1,K17,Surface mount,/ASIC8_DATA2,20.01,16.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,694,209,U1,K18,Surface mount,/ASIC6_DATA2,20.81,16.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,695,209,U1,K2,Surface mount,/ASIC1_DATA3,8.01,16.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,696,209,U1,K3,Surface mount,/ASIC7_DATA5,8.81,16.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,697,209,U1,K4,Surface mount,GND,9.61,16.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,698,209,U1,K5,Surface mount,unconnected-(U1C-L1N_T0-PadK5),10.41,16.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,699,209,U1,K6,Surface mount,unconnected-(U1C-L1P_T0-PadK6),11.21,16.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,700,209,U1,K7,Surface mount,VCCINT_1V0,12.01,16.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,701,209,U1,K8,Surface mount,GND,12.81,16.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,702,209,U1,K9,Surface mount,GNDADC_XADC,13.61,16.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,703,209,U1,L1,Surface mount,GND,7.21,17.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,704,209,U1,L10,Surface mount,GNDADC_XADC,14.41,17.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,705,209,U1,L11,Surface mount,GND,15.21,17.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,706,209,U1,L12,Surface mount,VCCINT_1V0,16.01,17.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,707,209,U1,L13,Surface mount,GND,16.81,17.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,708,209,U1,L14,Surface mount,/ASIC8_DATA4,17.61,17.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,709,209,U1,L15,Surface mount,FPGA_QSPI_CS_N,18.41,17.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,710,209,U1,L16,Surface mount,VCCO_1V5,19.21,17.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,711,209,U1,L17,Surface mount,FPGA_QSPI_DQ1,20.01,17.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,712,209,U1,L18,Surface mount,/ASIC6_DATA3,20.81,17.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,713,209,U1,L2,Surface mount,/ASIC1_READ,8.01,17.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,714,209,U1,L3,Surface mount,/ASIC1_DATA8,8.81,17.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,715,209,U1,L4,Surface mount,/ASIC7_8_TOP_SPI_LATCH,9.61,17.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,716,209,U1,L5,Surface mount,/ASIC3_DATA1,10.41,17.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,717,209,U1,L6,Surface mount,VCCO_1V5,11.21,17.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,718,209,U1,L7,Surface mount,GND,12.01,17.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,719,209,U1,L8,Surface mount,VCCINT_1V0,12.81,17.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,720,209,U1,L9,Surface mount,GNDADC_XADC,13.61,17.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,721,209,U1,M1,Surface mount,/ASIC1_DATA5,7.21,18.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,722,209,U1,M10,Surface mount,GND,14.41,18.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,723,209,U1,M11,Surface mount,VCCINT_1V0,15.21,18.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,724,209,U1,M12,Surface mount,GND,16.01,18.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,725,209,U1,M13,Surface mount,VCCAUX_1V8,16.81,18.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,726,209,U1,M14,Surface mount,/CABLE_CMDSYNC_P,17.61,18.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,727,209,U1,M15,Surface mount,EN_GTPWR_1V5,18.41,18.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,728,209,U1,M16,Surface mount,/ASIC8_SPI_DL,19.21,18.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,729,209,U1,M17,Surface mount,/ASIC6_DATA4,20.01,18.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,730,209,U1,M18,Surface mount,GND,20.81,18.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,731,209,U1,M2,Surface mount,/ASIC7_SPI_DR,8.01,18.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,732,209,U1,M3,Surface mount,VCCO_1V5,8.81,18.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,733,209,U1,M4,Surface mount,/ASIC7_SPI_DL,9.61,18.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,734,209,U1,M5,Surface mount,/ASIC7_SYNC,10.41,18.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,735,209,U1,M6,Surface mount,/ASIC3_DATA2,11.21,18.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,736,209,U1,M7,Surface mount,VCCINT_1V0,12.01,18.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,737,209,U1,M8,Surface mount,GND,12.81,18.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,738,209,U1,M9,Surface mount,GND,13.61,18.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,739,209,U1,N1,Surface mount,/ASIC1_DATA6,7.21,19.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,740,209,U1,N10,Surface mount,VCCINT_1V0,14.41,19.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,741,209,U1,N11,Surface mount,GND,15.21,19.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,742,209,U1,N12,Surface mount,VCCINT_1V0,16.01,19.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,743,209,U1,N13,Surface mount,GND,16.81,19.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,744,209,U1,N14,Surface mount,/CABLE_CMDSYNC_N,17.61,19.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,745,209,U1,N15,Surface mount,GND,18.41,19.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,746,209,U1,N16,Surface mount,/ASIC8_SPI_DR,19.21,19.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,747,209,U1,N17,Surface mount,STIM_CHIP4_SPI_DL,20.01,19.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,748,209,U1,N18,Surface mount,/STIM_CHIP4_SPI_DR,20.81,19.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,749,209,U1,N2,Surface mount,/ASIC3_DATA3,8.01,19.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,750,209,U1,N3,Surface mount,/ASIC7_CLK32MHz_Out,8.81,19.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,751,209,U1,N4,Surface mount,/ASIC7_8_TOP_SPI_CLK,9.61,19.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,752,209,U1,N5,Surface mount,GND,10.41,19.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,753,209,U1,N6,Surface mount,/ASIC3_DATA4,11.21,19.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,754,209,U1,N7,Surface mount,GND,12.01,19.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,755,209,U1,N8,Surface mount,VCCINT_1V0,12.81,19.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,756,209,U1,N9,Surface mount,GND,13.61,19.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,757,209,U1,P1,Surface mount,/ASIC1_DATA7,7.21,20.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,758,209,U1,P10,Surface mount,FPGA_PROGRAM_B,14.41,20.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,759,209,U1,P11,Surface mount,VCCINT_1V0,15.21,20.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,760,209,U1,P12,Surface mount,GND,16.01,20.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,761,209,U1,P13,Surface mount,VCCAUX_1V8,16.81,20.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,762,209,U1,P14,Surface mount,/CABLE_CLK_P,17.61,20.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,763,209,U1,P15,Surface mount,/ASIC8_CLK32MHz_Out,18.41,20.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,764,209,U1,P16,Surface mount,/ASIC8_SYNC,19.21,20.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,765,209,U1,P17,Surface mount,VCCO_1V5,20.01,20.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,766,209,U1,P18,Surface mount,/ASIC6_SYNC,20.81,20.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,767,209,U1,P2,Surface mount,GND,8.01,20.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,768,209,U1,P3,Surface mount,/ASIC3_4_TOP_SPI_CLK,8.81,20.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,769,209,U1,P4,Surface mount,/ASIC3_CLK32MHz_Out,9.61,20.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,770,209,U1,P5,Surface mount,/ASIC7_DATA3,10.41,20.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,771,209,U1,P6,Surface mount,/ASIC7_DATA4,11.21,20.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,772,209,U1,P7,Surface mount,VCCO_1V5,12.01,20.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,773,209,U1,P8,Surface mount,GND,12.81,20.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,774,209,U1,P9,Surface mount,VCCINT_1V0,13.61,20.1,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,775,209,U1,R1,Surface mount,/ASIC7_DATA1,7.21,20.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,776,209,U1,R10,Surface mount,VCCAUX_1V8,14.41,20.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,777,209,U1,R11,Surface mount,GND,15.21,20.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,778,209,U1,R12,Surface mount,VCCAUX_1V8,16.01,20.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,779,209,U1,R13,Surface mount,/ASIC8_DATA5,16.81,20.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,780,209,U1,R14,Surface mount,VCCO_1V5,17.61,20.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,781,209,U1,R15,Surface mount,/CABLE_CLK_N,18.41,20.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,782,209,U1,R16,Surface mount,/ASIC6_CLK32MHz_Out,19.21,20.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,783,209,U1,R17,Surface mount,/ASIC6_DATA6,20.01,20.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,784,209,U1,R18,Surface mount,/ASIC6_DATA5,20.81,20.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,785,209,U1,R2,Surface mount,/ASIC1_CLK32MHz_Out,8.01,20.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,786,209,U1,R3,Surface mount,/ASIC5_CLK32MHz_Out,8.81,20.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,787,209,U1,R4,Surface mount,VCCO_1V5,9.61,20.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,788,209,U1,R5,Surface mount,/ASIC3_SPI_DL,10.41,20.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,789,209,U1,R6,Surface mount,/ASIC7_DATA2,11.21,20.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,790,209,U1,R7,Surface mount,/ASIC3_4_TOP_SPI_LATCH,12.01,20.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,791,209,U1,R8,Surface mount,FPGA_JTAG_TMS,12.81,20.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,792,209,U1,R9,Surface mount,GND,13.61,20.9,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,793,209,U1,T1,Surface mount,VCCO_1V5,7.21,21.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,794,209,U1,T10,Surface mount,FPGA_INIT_B,14.41,21.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,795,209,U1,T11,Surface mount,VCCO_1V5,15.21,21.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,796,209,U1,T12,Surface mount,/ASIC7_READ,16.01,21.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,797,209,U1,T13,Surface mount,unconnected-(U1A-L19N_T3_A09_D25_VREF-PadT13),16.81,21.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,798,209,U1,T14,Surface mount,CLK25_PL,17.61,21.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,799,209,U1,T15,Surface mount,/ASIC8_DATA6,18.41,21.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,800,209,U1,T16,Surface mount,GND,19.21,21.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,801,209,U1,T17,Surface mount,/ASIC6_DATA8,20.01,21.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,802,209,U1,T18,Surface mount,/ASIC6_DATA7,20.81,21.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,803,209,U1,T2,Surface mount,/ASIC3_DATA5,8.01,21.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,804,209,U1,T3,Surface mount,/ASIC3_SYNC,8.81,21.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,805,209,U1,T4,Surface mount,/ASIC5_DATA6,9.61,21.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,806,209,U1,T5,Surface mount,/ASIC5_DATA5,10.41,21.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,807,209,U1,T6,Surface mount,GND,11.21,21.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,808,209,U1,T7,Surface mount,/ASIC3_SPI_DR,12.01,21.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,809,209,U1,T8,Surface mount,FPGA_JTAG_TDO,12.81,21.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,810,209,U1,T9,Surface mount,FPGA_JTAG_TDI,13.61,21.7,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,811,209,U1,U1,Surface mount,/ASIC5_DATA2,7.21,22.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,812,209,U1,U10,Surface mount,unconnected-(U1A-IO25-PadU10),14.41,22.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,813,209,U1,U11,Surface mount,unconnected-(U1A-L23P_T3_A03_D19-PadU11),15.21,22.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,814,209,U1,U12,Surface mount,/ASIC8_DATA1,16.01,22.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,815,209,U1,U13,Surface mount,GND,16.81,22.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,816,209,U1,U14,Surface mount,/ASIC8_DATA7,17.61,22.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,817,209,U1,U15,Surface mount,/ASIC8_READ,18.41,22.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,818,209,U1,U16,Surface mount,/ASIC8_DATA8,19.21,22.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,819,209,U1,U17,Surface mount,/ASIC6_READ,20.01,22.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,820,209,U1,U18,Surface mount,VCCO_1V5,20.81,22.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,821,209,U1,U2,Surface mount,/ASIC1_DATA1,8.01,22.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,822,209,U1,U3,Surface mount,GND,8.81,22.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,823,209,U1,U4,Surface mount,/ASIC5_DATA3,9.61,22.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,824,209,U1,U5,Surface mount,/ASIC5_DATA4,10.41,22.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,825,209,U1,U6,Surface mount,/ASIC5_DATA7,11.21,22.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,826,209,U1,U7,Surface mount,/ASIC5_DATA8,12.01,22.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,827,209,U1,U8,Surface mount,VCCO_1V5,12.81,22.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,828,209,U1,U9,Surface mount,/ASIC7_DATA6,13.61,22.5,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,829,209,U1,V1,Surface mount,GND,7.21,23.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,830,209,U1,V10,Surface mount,GND,14.41,23.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,831,209,U1,V11,Surface mount,unconnected-(U1A-L23N_T3_A02_D18-PadV11),15.21,23.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,832,209,U1,V12,Surface mount,unconnected-(U1A-L21P_T3_DQS-PadV12),16.01,23.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,833,209,U1,V13,Surface mount,/ASIC7_DATA8,16.81,23.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,834,209,U1,V14,Surface mount,/BOARD3_SPI_LATCH,17.61,23.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,835,209,U1,V15,Surface mount,VCCO_1V5,18.41,23.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,836,209,U1,V16,Surface mount,/ASIC6_DATA1,19.21,23.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,837,209,U1,V17,Surface mount,BOARD3_CLK,20.01,23.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,838,209,U1,V18,Surface mount,GND,20.81,23.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,839,209,U1,V2,Surface mount,/ASIC5_SYNC,8.01,23.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,840,209,U1,V3,Surface mount,/ASIC5_READ,8.81,23.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,841,209,U1,V4,Surface mount,/ASIC5_DATA1,9.61,23.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,842,209,U1,V5,Surface mount,VCCO_1V5,10.41,23.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,843,209,U1,V6,Surface mount,STIM_CHIP3_SPI_DR,11.21,23.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,844,209,U1,V7,Surface mount,/STIM_CHIP3_SPI_DL,12.01,23.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,845,209,U1,V8,Surface mount,BOARD3_SPI_CLK,12.81,23.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,846,209,U1,V9,Surface mount,STIM_CHB_SHARED,13.61,23.3,0.0,Front,F.Cu,Front,Front,,,Circle,0.4,0.4,0,0,,No,No
+frontend27,V27 · Frame V16,847,210,U10,1,Surface mount,PG_CORE_1V0,15.84,2.65,0.0,Back,B.Cu,Back,Back,,,Chamfered rectangle,0.7,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,848,210,U10,10,Surface mount,SWITCHED_3V3,17.74,2.65,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.7,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,849,210,U10,11,Surface mount,VIN_3V3,16.99,3,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+frontend27,V27 · Frame V16,850,210,U10,12,Surface mount,unconnected-(U10-NC-Pad12),16.59,3,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+frontend27,V27 · Frame V16,851,210,U10,2,Surface mount,GND,15.84,2.25,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.7,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,852,210,U10,3,Surface mount,VIN_3V3,15.84,1.85,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.7,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,853,210,U10,4,Surface mount,Net-(U10-ILIM),15.84,1.45,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.7,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,854,210,U10,5,Surface mount,Net-(U10-SS),16.59,1.1,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+frontend27,V27 · Frame V16,855,210,U10,6,Surface mount,VIN_3V3,16.99,1.1,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+frontend27,V27 · Frame V16,856,210,U10,7,Surface mount,SWITCHED_3V3,17.74,1.45,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.7,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,857,210,U10,8,Surface mount,SWITCHED_3V3,17.74,1.85,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.7,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,858,210,U10,9,Surface mount,SWITCHED_3V3,17.74,2.25,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.7,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,859,211,U11,1,Surface mount,BOOT_RESET_N,9.69,3.76,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.33,0.27,0,0,0.0675,No,No
+frontend27,V27 · Frame V16,860,211,U11,2,Surface mount,GND,9.19,3.76,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.33,0.27,0,0,0.0675,No,No
+frontend27,V27 · Frame V16,861,211,U11,3,Surface mount,BOOT_RESET_N,8.69,3.76,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.33,0.27,0,0,0.0675,No,No
+frontend27,V27 · Frame V16,862,211,U11,4,Surface mount,FPGA_INIT_B,8.69,3.08,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.33,0.27,0,0,0.0675,No,No
+frontend27,V27 · Frame V16,863,211,U11,5,Surface mount,VIN_3V3,9.19,3.08,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.33,0.27,0,0,0.0675,No,No
+frontend27,V27 · Frame V16,864,211,U11,6,Surface mount,FPGA_PROGRAM_B,9.69,3.08,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.33,0.27,0,0,0.0675,No,No
+frontend27,V27 · Frame V16,865,212,U12,,Paste aperture,,10.79,2.1,90.0,,,,Back,,,,,,,,,No,No
+frontend27,V27 · Frame V16,866,212,U12,,Paste aperture,,11.29,2.1,90.0,,,,Back,,,,,,,,,No,No
+frontend27,V27 · Frame V16,867,212,U12,,Paste aperture,,11.79,2.05,90.0,,,,Back,,,,,,,,,No,No
+frontend27,V27 · Frame V16,868,212,U12,1,Surface mount,FLASH_READY_SENSE,11.79,2.05,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.9,0.35,0,0,0.05,No,No
+frontend27,V27 · Frame V16,869,212,U12,2,Surface mount,GND,11.29,2.1,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.8,0.35,0,0,0.05,No,No
+frontend27,V27 · Frame V16,870,212,U12,3,Surface mount,BOOT_RAILS_PG_3V3,10.79,2.1,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.8,0.35,0,0,0.05,No,No
+frontend27,V27 · Frame V16,871,212,U12,4,Surface mount,VIN_3V3,10.79,0.9,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.7,0.25,0,0,0.05,No,No
+frontend27,V27 · Frame V16,872,212,U12,5,Surface mount,Net-(U12-CT),11.29,0.9,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.7,0.25,0,0,0.05,No,No
+frontend27,V27 · Frame V16,873,212,U12,6,Surface mount,BOOT_RESET_N,11.79,0.9,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.7,0.25,0,0,0.05,No,No
+frontend27,V27 · Frame V16,874,213,U13,1,Surface mount,GND,3.44,8.9,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,875,213,U13,10,Surface mount,1V4_GTP_IN,1.64,11.325,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,876,213,U13,11,Surface mount,unconnected-(U13-NC-Pad11),2.09,11.2,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,877,213,U13,12,Surface mount,PG_GTP_1V4,2.54,11.2,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,878,213,U13,13,Surface mount,VIN_3V3,2.99,11.2,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,879,213,U13,14,Surface mount,VIN_3V3,3.44,11.2,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,880,213,U13,15,Surface mount,unconnected-(U13-SW-Pad15),3.59,10.3,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1.1,0,0,,No,No
+frontend27,V27 · Frame V16,881,213,U13,16,Surface mount,GND,3.59,9.8,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1.1,0,0,,No,No
+frontend27,V27 · Frame V16,882,213,U13,2,Surface mount,/FB_GTP_1V4,2.99,8.9,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,883,213,U13,3,Surface mount,1V4_GTP_IN,2.54,8.9,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,884,213,U13,4,Surface mount,EN_GTPWR_3V3,2.09,8.9,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,885,213,U13,5,Surface mount,unconnected-(U13-SW-Pad5),1.19,9.3,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.6,1.1,0,0,,No,No
+frontend27,V27 · Frame V16,886,213,U13,5,Surface mount,unconnected-(U13-SW-Pad5),1.64,8.775,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,887,213,U13,6,Surface mount,unconnected-(U13-SW-Pad5),1.19,8.775,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,888,213,U13,7,Surface mount,unconnected-(U13-SW-Pad5),0.74,8.775,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,889,213,U13,8,Surface mount,1V4_GTP_IN,0.74,11.325,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,890,213,U13,9,Surface mount,1V4_GTP_IN,1.19,10.8,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.6,1.1,0,0,,No,No
+frontend27,V27 · Frame V16,891,213,U13,9,Surface mount,1V4_GTP_IN,1.19,11.325,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,892,214,U14,1,Surface mount,unconnected-(U14-NC-Pad1),7.715,10.25,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.45,0.3,0,0,0.1,No,No
+frontend27,V27 · Frame V16,893,214,U14,2,Surface mount,BOOT_RESET_N,7.69,9.75,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.4,0.3,0,0,0.1,No,No
+frontend27,V27 · Frame V16,894,214,U14,3,Surface mount,GND,7.69,9.25,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.4,0.3,0,0,0.1,No,No
+frontend27,V27 · Frame V16,895,214,U14,4,Surface mount,FLASH_TRANSLATOR_OE_N,8.29,9.25,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.4,0.3,0,0,0.1,No,No
+frontend27,V27 · Frame V16,896,214,U14,5,Surface mount,,8.29,9.75,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.4,0.3,0,0,0.1,No,No
+frontend27,V27 · Frame V16,897,214,U14,6,Surface mount,VCCO_1V5,8.29,10.25,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.4,0.3,0,0,0.1,No,No
+frontend27,V27 · Frame V16,898,215,U15,1,Surface mount,VCCO_1V5,13.3025,18.9,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.675,0.35,0,0,0.0875,No,No
+frontend27,V27 · Frame V16,899,215,U15,2,Surface mount,GND,13.3025,19.4,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.675,0.35,0,0,0.0875,No,No
+frontend27,V27 · Frame V16,900,215,U15,3,Surface mount,EN_GTPWR_1V5,13.3025,19.9,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.675,0.35,0,0,0.0875,No,No
+frontend27,V27 · Frame V16,901,215,U15,4,Surface mount,EN_GTPWR_3V3,11.8775,19.9,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.675,0.35,0,0,0.0875,No,No
+frontend27,V27 · Frame V16,902,215,U15,5,Surface mount,VCCO_1V5,11.8775,19.4,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.675,0.35,0,0,0.0875,No,No
+frontend27,V27 · Frame V16,903,215,U15,6,Surface mount,SWITCHED_3V3,11.8775,18.9,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.675,0.35,0,0,0.0875,No,No
+frontend27,V27 · Frame V16,904,216,U16,1,Surface mount,GND,21.68,3.4,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,905,216,U16,10,Surface mount,VIN_3V3,19.255,1.6,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,906,216,U16,11,Surface mount,unconnected-(U16-NC-Pad11),19.38,2.05,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,907,216,U16,12,Surface mount,unconnected-(U16-PG-Pad12),19.38,2.5,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,908,216,U16,13,Surface mount,VIN_5V,19.38,2.95,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,909,216,U16,14,Surface mount,VIN_5V,19.38,3.4,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,910,216,U16,15,Surface mount,unconnected-(U16-SW-Pad15),20.28,3.55,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1.1,0,0,,No,No
+frontend27,V27 · Frame V16,911,216,U16,16,Surface mount,GND,20.78,3.55,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1.1,0,0,,No,No
+frontend27,V27 · Frame V16,912,216,U16,2,Surface mount,/FB_VIN_3V3,21.68,2.95,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,913,216,U16,3,Surface mount,VIN_3V3,21.68,2.5,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,914,216,U16,4,Surface mount,VIN_5V,21.68,2.05,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,915,216,U16,5,Surface mount,unconnected-(U16-SW-Pad5),21.28,1.15,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.6,1.1,0,0,,No,No
+frontend27,V27 · Frame V16,916,216,U16,5,Surface mount,unconnected-(U16-SW-Pad5),21.805,1.6,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,917,216,U16,6,Surface mount,unconnected-(U16-SW-Pad5),21.805,1.15,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,918,216,U16,7,Surface mount,unconnected-(U16-SW-Pad5),21.805,0.7,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,919,216,U16,8,Surface mount,VIN_3V3,19.255,0.7,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,920,216,U16,9,Surface mount,VIN_3V3,19.255,1.15,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,921,216,U16,9,Surface mount,VIN_3V3,19.78,1.15,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.6,1.1,0,0,,No,No
+frontend27,V27 · Frame V16,922,217,U17,1,Surface mount,/CABLE_CLK_P,9.975,4.9,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frontend27,V27 · Frame V16,923,217,U17,10,Surface mount,/CABLE_CLK_P,9.205,4.9,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frontend27,V27 · Frame V16,924,217,U17,2,Surface mount,/CABLE_CLK_N,9.975,5.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frontend27,V27 · Frame V16,925,217,U17,3,Surface mount,GND,9.975,5.9,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frontend27,V27 · Frame V16,926,217,U17,4,Surface mount,/CABLE_CMDSYNC_P,9.975,6.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frontend27,V27 · Frame V16,927,217,U17,5,Surface mount,/CABLE_CMDSYNC_N,9.975,6.9,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frontend27,V27 · Frame V16,928,217,U17,6,Surface mount,/CABLE_CMDSYNC_N,9.205,6.9,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frontend27,V27 · Frame V16,929,217,U17,7,Surface mount,/CABLE_CMDSYNC_P,9.205,6.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frontend27,V27 · Frame V16,930,217,U17,8,Surface mount,GND,9.205,5.9,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frontend27,V27 · Frame V16,931,217,U17,9,Surface mount,/CABLE_CLK_N,9.205,5.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frontend27,V27 · Frame V16,932,218,U18,1,Surface mount,/CABLE_SYNC_P,11.025,5.31,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frontend27,V27 · Frame V16,933,218,U18,10,Surface mount,/CABLE_SYNC_P,11.795,5.31,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frontend27,V27 · Frame V16,934,218,U18,2,Surface mount,/CABLE_SYNC_N,11.025,4.81,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frontend27,V27 · Frame V16,935,218,U18,3,Surface mount,GND,11.025,4.31,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frontend27,V27 · Frame V16,936,218,U18,4,Surface mount,GND,11.025,3.81,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frontend27,V27 · Frame V16,937,218,U18,5,Surface mount,GND,11.025,3.31,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frontend27,V27 · Frame V16,938,218,U18,6,Surface mount,GND,11.795,3.31,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frontend27,V27 · Frame V16,939,218,U18,7,Surface mount,GND,11.795,3.81,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frontend27,V27 · Frame V16,940,218,U18,8,Surface mount,GND,11.795,4.31,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frontend27,V27 · Frame V16,941,218,U18,9,Surface mount,/CABLE_SYNC_N,11.795,4.81,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.3,0.55,0,0,0.075,No,No
+frontend27,V27 · Frame V16,942,219,U2,1,Surface mount,GND,3.44,14.14,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,943,219,U2,10,Surface mount,VCCINT_1V0,1.64,16.565,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,944,219,U2,11,Surface mount,unconnected-(U2-NC-Pad11),2.09,16.44,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,945,219,U2,12,Surface mount,PG_CORE_1V0,2.54,16.44,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,946,219,U2,13,Surface mount,VIN_3V3,2.99,16.44,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,947,219,U2,14,Surface mount,VIN_3V3,3.44,16.44,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,948,219,U2,15,Surface mount,unconnected-(U2-SW-Pad15),3.59,15.54,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1.1,0,0,,No,No
+frontend27,V27 · Frame V16,949,219,U2,16,Surface mount,GND,3.59,15.04,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1.1,0,0,,No,No
+frontend27,V27 · Frame V16,950,219,U2,2,Surface mount,Net-(U2-FB),2.99,14.14,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,951,219,U2,3,Surface mount,VCCINT_1V0,2.54,14.14,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,952,219,U2,4,Surface mount,VIN_3V3,2.09,14.14,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,953,219,U2,5,Surface mount,unconnected-(U2-SW-Pad5),1.19,14.54,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.6,1.1,0,0,,No,No
+frontend27,V27 · Frame V16,954,219,U2,5,Surface mount,unconnected-(U2-SW-Pad5),1.64,14.015,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,955,219,U2,6,Surface mount,unconnected-(U2-SW-Pad5),1.19,14.015,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,956,219,U2,7,Surface mount,unconnected-(U2-SW-Pad5),0.74,14.015,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,957,219,U2,8,Surface mount,VCCINT_1V0,0.74,16.565,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,958,219,U2,9,Surface mount,VCCINT_1V0,1.19,16.04,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.6,1.1,0,0,,No,No
+frontend27,V27 · Frame V16,959,219,U2,9,Surface mount,VCCINT_1V0,1.19,16.565,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,960,220,U3,1,Surface mount,GND,3.24,5.65,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,961,220,U3,10,Surface mount,VCCAUX_1V8,0.815,3.85,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,962,220,U3,11,Surface mount,unconnected-(U3-NC-Pad11),0.94,4.3,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,963,220,U3,12,Surface mount,PG_AUX_1V8,0.94,4.75,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,964,220,U3,13,Surface mount,VIN_3V3,0.94,5.2,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,965,220,U3,14,Surface mount,VIN_3V3,0.94,5.65,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,966,220,U3,15,Surface mount,unconnected-(U3-SW-Pad15),1.84,5.8,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1.1,0,0,,No,No
+frontend27,V27 · Frame V16,967,220,U3,16,Surface mount,GND,2.34,5.8,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1.1,0,0,,No,No
+frontend27,V27 · Frame V16,968,220,U3,2,Surface mount,Net-(U3-FB),3.24,5.2,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,969,220,U3,3,Surface mount,VCCAUX_1V8,3.24,4.75,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,970,220,U3,4,Surface mount,PG_CORE_1V0,3.24,4.3,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,971,220,U3,5,Surface mount,unconnected-(U3-SW-Pad5),2.84,3.4,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.6,1.1,0,0,,No,No
+frontend27,V27 · Frame V16,972,220,U3,5,Surface mount,unconnected-(U3-SW-Pad5),3.365,3.85,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,973,220,U3,6,Surface mount,unconnected-(U3-SW-Pad5),3.365,3.4,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,974,220,U3,7,Surface mount,unconnected-(U3-SW-Pad5),3.365,2.95,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,975,220,U3,8,Surface mount,VCCAUX_1V8,0.815,2.95,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,976,220,U3,9,Surface mount,VCCAUX_1V8,0.815,3.4,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,977,220,U3,9,Surface mount,VCCAUX_1V8,1.34,3.4,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.6,1.1,0,0,,No,No
+frontend27,V27 · Frame V16,978,221,U4,1,Surface mount,GND,3.44,20.01,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,979,221,U4,10,Surface mount,VCCO_1V5,1.64,22.435,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,980,221,U4,11,Surface mount,unconnected-(U4-NC-Pad11),2.09,22.31,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,981,221,U4,12,Surface mount,BOOT_RAILS_PG_3V3,2.54,22.31,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,982,221,U4,13,Surface mount,VIN_3V3,2.99,22.31,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,983,221,U4,14,Surface mount,VIN_3V3,3.44,22.31,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,984,221,U4,15,Surface mount,unconnected-(U4-SW-Pad15),3.59,21.41,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1.1,0,0,,No,No
+frontend27,V27 · Frame V16,985,221,U4,16,Surface mount,GND,3.59,20.91,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.25,1.1,0,0,,No,No
+frontend27,V27 · Frame V16,986,221,U4,2,Surface mount,Net-(U4-FB),2.99,20.01,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,987,221,U4,3,Surface mount,VCCO_1V5,2.54,20.01,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,988,221,U4,4,Surface mount,PG_AUX_1V8,2.09,20.01,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.8,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,989,221,U4,5,Surface mount,unconnected-(U4-SW-Pad5),1.19,20.41,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.6,1.1,0,0,,No,No
+frontend27,V27 · Frame V16,990,221,U4,5,Surface mount,unconnected-(U4-SW-Pad5),1.64,19.885,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,991,221,U4,6,Surface mount,unconnected-(U4-SW-Pad5),1.19,19.885,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,992,221,U4,7,Surface mount,unconnected-(U4-SW-Pad5),0.74,19.885,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,993,221,U4,8,Surface mount,VCCO_1V5,0.74,22.435,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,994,221,U4,9,Surface mount,VCCO_1V5,1.19,21.91,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.6,1.1,0,0,,No,No
+frontend27,V27 · Frame V16,995,221,U4,9,Surface mount,VCCO_1V5,1.19,22.435,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.55,0.2,0,0,,No,No
+frontend27,V27 · Frame V16,996,222,U5,,Paste aperture,,13.8575,21.62,0.0,,,,Back,,,,,,,,,No,No
+frontend27,V27 · Frame V16,997,222,U5,,Paste aperture,,13.8575,22.42,0.0,,,,Back,,,,,,,,,No,No
+frontend27,V27 · Frame V16,998,222,U5,,Paste aperture,,13.8575,23.22,0.0,,,,Back,,,,,,,,,No,No
+frontend27,V27 · Frame V16,999,222,U5,,Paste aperture,,14.6825,21.62,0.0,,,,Back,,,,,,,,,No,No
+frontend27,V27 · Frame V16,1000,222,U5,,Paste aperture,,14.6825,22.42,0.0,,,,Back,,,,,,,,,No,No
+frontend27,V27 · Frame V16,1001,222,U5,,Paste aperture,,14.6825,23.22,0.0,,,,Back,,,,,,,,,No,No
+frontend27,V27 · Frame V16,1002,222,U5,1,Surface mount,1V4_GTP_IN,12.795,23.42,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frontend27,V27 · Frame V16,1003,222,U5,10,Surface mount,MGTAVCC_1V0,15.745,23.42,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frontend27,V27 · Frame V16,1004,222,U5,11,Surface mount,GND,14.02,20.87,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.28,0.7,0,0,,No,No
+frontend27,V27 · Frame V16,1005,222,U5,11,Surface mount,GND,14.02,23.97,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.28,0.7,0,0,,No,No
+frontend27,V27 · Frame V16,1006,222,U5,11,Surface mount,GND,14.27,22.42,0.0,Back,B.Cu,Back,,,,Rectangle,1.65,2.4,0,0,,No,No
+frontend27,V27 · Frame V16,1007,222,U5,11,Surface mount,GND,14.52,20.87,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.28,0.7,0,0,,No,No
+frontend27,V27 · Frame V16,1008,222,U5,11,Surface mount,GND,14.52,23.97,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.28,0.7,0,0,,No,No
+frontend27,V27 · Frame V16,1009,222,U5,2,Surface mount,1V4_GTP_IN,12.795,22.92,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frontend27,V27 · Frame V16,1010,222,U5,3,Surface mount,BOOT_RAILS_PG_3V3,12.795,22.42,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frontend27,V27 · Frame V16,1011,222,U5,4,Surface mount,VIN_3V3,12.795,21.92,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frontend27,V27 · Frame V16,1012,222,U5,5,Surface mount,PG_GTP_1V4,12.795,21.42,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frontend27,V27 · Frame V16,1013,222,U5,6,Surface mount,GND,15.745,21.42,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frontend27,V27 · Frame V16,1014,222,U5,7,Surface mount,Net-(U5-SS),15.745,21.92,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frontend27,V27 · Frame V16,1015,222,U5,8,Surface mount,Net-(U5-FB),15.745,22.42,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frontend27,V27 · Frame V16,1016,222,U5,9,Surface mount,MGTAVCC_1V0,15.745,22.92,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frontend27,V27 · Frame V16,1017,223,U6,,Paste aperture,,7.7275,21.62,0.0,,,,Back,,,,,,,,,No,No
+frontend27,V27 · Frame V16,1018,223,U6,,Paste aperture,,7.7275,22.42,0.0,,,,Back,,,,,,,,,No,No
+frontend27,V27 · Frame V16,1019,223,U6,,Paste aperture,,7.7275,23.22,0.0,,,,Back,,,,,,,,,No,No
+frontend27,V27 · Frame V16,1020,223,U6,,Paste aperture,,8.5525,21.62,0.0,,,,Back,,,,,,,,,No,No
+frontend27,V27 · Frame V16,1021,223,U6,,Paste aperture,,8.5525,22.42,0.0,,,,Back,,,,,,,,,No,No
+frontend27,V27 · Frame V16,1022,223,U6,,Paste aperture,,8.5525,23.22,0.0,,,,Back,,,,,,,,,No,No
+frontend27,V27 · Frame V16,1023,223,U6,1,Surface mount,1V4_GTP_IN,6.665,23.42,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frontend27,V27 · Frame V16,1024,223,U6,10,Surface mount,MGTAVTT_1V2,9.615,23.42,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frontend27,V27 · Frame V16,1025,223,U6,11,Surface mount,GND,7.89,20.87,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.28,0.7,0,0,,No,No
+frontend27,V27 · Frame V16,1026,223,U6,11,Surface mount,GND,7.89,23.97,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.28,0.7,0,0,,No,No
+frontend27,V27 · Frame V16,1027,223,U6,11,Surface mount,GND,8.14,22.42,0.0,Back,B.Cu,Back,,,,Rectangle,1.65,2.4,0,0,,No,No
+frontend27,V27 · Frame V16,1028,223,U6,11,Surface mount,GND,8.39,20.87,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.28,0.7,0,0,,No,No
+frontend27,V27 · Frame V16,1029,223,U6,11,Surface mount,GND,8.39,23.97,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.28,0.7,0,0,,No,No
+frontend27,V27 · Frame V16,1030,223,U6,2,Surface mount,1V4_GTP_IN,6.665,22.92,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frontend27,V27 · Frame V16,1031,223,U6,3,Surface mount,unconnected-(U6-PG-Pad3),6.665,22.42,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frontend27,V27 · Frame V16,1032,223,U6,4,Surface mount,VIN_3V3,6.665,21.92,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frontend27,V27 · Frame V16,1033,223,U6,5,Surface mount,BOOT_RAILS_PG_3V3,6.665,21.42,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frontend27,V27 · Frame V16,1034,223,U6,6,Surface mount,GND,9.615,21.42,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frontend27,V27 · Frame V16,1035,223,U6,7,Surface mount,Net-(U6-SS),9.615,21.92,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frontend27,V27 · Frame V16,1036,223,U6,8,Surface mount,Net-(U6-FB),9.615,22.42,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frontend27,V27 · Frame V16,1037,223,U6,9,Surface mount,MGTAVTT_1V2,9.615,22.92,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.28,0,0,0.07,No,No
+frontend27,V27 · Frame V16,1038,224,U7,1,Surface mount,FLASH_CS_N_1V8,14.37,8.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.35,0.8,0,0,0.035,No,No
+frontend27,V27 · Frame V16,1039,224,U7,2,Surface mount,FLASH_DQ1_1V8,14.37,8.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.35,0.8,0,0,0.035,No,No
+frontend27,V27 · Frame V16,1040,224,U7,3,Surface mount,FLASH_WP_N_1V8,14.37,7.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.35,0.8,0,0,0.035,No,No
+frontend27,V27 · Frame V16,1041,224,U7,4,Surface mount,GND,14.37,6.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.35,0.8,0,0,0.035,No,No
+frontend27,V27 · Frame V16,1042,224,U7,5,Surface mount,FLASH_DQ0_1V8,16.87,6.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.35,0.8,0,0,0.035,No,No
+frontend27,V27 · Frame V16,1043,224,U7,6,Surface mount,FLASH_SCK_1V8,16.87,7.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.35,0.8,0,0,0.035,No,No
+frontend27,V27 · Frame V16,1044,224,U7,7,Surface mount,FLASH_HOLD_N_1V8,16.87,8.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.35,0.8,0,0,0.035,No,No
+frontend27,V27 · Frame V16,1045,224,U7,8,Surface mount,VCCAUX_1V8,16.87,8.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.35,0.8,0,0,0.035,No,No
+frontend27,V27 · Frame V16,1046,225,U8,1,Surface mount,FPGA_QSPI_CCLK,11.57,9.75,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.7,0.2,0,0,0.05,No,No
+frontend27,V27 · Frame V16,1047,225,U8,10,Surface mount,FLASH_DQ0_1V8,13.12,8.95,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.2,0,0,0.05,No,No
+frontend27,V27 · Frame V16,1048,225,U8,11,Surface mount,FLASH_CS_N_1V8,13.12,9.35,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.2,0,0,0.05,No,No
+frontend27,V27 · Frame V16,1049,225,U8,12,Surface mount,FLASH_SCK_1V8,13.12,9.75,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.2,0,0,0.05,No,No
+frontend27,V27 · Frame V16,1050,225,U8,13,Surface mount,VCCAUX_1V8,12.92,10.35,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.6,0,0,0.05,No,No
+frontend27,V27 · Frame V16,1051,225,U8,14,Surface mount,VCCO_1V5,12.52,10.35,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.6,0,0,0.05,No,No
+frontend27,V27 · Frame V16,1052,225,U8,15,Surface mount,VCCO_1V5,12.12,10.35,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.6,0,0,0.05,No,No
+frontend27,V27 · Frame V16,1053,225,U8,16,Surface mount,VCCO_1V5,11.72,10.35,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.6,0,0,0.05,No,No
+frontend27,V27 · Frame V16,1054,225,U8,2,Surface mount,FPGA_QSPI_CS_N,11.52,9.35,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.2,0,0,0.05,No,No
+frontend27,V27 · Frame V16,1055,225,U8,3,Surface mount,FPGA_QSPI_DQ0,11.52,8.95,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.2,0,0,0.05,No,No
+frontend27,V27 · Frame V16,1056,225,U8,4,Surface mount,FPGA_QSPI_DQ1,11.52,8.55,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.2,0,0,0.05,No,No
+frontend27,V27 · Frame V16,1057,225,U8,5,Surface mount,VCCO_1V5,11.72,7.95,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.6,0,0,0.05,No,No
+frontend27,V27 · Frame V16,1058,225,U8,6,Surface mount,GND,12.12,7.95,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.6,0,0,0.05,No,No
+frontend27,V27 · Frame V16,1059,225,U8,7,Surface mount,FLASH_TRANSLATOR_OE_N,12.52,7.95,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.6,0,0,0.05,No,No
+frontend27,V27 · Frame V16,1060,225,U8,8,Surface mount,GND,12.92,7.95,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.6,0,0,0.05,No,No
+frontend27,V27 · Frame V16,1061,225,U8,9,Surface mount,FLASH_DQ1_1V8,13.12,8.55,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.2,0,0,0.05,No,No
+frontend27,V27 · Frame V16,1062,226,Y1,1,Surface mount,OSC125_3V3,3.29,5,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.9,1.1,0,0,,No,No
+frontend27,V27 · Frame V16,1063,226,Y1,2,Surface mount,unconnected-(Y1-NC-Pad2),4.49,5,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.9,1.1,0,0,,No,No
+frontend27,V27 · Frame V16,1064,226,Y1,3,Surface mount,GND,5.69,5,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.9,1.1,0,0,,No,No
+frontend27,V27 · Frame V16,1065,226,Y1,4,Surface mount,OSC125_P,5.69,6.6,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.9,1.1,0,0,,No,No
+frontend27,V27 · Frame V16,1066,226,Y1,5,Surface mount,OSC125_N,4.49,6.6,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.9,1.1,0,0,,No,No
+frontend27,V27 · Frame V16,1067,226,Y1,6,Surface mount,OSC125_3V3,3.29,6.6,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.9,1.1,0,0,,No,No
+frontend27,V27 · Frame V16,1068,227,Y2,1,Surface mount,/CLK25_VDD,7.14,18.57,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.8,0,0,0.12,No,No
+frontend27,V27 · Frame V16,1069,227,Y2,2,Surface mount,GND,8.54,18.57,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.8,0,0,0.12,No,No
+frontend27,V27 · Frame V16,1070,227,Y2,3,Surface mount,/CLK25_RAW,8.54,19.67,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.8,0,0,0.12,No,No
+frontend27,V27 · Frame V16,1071,227,Y2,4,Surface mount,/CLK25_VDD,7.14,19.67,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.8,0,0,0.12,No,No

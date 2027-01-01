@@ -1,0 +1,142 @@
+﻿Board,Revision,Net,Footprints with copper pads,Copper pads,Vias,Track segments,Zone layers,Zone layers with fill,Copper graphics,Copper layers with geometry
+router,V6,/AGND,6,10,26,12,7,7,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC1_CLK32MHz_Out,2,2,2,5,0,0,0,In4.Cu | B.Cu
+router,V6,/ASIC1_DATA1,2,2,2,1,0,0,0,In4.Cu | B.Cu
+router,V6,/ASIC1_DATA2,2,2,2,1,0,0,0,In4.Cu | B.Cu
+router,V6,/ASIC1_DATA3,2,2,2,1,0,0,0,In4.Cu | B.Cu
+router,V6,/ASIC1_DATA4,2,2,2,1,0,0,0,In4.Cu | B.Cu
+router,V6,/ASIC1_DATA5,2,2,2,5,0,0,0,In4.Cu | B.Cu
+router,V6,/ASIC1_DATA6,2,2,2,5,0,0,0,In4.Cu | B.Cu
+router,V6,/ASIC1_DATA7,2,2,2,5,0,0,0,In4.Cu | B.Cu
+router,V6,/ASIC1_DATA8,2,2,2,1,0,0,0,In4.Cu | B.Cu
+router,V6,/ASIC1_READ,2,2,2,1,0,0,0,In4.Cu | B.Cu
+router,V6,/ASIC1_SYNC,2,2,2,5,0,0,0,In4.Cu | B.Cu
+router,V6,/ASIC2_CLK32MHz_Out,2,2,2,1,0,0,0,In4.Cu | B.Cu
+router,V6,/ASIC2_DATA1,2,2,2,1,0,0,0,In4.Cu | B.Cu
+router,V6,/ASIC2_DATA2,2,2,2,1,0,0,0,In4.Cu | B.Cu
+router,V6,/ASIC2_DATA3,2,2,2,1,0,0,0,In4.Cu | B.Cu
+router,V6,/ASIC2_DATA4,2,2,2,1,0,0,0,In4.Cu | B.Cu
+router,V6,/ASIC2_DATA5,2,2,2,1,0,0,0,In4.Cu | B.Cu
+router,V6,/ASIC2_DATA6,2,2,2,1,0,0,0,In4.Cu | B.Cu
+router,V6,/ASIC2_DATA7,2,2,2,1,0,0,0,In4.Cu | B.Cu
+router,V6,/ASIC2_DATA8,2,2,2,1,0,0,0,In4.Cu | B.Cu
+router,V6,/ASIC2_READ,2,2,2,1,0,0,0,In4.Cu | B.Cu
+router,V6,/ASIC2_SYNC,2,2,2,1,0,0,0,In4.Cu | B.Cu
+router,V6,/ASIC3_4_TOP_SPI_CLK,2,2,0,5,0,0,0,B.Cu
+router,V6,/ASIC3_4_TOP_SPI_LATCH,2,2,0,5,0,0,0,B.Cu
+router,V6,/ASIC3_CLK32MHz_Out,2,2,0,5,0,0,0,B.Cu
+router,V6,/ASIC3_DATA1,2,2,0,5,0,0,0,B.Cu
+router,V6,/ASIC3_DATA2,2,2,0,5,0,0,0,B.Cu
+router,V6,/ASIC3_DATA3,2,2,0,5,0,0,0,B.Cu
+router,V6,/ASIC3_DATA4,2,2,0,5,0,0,0,B.Cu
+router,V6,/ASIC3_DATA5,2,2,0,5,0,0,0,B.Cu
+router,V6,/ASIC3_DATA6,2,2,0,5,0,0,0,B.Cu
+router,V6,/ASIC3_DATA7,2,2,0,5,0,0,0,B.Cu
+router,V6,/ASIC3_DATA8,2,2,0,5,0,0,0,B.Cu
+router,V6,/ASIC3_READ,2,2,0,5,0,0,0,B.Cu
+router,V6,/ASIC3_SPI_DL,2,2,0,5,0,0,0,B.Cu
+router,V6,/ASIC3_SPI_DR,2,2,0,5,0,0,0,B.Cu
+router,V6,/ASIC3_SYNC,2,2,0,5,0,0,0,B.Cu
+router,V6,/ASIC4_CLK32MHz_Out,2,2,0,5,0,0,0,B.Cu
+router,V6,/ASIC4_DATA1,2,2,0,5,0,0,0,B.Cu
+router,V6,/ASIC4_DATA2,2,2,0,5,0,0,0,B.Cu
+router,V6,/ASIC4_DATA3,2,2,0,5,0,0,0,B.Cu
+router,V6,/ASIC4_DATA4,2,2,0,5,0,0,0,B.Cu
+router,V6,/ASIC4_DATA5,2,2,0,5,0,0,0,B.Cu
+router,V6,/ASIC4_DATA6,2,2,0,5,0,0,0,B.Cu
+router,V6,/ASIC4_DATA7,2,2,0,5,0,0,0,B.Cu
+router,V6,/ASIC4_DATA8,2,2,0,5,0,0,0,B.Cu
+router,V6,/ASIC4_READ,2,2,0,5,0,0,0,B.Cu
+router,V6,/ASIC4_SPI_DL,2,2,0,5,0,0,0,B.Cu
+router,V6,/ASIC4_SPI_DR,2,2,0,5,0,0,0,B.Cu
+router,V6,/ASIC4_SYNC,2,2,0,5,0,0,0,B.Cu
+router,V6,/ASIC5_CLK32MHz_Out,2,2,3,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC5_DATA1,2,2,3,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC5_DATA2,2,2,3,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC5_DATA3,2,2,3,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC5_DATA4,2,2,3,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC5_DATA5,2,2,3,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC5_DATA6,2,2,3,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC5_DATA7,2,2,3,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC5_DATA8,2,2,3,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC5_READ,2,2,3,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC5_SYNC,2,2,3,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC6_CLK32MHz_Out,2,2,3,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC6_DATA1,2,2,3,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC6_DATA2,2,2,3,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC6_DATA3,2,2,3,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC6_DATA4,2,2,3,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC6_DATA5,2,2,3,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC6_DATA6,2,2,3,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC6_DATA7,2,2,3,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC6_DATA8,2,2,3,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC6_READ,2,2,3,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC6_SYNC,2,2,3,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC7_8_TOP_SPI_CLK,2,2,1,13,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC7_8_TOP_SPI_LATCH,2,2,1,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC7_CLK32MHz_Out,2,2,1,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC7_DATA1,2,2,1,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC7_DATA2,2,2,1,13,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC7_DATA3,2,2,1,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC7_DATA4,2,2,1,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC7_DATA5,2,2,1,13,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC7_DATA6,2,2,1,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC7_DATA7,2,2,1,13,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC7_DATA8,2,2,1,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC7_READ,2,2,1,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC7_SPI_DL,2,2,1,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC7_SPI_DR,2,2,1,13,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC7_SYNC,2,2,1,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC8_CLK32MHz_Out,2,2,1,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC8_DATA1,2,2,1,13,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC8_DATA2,2,2,1,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC8_DATA3,2,2,1,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC8_DATA4,2,2,1,13,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC8_DATA5,2,2,1,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC8_DATA6,2,2,1,13,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC8_DATA7,2,2,1,9,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC8_DATA8,2,2,1,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC8_READ,2,2,1,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC8_SPI_DL,2,2,1,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC8_SPI_DR,2,2,1,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC8_SYNC,2,2,1,13,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC_AC_IN,6,6,6,9,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC_DVDD_J5,2,2,3,9,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC_DVDD_J6,2,2,0,7,0,0,0,B.Cu
+router,V6,/ASIC_REF_VCM_J5,2,2,3,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC_REF_VCM_J6,2,2,0,3,0,0,0,B.Cu
+router,V6,/ASIC_REF_VDD_J5,2,2,3,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC_REF_VDD_J6,2,2,0,3,0,0,0,B.Cu
+router,V6,/ASIC_VDD10_J5,2,2,3,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC_VDD10_J6,2,2,0,3,0,0,0,B.Cu
+router,V6,/ASIC_VDD_ADC_J5,2,2,3,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC_VDD_ADC_J6,2,2,0,3,0,0,0,B.Cu
+router,V6,/ASIC_VDD_CGEN,4,4,13,3,2,2,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC_VDD_DRIVER_J5,2,2,3,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC_VDD_DRIVER_J6,2,2,0,3,0,0,0,B.Cu
+router,V6,/ASIC_VDD_FE_J5,2,2,3,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC_VDD_FE_J6,2,2,0,3,0,0,0,B.Cu
+router,V6,/ASIC_VSS10_J5,2,2,3,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/ASIC_VSS10_J6,2,2,0,3,0,0,0,B.Cu
+router,V6,/BOARD1_CLK,2,2,2,1,0,0,0,In4.Cu | B.Cu
+router,V6,/BOARD1_SPI_CLK,2,2,2,1,0,0,0,In4.Cu | B.Cu
+router,V6,/BOARD1_SPI_LATCH,2,2,2,1,0,0,0,In4.Cu | B.Cu
+router,V6,/BOARD3_CLK,2,2,3,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/BOARD3_SPI_CLK,2,2,3,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/BOARD3_SPI_LATCH,2,2,3,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/CHIP_RESET_SHARED,4,4,5,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/FE_RESET_SHARED,4,4,5,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/IMP_TST_SHARED,4,4,5,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/STIM_CHB_SHARED,4,4,5,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/STIM_CHIP1_SPI_DL,2,2,2,1,0,0,0,In4.Cu | B.Cu
+router,V6,/STIM_CHIP1_SPI_DR,2,2,2,1,0,0,0,In4.Cu | B.Cu
+router,V6,/STIM_CHIP2_SPI_DL,2,2,2,1,0,0,0,In4.Cu | B.Cu
+router,V6,/STIM_CHIP2_SPI_DR,2,2,2,1,0,0,0,In4.Cu | B.Cu
+router,V6,/STIM_CHIP3_SPI_DL,2,2,3,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/STIM_CHIP3_SPI_DR,2,2,3,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/STIM_CHIP4_SPI_DL,2,2,3,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/STIM_CHIP4_SPI_DR,2,2,3,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/STIM_CLK_SHARED,4,4,5,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/STIM_EN_SHARED,4,4,5,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,/STIM_START_SHARED,4,4,5,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+router,V6,GND,4,16,119,41,18,18,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu

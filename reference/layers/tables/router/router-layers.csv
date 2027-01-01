@@ -1,0 +1,14 @@
+﻿Board,Revision,Order,Layer,Layer name,Ply,Kind,Type,Material,Thickness mm,Front depth mm,Back depth mm,Relative permittivity,Loss tangent,Copper pad lands,Via lands,Track segments,Filled zone layers,Copper graphics
+router,V6,1,F.Mask,F.Mask,,mask,Top Solder Mask,,0.01,0,0.01,,,,,,,
+router,V6,2,F.Cu,F.Cu,,copper,copper,,0.035,0.01,0.045,,,88,199,358,7,0
+router,V6,3,dielectric 1,,,dielectric,prepreg,1078 RC69% (S1000-2M),0.071,0.045,0.116,3.99,0.02,,,,,
+router,V6,4,In1.Cu,In1.Cu,,copper,copper,,0.03,0.116,0.146,,,0,264,77,5,0
+router,V6,5,dielectric 2,,,dielectric,prepreg,7628 RC50% (S1000-2M),0.201,0.146,0.347,4.46,0.02,,,,,
+router,V6,6,In2.Cu,In2.Cu,,copper,copper,,0.03,0.347,0.377,,,0,216,0,1,0
+router,V6,7,dielectric 3,,,dielectric,core,S1000-2M core 0.9 mm with 1/1 oz copper,0.83,0.377,1.207,4.59,0.02,,,,,
+router,V6,8,In3.Cu,In3.Cu,,copper,copper,,0.03,1.207,1.237,,,0,216,0,1,0
+router,V6,9,dielectric 4,,,dielectric,prepreg,7628 RC50% (S1000-2M),0.201,1.237,1.438,4.46,0.02,,,,,
+router,V6,10,In4.Cu,In4.Cu,,copper,copper,,0.03,1.438,1.468,,,0,348,110,3,0
+router,V6,11,dielectric 5,,,dielectric,prepreg,1078 RC69% (S1000-2M),0.071,1.468,1.539,3.99,0.02,,,,,
+router,V6,12,B.Cu,B.Cu,,copper,copper,,0.035,1.539,1.574,,,240,283,209,10,0
+router,V6,13,B.Mask,B.Mask,,mask,Bottom Solder Mask,,0.01,1.574,1.584,,,,,,,

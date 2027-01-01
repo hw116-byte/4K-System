@@ -1,0 +1,734 @@
+﻿Board,Revision,Pad index,Footprint index,Reference,Pad number,Type,Net,X mm,Y mm,Rotation deg,Copper face,Copper layers,Mask layers,Paste layers,Drill X mm,Drill Y mm,Copper shape,Land X mm,Land Y mm,Shape offset X mm,Shape offset Y mm,Corner radius mm,Do not populate,Excluded from BOM
+site-ldo,V5 proposal,0,0,C1,1,Surface mount,'+3V3,2.215,7.45,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+site-ldo,V5 proposal,1,0,C1,2,Surface mount,GND,2.215,5.9,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+site-ldo,V5 proposal,2,1,C101,1,Surface mount,Net-(D7-A),9.715,4.13,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.15,1.8,0,0,0.25,No,No
+site-ldo,V5 proposal,3,1,C101,2,Surface mount,AGND,9.715,1.18,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.15,1.8,0,0,0.25,No,No
+site-ldo,V5 proposal,4,2,C102,1,Surface mount,'-9V,17.265,4.3,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.15,1.8,0,0,0.25,No,No
+site-ldo,V5 proposal,5,2,C102,2,Surface mount,AGND,17.265,1.35,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.15,1.8,0,0,0.25,No,No
+site-ldo,V5 proposal,6,3,C103,1,Surface mount,Net-(U10-SET),15.66,1.055,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+site-ldo,V5 proposal,7,3,C103,2,Surface mount,AGND,15.66,2.605,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+site-ldo,V5 proposal,8,4,C104,1,Surface mount,'-9V,19.265,4.3,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.15,1.8,0,0,0.25,No,No
+site-ldo,V5 proposal,9,4,C104,2,Surface mount,AGND,19.265,1.35,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.15,1.8,0,0,0.25,No,No
+site-ldo,V5 proposal,10,5,C105,1,Surface mount,Net-(D7-A),9.74,5.725,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.15,1.8,0,0,0.25,No,No
+site-ldo,V5 proposal,11,5,C105,2,Surface mount,AGND,12.69,5.725,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.15,1.8,0,0,0.25,No,No
+site-ldo,V5 proposal,12,6,C11,1,Surface mount,'+3V3,2.745,2.435,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,13,6,C11,2,Surface mount,AGND,1.785,2.435,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,14,7,C111,,Paste aperture,,5.19,7.775,180.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,15,7,C111,,Paste aperture,,5.88,7.775,180.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,16,7,C111,1,Surface mount,'+3V3,5.855,7.775,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,17,7,C111,2,Surface mount,AGND,5.215,7.775,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,18,8,C112,,Paste aperture,,5.02,12.745,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,19,8,C112,,Paste aperture,,5.71,12.745,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,20,8,C112,1,Surface mount,M_IPOS,5.045,12.745,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,21,8,C112,2,Surface mount,AGND,5.685,12.745,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,22,9,C12,1,Surface mount,VDD_FE,7.865,1.145,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,23,9,C12,2,Surface mount,AGND,7.865,2.105,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,24,10,C121,1,Surface mount,'+9V,21.65,7.305,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,25,10,C121,2,Surface mount,'-9V,21.65,6.345,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,26,11,C122,,Paste aperture,,17.09,7.725,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,27,11,C122,,Paste aperture,,17.78,7.725,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,28,11,C122,1,Surface mount,M_INEG,17.115,7.725,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,29,11,C122,2,Surface mount,AGND,17.755,7.725,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,30,12,C13,1,Surface mount,Net-(U1-SET),7.865,2.895,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,31,12,C13,2,Surface mount,AGND,7.865,3.855,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,32,13,C131,,Paste aperture,,5.02,13.845,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,33,13,C131,,Paste aperture,,5.71,13.845,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,34,13,C131,1,Surface mount,Net-(C131-Pad1),5.045,13.845,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,35,13,C131,2,Surface mount,AGND,5.685,13.845,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,36,14,C141,,Paste aperture,,15.77,6.625,180.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,37,14,C141,,Paste aperture,,16.46,6.625,180.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,38,14,C141,1,Surface mount,M_LOW,16.435,6.625,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,39,14,C141,2,Surface mount,AGND,15.795,6.625,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,40,15,C2,,Paste aperture,,21.665,7.18,90.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,41,15,C2,,Paste aperture,,21.665,7.87,90.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,42,15,C2,1,Surface mount,Net-(C2-Pad1),21.665,7.845,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,43,15,C2,2,Surface mount,Net-(D1-COM),21.665,7.205,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,44,16,C21,1,Surface mount,'+3V3,14.315,0.94,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,45,16,C21,2,Surface mount,AGND,15.275,0.94,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,46,17,C22,1,Surface mount,REF_VDD,15.015,5.71,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,47,17,C22,2,Surface mount,AGND,14.055,5.71,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,48,18,C23,1,Surface mount,Net-(U2-SET),13.295,5.71,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,49,18,C23,2,Surface mount,AGND,12.335,5.71,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,50,19,C3,,Paste aperture,,18.565,5.73,270.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,51,19,C3,,Paste aperture,,18.565,6.42,270.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,52,19,C3,1,Surface mount,Net-(D1-K),18.565,5.755,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,53,19,C3,2,Surface mount,GND,18.565,6.395,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,54,20,C31,1,Surface mount,'+3V3,16.265,8.94,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,55,20,C31,2,Surface mount,AGND,17.225,8.94,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,56,21,C32,1,Surface mount,REF_VCM,16.965,13.71,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,57,21,C32,2,Surface mount,AGND,16.005,13.71,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,58,22,C33,1,Surface mount,Net-(U3-SET),14.285,13.855,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,59,22,C33,2,Surface mount,AGND,15.245,13.855,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,60,23,C41,1,Surface mount,Net-(U4-IN),12.435,15.385,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,61,23,C41,2,Surface mount,AGND,12.435,16.345,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,62,24,C42,1,Surface mount,VDD_ADC,10.095,15.385,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,63,24,C42,2,Surface mount,AGND,10.095,16.345,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,64,25,C51,1,Surface mount,Net-(U5-IN),12.435,9.345,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,65,25,C51,2,Surface mount,AGND,12.435,10.305,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,66,26,C52,1,Surface mount,VDD_DRIVER,10.095,9.345,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,67,26,C52,2,Surface mount,AGND,10.095,10.305,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,68,27,C61,1,Surface mount,Net-(U6-IN),12.435,12.365,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,69,27,C61,2,Surface mount,GND,12.435,13.325,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,70,28,C62,1,Surface mount,DVDD,10.095,12.365,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,71,28,C62,2,Surface mount,GND,10.095,13.325,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,72,29,C71,1,Surface mount,Net-(U7-IN),12.435,18.405,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,73,29,C71,2,Surface mount,AGND,12.435,19.365,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,74,30,C72,1,Surface mount,VDD_CGEN,10.095,18.405,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,75,30,C72,2,Surface mount,AGND,10.095,19.365,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+site-ldo,V5 proposal,76,31,C81,1,Surface mount,'+3V3,2.69,9.525,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+site-ldo,V5 proposal,77,31,C81,2,Surface mount,GND,1.14,9.525,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+site-ldo,V5 proposal,78,32,C82,1,Surface mount,'+12V,7.665,9,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.15,1.8,0,0,0.25,No,No
+site-ldo,V5 proposal,79,32,C82,2,Surface mount,GND,7.665,6.05,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.15,1.8,0,0,0.25,No,No
+site-ldo,V5 proposal,80,33,C83,1,Surface mount,Net-(C83-Pad1),1.29,4.925,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+site-ldo,V5 proposal,81,33,C83,2,Surface mount,Net-(C83-Pad2),2.84,4.925,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+site-ldo,V5 proposal,82,34,C84,1,Surface mount,'-11V,3.065,2.475,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+site-ldo,V5 proposal,83,34,C84,2,Surface mount,GND,1.165,2.475,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+site-ldo,V5 proposal,84,35,C85,1,Surface mount,Net-(C83-Pad2),4.04,4.925,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+site-ldo,V5 proposal,85,35,C85,2,Surface mount,Net-(D4-A),5.59,4.925,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+site-ldo,V5 proposal,86,36,C92,1,Surface mount,'+9V,15.545,9.04,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.15,1.8,0,0,0.25,No,No
+site-ldo,V5 proposal,87,36,C92,2,Surface mount,AGND,15.545,6.09,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.15,1.8,0,0,0.25,No,No
+site-ldo,V5 proposal,88,37,C93,1,Surface mount,Net-(U9-SET),13.94,7.575,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+site-ldo,V5 proposal,89,37,C93,2,Surface mount,AGND,13.94,6.025,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+site-ldo,V5 proposal,90,38,D1,1,Surface mount,GND,19.4775,6.895,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.925,0.45,0,0,0.1125,No,No
+site-ldo,V5 proposal,91,38,D1,2,Surface mount,Net-(D1-K),19.4775,5.595,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.925,0.45,0,0,0.1125,No,No
+site-ldo,V5 proposal,92,38,D1,3,Surface mount,Net-(D1-COM),21.2525,6.245,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.925,0.45,0,0,0.1125,No,No
+site-ldo,V5 proposal,93,39,D2,1,Surface mount,VDD_FE,18.395,9.8125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.925,0.45,0,0,0.1125,No,No
+site-ldo,V5 proposal,94,39,D2,2,Surface mount,REF_VDD,17.095,9.8125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.925,0.45,0,0,0.1125,No,No
+site-ldo,V5 proposal,95,39,D2,3,Surface mount,ALIVE,17.745,8.0375,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.925,0.45,0,0,0.1125,No,No
+site-ldo,V5 proposal,96,40,D3,1,Surface mount,VDD_DRIVER,20.795,9.8125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.925,0.45,0,0,0.1125,No,No
+site-ldo,V5 proposal,97,40,D3,2,Surface mount,DVDD,19.495,9.8125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.925,0.45,0,0,0.1125,No,No
+site-ldo,V5 proposal,98,40,D3,3,Surface mount,ALIVE,20.145,8.0375,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.925,0.45,0,0,0.1125,No,No
+site-ldo,V5 proposal,99,41,D4,1,Surface mount,GND,4.065,3.525,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.45,0,0,0.1125,No,No
+site-ldo,V5 proposal,100,41,D4,2,Surface mount,Net-(D4-A),6.165,3.525,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.45,0,0,0.1125,No,No
+site-ldo,V5 proposal,101,42,D5,1,Surface mount,Net-(D4-A),6.165,1.875,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.45,0,0,0.1125,No,No
+site-ldo,V5 proposal,102,42,D5,2,Surface mount,'-11V,4.065,1.875,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.45,0,0,0.1125,No,No
+site-ldo,V5 proposal,103,43,D6,1,Surface mount,VSS10,10.4275,11.675,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.925,0.45,0,0,0.1125,No,No
+site-ldo,V5 proposal,104,43,D6,2,Surface mount,VDD10,10.4275,10.375,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.925,0.45,0,0,0.1125,No,No
+site-ldo,V5 proposal,105,43,D6,3,Surface mount,AGND,12.2025,11.025,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.925,0.45,0,0,0.1125,No,No
+site-ldo,V5 proposal,106,44,D7,1,Surface mount,'-11V,7.715,1.275,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,1.2,0,0,0.225,No,No
+site-ldo,V5 proposal,107,44,D7,2,Surface mount,Net-(D7-A),7.715,4.575,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,1.2,0,0,0.225,No,No
+site-ldo,V5 proposal,108,45,D8,1,Surface mount,AGND,21.115,1.9875,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.875,0.95,0,0,0.21875,No,No
+site-ldo,V5 proposal,109,45,D8,2,Surface mount,Net-(D8-A),21.115,3.5625,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.875,0.95,0,0,0.21875,No,No
+site-ldo,V5 proposal,110,46,D9,1,Surface mount,'-9V,15.49,3.66,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.7,0,0,0.15,No,No
+site-ldo,V5 proposal,111,46,D9,2,Surface mount,Net-(D7-A),15.49,5.06,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.6,0.7,0,0,0.15,No,No
+site-ldo,V5 proposal,112,47,J1,1,Surface mount,unconnected-(J1-Pin_1-Pad1),18.71,22.875,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,113,47,J1,10,Surface mount,P1_D3,21.42,21.275,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,114,47,J1,11,Surface mount,P1_D6,18.71,20.875,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,115,47,J1,12,Surface mount,P1_D2,21.42,20.875,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,116,47,J1,13,Surface mount,P1_CLK32,18.71,20.475,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,117,47,J1,14,Surface mount,GND,21.42,20.475,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,118,47,J1,15,Surface mount,GND,18.71,20.075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,119,47,J1,16,Surface mount,P1_D1,21.42,20.075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,120,47,J1,17,Surface mount,P1_D7,18.71,19.675,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,121,47,J1,18,Surface mount,P1_CLKH,21.42,19.675,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,122,47,J1,19,Surface mount,unconnected-(J1-Pin_19-Pad19),18.71,19.275,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,123,47,J1,2,Surface mount,unconnected-(J1-Pin_2-Pad2),21.42,22.875,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,124,47,J1,20,Surface mount,P1_FE_RESET,21.42,19.275,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,125,47,J1,21,Surface mount,unconnected-(J1-Pin_21-Pad21),18.71,18.875,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,126,47,J1,22,Surface mount,P1_SPI_CLK,21.42,18.875,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,127,47,J1,23,Surface mount,P1_D8,18.71,18.475,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,128,47,J1,24,Surface mount,P1_SPI_LATCH,21.42,18.475,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,129,47,J1,25,Surface mount,P1_READ,18.71,18.075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,130,47,J1,26,Surface mount,P1_SPI_DINL,21.42,18.075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,131,47,J1,27,Surface mount,GND,18.71,17.675,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,132,47,J1,28,Surface mount,P1_SPI_DINR,21.42,17.675,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,133,47,J1,29,Surface mount,P1_STIM_EN,18.71,17.275,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,134,47,J1,3,Surface mount,unconnected-(J1-Pin_3-Pad3),18.71,22.475,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,135,47,J1,30,Surface mount,GND,21.42,17.275,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,136,47,J1,31,Surface mount,P1_STIM_CLK,18.71,16.875,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,137,47,J1,32,Surface mount,unconnected-(J1-Pin_32-Pad32),21.42,16.875,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,138,47,J1,33,Surface mount,P1_STIM_START,18.71,16.475,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,139,47,J1,34,Surface mount,GND,21.42,16.475,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,140,47,J1,35,Surface mount,unconnected-(J1-Pin_35-Pad35),18.71,16.075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,141,47,J1,36,Surface mount,unconnected-(J1-Pin_36-Pad36),21.42,16.075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,142,47,J1,37,Surface mount,P2_STIM_EN,18.71,15.675,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,143,47,J1,38,Surface mount,unconnected-(J1-Pin_38-Pad38),21.42,15.675,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,144,47,J1,39,Surface mount,P2_STIM_CLK,18.71,15.275,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,145,47,J1,4,Surface mount,P1_IMP_TEST,21.42,22.475,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,146,47,J1,40,Surface mount,BOARD_ID_B,21.42,15.275,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,147,47,J1,41,Surface mount,GND,18.71,14.875,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,148,47,J1,42,Surface mount,unconnected-(J1-Pin_42-Pad42),21.42,14.875,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,149,47,J1,43,Surface mount,P2_STIM_START,18.71,14.475,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,150,47,J1,44,Surface mount,unconnected-(J1-Pin_44-Pad44),21.42,14.475,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,151,47,J1,45,Surface mount,P2_IMP_TEST,18.71,14.075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,152,47,J1,46,Surface mount,unconnected-(J1-Pin_46-Pad46),21.42,14.075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,153,47,J1,47,Surface mount,P2_CHIP_RESET,18.71,13.675,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,154,47,J1,48,Surface mount,unconnected-(J1-Pin_48-Pad48),21.42,13.675,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,155,47,J1,49,Surface mount,P2_CLKH,18.71,13.275,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,156,47,J1,5,Surface mount,P1_SYNC,18.71,22.075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,157,47,J1,50,Surface mount,GND,21.42,13.275,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,158,47,J1,51,Surface mount,P2_FE_RESET,18.71,12.875,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,159,47,J1,52,Surface mount,unconnected-(J1-Pin_52-Pad52),21.42,12.875,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,160,47,J1,53,Surface mount,P2_SPI_CLK,18.71,12.475,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,161,47,J1,54,Surface mount,unconnected-(J1-Pin_54-Pad54),21.42,12.475,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,162,47,J1,55,Surface mount,P2_SPI_LATCH,18.71,12.075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,163,47,J1,56,Surface mount,unconnected-(J1-Pin_56-Pad56),21.42,12.075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,164,47,J1,57,Surface mount,M_LOW,18.71,11.675,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,165,47,J1,58,Surface mount,unconnected-(J1-Pin_58-Pad58),21.42,11.675,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,166,47,J1,59,Surface mount,P2_SPI_DINL,18.71,11.275,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,167,47,J1,6,Surface mount,P1_CHIP_RESET,21.42,22.075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,168,47,J1,60,Surface mount,unconnected-(J1-Pin_60-Pad60),21.42,11.275,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,169,47,J1,61,Surface mount,M_LOW_N,18.71,10.875,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,170,47,J1,62,Surface mount,unconnected-(J1-Pin_62-Pad62),21.42,10.875,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,171,47,J1,63,Surface mount,P2_SPI_DINR,18.71,10.475,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,172,47,J1,64,Surface mount,unconnected-(J1-Pin_64-Pad64),21.42,10.475,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,173,47,J1,65,Surface mount,M_INEG,18.71,10.075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,174,47,J1,66,Surface mount,GND,21.42,10.075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,175,47,J1,67,Surface mount,M_INEG_N,18.71,9.675,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,176,47,J1,68,Surface mount,HB,21.42,9.675,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,177,47,J1,69,Surface mount,unconnected-(J1-Pin_69-Pad69),18.71,9.275,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,178,47,J1,7,Surface mount,unconnected-(J1-Pin_7-Pad7),18.71,21.675,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,179,47,J1,70,Surface mount,STIM_PWR_EN,21.42,9.275,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,180,47,J1,8,Surface mount,P1_D4,21.42,21.675,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,181,47,J1,9,Surface mount,P1_D5,18.71,21.275,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,182,47,J1,MP,Surface mount,,18.71,8.8,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+site-ldo,V5 proposal,183,47,J1,MP,Surface mount,,18.71,23.35,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+site-ldo,V5 proposal,184,47,J1,MP,Surface mount,,21.42,8.8,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+site-ldo,V5 proposal,185,47,J1,MP,Surface mount,,21.42,23.35,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+site-ldo,V5 proposal,186,48,J2,1,Surface mount,unconnected-(J2-Pin_1-Pad1),1.21,22.875,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,187,48,J2,10,Surface mount,P3_D3,3.92,21.275,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,188,48,J2,11,Surface mount,P3_READ,1.21,20.875,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,189,48,J2,12,Surface mount,P3_CLK32,3.92,20.875,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,190,48,J2,13,Surface mount,P3_STIM_EN,1.21,20.475,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,191,48,J2,14,Surface mount,GND,3.92,20.475,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,192,48,J2,15,Surface mount,GND,1.21,20.075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,193,48,J2,16,Surface mount,P3_D2,3.92,20.075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,194,48,J2,17,Surface mount,P3_STIM_CLK,1.21,19.675,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,195,48,J2,18,Surface mount,P3_D1,3.92,19.675,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,196,48,J2,19,Surface mount,P3_STIM_START,1.21,19.275,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,197,48,J2,2,Surface mount,P3_SYNC,3.92,22.875,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,198,48,J2,20,Surface mount,P3_CLKH,3.92,19.275,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,199,48,J2,21,Surface mount,BOARD_ID_A,1.21,18.875,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,200,48,J2,22,Surface mount,P3_FE_RESET,3.92,18.875,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,201,48,J2,23,Surface mount,unconnected-(J2-Pin_23-Pad23),1.21,18.475,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,202,48,J2,24,Surface mount,P3_SPI_CLK,3.92,18.475,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,203,48,J2,25,Surface mount,unconnected-(J2-Pin_25-Pad25),1.21,18.075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,204,48,J2,26,Surface mount,P3_SPI_LATCH,3.92,18.075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,205,48,J2,27,Surface mount,GND,1.21,17.675,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,206,48,J2,28,Surface mount,P3_SPI_DINL,3.92,17.675,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,207,48,J2,29,Surface mount,unconnected-(J2-Pin_29-Pad29),1.21,17.275,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,208,48,J2,3,Surface mount,P3_D5,1.21,22.475,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,209,48,J2,30,Surface mount,P3_SPI_DINR,3.92,17.275,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,210,48,J2,31,Surface mount,unconnected-(J2-Pin_31-Pad31),1.21,16.875,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,211,48,J2,32,Surface mount,unconnected-(J2-Pin_32-Pad32),3.92,16.875,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,212,48,J2,33,Surface mount,unconnected-(J2-Pin_33-Pad33),1.21,16.475,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,213,48,J2,34,Surface mount,GND,3.92,16.475,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,214,48,J2,35,Surface mount,unconnected-(J2-Pin_35-Pad35),1.21,16.075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,215,48,J2,36,Surface mount,P2_CLK32,3.92,16.075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,216,48,J2,37,Surface mount,unconnected-(J2-Pin_37-Pad37),1.21,15.675,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,217,48,J2,38,Surface mount,P2_D4,3.92,15.675,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,218,48,J2,39,Surface mount,unconnected-(J2-Pin_39-Pad39),1.21,15.275,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,219,48,J2,4,Surface mount,P3_IMP_TEST,3.92,22.475,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,220,48,J2,40,Surface mount,unconnected-(J2-Pin_40-Pad40),3.92,15.275,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,221,48,J2,41,Surface mount,GND,1.21,14.875,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,222,48,J2,42,Surface mount,M_NINE,3.92,14.875,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,223,48,J2,43,Surface mount,unconnected-(J2-Pin_43-Pad43),1.21,14.475,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,224,48,J2,44,Surface mount,unconnected-(J2-Pin_44-Pad44),3.92,14.475,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,225,48,J2,45,Surface mount,unconnected-(J2-Pin_45-Pad45),1.21,14.075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,226,48,J2,46,Surface mount,unconnected-(J2-Pin_46-Pad46),3.92,14.075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,227,48,J2,47,Surface mount,PWR_EN,1.21,13.675,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,228,48,J2,48,Surface mount,unconnected-(J2-Pin_48-Pad48),3.92,13.675,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,229,48,J2,49,Surface mount,P2_SYNC,1.21,13.275,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,230,48,J2,5,Surface mount,P3_D6,1.21,22.075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,231,48,J2,50,Surface mount,GND,3.92,13.275,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,232,48,J2,51,Surface mount,P2_D5,1.21,12.875,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,233,48,J2,52,Surface mount,unconnected-(J2-Pin_52-Pad52),3.92,12.875,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,234,48,J2,53,Surface mount,P2_D6,1.21,12.475,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,235,48,J2,54,Surface mount,M_IPOS,3.92,12.475,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,236,48,J2,55,Surface mount,P2_D7,1.21,12.075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,237,48,J2,56,Surface mount,M_IPOS_N,3.92,12.075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,238,48,J2,57,Surface mount,P2_D8,1.21,11.675,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,239,48,J2,58,Surface mount,M_NINE_N,3.92,11.675,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,240,48,J2,59,Surface mount,unconnected-(J2-Pin_59-Pad59),1.21,11.275,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,241,48,J2,6,Surface mount,P3_CHIP_RESET,3.92,22.075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,242,48,J2,60,Surface mount,P2_D3,3.92,11.275,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,243,48,J2,61,Surface mount,P2_READ,1.21,10.875,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,244,48,J2,62,Surface mount,P2_D2,3.92,10.875,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,245,48,J2,63,Surface mount,unconnected-(J2-Pin_63-Pad63),1.21,10.475,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,246,48,J2,64,Surface mount,P2_D1,3.92,10.475,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,247,48,J2,65,Surface mount,unconnected-(J2-Pin_65-Pad65),1.21,10.075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,248,48,J2,66,Surface mount,GND,3.92,10.075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,249,48,J2,67,Surface mount,unconnected-(J2-Pin_67-Pad67),1.21,9.675,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,250,48,J2,68,Surface mount,'+3V3,3.92,9.675,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,251,48,J2,69,Surface mount,'+3V3,1.21,9.275,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,252,48,J2,7,Surface mount,P3_D7,1.21,21.675,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,253,48,J2,70,Surface mount,'+3V3,3.92,9.275,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,254,48,J2,8,Surface mount,P3_D4,3.92,21.675,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,255,48,J2,9,Surface mount,P3_D8,1.21,21.275,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,256,48,J2,MP,Surface mount,,1.21,8.8,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+site-ldo,V5 proposal,257,48,J2,MP,Surface mount,,1.21,23.35,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+site-ldo,V5 proposal,258,48,J2,MP,Surface mount,,3.92,8.8,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+site-ldo,V5 proposal,259,48,J2,MP,Surface mount,,3.92,23.35,90.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+site-ldo,V5 proposal,260,49,J3,1,Surface mount,AC_IN,19.575,23.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,261,49,J3,10,Surface mount,P1_D6,16.865,21.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,262,49,J3,11,Surface mount,P1_D3,19.575,21.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,263,49,J3,12,Surface mount,P1_D7,16.865,21.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,264,49,J3,13,Surface mount,P1_D2,19.575,21.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,265,49,J3,14,Surface mount,P1_D8,16.865,21.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,266,49,J3,15,Surface mount,P1_D1,19.575,20.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,267,49,J3,16,Surface mount,P1_READ,16.865,20.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,268,49,J3,17,Surface mount,P1_CLKH,19.575,20.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,269,49,J3,18,Surface mount,P1_STIM_EN,16.865,20.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,270,49,J3,19,Surface mount,P1_FE_RESET,19.575,19.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,271,49,J3,2,Surface mount,P1_SYNC,16.865,23.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,272,49,J3,20,Surface mount,P1_STIM_CLK,16.865,19.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,273,49,J3,21,Surface mount,P1_SPI_CLK,19.575,19.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,274,49,J3,22,Surface mount,P1_STIM_START,16.865,19.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,275,49,J3,23,Surface mount,P1_SPI_LATCH,19.575,19.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,276,49,J3,24,Surface mount,AGND,16.865,19.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,277,49,J3,25,Surface mount,P1_SPI_DINL,19.575,18.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,278,49,J3,26,Surface mount,GND,16.865,18.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,279,49,J3,27,Surface mount,P1_SPI_DINR,19.575,18.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,280,49,J3,28,Surface mount,VDD_CGEN,16.865,18.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,281,49,J3,29,Surface mount,REF_VDD,19.575,17.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,282,49,J3,3,Surface mount,P1_IMP_TEST,19.575,23.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,283,49,J3,30,Surface mount,GND,16.865,17.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,284,49,J3,31,Surface mount,GND,19.575,17.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,285,49,J3,32,Surface mount,GND,16.865,17.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,286,49,J3,33,Surface mount,VDD_FE,19.575,17.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,287,49,J3,34,Surface mount,AGND,16.865,17.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,288,49,J3,35,Surface mount,VDD_FE,19.575,16.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,289,49,J3,36,Surface mount,AGND,16.865,16.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,290,49,J3,37,Surface mount,REF_VCM,19.575,16.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,291,49,J3,38,Surface mount,DVDD,16.865,16.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,292,49,J3,39,Surface mount,ADC_LINK_P1,19.575,15.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,293,49,J3,4,Surface mount,unconnected-(J3-Pin_4-Pad4),16.865,23.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,294,49,J3,40,Surface mount,DVDD,16.865,15.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,295,49,J3,41,Surface mount,VDD_ADC,19.575,15.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,296,49,J3,42,Surface mount,AGND,16.865,15.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,297,49,J3,43,Surface mount,VDD_DRIVER,19.575,15.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,298,49,J3,44,Surface mount,AGND,16.865,15.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,299,49,J3,45,Surface mount,AGND,19.575,14.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,300,49,J3,46,Surface mount,VSS10,16.865,14.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,301,49,J3,47,Surface mount,VDD10,19.575,14.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,302,49,J3,48,Surface mount,AGND,16.865,14.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,303,49,J3,49,Surface mount,AGND,19.575,13.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,304,49,J3,5,Surface mount,unconnected-(J3-Pin_5-Pad5),19.575,22.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,305,49,J3,50,Surface mount,ADC_LINK_P1,16.865,13.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,306,49,J3,6,Surface mount,P1_CLK32,16.865,22.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,307,49,J3,7,Surface mount,P1_CHIP_RESET,19.575,22.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,308,49,J3,8,Surface mount,P1_D5,16.865,22.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,309,49,J3,9,Surface mount,P1_D4,19.575,21.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,310,49,J3,MP,Surface mount,,16.865,13.45,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.35,0.66,0,0,,No,No
+site-ldo,V5 proposal,311,49,J3,MP,Surface mount,,16.865,24,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.35,0.66,0,0,,No,No
+site-ldo,V5 proposal,312,49,J3,MP,Surface mount,,19.575,13.45,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.35,0.66,0,0,,No,No
+site-ldo,V5 proposal,313,49,J3,MP,Surface mount,,19.575,24,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.35,0.66,0,0,,No,No
+site-ldo,V5 proposal,314,50,J4,1,Surface mount,AC_IN,12.675,23.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,315,50,J4,10,Surface mount,P2_D6,9.965,21.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,316,50,J4,11,Surface mount,P2_D3,12.675,21.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,317,50,J4,12,Surface mount,P2_D7,9.965,21.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,318,50,J4,13,Surface mount,P2_D2,12.675,21.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,319,50,J4,14,Surface mount,P2_D8,9.965,21.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,320,50,J4,15,Surface mount,P2_D1,12.675,20.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,321,50,J4,16,Surface mount,P2_READ,9.965,20.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,322,50,J4,17,Surface mount,P2_CLKH,12.675,20.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,323,50,J4,18,Surface mount,P2_STIM_EN,9.965,20.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,324,50,J4,19,Surface mount,P2_FE_RESET,12.675,19.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,325,50,J4,2,Surface mount,P2_SYNC,9.965,23.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,326,50,J4,20,Surface mount,P2_STIM_CLK,9.965,19.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,327,50,J4,21,Surface mount,P2_SPI_CLK,12.675,19.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,328,50,J4,22,Surface mount,P2_STIM_START,9.965,19.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,329,50,J4,23,Surface mount,P2_SPI_LATCH,12.675,19.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,330,50,J4,24,Surface mount,AGND,9.965,19.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,331,50,J4,25,Surface mount,P2_SPI_DINL,12.675,18.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,332,50,J4,26,Surface mount,GND,9.965,18.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,333,50,J4,27,Surface mount,P2_SPI_DINR,12.675,18.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,334,50,J4,28,Surface mount,VDD_CGEN,9.965,18.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,335,50,J4,29,Surface mount,REF_VDD,12.675,17.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,336,50,J4,3,Surface mount,P2_IMP_TEST,12.675,23.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,337,50,J4,30,Surface mount,GND,9.965,17.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,338,50,J4,31,Surface mount,GND,12.675,17.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,339,50,J4,32,Surface mount,GND,9.965,17.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,340,50,J4,33,Surface mount,VDD_FE,12.675,17.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,341,50,J4,34,Surface mount,AGND,9.965,17.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,342,50,J4,35,Surface mount,VDD_FE,12.675,16.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,343,50,J4,36,Surface mount,AGND,9.965,16.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,344,50,J4,37,Surface mount,REF_VCM,12.675,16.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,345,50,J4,38,Surface mount,DVDD,9.965,16.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,346,50,J4,39,Surface mount,ADC_LINK_P2,12.675,15.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,347,50,J4,4,Surface mount,unconnected-(J4-Pin_4-Pad4),9.965,23.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,348,50,J4,40,Surface mount,DVDD,9.965,15.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,349,50,J4,41,Surface mount,VDD_ADC,12.675,15.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,350,50,J4,42,Surface mount,AGND,9.965,15.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,351,50,J4,43,Surface mount,VDD_DRIVER,12.675,15.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,352,50,J4,44,Surface mount,AGND,9.965,15.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,353,50,J4,45,Surface mount,AGND,12.675,14.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,354,50,J4,46,Surface mount,VSS10,9.965,14.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,355,50,J4,47,Surface mount,VDD10,12.675,14.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,356,50,J4,48,Surface mount,AGND,9.965,14.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,357,50,J4,49,Surface mount,AGND,12.675,13.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,358,50,J4,5,Surface mount,unconnected-(J4-Pin_5-Pad5),12.675,22.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,359,50,J4,50,Surface mount,ADC_LINK_P2,9.965,13.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,360,50,J4,6,Surface mount,P2_CLK32,9.965,22.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,361,50,J4,7,Surface mount,P2_CHIP_RESET,12.675,22.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,362,50,J4,8,Surface mount,P2_D5,9.965,22.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,363,50,J4,9,Surface mount,P2_D4,12.675,21.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,364,50,J4,MP,Surface mount,,9.965,13.45,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.35,0.66,0,0,,No,No
+site-ldo,V5 proposal,365,50,J4,MP,Surface mount,,9.965,24,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.35,0.66,0,0,,No,No
+site-ldo,V5 proposal,366,50,J4,MP,Surface mount,,12.675,13.45,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.35,0.66,0,0,,No,No
+site-ldo,V5 proposal,367,50,J4,MP,Surface mount,,12.675,24,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.35,0.66,0,0,,No,No
+site-ldo,V5 proposal,368,51,J5,1,Surface mount,AC_IN,5.775,23.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,369,51,J5,10,Surface mount,P3_D6,3.065,21.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,370,51,J5,11,Surface mount,P3_D3,5.775,21.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,371,51,J5,12,Surface mount,P3_D7,3.065,21.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,372,51,J5,13,Surface mount,P3_D2,5.775,21.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,373,51,J5,14,Surface mount,P3_D8,3.065,21.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,374,51,J5,15,Surface mount,P3_D1,5.775,20.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,375,51,J5,16,Surface mount,P3_READ,3.065,20.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,376,51,J5,17,Surface mount,P3_CLKH,5.775,20.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,377,51,J5,18,Surface mount,P3_STIM_EN,3.065,20.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,378,51,J5,19,Surface mount,P3_FE_RESET,5.775,19.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,379,51,J5,2,Surface mount,P3_SYNC,3.065,23.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,380,51,J5,20,Surface mount,P3_STIM_CLK,3.065,19.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,381,51,J5,21,Surface mount,P3_SPI_CLK,5.775,19.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,382,51,J5,22,Surface mount,P3_STIM_START,3.065,19.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,383,51,J5,23,Surface mount,P3_SPI_LATCH,5.775,19.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,384,51,J5,24,Surface mount,AGND,3.065,19.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,385,51,J5,25,Surface mount,P3_SPI_DINL,5.775,18.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,386,51,J5,26,Surface mount,GND,3.065,18.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,387,51,J5,27,Surface mount,P3_SPI_DINR,5.775,18.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,388,51,J5,28,Surface mount,VDD_CGEN,3.065,18.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,389,51,J5,29,Surface mount,REF_VDD,5.775,17.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,390,51,J5,3,Surface mount,P3_IMP_TEST,5.775,23.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,391,51,J5,30,Surface mount,GND,3.065,17.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,392,51,J5,31,Surface mount,GND,5.775,17.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,393,51,J5,32,Surface mount,GND,3.065,17.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,394,51,J5,33,Surface mount,VDD_FE,5.775,17.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,395,51,J5,34,Surface mount,AGND,3.065,17.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,396,51,J5,35,Surface mount,VDD_FE,5.775,16.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,397,51,J5,36,Surface mount,AGND,3.065,16.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,398,51,J5,37,Surface mount,REF_VCM,5.775,16.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,399,51,J5,38,Surface mount,DVDD,3.065,16.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,400,51,J5,39,Surface mount,ADC_LINK_P3,5.775,15.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,401,51,J5,4,Surface mount,unconnected-(J5-Pin_4-Pad4),3.065,23.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,402,51,J5,40,Surface mount,DVDD,3.065,15.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,403,51,J5,41,Surface mount,VDD_ADC,5.775,15.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,404,51,J5,42,Surface mount,AGND,3.065,15.525,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,405,51,J5,43,Surface mount,VDD_DRIVER,5.775,15.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,406,51,J5,44,Surface mount,AGND,3.065,15.125,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,407,51,J5,45,Surface mount,AGND,5.775,14.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,408,51,J5,46,Surface mount,VSS10,3.065,14.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,409,51,J5,47,Surface mount,VDD10,5.775,14.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,410,51,J5,48,Surface mount,AGND,3.065,14.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,411,51,J5,49,Surface mount,AGND,5.775,13.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,412,51,J5,5,Surface mount,unconnected-(J5-Pin_5-Pad5),5.775,22.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,413,51,J5,50,Surface mount,ADC_LINK_P3,3.065,13.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,414,51,J5,6,Surface mount,P3_CLK32,3.065,22.725,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,415,51,J5,7,Surface mount,P3_CHIP_RESET,5.775,22.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,416,51,J5,8,Surface mount,P3_D5,3.065,22.325,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,417,51,J5,9,Surface mount,P3_D4,5.775,21.925,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+site-ldo,V5 proposal,418,51,J5,MP,Surface mount,,3.065,13.45,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.35,0.66,0,0,,No,No
+site-ldo,V5 proposal,419,51,J5,MP,Surface mount,,3.065,24,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.35,0.66,0,0,,No,No
+site-ldo,V5 proposal,420,51,J5,MP,Surface mount,,5.775,13.45,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.35,0.66,0,0,,No,No
+site-ldo,V5 proposal,421,51,J5,MP,Surface mount,,5.775,24,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.35,0.66,0,0,,No,No
+site-ldo,V5 proposal,422,52,L1,1,Surface mount,'+3V3,2.015,8.5,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.55,1.6,0,0,0.1375,No,No
+site-ldo,V5 proposal,423,52,L1,2,Surface mount,Net-(U8-SW),2.015,7.05,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.55,1.6,0,0,0.1375,No,No
+site-ldo,V5 proposal,424,53,NT1,1,Surface mount,GND,10.715,3.925,0.0,Front,F.Cu,,,,,Rectangle,0.5,1.2,0,0,,No,Yes
+site-ldo,V5 proposal,425,53,NT1,2,Surface mount,AGND,11.715,3.925,0.0,Front,F.Cu,,,,,Rectangle,0.5,1.2,0,0,,No,Yes
+site-ldo,V5 proposal,426,54,R1,,Paste aperture,,1.115,6.98,90.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,427,54,R1,,Paste aperture,,1.115,7.67,90.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,428,54,R1,1,Surface mount,PWR_EN,1.115,7.645,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,429,54,R1,2,Surface mount,GND,1.115,7.005,90.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,430,55,R101,1,Surface mount,Net-(U10-SET),14.675,0.925,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+site-ldo,V5 proposal,431,55,R101,2,Surface mount,AGND,13.655,0.925,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+site-ldo,V5 proposal,432,56,R11,1,Surface mount,Net-(U1-SET),8.705,2.865,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+site-ldo,V5 proposal,433,56,R11,2,Surface mount,AGND,8.705,3.885,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+site-ldo,V5 proposal,434,57,R111,1,Surface mount,'+9V,8.385,9.7075,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1.025,1.4,0,0,0.25,No,No
+site-ldo,V5 proposal,435,57,R111,2,Surface mount,VDD10,8.385,7.8825,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1.025,1.4,0,0,0.25,No,No
+site-ldo,V5 proposal,436,58,R112,,Paste aperture,,6.49,7.775,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,437,58,R112,,Paste aperture,,7.18,7.775,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,438,58,R112,1,Surface mount,Net-(R112-Pad1),6.515,7.775,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,439,58,R112,2,Surface mount,M_IPOS,7.155,7.775,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,440,59,R12,,Paste aperture,,2.47,3.165,180.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,441,59,R12,,Paste aperture,,3.16,3.165,180.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,442,59,R12,1,Surface mount,Net-(U1-ILIM),3.135,3.165,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,443,59,R12,2,Surface mount,AGND,2.495,3.165,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,444,60,R121,1,Surface mount,'-9V,19.2025,4.175,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1.025,1.4,0,0,0.25,No,No
+site-ldo,V5 proposal,445,60,R121,2,Surface mount,VSS10,21.0275,4.175,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1.025,1.4,0,0,0.25,No,No
+site-ldo,V5 proposal,446,61,R122,,Paste aperture,,17.57,6.605,180.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,447,61,R122,,Paste aperture,,18.26,6.605,180.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,448,61,R122,1,Surface mount,Net-(R122-Pad1),18.235,6.605,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,449,61,R122,2,Surface mount,M_INEG,17.595,6.605,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,450,62,R131,,Paste aperture,,5.02,14.395,180.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,451,62,R131,,Paste aperture,,5.71,14.395,180.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,452,62,R131,1,Surface mount,VDD10,5.685,14.395,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,453,62,R131,2,Surface mount,Net-(C131-Pad1),5.045,14.395,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,454,63,R132,,Paste aperture,,1.19,14.725,180.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,455,63,R132,,Paste aperture,,1.88,14.725,180.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,456,63,R132,1,Surface mount,VSS10,1.855,14.725,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,457,63,R132,2,Surface mount,Net-(C131-Pad1),1.215,14.725,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,458,64,R133,,Paste aperture,,1.19,15.345,180.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,459,64,R133,,Paste aperture,,1.88,15.345,180.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,460,64,R133,1,Surface mount,DVDD,1.855,15.345,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,461,64,R133,2,Surface mount,Net-(C131-Pad1),1.215,15.345,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,462,65,R134,,Paste aperture,,5.02,13.295,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,463,65,R134,,Paste aperture,,5.71,13.295,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,464,65,R134,1,Surface mount,Net-(C131-Pad1),5.045,13.295,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,465,65,R134,2,Surface mount,AGND,5.685,13.295,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,466,66,R135,,Paste aperture,,5.02,14.995,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,467,66,R135,,Paste aperture,,5.71,14.995,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,468,66,R135,1,Surface mount,Net-(C131-Pad1),5.045,14.995,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,469,66,R135,2,Surface mount,M_NINE,5.685,14.995,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,470,67,R141,,Paste aperture,,15.77,7.225,180.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,471,67,R141,,Paste aperture,,16.46,7.225,180.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,472,67,R141,1,Surface mount,M_LOW,16.435,7.225,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,473,67,R141,2,Surface mount,AGND,15.795,7.225,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,474,68,R151,,Paste aperture,,19.77,10.875,180.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,475,68,R151,,Paste aperture,,20.46,10.875,180.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,476,68,R151,1,Surface mount,AGND,20.435,10.875,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,477,68,R151,2,Surface mount,M_LOW_N,19.795,10.875,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,478,69,R152,,Paste aperture,,17.57,7.165,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,479,69,R152,,Paste aperture,,18.26,7.165,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,480,69,R152,1,Surface mount,AGND,17.595,7.165,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,481,69,R152,2,Surface mount,M_INEG_N,18.235,7.165,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,482,70,R153,,Paste aperture,,5.02,12.195,180.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,483,70,R153,,Paste aperture,,5.71,12.195,180.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,484,70,R153,1,Surface mount,AGND,5.685,12.195,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,485,70,R153,2,Surface mount,M_IPOS_N,5.045,12.195,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,486,71,R154,,Paste aperture,,5.02,11.645,180.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,487,71,R154,,Paste aperture,,5.71,11.645,180.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,488,71,R154,1,Surface mount,AGND,5.685,11.645,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,489,71,R154,2,Surface mount,M_NINE_N,5.045,11.645,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,490,72,R2,,Paste aperture,,6.19,10.175,180.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,491,72,R2,,Paste aperture,,6.88,10.175,180.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,492,72,R2,1,Surface mount,STIM_PWR_EN,6.855,10.175,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,493,72,R2,2,Surface mount,GND,6.215,10.175,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,494,73,R21,1,Surface mount,Net-(U2-SET),13.325,6.55,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+site-ldo,V5 proposal,495,73,R21,2,Surface mount,AGND,12.305,6.55,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+site-ldo,V5 proposal,496,74,R22,,Paste aperture,,11.92,1.05,180.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,497,74,R22,,Paste aperture,,12.61,1.05,180.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,498,74,R22,1,Surface mount,Net-(U2-ILIM),12.585,1.05,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,499,74,R22,2,Surface mount,AGND,11.945,1.05,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,500,75,R3,,Paste aperture,,21.665,8.48,90.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,501,75,R3,,Paste aperture,,21.665,9.17,90.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,502,75,R3,1,Surface mount,HB,21.665,9.145,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,503,75,R3,2,Surface mount,Net-(C2-Pad1),21.665,8.505,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,504,76,R31,1,Surface mount,Net-(U3-SET),14.255,14.645,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+site-ldo,V5 proposal,505,76,R31,2,Surface mount,AGND,15.275,14.645,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+site-ldo,V5 proposal,506,77,R32,,Paste aperture,,14.42,9.05,180.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,507,77,R32,,Paste aperture,,15.11,9.05,180.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,508,77,R32,1,Surface mount,Net-(U3-ILIM),15.085,9.05,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,509,77,R32,2,Surface mount,AGND,14.445,9.05,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,510,78,R33,,Paste aperture,,16.87,14.495,180.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,511,78,R33,,Paste aperture,,17.56,14.495,180.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,512,78,R33,1,Surface mount,REF_VCM,17.535,14.495,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,513,78,R33,2,Surface mount,AGND,16.895,14.495,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,514,79,R4,,Paste aperture,,17.865,5.73,270.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,515,79,R4,,Paste aperture,,17.865,6.42,270.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,516,79,R4,1,Surface mount,Net-(D1-K),17.865,5.755,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,517,79,R4,2,Surface mount,GND,17.865,6.395,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,518,80,R41,1,Surface mount,Net-(U4-IN),12.34,14.405,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.8,0.95,0,0,0.2,No,No
+site-ldo,V5 proposal,519,80,R41,2,Surface mount,'+3V3,10.69,14.405,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.8,0.95,0,0,0.2,No,No
+site-ldo,V5 proposal,520,81,R5,,Paste aperture,,17.165,5.73,90.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,521,81,R5,,Paste aperture,,17.165,6.42,90.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,522,81,R5,1,Surface mount,Net-(D1-K),17.165,6.395,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,523,81,R5,2,Surface mount,ALIVE,17.165,5.755,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,524,82,R51,1,Surface mount,Net-(U5-IN),12.34,8.365,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.8,0.95,0,0,0.2,No,No
+site-ldo,V5 proposal,525,82,R51,2,Surface mount,'+3V3,10.69,8.365,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.8,0.95,0,0,0.2,No,No
+site-ldo,V5 proposal,526,83,R6,1,Surface mount,VDD10,20.635,4.575,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+site-ldo,V5 proposal,527,83,R6,2,Surface mount,Net-(D8-A),21.655,4.575,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+site-ldo,V5 proposal,528,84,R61,1,Surface mount,Net-(U6-IN),12.34,11.385,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.8,0.95,0,0,0.2,No,No
+site-ldo,V5 proposal,529,84,R61,2,Surface mount,'+3V3,10.69,11.385,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.8,0.95,0,0,0.2,No,No
+site-ldo,V5 proposal,530,85,R7,,Paste aperture,,21.14,5.485,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,531,85,R7,,Paste aperture,,21.83,5.485,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,532,85,R7,1,Surface mount,VSS10,21.165,5.485,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,533,85,R7,2,Surface mount,AGND,21.805,5.485,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,534,86,R71,1,Surface mount,Net-(U7-IN),12.34,17.475,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.8,0.95,0,0,0.2,No,No
+site-ldo,V5 proposal,535,86,R71,2,Surface mount,'+3V3,10.69,17.475,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.8,0.95,0,0,0.2,No,No
+site-ldo,V5 proposal,536,87,R8,,Paste aperture,,12.87,23.425,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,537,87,R8,,Paste aperture,,13.56,23.425,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,538,87,R8,1,Surface mount,BOARD_ID_A,12.895,23.425,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,539,87,R8,2,Surface mount,BOARD_ID_B,13.535,23.425,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,540,88,R81,1,Surface mount,Net-(U8-SW),2.975,6.125,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+site-ldo,V5 proposal,541,88,R81,2,Surface mount,Net-(C83-Pad1),1.955,6.125,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+site-ldo,V5 proposal,542,89,R9,,Paste aperture,,7.77,24.525,0.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,543,89,R9,,Paste aperture,,8.46,24.525,0.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,544,89,R9,1,Surface mount,AC_IN,7.795,24.525,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,545,89,R9,2,Surface mount,AGND,8.435,24.525,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,546,90,R91,1,Surface mount,Net-(U9-SET),14.235,8.415,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+site-ldo,V5 proposal,547,90,R91,2,Surface mount,AGND,14.235,7.395,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+site-ldo,V5 proposal,548,91,R92,1,Surface mount,Net-(U9-ILIM),9.06,6.385,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+site-ldo,V5 proposal,549,91,R92,2,Surface mount,AGND,10.08,6.385,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+site-ldo,V5 proposal,550,92,R93,,Paste aperture,,8.965,7.51,90.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,551,92,R93,,Paste aperture,,8.965,8.2,90.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,552,92,R93,1,Surface mount,Net-(U9-EN{slash}UV),8.965,8.175,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,553,92,R93,2,Surface mount,VDD_ADC,8.965,7.535,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,554,93,R94,,Paste aperture,,4.88,10.115,180.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,555,93,R94,,Paste aperture,,5.57,10.115,180.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,556,93,R94,1,Surface mount,'+12V,5.545,10.115,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,557,93,R94,2,Surface mount,GND,4.905,10.115,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+site-ldo,V5 proposal,558,94,RN1,1,Surface mount,M_LOW,14.615,16.125,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.5,0.4,0,0,,No,No
+site-ldo,V5 proposal,559,94,RN1,2,Surface mount,M_LOW,14.615,16.625,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.5,0.3,0,0,,No,No
+site-ldo,V5 proposal,560,94,RN1,3,Surface mount,M_LOW,14.615,17.125,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.5,0.3,0,0,,No,No
+site-ldo,V5 proposal,561,94,RN1,4,Surface mount,M_LOW,14.615,17.625,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.5,0.4,0,0,,No,No
+site-ldo,V5 proposal,562,94,RN1,5,Surface mount,REF_VDD,15.615,17.625,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.5,0.4,0,0,,No,No
+site-ldo,V5 proposal,563,94,RN1,6,Surface mount,VDD_FE,15.615,17.125,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.5,0.3,0,0,,No,No
+site-ldo,V5 proposal,564,94,RN1,7,Surface mount,REF_VCM,15.615,16.625,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.5,0.3,0,0,,No,No
+site-ldo,V5 proposal,565,94,RN1,8,Surface mount,VDD_ADC,15.615,16.125,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.5,0.4,0,0,,No,No
+site-ldo,V5 proposal,566,95,RN2,1,Surface mount,M_LOW,14.615,18.375,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.5,0.4,0,0,,No,No
+site-ldo,V5 proposal,567,95,RN2,2,Surface mount,M_LOW,14.615,18.875,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.5,0.3,0,0,,No,No
+site-ldo,V5 proposal,568,95,RN2,3,Surface mount,M_LOW,14.615,19.375,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.5,0.3,0,0,,No,No
+site-ldo,V5 proposal,569,95,RN2,4,Surface mount,M_LOW,14.615,19.875,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.5,0.4,0,0,,No,No
+site-ldo,V5 proposal,570,95,RN2,5,Surface mount,VDD_DRIVER,15.615,19.875,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.5,0.4,0,0,,No,No
+site-ldo,V5 proposal,571,95,RN2,6,Surface mount,DVDD,15.615,19.375,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.5,0.3,0,0,,No,No
+site-ldo,V5 proposal,572,95,RN2,7,Surface mount,REF_VCM,15.615,18.875,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.5,0.3,0,0,,No,No
+site-ldo,V5 proposal,573,95,RN2,8,Surface mount,VDD_CGEN,15.615,18.375,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.5,0.4,0,0,,No,No
+site-ldo,V5 proposal,574,96,TP1,1,Surface mount,VDD_FE,6.965,17.225,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+site-ldo,V5 proposal,575,97,TP10,1,Surface mount,GND,1.115,1.075,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+site-ldo,V5 proposal,576,98,TP11,1,Surface mount,AGND,21.015,0.875,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+site-ldo,V5 proposal,577,99,TP12,1,Surface mount,'+12V,8.965,9.305,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+site-ldo,V5 proposal,578,100,TP2,1,Surface mount,REF_VDD,6.965,18.025,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+site-ldo,V5 proposal,579,101,TP3,1,Surface mount,REF_VCM,6.965,16.325,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+site-ldo,V5 proposal,580,102,TP4,1,Surface mount,VDD_ADC,6.965,15.575,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+site-ldo,V5 proposal,581,103,TP5,1,Surface mount,VDD_DRIVER,6.965,14.775,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+site-ldo,V5 proposal,582,104,TP6,1,Surface mount,DVDD,1.765,16.005,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+site-ldo,V5 proposal,583,105,TP7,1,Surface mount,VDD_CGEN,1.765,18.325,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+site-ldo,V5 proposal,584,106,TP8,1,Surface mount,ALIVE,17.165,7.125,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+site-ldo,V5 proposal,585,107,TP9,1,Surface mount,'+3V3,2.015,1.075,0.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+site-ldo,V5 proposal,586,108,U1,,Paste aperture,,5.055,1.55,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,587,108,U1,,Paste aperture,,5.055,2.74,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,588,108,U1,,Paste aperture,,5.875,1.55,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,589,108,U1,,Paste aperture,,5.875,2.74,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,590,108,U1,1,Surface mount,'+3V3,4.015,1.145,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,591,108,U1,10,Surface mount,VDD_FE,6.915,1.145,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,592,108,U1,11,Surface mount,AGND,5.465,2.145,0.0,Front,F.Cu,Front,,,,Rectangle,1.65,2.38,0,0,,No,No
+site-ldo,V5 proposal,593,108,U1,2,Surface mount,'+3V3,4.015,1.645,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,594,108,U1,3,Surface mount,PWR_EN,4.015,2.145,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,595,108,U1,4,Surface mount,unconnected-(U1-PG-Pad4),4.015,2.645,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,596,108,U1,5,Surface mount,Net-(U1-ILIM),4.015,3.145,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,597,108,U1,6,Surface mount,'+3V3,6.915,3.145,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,598,108,U1,7,Surface mount,Net-(U1-SET),6.915,2.645,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,599,108,U1,8,Surface mount,AGND,6.915,2.145,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,600,108,U1,9,Surface mount,VDD_FE,6.915,1.645,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,601,109,U10,,Paste aperture,,12.33,2.33,0.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,602,109,U10,,Paste aperture,,12.33,3.52,0.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,603,109,U10,,Paste aperture,,13.15,2.33,0.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,604,109,U10,,Paste aperture,,13.15,3.52,0.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,605,109,U10,1,Surface mount,Net-(D7-A),11.29,4.05,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,606,109,U10,10,Surface mount,'-9V,14.19,3.15,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,607,109,U10,11,Surface mount,'-9V,14.19,3.6,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,608,109,U10,12,Surface mount,'-9V,14.19,4.05,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,609,109,U10,13,Surface mount,Net-(D7-A),12.74,2.925,0.0,Back,B.Cu,Back,,,,Rectangle,1.65,2.38,0,0,,No,No
+site-ldo,V5 proposal,610,109,U10,2,Surface mount,Net-(D7-A),11.29,3.6,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,611,109,U10,3,Surface mount,'+9V,11.29,3.15,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,612,109,U10,4,Surface mount,unconnected-(U10-PG-Pad4),11.29,2.7,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,613,109,U10,5,Surface mount,Net-(D7-A),11.29,2.25,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,614,109,U10,6,Surface mount,AGND,11.29,1.8,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,615,109,U10,7,Surface mount,unconnected-(U10-VIOC-Pad7),14.19,1.8,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,616,109,U10,8,Surface mount,Net-(U10-SET),14.19,2.25,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,617,109,U10,9,Surface mount,AGND,14.19,2.7,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,618,110,U11,1,Surface mount,AGND,5.1475,8.725,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-ldo,V5 proposal,619,110,U11,2,Surface mount,AGND,5.1475,9.375,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-ldo,V5 proposal,620,110,U11,3,Surface mount,'+3V3,5.1475,10.025,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-ldo,V5 proposal,621,110,U11,4,Surface mount,'+9V,6.8225,10.025,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-ldo,V5 proposal,622,110,U11,5,Surface mount,VDD10,6.8225,9.375,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-ldo,V5 proposal,623,110,U11,6,Surface mount,Net-(R112-Pad1),6.8225,8.725,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-ldo,V5 proposal,624,111,U12,1,Surface mount,AGND,19.115,7.3575,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-ldo,V5 proposal,625,111,U12,2,Surface mount,'-9V,19.765,7.3575,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-ldo,V5 proposal,626,111,U12,3,Surface mount,'+9V,20.415,7.3575,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-ldo,V5 proposal,627,111,U12,4,Surface mount,VSS10,20.415,5.6825,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-ldo,V5 proposal,628,111,U12,5,Surface mount,'-9V,19.765,5.6825,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-ldo,V5 proposal,629,111,U12,6,Surface mount,Net-(R122-Pad1),19.115,5.6825,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,1.025,0.35,0,0,0.0875,No,No
+site-ldo,V5 proposal,630,112,U2,,Paste aperture,,13.22,2.915,270.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,631,112,U2,,Paste aperture,,13.22,3.735,270.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,632,112,U2,,Paste aperture,,14.41,2.915,270.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,633,112,U2,,Paste aperture,,14.41,3.735,270.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,634,112,U2,1,Surface mount,'+3V3,14.815,1.875,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,635,112,U2,10,Surface mount,REF_VDD,14.815,4.775,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,636,112,U2,11,Surface mount,AGND,13.815,3.325,270.0,Front,F.Cu,Front,,,,Rectangle,1.65,2.38,0,0,,No,No
+site-ldo,V5 proposal,637,112,U2,2,Surface mount,'+3V3,14.315,1.875,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,638,112,U2,3,Surface mount,PWR_EN,13.815,1.875,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,639,112,U2,4,Surface mount,unconnected-(U2-PG-Pad4),13.315,1.875,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,640,112,U2,5,Surface mount,Net-(U2-ILIM),12.815,1.875,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,641,112,U2,6,Surface mount,'+3V3,12.815,4.775,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,642,112,U2,7,Surface mount,Net-(U2-SET),13.315,4.775,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,643,112,U2,8,Surface mount,AGND,13.815,4.775,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,644,112,U2,9,Surface mount,REF_VDD,14.315,4.775,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,645,113,U3,,Paste aperture,,15.17,10.945,270.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,646,113,U3,,Paste aperture,,15.17,11.765,270.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,647,113,U3,,Paste aperture,,16.36,10.945,270.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,648,113,U3,,Paste aperture,,16.36,11.765,270.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,649,113,U3,1,Surface mount,'+3V3,16.765,9.905,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,650,113,U3,10,Surface mount,REF_VCM,16.765,12.805,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,651,113,U3,11,Surface mount,AGND,15.765,11.355,270.0,Front,F.Cu,Front,,,,Rectangle,1.65,2.38,0,0,,No,No
+site-ldo,V5 proposal,652,113,U3,2,Surface mount,'+3V3,16.265,9.905,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,653,113,U3,3,Surface mount,PWR_EN,15.765,9.905,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,654,113,U3,4,Surface mount,unconnected-(U3-PG-Pad4),15.265,9.905,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,655,113,U3,5,Surface mount,Net-(U3-ILIM),14.765,9.905,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,656,113,U3,6,Surface mount,'+3V3,14.765,12.805,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,657,113,U3,7,Surface mount,Net-(U3-SET),15.265,12.805,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,658,113,U3,8,Surface mount,AGND,15.765,12.805,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,659,113,U3,9,Surface mount,REF_VCM,16.265,12.805,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,660,114,U4,,Mask opening,,10.835,15.54,0.0,,,Front,,,,,,,,,,No,No
+site-ldo,V5 proposal,661,114,U4,,Paste aperture,,10.835,15.54,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,662,114,U4,,Mask opening,,10.835,16.19,0.0,,,Front,,,,,,,,,,No,No
+site-ldo,V5 proposal,663,114,U4,,Paste aperture,,10.835,16.19,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,664,114,U4,,Mask opening,,11.695,15.54,0.0,,,Front,,,,,,,,,,No,No
+site-ldo,V5 proposal,665,114,U4,,Paste aperture,,11.695,15.54,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,666,114,U4,,Mask opening,,11.695,16.19,0.0,,,Front,,,,,,,,,,No,No
+site-ldo,V5 proposal,667,114,U4,,Paste aperture,,11.695,16.19,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,668,114,U4,1,Surface mount,VDD_ADC,10.835,15.54,0.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+site-ldo,V5 proposal,669,114,U4,2,Surface mount,AGND,10.835,16.19,0.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+site-ldo,V5 proposal,670,114,U4,3,Surface mount,ALIVE,11.695,16.19,0.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+site-ldo,V5 proposal,671,114,U4,4,Surface mount,Net-(U4-IN),11.695,15.54,0.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+site-ldo,V5 proposal,672,114,U4,5,Surface mount,AGND,11.265,15.865,45.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.58,0.58,0,0,0.145,No,No
+site-ldo,V5 proposal,673,115,U5,,Mask opening,,10.835,9.5,0.0,,,Front,,,,,,,,,,No,No
+site-ldo,V5 proposal,674,115,U5,,Paste aperture,,10.835,9.5,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,675,115,U5,,Mask opening,,10.835,10.15,0.0,,,Front,,,,,,,,,,No,No
+site-ldo,V5 proposal,676,115,U5,,Paste aperture,,10.835,10.15,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,677,115,U5,,Mask opening,,11.695,9.5,0.0,,,Front,,,,,,,,,,No,No
+site-ldo,V5 proposal,678,115,U5,,Paste aperture,,11.695,9.5,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,679,115,U5,,Mask opening,,11.695,10.15,0.0,,,Front,,,,,,,,,,No,No
+site-ldo,V5 proposal,680,115,U5,,Paste aperture,,11.695,10.15,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,681,115,U5,1,Surface mount,VDD_DRIVER,10.835,9.5,0.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+site-ldo,V5 proposal,682,115,U5,2,Surface mount,AGND,10.835,10.15,0.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+site-ldo,V5 proposal,683,115,U5,3,Surface mount,PWR_EN,11.695,10.15,0.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+site-ldo,V5 proposal,684,115,U5,4,Surface mount,Net-(U5-IN),11.695,9.5,0.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+site-ldo,V5 proposal,685,115,U5,5,Surface mount,AGND,11.265,9.825,45.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.58,0.58,0,0,0.145,No,No
+site-ldo,V5 proposal,686,116,U6,,Mask opening,,10.835,12.52,0.0,,,Front,,,,,,,,,,No,No
+site-ldo,V5 proposal,687,116,U6,,Paste aperture,,10.835,12.52,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,688,116,U6,,Mask opening,,10.835,13.17,0.0,,,Front,,,,,,,,,,No,No
+site-ldo,V5 proposal,689,116,U6,,Paste aperture,,10.835,13.17,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,690,116,U6,,Mask opening,,11.695,12.52,0.0,,,Front,,,,,,,,,,No,No
+site-ldo,V5 proposal,691,116,U6,,Paste aperture,,11.695,12.52,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,692,116,U6,,Mask opening,,11.695,13.17,0.0,,,Front,,,,,,,,,,No,No
+site-ldo,V5 proposal,693,116,U6,,Paste aperture,,11.695,13.17,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,694,116,U6,1,Surface mount,DVDD,10.835,12.52,0.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+site-ldo,V5 proposal,695,116,U6,2,Surface mount,GND,10.835,13.17,0.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+site-ldo,V5 proposal,696,116,U6,3,Surface mount,PWR_EN,11.695,13.17,0.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+site-ldo,V5 proposal,697,116,U6,4,Surface mount,Net-(U6-IN),11.695,12.52,0.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+site-ldo,V5 proposal,698,116,U6,5,Surface mount,GND,11.265,12.845,45.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.58,0.58,0,0,0.145,No,No
+site-ldo,V5 proposal,699,117,U7,,Mask opening,,10.835,18.56,0.0,,,Front,,,,,,,,,,No,No
+site-ldo,V5 proposal,700,117,U7,,Paste aperture,,10.835,18.56,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,701,117,U7,,Mask opening,,10.835,19.21,0.0,,,Front,,,,,,,,,,No,No
+site-ldo,V5 proposal,702,117,U7,,Paste aperture,,10.835,19.21,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,703,117,U7,,Mask opening,,11.695,18.56,0.0,,,Front,,,,,,,,,,No,No
+site-ldo,V5 proposal,704,117,U7,,Paste aperture,,11.695,18.56,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,705,117,U7,,Mask opening,,11.695,19.21,0.0,,,Front,,,,,,,,,,No,No
+site-ldo,V5 proposal,706,117,U7,,Paste aperture,,11.695,19.21,0.0,,,,Front,,,,,,,,,No,No
+site-ldo,V5 proposal,707,117,U7,1,Surface mount,VDD_CGEN,10.835,18.56,0.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+site-ldo,V5 proposal,708,117,U7,2,Surface mount,AGND,10.835,19.21,0.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+site-ldo,V5 proposal,709,117,U7,3,Surface mount,PWR_EN,11.695,19.21,0.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+site-ldo,V5 proposal,710,117,U7,4,Surface mount,Net-(U7-IN),11.695,18.56,0.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+site-ldo,V5 proposal,711,117,U7,5,Surface mount,AGND,11.265,18.885,45.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.58,0.58,0,0,0.145,No,No
+site-ldo,V5 proposal,712,118,U8,1,Surface mount,Net-(U8-SW),4.065,6.6375,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+site-ldo,V5 proposal,713,118,U8,2,Surface mount,GND,5.015,6.6375,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+site-ldo,V5 proposal,714,118,U8,3,Surface mount,'+3V3,5.965,6.6375,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+site-ldo,V5 proposal,715,118,U8,4,Surface mount,STIM_PWR_EN,5.965,8.9125,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+site-ldo,V5 proposal,716,118,U8,5,Surface mount,'+12V,5.015,8.9125,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+site-ldo,V5 proposal,717,118,U8,6,Surface mount,'+3V3,4.065,8.9125,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.325,0.6,0,0,0.15,No,No
+site-ldo,V5 proposal,718,119,U9,,Paste aperture,,10.83,7.68,0.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,719,119,U9,,Paste aperture,,10.83,8.87,0.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,720,119,U9,,Paste aperture,,11.65,7.68,0.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,721,119,U9,,Paste aperture,,11.65,8.87,0.0,,,,Back,,,,,,,,,No,No
+site-ldo,V5 proposal,722,119,U9,1,Surface mount,'+12V,9.79,9.275,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,723,119,U9,10,Surface mount,'+9V,12.69,9.275,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,724,119,U9,11,Surface mount,AGND,11.24,8.275,0.0,Back,B.Cu,Back,,,,Rectangle,1.65,2.38,0,0,,No,No
+site-ldo,V5 proposal,725,119,U9,2,Surface mount,'+12V,9.79,8.775,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,726,119,U9,3,Surface mount,Net-(U9-EN{slash}UV),9.79,8.275,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,727,119,U9,4,Surface mount,unconnected-(U9-PG-Pad4),9.79,7.775,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,728,119,U9,5,Surface mount,Net-(U9-ILIM),9.79,7.275,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,729,119,U9,6,Surface mount,'+12V,12.69,7.275,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,730,119,U9,7,Surface mount,Net-(U9-SET),12.69,7.775,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,731,119,U9,8,Surface mount,AGND,12.69,8.275,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+site-ldo,V5 proposal,732,119,U9,9,Surface mount,'+9V,12.69,8.775,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No

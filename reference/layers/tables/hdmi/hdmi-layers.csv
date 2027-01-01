@@ -1,0 +1,17 @@
+﻿Board,Revision,Order,Layer,Layer name,Ply,Kind,Type,Material,Thickness mm,Front depth mm,Back depth mm,Relative permittivity,Loss tangent,Copper pad lands,Via lands,Track segments,Filled zone layers,Copper graphics
+hdmi,V48,1,F.Mask,Top Solder,,mask,Top Solder Mask,,0.01,0,0.01,,,,,,,
+hdmi,V48,2,F.Cu,L1-Top,,copper,copper,,0.035,0.01,0.045,,,1093,1051,1428,9,11
+hdmi,V48,3,dielectric 1,,1,dielectric,prepreg,2116,0.127,0.045,0.172,4.16,0.02,,,,,
+hdmi,V48,4,dielectric 1,,2,dielectric,prepreg,2313,0.0964,0.172,0.2684,4.05,0.0,,,,,
+hdmi,V48,5,In1.Cu,L2-GND,,copper,copper,,0.0152,0.2684,0.2836,,,168,1051,0,1,0
+hdmi,V48,6,dielectric 2,,,dielectric,core,FR4 core,0.3,0.2836,0.5836,4.6,0.02,,,,,
+hdmi,V48,7,In2.Cu,L3-Signal,,copper,copper,,0.0152,0.5836,0.5988,,,167,1051,906,0,0
+hdmi,V48,8,dielectric 3,,1,dielectric,prepreg,7628,0.2084,0.5988,0.8072,4.4,0.02,,,,,
+hdmi,V48,9,dielectric 3,,2,dielectric,prepreg,7628,0.2084,0.8072,1.0156,4.4,0.0,,,,,
+hdmi,V48,10,In3.Cu,L4-Power,,copper,copper,,0.0152,1.0156,1.0308,,,168,1051,0,13,0
+hdmi,V48,11,dielectric 4,,,dielectric,core,FR4 core,0.3,1.0308,1.3308,4.6,0.02,,,,,
+hdmi,V48,12,In4.Cu,L5-GND,,copper,copper,,0.0152,1.3308,1.346,,,168,1051,0,3,0
+hdmi,V48,13,dielectric 5,,1,dielectric,prepreg,2313,0.0964,1.346,1.4424,4.05,0.02,,,,,
+hdmi,V48,14,dielectric 5,,2,dielectric,prepreg,2116,0.127,1.4424,1.5694,4.16,0.0,,,,,
+hdmi,V48,15,B.Cu,L6-Bottom,,copper,copper,,0.035,1.5694,1.6044,,,877,1051,1690,3,0
+hdmi,V48,16,B.Mask,Solder Side,,mask,Bottom Solder Mask,,0.01,1.6044,1.6144,,,,,,,

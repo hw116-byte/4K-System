@@ -1,0 +1,592 @@
+﻿Board,Revision,Net,Footprints with copper pads,Copper pads,Vias,Track segments,Zone layers,Zone layers with fill,Copper graphics,Copper layers with geometry
+hdmi,V48,'+1.2V_DDR,3,3,3,11,0,0,1,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,'+1.8V,7,7,4,23,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,'+3.3V,39,58,83,130,2,2,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,'+3.3V_PCIE_C,3,5,2,13,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,'+3.3VAUX_PCIE,4,4,0,7,0,0,0,F.Cu
+hdmi,V48,'+3.3VAUX_PCIE_C,4,4,0,11,0,0,0,F.Cu
+hdmi,V48,'+VDCIN,13,21,50,26,4,4,2,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,/+12V_PCIE_C,2,6,1,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,/+VDCIN_RAW,4,6,2,10,1,1,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,/+VDCIN_SW_CTL,2,2,0,4,0,0,0,F.Cu
+hdmi,V48,/+VDCIN_SW_GATE,5,5,2,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,/FE_5V_OVP_FLT_N,3,3,0,5,0,0,0,B.Cu
+hdmi,V48,/FE_5V_OVP_GATE,2,2,0,3,0,0,0,B.Cu
+hdmi,V48,/FE_5V_OVP_OV,3,3,0,4,0,0,0,B.Cu
+hdmi,V48,/FE_5V_OVP_SHDN_N,2,2,0,2,0,0,0,B.Cu
+hdmi,V48,/FE_5V_OVP_UV,3,3,0,3,0,0,0,B.Cu
+hdmi,V48,/FTDI3V3_PHY,4,4,3,20,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,/FTDI3V3_PLL,4,4,3,13,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,/FTDI5V_FILTERED,4,4,2,13,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,/FTDI_EECLK,3,3,3,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,/FTDI_EECS,3,3,4,25,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,/FTDI_EEDATA,3,3,2,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,/HOST_TDO_DRV,2,2,1,7,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,/PCIE_PERST_B_3V3,3,3,1,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,/PCIE_PERST_B_VIO,3,3,0,4,0,0,0,F.Cu
+hdmi,V48,/PCIE_PRSNT1_B,2,2,2,9,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,/PCIE_REFCLKN_C,2,2,0,3,0,0,0,B.Cu
+hdmi,V48,/PCIE_REFCLKP_C,2,2,0,3,0,0,0,B.Cu
+hdmi,V48,/PCIE_RX0N_C,2,2,0,1,0,0,0,B.Cu
+hdmi,V48,/PCIE_RX0P_C,2,2,0,1,0,0,0,B.Cu
+hdmi,V48,/PCIE_RX1N_C,2,2,0,1,0,0,0,B.Cu
+hdmi,V48,/PCIE_RX1P_C,2,2,0,1,0,0,0,B.Cu
+hdmi,V48,/PCIE_RX2N_C,2,2,0,1,0,0,0,B.Cu
+hdmi,V48,/PCIE_RX2P_C,2,2,0,1,0,0,0,B.Cu
+hdmi,V48,/PCIE_RX3N_C,2,2,0,1,0,0,0,B.Cu
+hdmi,V48,/PCIE_RX3P_C,2,2,0,1,0,0,0,B.Cu
+hdmi,V48,/PCIE_SMCLK_3V3,3,3,0,5,0,0,0,F.Cu
+hdmi,V48,/PCIE_SMCLK_VIO,4,4,2,13,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,/PCIE_SMDAT_3V3,3,3,0,5,0,0,0,F.Cu
+hdmi,V48,/PCIE_SMDAT_VIO,4,4,2,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,/PCIE_WAKE_B_3V3,3,3,2,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,/PCIE_WAKE_B_VIO,4,4,0,7,0,0,0,F.Cu
+hdmi,V48,/VIO_PG,5,5,2,7,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L10N,3,4,3,21,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L10P,3,4,3,20,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L11N_GC,3,4,3,22,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L11P_GC,3,4,3,21,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L12N_GC,2,2,0,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L12P_GC,2,2,0,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L13N_GC,3,4,3,22,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L13P_GC,3,4,3,21,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L14N_GC,2,2,0,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L14P_GC,2,2,0,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L15N,3,4,2,15,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L15P,3,4,2,15,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L16N,3,4,4,20,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L16P,3,4,4,21,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L17N,2,2,2,3,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L17P,2,2,2,3,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L18N,3,4,4,28,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L18P,3,4,4,26,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L19N,3,4,3,23,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L19P,3,4,3,22,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L1N,3,4,3,23,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L1P,3,4,3,22,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L20N,2,2,2,3,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L20P,2,2,0,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L21N,3,4,2,18,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L21P,3,4,2,18,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L22N,3,4,4,24,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L22P,3,4,4,24,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L23N,3,4,3,19,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L23P,3,4,3,19,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L24N,3,4,3,19,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L24P,3,4,3,18,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L2N,3,4,2,18,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L2P,3,4,2,18,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L3N,3,4,2,19,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L3P,3,4,2,19,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L4N,3,4,2,18,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L4P,3,4,2,18,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L5N,3,4,2,17,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L5P,3,4,2,17,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L6N,3,4,3,20,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L6P,3,4,3,19,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L7N,3,4,2,15,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L7P,3,4,2,15,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L8N,3,4,4,24,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L8P,3,4,4,23,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L9N,3,4,2,18,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_L9P,3,4,2,18,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_T0U_N12,2,2,0,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_T1U_N12,2,2,0,9,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_T2U_N12,2,2,0,9,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B64_T3U_N12,2,2,0,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B67_T3U_N12,2,2,2,3,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B84_L10N,2,2,0,7,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B84_L10P,2,2,0,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B84_L11N,2,2,0,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B84_L11P,2,2,0,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B84_L12N,2,2,1,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B84_L12P,2,2,1,9,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B84_L1N,2,2,0,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B84_L1P,2,2,0,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B84_L2N,2,2,0,9,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B84_L2P,2,2,0,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B84_L3N,2,2,0,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B84_L3P,2,2,0,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B84_L4N,2,2,0,9,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B84_L4P,2,2,0,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B84_L5N_HDGC,2,2,0,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B84_L5P_HDGC,2,2,0,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B84_L6N_HDGC,2,2,0,9,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B84_L6P_HDGC,2,2,0,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B84_L7N_HDGC,2,2,0,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B84_L7P_HDGC,2,2,0,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B84_L8N_HDGC,2,2,0,9,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B84_L8P_HDGC,2,2,0,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B84_L9N,2,2,0,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B84_L9P,2,2,0,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B86_L10N,2,2,0,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B86_L10P,2,2,0,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B86_L11N,2,2,1,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B86_L11P,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B86_L12N,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B86_L12P,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B86_L1N,2,2,0,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B86_L1P,2,2,0,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B86_L2N,2,2,0,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B86_L2P,2,2,0,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B86_L3N,2,2,0,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B86_L3P,2,2,0,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B86_L4N,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B86_L4P,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B86_L5N_HDGC,2,2,0,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B86_L5P_HDGC,2,2,0,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B86_L6N_HDGC,2,2,0,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B86_L6P_HDGC,2,2,0,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B86_L7N_HDGC,2,2,0,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B86_L7P_HDGC,2,2,0,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B86_L8N_HDGC,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B86_L8P_HDGC,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B86_L9N,2,2,0,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B86_L9P,2,2,0,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B87_L10N,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B87_L10P,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B87_L11N,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B87_L11P,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B87_L12N,2,2,0,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B87_L12P,2,2,0,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B87_L1N,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B87_L1P,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B87_L2N,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B87_L2P,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B87_L3N,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B87_L3P,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B87_L4N,2,2,0,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B87_L4P,2,2,0,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B87_L5N_HDGC,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B87_L5P_HDGC,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B87_L6N_HDGC,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B87_L6P_HDGC,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B87_L7N_HDGC,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B87_L7P_HDGC,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B87_L8N_HDGC,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B87_L8P_HDGC,2,2,1,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B87_L9N,2,2,1,9,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,B87_L9P,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,DGND,176,365,393,335,7,7,8,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,DRIVE_ENABLE,5,5,2,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,FE_5V,29,31,71,44,3,3,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,FE_5V_RAW,14,19,29,25,4,4,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,FTDI3V3,18,21,12,64,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,GNDADC,1,2,0,1,0,0,0,F.Cu
+hdmi,V48,HDMI1_JTAG_TCK,2,2,1,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI1_JTAG_TDI,2,2,1,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI1_JTAG_TDO,2,2,1,3,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI1_JTAG_TMS,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI1_VREF,2,2,2,3,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI2_JTAG_TCK,2,2,1,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI2_JTAG_TDI,2,2,1,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI2_JTAG_TDO,2,2,1,3,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI2_JTAG_TMS,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI2_VREF,2,2,1,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI3_JTAG_TCK,2,2,1,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI3_JTAG_TDI,2,2,1,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI3_JTAG_TDO,2,2,1,3,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI3_JTAG_TMS,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI3_VREF,2,2,1,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI4_JTAG_TCK,2,2,1,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI4_JTAG_TDI,2,2,1,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI4_JTAG_TDO,2,2,1,3,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI4_JTAG_TMS,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI4_VREF,2,2,1,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI5_JTAG_TCK,2,2,1,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI5_JTAG_TDI,2,2,1,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI5_JTAG_TDO,2,2,1,3,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI5_JTAG_TMS,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI5_VREF,2,2,1,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI6_JTAG_TCK,2,2,1,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI6_JTAG_TDI,2,2,1,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI6_JTAG_TDO,2,2,1,3,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI6_JTAG_TMS,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI6_VREF,2,2,1,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI7_JTAG_TCK,2,2,1,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI7_JTAG_TDI,2,2,1,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI7_JTAG_TDO,2,2,1,3,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI7_JTAG_TMS,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI7_VREF,2,2,1,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI8_JTAG_TCK,2,2,1,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI8_JTAG_TDI,2,2,1,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI8_JTAG_TDO,2,2,1,3,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI8_JTAG_TMS,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HDMI8_VREF,2,2,1,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HOST_TCK,3,3,3,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HOST_TDI,2,2,1,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HOST_TDO,4,4,1,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,HOST_TMS,2,2,3,7,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,JTAG_TCK,2,2,2,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,JTAG_TCK_1V8,11,11,4,67,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,JTAG_TDI,2,2,1,7,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,JTAG_TDI_1V8,11,11,4,63,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,JTAG_TDO,2,2,1,3,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,JTAG_TDO_1V8,11,11,5,66,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,JTAG_TMS,2,2,1,7,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,JTAG_TMS_1V8,11,11,6,63,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,MASTER,3,3,3,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,MGT_REFCLK1N_225_C,2,2,1,9,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,MGT_REFCLK1P_225_C,2,2,1,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,MGT_RXN0_224,3,4,0,13,0,0,0,F.Cu
+hdmi,V48,MGT_RXN0_225,2,2,2,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,MGT_RXN0_226,3,4,0,11,0,0,0,F.Cu
+hdmi,V48,MGT_RXN1_224,3,4,0,9,0,0,0,F.Cu
+hdmi,V48,MGT_RXN1_225,2,2,2,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,MGT_RXN1_226,3,4,0,9,0,0,0,F.Cu
+hdmi,V48,MGT_RXN2_224,3,4,0,9,0,0,0,F.Cu
+hdmi,V48,MGT_RXN2_225,2,2,2,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,MGT_RXN2_226,3,4,0,9,0,0,0,F.Cu
+hdmi,V48,MGT_RXN3_224,3,4,0,9,0,0,0,F.Cu
+hdmi,V48,MGT_RXN3_225,2,2,2,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,MGT_RXN3_226,3,4,0,13,0,0,0,F.Cu
+hdmi,V48,MGT_RXP0_224,3,4,0,13,0,0,0,F.Cu
+hdmi,V48,MGT_RXP0_225,2,2,2,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,MGT_RXP0_226,3,4,0,11,0,0,0,F.Cu
+hdmi,V48,MGT_RXP1_224,3,4,0,9,0,0,0,F.Cu
+hdmi,V48,MGT_RXP1_225,2,2,2,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,MGT_RXP1_226,3,4,0,9,0,0,0,F.Cu
+hdmi,V48,MGT_RXP2_224,3,4,0,9,0,0,0,F.Cu
+hdmi,V48,MGT_RXP2_225,2,2,2,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,MGT_RXP2_226,3,4,0,9,0,0,0,F.Cu
+hdmi,V48,MGT_RXP3_224,3,4,0,9,0,0,0,F.Cu
+hdmi,V48,MGT_RXP3_225,2,2,2,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,MGT_RXP3_226,3,4,0,13,0,0,0,F.Cu
+hdmi,V48,MGT_TXN0_225,2,2,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,MGT_TXN1_225,2,2,1,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,MGT_TXN2_225,2,2,1,11,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,MGT_TXN3_225,2,2,1,18,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,MGT_TXP0_225,2,2,1,19,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,MGT_TXP1_225,2,2,1,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,MGT_TXP2_225,2,2,1,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,MGT_TXP3_225,2,2,1,15,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,Net-(C502-Pad1),3,6,1,10,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,Net-(D701-A),2,2,0,4,0,0,0,B.Cu
+hdmi,V48,Net-(D701-K),2,2,0,2,0,0,0,B.Cu
+hdmi,V48,Net-(D702-A),2,2,0,5,0,0,0,B.Cu
+hdmi,V48,Net-(D702-K),2,2,0,4,0,0,0,B.Cu
+hdmi,V48,Net-(D703-A),2,2,0,5,0,0,0,B.Cu
+hdmi,V48,Net-(D703-K),2,2,0,5,0,0,0,B.Cu
+hdmi,V48,Net-(D704-A),2,2,0,5,0,0,0,B.Cu
+hdmi,V48,Net-(D704-K),2,2,0,6,0,0,0,B.Cu
+hdmi,V48,Net-(D705-A),2,2,0,5,0,0,0,B.Cu
+hdmi,V48,Net-(D705-K),2,2,0,6,0,0,0,B.Cu
+hdmi,V48,Net-(D706-A),2,2,0,5,0,0,0,B.Cu
+hdmi,V48,Net-(D706-K),2,2,0,6,0,0,0,B.Cu
+hdmi,V48,Net-(D707-A),2,2,0,6,0,0,0,B.Cu
+hdmi,V48,Net-(D707-K),2,2,0,6,0,0,0,B.Cu
+hdmi,V48,Net-(D708-A),2,2,0,7,0,0,0,B.Cu
+hdmi,V48,Net-(D708-K),2,2,0,6,0,0,0,B.Cu
+hdmi,V48,Net-(J500-CC1),2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,Net-(J500-CC2),2,2,1,7,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,Net-(J6-PRSNT2#-PadB31),2,2,0,2,0,0,0,F.Cu
+hdmi,V48,Net-(MC3-MGT_RXN0_224),2,2,0,3,0,0,0,F.Cu
+hdmi,V48,Net-(MC3-MGT_RXN0_226),2,2,0,3,0,0,0,F.Cu
+hdmi,V48,Net-(MC3-MGT_RXN1_224),2,2,0,3,0,0,0,F.Cu
+hdmi,V48,Net-(MC3-MGT_RXN1_226),2,2,0,3,0,0,0,F.Cu
+hdmi,V48,Net-(MC3-MGT_RXN2_224),2,2,0,3,0,0,0,F.Cu
+hdmi,V48,Net-(MC3-MGT_RXN2_226),2,2,0,3,0,0,0,F.Cu
+hdmi,V48,Net-(MC3-MGT_RXN3_224),2,2,0,3,0,0,0,F.Cu
+hdmi,V48,Net-(MC3-MGT_RXN3_226),2,2,0,3,0,0,0,F.Cu
+hdmi,V48,Net-(MC3-MGT_RXP0_224),2,2,0,3,0,0,0,F.Cu
+hdmi,V48,Net-(MC3-MGT_RXP0_226),2,2,0,3,0,0,0,F.Cu
+hdmi,V48,Net-(MC3-MGT_RXP1_224),2,2,0,3,0,0,0,F.Cu
+hdmi,V48,Net-(MC3-MGT_RXP1_226),2,2,0,3,0,0,0,F.Cu
+hdmi,V48,Net-(MC3-MGT_RXP2_224),2,2,0,3,0,0,0,F.Cu
+hdmi,V48,Net-(MC3-MGT_RXP2_226),2,2,0,3,0,0,0,F.Cu
+hdmi,V48,Net-(MC3-MGT_RXP3_224),2,2,0,3,0,0,0,F.Cu
+hdmi,V48,Net-(MC3-MGT_RXP3_226),2,2,0,3,0,0,0,F.Cu
+hdmi,V48,Net-(Q1A-D1),2,3,0,4,0,0,0,F.Cu
+hdmi,V48,Net-(TP21-PIN),3,3,0,5,0,0,0,F.Cu
+hdmi,V48,Net-(U2-EN),3,4,0,3,0,0,0,F.Cu
+hdmi,V48,Net-(U4-Vcca),3,3,0,9,0,0,0,F.Cu
+hdmi,V48,Net-(U5-ILIM),2,2,0,1,0,0,0,F.Cu
+hdmi,V48,Net-(U501-OSCI),3,3,0,9,0,0,0,F.Cu
+hdmi,V48,Net-(U501-OSCO),3,3,0,6,0,0,0,F.Cu
+hdmi,V48,Net-(U501-REF),2,2,2,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,Net-(U501-VCCA),2,2,1,2,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,Net-(U501-VCORE),2,2,1,1,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,Net-(U501-~{RESET}),3,3,1,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,Net-(U505-DO),3,3,1,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,Net-(U6-EN),3,4,0,3,0,0,0,F.Cu
+hdmi,V48,Net-(U602-B1Y_TCK),2,2,2,3,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,Net-(U602-B2Y_TDI),2,2,2,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,Net-(U602-B3Y_TMS),2,2,0,8,0,0,0,B.Cu
+hdmi,V48,Net-(U603-INA+),3,3,0,3,0,0,0,B.Cu
+hdmi,V48,Net-(U603-INB-),3,3,0,4,0,0,0,B.Cu
+hdmi,V48,Net-(U610-NO2),2,2,2,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,Net-(U611-NO3),2,2,0,3,0,0,0,B.Cu
+hdmi,V48,Net-(U611-NO4),2,2,0,5,0,0,0,B.Cu
+hdmi,V48,Net-(U611-NO5),2,2,0,3,0,0,0,B.Cu
+hdmi,V48,Net-(U611-NO6),2,2,0,3,0,0,0,B.Cu
+hdmi,V48,Net-(U612-NO3),2,2,0,2,0,0,0,B.Cu
+hdmi,V48,Net-(U612-NO4),2,2,0,3,0,0,0,B.Cu
+hdmi,V48,Net-(U612-NO5),2,2,0,4,0,0,0,B.Cu
+hdmi,V48,Net-(U612-NO6),2,2,0,2,0,0,0,B.Cu
+hdmi,V48,Net-(U613-NO3),2,2,0,2,0,0,0,B.Cu
+hdmi,V48,Net-(U613-NO4),2,2,0,3,0,0,0,B.Cu
+hdmi,V48,Net-(U613-NO5),2,2,0,4,0,0,0,B.Cu
+hdmi,V48,Net-(U613-NO6),2,2,0,2,0,0,0,B.Cu
+hdmi,V48,Net-(U614-NO3),2,2,0,2,0,0,0,B.Cu
+hdmi,V48,Net-(U614-NO4),2,2,0,3,0,0,0,B.Cu
+hdmi,V48,Net-(U614-NO5),2,2,0,4,0,0,0,B.Cu
+hdmi,V48,Net-(U614-NO6),2,2,0,2,0,0,0,B.Cu
+hdmi,V48,Net-(U615-NO3),2,2,0,2,0,0,0,B.Cu
+hdmi,V48,Net-(U615-NO4),2,2,0,3,0,0,0,B.Cu
+hdmi,V48,Net-(U615-NO5),2,2,0,4,0,0,0,B.Cu
+hdmi,V48,Net-(U615-NO6),2,2,0,2,0,0,0,B.Cu
+hdmi,V48,Net-(U616-NO3),2,2,0,2,0,0,0,B.Cu
+hdmi,V48,Net-(U616-NO4),2,2,0,3,0,0,0,B.Cu
+hdmi,V48,Net-(U616-NO5),2,2,0,4,0,0,0,B.Cu
+hdmi,V48,Net-(U616-NO6),2,2,0,2,0,0,0,B.Cu
+hdmi,V48,Net-(U617-NO3),2,2,0,2,0,0,0,B.Cu
+hdmi,V48,Net-(U617-NO4),2,2,0,3,0,0,0,B.Cu
+hdmi,V48,Net-(U617-NO5),2,2,0,4,0,0,0,B.Cu
+hdmi,V48,Net-(U617-NO6),2,2,0,2,0,0,0,B.Cu
+hdmi,V48,Net-(U618-NO3),2,2,0,2,0,0,0,B.Cu
+hdmi,V48,Net-(U618-NO4),2,2,0,3,0,0,0,B.Cu
+hdmi,V48,Net-(U618-NO5),2,2,0,4,0,0,0,B.Cu
+hdmi,V48,Net-(U618-NO6),2,2,0,2,0,0,0,B.Cu
+hdmi,V48,Net-(U700-CBOOT),1,2,0,1,0,0,0,F.Cu
+hdmi,V48,Net-(U700-FB),4,4,0,5,0,0,0,F.Cu
+hdmi,V48,Net-(U700-RT),2,2,0,4,0,0,0,F.Cu
+hdmi,V48,Net-(U701-ILIM),2,2,0,5,0,0,0,B.Cu
+hdmi,V48,Net-(U702-ILIM),2,2,0,4,0,0,0,B.Cu
+hdmi,V48,Net-(U703-ILIM),2,2,0,4,0,0,0,B.Cu
+hdmi,V48,Net-(U704-ILIM),2,2,0,4,0,0,0,B.Cu
+hdmi,V48,Net-(U705-ILIM),2,2,0,4,0,0,0,B.Cu
+hdmi,V48,Net-(U706-ILIM),2,2,0,4,0,0,0,B.Cu
+hdmi,V48,Net-(U707-ILIM),2,2,0,4,0,0,0,B.Cu
+hdmi,V48,Net-(U708-ILIM),2,2,0,4,0,0,0,B.Cu
+hdmi,V48,Net-(U809-IO1),1,2,0,1,0,0,0,F.Cu
+hdmi,V48,Net-(U809-IO2),1,2,0,1,0,0,0,F.Cu
+hdmi,V48,Net-(U810-IO1),1,2,0,1,0,0,0,F.Cu
+hdmi,V48,Net-(U810-IO2),1,2,0,1,0,0,0,F.Cu
+hdmi,V48,Net-(U815-IO1),1,2,0,1,0,0,0,F.Cu
+hdmi,V48,Net-(U815-IO2),1,2,0,1,0,0,0,F.Cu
+hdmi,V48,Net-(U816-IO1),1,2,0,1,0,0,0,F.Cu
+hdmi,V48,Net-(U816-IO2),1,2,0,1,0,0,0,F.Cu
+hdmi,V48,PORT1_5V,4,4,4,17,1,1,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,PORT2_5V,4,4,4,12,1,1,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,PORT3_5V,4,4,4,13,1,1,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,PORT4_5V,4,4,4,13,1,1,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,PORT5_5V,4,4,4,13,1,1,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,PORT6_5V,4,4,4,13,1,1,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,PORT7_5V,4,4,4,13,1,1,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,PORT8_5V,4,4,4,12,1,1,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,PORT_ENABLE,11,11,7,41,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,ROTARY_COMMON,2,2,1,4,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,SEL_0,3,3,2,17,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,SEL_1,3,3,5,28,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,SEL_2,3,3,4,20,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,SEL_3,3,3,4,20,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,SEL_4,3,3,4,17,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,SEL_5,3,3,4,18,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,SEL_6,3,3,4,19,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,SEL_7,3,3,5,17,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,SEL_8,3,3,3,18,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,unconnected-(J500-SBU1-PadA8),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(J500-SBU2-PadB8),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(J6-JTAG1_TRST#-PadB9),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(J6-JTAG2_TCK-PadA5),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(J6-JTAG3_TDI-PadA6),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(J6-JTAG4_TDO-PadA7),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(J6-JTAG5_TMS-PadA8),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(J6-PERn4-PadA36),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(J6-PERn5-PadA40),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(J6-PERn6-PadA44),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(J6-PERn7-PadA48),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(J6-PERp4-PadA35),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(J6-PERp5-PadA39),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(J6-PERp6-PadA43),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(J6-PERp7-PadA47),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(J6-PETn4-PadB34),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(J6-PETn5-PadB38),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(J6-PETn6-PadB42),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(J6-PETn7-PadB46),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(J6-PETp4-PadB33),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(J6-PETp5-PadB37),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(J6-PETp6-PadB41),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(J6-PETp7-PadB45),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(J6-PRSNT2#-PadB17),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(J6-PRSNT2#-PadB48),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(J6-RSVD-PadA19),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(J6-RSVD-PadA32),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(J6-RSVD-PadA33),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(J6-RSVD-PadB12),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(J6-RSVD-PadB30),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(J610-SYNC_N-Pad14),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(J610-SYNC_P-Pad12),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(J611-SYNC_N-Pad14),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(J611-SYNC_P-Pad12),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(J616-SYNC_N-Pad14),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(J616-SYNC_P-Pad12),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(J617-SYNC_N-Pad14),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(J617-SYNC_P-Pad12),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(J930-SENSE-Pad3),1,1,0,0,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,unconnected-(MC2-VCCADC-Pad75),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC2-XADC_VN_C-Pad80),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC2-XADC_VP_C-Pad78),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-B67_L13N_GC-Pad71),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-B67_L13P_GC-Pad69),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-B67_L14N_GC-Pad60),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-B67_L14P_GC-Pad58),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-B67_L15N-Pad59),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-B67_L15P-Pad57),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-B67_L16N-Pad68),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-B67_L16P-Pad66),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-B67_L17N-Pad64),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-B67_L17P-Pad62),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-B67_L18N-Pad67),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-B67_L18P-Pad65),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-B67_L19N-Pad76),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-B67_L19P-Pad74),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-B67_L20N-Pad39),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-B67_L20P-Pad37),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-B67_L21N-Pad75),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-B67_L21P-Pad73),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-B67_L22N-Pad63),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-B67_L22P-Pad61),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-B67_L23N-Pad79),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-B67_L23P-Pad77),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-B67_L24N-Pad72),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-B67_L24P-Pad70),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-MGT_REFCLK0N_224_C-Pad20),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-MGT_REFCLK0N_226_C-Pad40),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-MGT_REFCLK0P_224_C-Pad18),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-MGT_REFCLK0P_226_C-Pad38),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-MGT_TXN0_224-Pad4),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-MGT_TXN0_226-Pad44),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-MGT_TXN1_224-Pad8),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-MGT_TXN1_226-Pad48),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-MGT_TXN2_224-Pad12),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-MGT_TXN2_226-Pad52),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-MGT_TXN3_224-Pad16),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-MGT_TXN3_226-Pad56),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-MGT_TXP0_224-Pad2),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-MGT_TXP0_226-Pad42),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-MGT_TXP1_224-Pad6),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-MGT_TXP1_226-Pad46),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-MGT_TXP2_224-Pad10),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-MGT_TXP2_226-Pad50),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-MGT_TXP3_224-Pad14),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(MC3-MGT_TXP3_226-Pad54),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(SW1-C-Pad3),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(SW601-OFF_OPEN-Pad3),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(U501-ACBUS0_{slash}_GPIOH0-Pad21),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(U501-ACBUS1_{slash}_GPIOH1-Pad25),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(U501-ACBUS2_{slash}_GPIOH2-Pad26),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(U501-ACBUS3_{slash}_GPIOH3-Pad27),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(U501-ACBUS4_{slash}_GPIOH4-Pad28),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(U501-ACBUS5_{slash}_GPIOH5-Pad29),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(U501-ACBUS6_{slash}_GPIOH6-Pad30),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(U501-ACBUS7_{slash}_GPIOH7-Pad31),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(U501-ACBUS8-Pad32),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(U501-ACBUS9-Pad33),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(U501-ADBUS4_{slash}_GPIOL0-Pad17),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(U501-ADBUS5_{slash}_GPIOL1-Pad18),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(U501-ADBUS6_{slash}_GPIOL2-Pad19),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(U501-ADBUS7_{slash}_GPIOL3-Pad20),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(U505-NC-Pad6),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(U505-NC-Pad7),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(U6-SDA1-Pad4),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(U6-SDA2-Pad5),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(U602-NC-Pad6),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U602-NC-Pad9),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U605-CT-Pad4),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U610-COM1_UNUSED-Pad4),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U610-DEVICE_NC-Pad3),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U610-NC1_OPEN-Pad2),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U610-NC2_OPEN-Pad1),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U610-NC3_OPEN-Pad23),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U610-NC4_OPEN-Pad21),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U610-NC5_OPEN-Pad19),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U610-NC6_UNUSED-Pad22),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U610-NO1_UNUSED-Pad11),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U611-COM1_UNUSED-Pad4),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U611-DEVICE_NC-Pad3),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U611-NC1_OPEN-Pad2),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U611-NC2_OPEN-Pad1),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U611-NC3_OPEN-Pad23),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U611-NC4_OPEN-Pad21),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U611-NC5_OPEN-Pad19),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U611-NC6_UNUSED-Pad22),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U611-NO1_UNUSED-Pad11),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U612-COM1_UNUSED-Pad4),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U612-DEVICE_NC-Pad3),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U612-NC1_OPEN-Pad2),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U612-NC2_OPEN-Pad1),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U612-NC3_OPEN-Pad23),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U612-NC4_OPEN-Pad21),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U612-NC5_OPEN-Pad19),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U612-NC6_UNUSED-Pad22),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U612-NO1_UNUSED-Pad11),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U613-COM1_UNUSED-Pad4),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U613-DEVICE_NC-Pad3),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U613-NC1_OPEN-Pad2),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U613-NC2_OPEN-Pad1),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U613-NC3_OPEN-Pad23),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U613-NC4_OPEN-Pad21),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U613-NC5_OPEN-Pad19),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U613-NC6_UNUSED-Pad22),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U613-NO1_UNUSED-Pad11),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U614-COM1_UNUSED-Pad4),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U614-DEVICE_NC-Pad3),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U614-NC1_OPEN-Pad2),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U614-NC2_OPEN-Pad1),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U614-NC3_OPEN-Pad23),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U614-NC4_OPEN-Pad21),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U614-NC5_OPEN-Pad19),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U614-NC6_UNUSED-Pad22),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U614-NO1_UNUSED-Pad11),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U615-COM1_UNUSED-Pad4),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U615-DEVICE_NC-Pad3),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U615-NC1_OPEN-Pad2),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U615-NC2_OPEN-Pad1),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U615-NC3_OPEN-Pad23),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U615-NC4_OPEN-Pad21),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U615-NC5_OPEN-Pad19),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U615-NC6_UNUSED-Pad22),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U615-NO1_UNUSED-Pad11),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U616-COM1_UNUSED-Pad4),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U616-DEVICE_NC-Pad3),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U616-NC1_OPEN-Pad2),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U616-NC2_OPEN-Pad1),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U616-NC3_OPEN-Pad23),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U616-NC4_OPEN-Pad21),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U616-NC5_OPEN-Pad19),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U616-NC6_UNUSED-Pad22),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U616-NO1_UNUSED-Pad11),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U617-COM1_UNUSED-Pad4),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U617-DEVICE_NC-Pad3),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U617-NC1_OPEN-Pad2),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U617-NC2_OPEN-Pad1),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U617-NC3_OPEN-Pad23),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U617-NC4_OPEN-Pad21),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U617-NC5_OPEN-Pad19),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U617-NC6_UNUSED-Pad22),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U617-NO1_UNUSED-Pad11),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U618-COM1_UNUSED-Pad4),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U618-DEVICE_NC-Pad3),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U618-NC1_OPEN-Pad2),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U618-NC2_OPEN-Pad1),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U618-NC3_OPEN-Pad23),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U618-NC4_OPEN-Pad21),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U618-NC5_OPEN-Pad19),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U618-NC6_UNUSED-Pad22),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U618-NO1_UNUSED-Pad11),1,1,0,0,0,0,0,B.Cu
+hdmi,V48,unconnected-(U700-NC-Pad15),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(U700-SW-Pad2),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,unconnected-(U700-VCC-Pad7),1,1,0,0,0,0,0,F.Cu
+hdmi,V48,USB5V,5,8,6,16,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,USB_D_N,2,2,2,6,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,USB_D_P,2,2,2,7,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,USB_DM_CONN,2,3,0,6,0,0,0,F.Cu
+hdmi,V48,USB_DP_CONN,2,3,2,5,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,VBATT,2,2,0,8,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,VIO1,12,12,4,29,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,VIO2,3,3,0,12,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,VIO3,3,3,4,16,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,VREF1,2,2,0,9,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,VREF_SELECTED,14,14,6,94,0,0,0,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu
+hdmi,V48,WINDOW_GATE,4,5,0,8,0,0,0,B.Cu

@@ -1,0 +1,642 @@
+﻿Board,Revision,Pad index,Footprint index,Reference,Pad number,Type,Net,X mm,Y mm,Rotation deg,Copper face,Copper layers,Mask layers,Paste layers,Drill X mm,Drill Y mm,Copper shape,Land X mm,Land Y mm,Shape offset X mm,Shape offset Y mm,Corner radius mm,Do not populate,Excluded from BOM
+asic-bottom,V17 · 14 Dec,0,0,C1,,Paste aperture,,8.560959,12.115,270.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,1,0,C1,,Paste aperture,,8.560959,12.805,270.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,2,0,C1,1,Surface mount,/VDD_ADC,8.560959,12.14,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,3,0,C1,2,Surface mount,/AGND,8.560959,12.78,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,4,1,C14,,Paste aperture,,16.86096,13.465,270.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,5,1,C14,,Paste aperture,,16.86096,14.155,270.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,6,1,C14,1,Surface mount,/DVDD,16.86096,13.49,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,7,1,C14,2,Surface mount,/DGND,16.86096,14.13,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,8,2,C18,,Paste aperture,,13.96596,1.01,180.0,,,,Front,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,9,2,C18,,Paste aperture,,14.65596,1.01,180.0,,,,Front,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,10,2,C18,1,Surface mount,/VDD10,14.63096,1.01,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,11,2,C18,2,Surface mount,/AGND,13.99096,1.01,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,12,3,C19,,Paste aperture,,15.66596,1.01,0.0,,,,Front,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,13,3,C19,,Paste aperture,,16.35596,1.01,0.0,,,,Front,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,14,3,C19,1,Surface mount,/VDD10,15.69096,1.01,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,15,3,C19,2,Surface mount,/AGND,16.33096,1.01,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,16,4,C2,,Paste aperture,,7.76096,13.015,270.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,17,4,C2,,Paste aperture,,7.76096,13.705,270.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,18,4,C2,1,Surface mount,/REF_VDD,7.76096,13.04,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,19,4,C2,2,Surface mount,/AGND,7.76096,13.68,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,20,5,C25,,Paste aperture,,4.86596,1.01,180.0,,,,Front,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,21,5,C25,,Paste aperture,,5.55596,1.01,180.0,,,,Front,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,22,5,C25,1,Surface mount,/VSS10,5.53096,1.01,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,23,5,C25,2,Surface mount,/AGND,4.89096,1.01,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,24,6,C26,,Paste aperture,,6.565959,1.01,0.0,,,,Front,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,25,6,C26,,Paste aperture,,7.255959,1.01,0.0,,,,Front,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,26,6,C26,1,Surface mount,/VSS10,6.590959,1.01,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,27,6,C26,2,Surface mount,/AGND,7.230959,1.01,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,28,7,C33,,Paste aperture,,14.61096,13.115,270.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,29,7,C33,,Paste aperture,,14.61096,13.805,270.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,30,7,C33,1,Surface mount,/REF_VDD,14.61096,13.14,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,31,7,C33,2,Surface mount,/AGND,14.61096,13.78,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,32,8,C34,,Paste aperture,,13.86096,13.215,270.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,33,8,C34,,Paste aperture,,13.86096,13.905,270.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,34,8,C34,1,Surface mount,/VDD_ADC,13.86096,13.24,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,35,8,C34,2,Surface mount,/AGND,13.86096,13.88,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,36,9,C4,,Paste aperture,,9.310959,12.515,270.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,37,9,C4,,Paste aperture,,9.310959,13.205,270.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,38,9,C4,1,Surface mount,/VDD_FE,9.310959,12.54,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,39,9,C4,2,Surface mount,/AGND,9.310959,13.18,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,40,10,C41,,Paste aperture,,6.16096,13.865,270.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,41,10,C41,,Paste aperture,,6.16096,14.555,270.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,42,10,C41,1,Surface mount,/VDD_DRIVER,6.16096,13.89,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,43,10,C41,2,Surface mount,/AGND,6.16096,14.53,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,44,11,C42,,Paste aperture,,16.11096,13.115,270.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,45,11,C42,,Paste aperture,,16.11096,13.805,270.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,46,11,C42,1,Surface mount,/VDD_DRIVER,16.11096,13.14,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,47,11,C42,2,Surface mount,/AGND,16.11096,13.78,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,48,12,C46,,Paste aperture,,15.36096,13.515,270.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,49,12,C46,,Paste aperture,,15.36096,14.205,270.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,50,12,C46,1,Surface mount,/REF_VCM,15.36096,13.54,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,51,12,C46,2,Surface mount,/AGND,15.36096,14.18,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,52,13,C48,,Paste aperture,,13.11096,13.465,270.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,53,13,C48,,Paste aperture,,13.11096,14.155,270.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,54,13,C48,1,Surface mount,/VDD_FE,13.11096,13.49,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,55,13,C48,2,Surface mount,/AGND,13.11096,14.13,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,56,14,C5,,Paste aperture,,7.01096,12.265,270.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,57,14,C5,,Paste aperture,,7.01096,12.955,270.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,58,14,C5,1,Surface mount,/REF_VCM,7.01096,12.29,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,59,14,C5,2,Surface mount,/AGND,7.01096,12.93,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,60,15,C50,,Paste aperture,,21.06596,4.35,0.0,,,,Front,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,61,15,C50,,Paste aperture,,21.75596,4.35,0.0,,,,Front,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,62,15,C50,1,Surface mount,/VDD_CGEN,21.09096,4.35,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,63,15,C50,2,Surface mount,/AGND,21.73096,4.35,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,64,16,C51,,Paste aperture,,9.310959,14.215,90.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,65,16,C51,,Paste aperture,,9.310959,14.905,90.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,66,16,C51,1,Surface mount,/VDD_FE,9.310959,14.88,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,67,16,C51,2,Surface mount,/AGND,9.310959,14.24,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,68,17,C52,,Paste aperture,,13.11096,15.165,90.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,69,17,C52,,Paste aperture,,13.11096,15.855,90.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,70,17,C52,1,Surface mount,/VDD_FE,13.11096,15.83,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,71,17,C52,2,Surface mount,/AGND,13.11096,15.19,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,72,18,C53,,Paste aperture,,8.560959,13.815,90.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,73,18,C53,,Paste aperture,,8.560959,14.505,90.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,74,18,C53,1,Surface mount,/VDD_ADC,8.560959,14.48,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,75,18,C53,2,Surface mount,/AGND,8.560959,13.84,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,76,19,C54,,Paste aperture,,13.86096,14.915,90.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,77,19,C54,,Paste aperture,,13.86096,15.605,90.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,78,19,C54,1,Surface mount,/VDD_ADC,13.86096,15.58,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,79,19,C54,2,Surface mount,/AGND,13.86096,14.94,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,80,20,C55,,Paste aperture,,7.76096,15.465,90.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,81,20,C55,,Paste aperture,,7.76096,16.155,90.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,82,20,C55,1,Surface mount,/REF_VDD,7.76096,16.13,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,83,20,C55,2,Surface mount,/AGND,7.76096,15.49,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,84,21,C56,,Paste aperture,,14.61096,14.815,90.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,85,21,C56,,Paste aperture,,14.61096,15.505,90.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,86,21,C56,1,Surface mount,/REF_VDD,14.61096,15.48,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,87,21,C56,2,Surface mount,/AGND,14.61096,14.84,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,88,22,C57,,Paste aperture,,7.01096,14.715,90.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,89,22,C57,,Paste aperture,,7.01096,15.405,90.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,90,22,C57,1,Surface mount,/REF_VCM,7.01096,15.38,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,91,22,C57,2,Surface mount,/AGND,7.01096,14.74,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,92,23,C58,,Paste aperture,,15.36096,15.215,90.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,93,23,C58,,Paste aperture,,15.36096,15.905,90.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,94,23,C58,1,Surface mount,/REF_VCM,15.36096,15.88,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,95,23,C58,2,Surface mount,/AGND,15.36096,15.24,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,96,24,C59,,Paste aperture,,6.16096,15.565,90.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,97,24,C59,,Paste aperture,,6.16096,16.255,90.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,98,24,C59,1,Surface mount,/VDD_DRIVER,6.16096,16.23,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,99,24,C59,2,Surface mount,/AGND,6.16096,15.59,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,100,25,C6,,Paste aperture,,21.04596,3.48,0.0,,,,Front,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,101,25,C6,,Paste aperture,,21.73596,3.48,0.0,,,,Front,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,102,25,C6,1,Surface mount,/VDD_CGEN,21.07096,3.48,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,103,25,C6,2,Surface mount,/AGND,21.71096,3.48,0.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,104,26,C60,,Paste aperture,,16.11096,14.815,90.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,105,26,C60,,Paste aperture,,16.11096,15.505,90.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,106,26,C60,1,Surface mount,/VDD_DRIVER,16.11096,15.48,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,107,26,C60,2,Surface mount,/AGND,16.11096,14.84,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,108,27,C61,,Paste aperture,,5.41096,14.815,90.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,109,27,C61,,Paste aperture,,5.41096,15.505,90.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,110,27,C61,1,Surface mount,/DVDD,5.41096,15.48,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,111,27,C61,2,Surface mount,/DGND,5.41096,14.84,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,112,28,C62,,Paste aperture,,16.86096,15.165,90.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,113,28,C62,,Paste aperture,,16.86096,15.855,90.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,114,28,C62,1,Surface mount,/DVDD,16.86096,15.83,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,115,28,C62,2,Surface mount,/DGND,16.86096,15.19,90.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,116,29,C63,,Paste aperture,,6.03596,6.22,180.0,,,,Front,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,117,29,C63,,Paste aperture,,6.72596,6.22,180.0,,,,Front,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,118,29,C63,1,Surface mount,/VDD_CGEN,6.70096,6.22,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,119,29,C63,2,Surface mount,/AGND,6.06096,6.22,180.0,Front,F.Cu,Front,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,120,30,C7,,Paste aperture,,5.41096,13.115,270.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,121,30,C7,,Paste aperture,,5.41096,13.805,270.0,,,,Back,,,,,,,,,No,No
+asic-bottom,V17 · 14 Dec,122,30,C7,1,Surface mount,/DVDD,5.41096,13.14,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,123,30,C7,2,Surface mount,/DGND,5.41096,13.78,270.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+asic-bottom,V17 · 14 Dec,124,31,J1,1,Plated through hole,/AGND,20.73596,0.84,0.0,Front and back,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | In8.Cu | B.Cu,Front and back,,0.5,0.5,Rectangle,0.85,0.85,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,125,32,J3,1,Surface mount,/VDD_CGEN,19.20096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,126,32,J3,10,Surface mount,/T_D<5>(2),17.60096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,127,32,J3,11,Surface mount,/D<8>(2),17.20096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,128,32,J3,12,Surface mount,/T_CLK32MHZ(2),17.20096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,129,32,J3,13,Surface mount,/D<7>(2),16.80096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,130,32,J3,14,Surface mount,/T_SYNC(2),16.80096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,131,32,J3,15,Surface mount,/D<6>(2),16.40096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,132,32,J3,16,Surface mount,/T_SPI_DINR(2),16.40096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,133,32,J3,17,Surface mount,/D<5>(2),16.00096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,134,32,J3,18,Surface mount,/T_SPI_DINL(2),16.00096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,135,32,J3,19,Surface mount,/CLK32MHZ(2),15.60096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,136,32,J3,2,Surface mount,/T_READ(2),19.20096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,137,32,J3,20,Surface mount,/T_D<4>(2),15.60096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,138,32,J3,21,Surface mount,/SYNC(2),15.20096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,139,32,J3,22,Surface mount,/T_D<3>(2),15.20096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,140,32,J3,23,Surface mount,/SPI_DINR(2),14.80096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,141,32,J3,24,Surface mount,/T_D<2>(2),14.80096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,142,32,J3,25,Surface mount,/SPI_DINL(2),14.40096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,143,32,J3,26,Surface mount,/T_D<1>(2),14.40096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,144,32,J3,27,Surface mount,/D<4>(2),14.00096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,145,32,J3,28,Surface mount,/T_READ,14.00096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,146,32,J3,29,Surface mount,/D<3>(2),13.60096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,147,32,J3,3,Surface mount,/DGND,18.80096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,148,32,J3,30,Surface mount,/T_D<8>,13.60096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,149,32,J3,31,Surface mount,/D<2>(2),13.20096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,150,32,J3,32,Surface mount,/T_D<7>,13.20096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,151,32,J3,33,Surface mount,/D<1>(2),12.80096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,152,32,J3,34,Surface mount,/DVDD,12.80096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,153,32,J3,35,Surface mount,/READ,12.40096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,154,32,J3,36,Surface mount,/VDD10,12.40096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,155,32,J3,37,Surface mount,/D<8>,12.00096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,156,32,J3,38,Surface mount,/VDD_DRIVER,12.00096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,157,32,J3,39,Surface mount,/D<7>,11.60096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,158,32,J3,4,Surface mount,/T_D<8>(2),18.80096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,159,32,J3,40,Surface mount,/REF_VCM,11.60096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,160,32,J3,41,Surface mount,/D<6>,11.20096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,161,32,J3,42,Surface mount,/AGND,11.20096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,162,32,J3,43,Surface mount,/D<5>,10.80096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,163,32,J3,44,Surface mount,/AGND,10.80096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,164,32,J3,45,Surface mount,/CLK32MHZ,10.40096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,165,32,J3,46,Surface mount,/DGND,10.40096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,166,32,J3,47,Surface mount,/SYNC,10.00096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,167,32,J3,48,Surface mount,/DGND,10.00096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,168,32,J3,49,Surface mount,/STIM_CHB,9.60096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,169,32,J3,5,Surface mount,/DGND,18.40096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,170,32,J3,50,Surface mount,/VDD_FE,9.60096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,171,32,J3,51,Surface mount,/STIM_EN,9.20096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,172,32,J3,52,Surface mount,/REF_VDD,9.20096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,173,32,J3,53,Surface mount,/STIM_CLK,8.80096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,174,32,J3,54,Surface mount,/VSS10,8.80096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,175,32,J3,55,Surface mount,/STIM_START,8.40096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,176,32,J3,56,Surface mount,/VDD_ADC,8.40096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,177,32,J3,57,Surface mount,/SPI_DINR,8.00096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,178,32,J3,58,Surface mount,/T_D<6>,8.00096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,179,32,J3,59,Surface mount,/SPI_DINL,7.60096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,180,32,J3,6,Surface mount,/T_D<7>(2),18.40096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,181,32,J3,60,Surface mount,/T_D<5>,7.60096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,182,32,J3,61,Surface mount,/SPI_LATCH,7.20096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,183,32,J3,62,Surface mount,/T_CLK32MHZ,7.20096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,184,32,J3,63,Surface mount,/SPI_CLK,6.80096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,185,32,J3,64,Surface mount,/T_SYNC,6.80096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,186,32,J3,65,Surface mount,/FE_RESET,6.40096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,187,32,J3,66,Surface mount,/T_SPI_DINR,6.40096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,188,32,J3,67,Surface mount,/IMP_TEST,6.00096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,189,32,J3,68,Surface mount,/T_SPI_DINL,6.00096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,190,32,J3,69,Surface mount,/AC_IN,5.60096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,191,32,J3,7,Surface mount,/CLKH,18.00096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,192,32,J3,70,Surface mount,/T_SPI_LATCH,5.60096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,193,32,J3,71,Surface mount,/CHIP_RESET,5.20096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,194,32,J3,72,Surface mount,/T_SPI_CLK,5.20096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,195,32,J3,73,Surface mount,/D<4>,4.80096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,196,32,J3,74,Surface mount,/T_D<4>,4.80096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,197,32,J3,75,Surface mount,/D<3>,4.40096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,198,32,J3,76,Surface mount,/T_D<3>,4.40096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,199,32,J3,77,Surface mount,/D<2>,4.00096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,200,32,J3,78,Surface mount,/T_D<2>,4.00096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,201,32,J3,79,Surface mount,/D<1>,3.60096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,202,32,J3,8,Surface mount,/T_D<6>(2),18.00096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,203,32,J3,80,Surface mount,/T_D<1>,3.60096,2.03,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,204,32,J3,9,Surface mount,/READ(2),17.60096,5.11,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+asic-bottom,V17 · 14 Dec,205,33,J4,1,Surface mount,/VDD_CGEN,19.20096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,206,33,J4,10,Surface mount,/T_D<5>(2),17.60096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,207,33,J4,11,Surface mount,/D<8>(2),17.20096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,208,33,J4,12,Surface mount,/T_CLK32MHZ(2),17.20096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,209,33,J4,13,Surface mount,/D<7>(2),16.80096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,210,33,J4,14,Surface mount,/T_SYNC(2),16.80096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,211,33,J4,15,Surface mount,/D<6>(2),16.40096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,212,33,J4,16,Surface mount,/T_SPI_DINR(2),16.40096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,213,33,J4,17,Surface mount,/D<5>(2),16.00096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,214,33,J4,18,Surface mount,/T_SPI_DINL(2),16.00096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,215,33,J4,19,Surface mount,/CLK32MHZ(2),15.60096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,216,33,J4,2,Surface mount,/T_READ(2),19.20096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,217,33,J4,20,Surface mount,/T_D<4>(2),15.60096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,218,33,J4,21,Surface mount,/SYNC(2),15.20096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,219,33,J4,22,Surface mount,/T_D<3>(2),15.20096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,220,33,J4,23,Surface mount,/SPI_DINR(2),14.80096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,221,33,J4,24,Surface mount,/T_D<2>(2),14.80096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,222,33,J4,25,Surface mount,/SPI_DINL(2),14.40096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,223,33,J4,26,Surface mount,/T_D<1>(2),14.40096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,224,33,J4,27,Surface mount,/D<4>(2),14.00096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,225,33,J4,28,Surface mount,/T_READ,14.00096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,226,33,J4,29,Surface mount,/D<3>(2),13.60096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,227,33,J4,3,Surface mount,/DGND,18.80096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,228,33,J4,30,Surface mount,/T_D<8>,13.60096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,229,33,J4,31,Surface mount,/D<2>(2),13.20096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,230,33,J4,32,Surface mount,/T_D<7>,13.20096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,231,33,J4,33,Surface mount,/D<1>(2),12.80096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,232,33,J4,34,Surface mount,/DVDD,12.80096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,233,33,J4,35,Surface mount,/READ,12.40096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,234,33,J4,36,Surface mount,/VDD10,12.40096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,235,33,J4,37,Surface mount,/D<8>,12.00096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,236,33,J4,38,Surface mount,/VDD_DRIVER,12.00096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,237,33,J4,39,Surface mount,/D<7>,11.60096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,238,33,J4,4,Surface mount,/T_D<8>(2),18.80096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,239,33,J4,40,Surface mount,/REF_VCM,11.60096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,240,33,J4,41,Surface mount,/D<6>,11.20096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,241,33,J4,42,Surface mount,/AGND,11.20096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,242,33,J4,43,Surface mount,/D<5>,10.80096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,243,33,J4,44,Surface mount,/AGND,10.80096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,244,33,J4,45,Surface mount,/CLK32MHZ,10.40096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,245,33,J4,46,Surface mount,/DGND,10.40096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,246,33,J4,47,Surface mount,/SYNC,10.00096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,247,33,J4,48,Surface mount,/DGND,10.00096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,248,33,J4,49,Surface mount,/STIM_CHB,9.60096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,249,33,J4,5,Surface mount,/DGND,18.40096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,250,33,J4,50,Surface mount,/VDD_FE,9.60096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,251,33,J4,51,Surface mount,/STIM_EN,9.20096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,252,33,J4,52,Surface mount,/REF_VDD,9.20096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,253,33,J4,53,Surface mount,/STIM_CLK,8.80096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,254,33,J4,54,Surface mount,/VSS10,8.80096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,255,33,J4,55,Surface mount,/STIM_START,8.40096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,256,33,J4,56,Surface mount,/VDD_ADC,8.40096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,257,33,J4,57,Surface mount,/SPI_DINR,8.00096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,258,33,J4,58,Surface mount,/T_D<6>,8.00096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,259,33,J4,59,Surface mount,/SPI_DINL,7.60096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,260,33,J4,6,Surface mount,/T_D<7>(2),18.40096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,261,33,J4,60,Surface mount,/T_D<5>,7.60096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,262,33,J4,61,Surface mount,/SPI_LATCH,7.20096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,263,33,J4,62,Surface mount,/T_CLK32MHZ,7.20096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,264,33,J4,63,Surface mount,/SPI_CLK,6.80096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,265,33,J4,64,Surface mount,/T_SYNC,6.80096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,266,33,J4,65,Surface mount,/FE_RESET,6.40096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,267,33,J4,66,Surface mount,/T_SPI_DINR,6.40096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,268,33,J4,67,Surface mount,/IMP_TEST,6.00096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,269,33,J4,68,Surface mount,/T_SPI_DINL,6.00096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,270,33,J4,69,Surface mount,/AC_IN,5.60096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,271,33,J4,7,Surface mount,/CLKH,18.00096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,272,33,J4,70,Surface mount,/T_SPI_LATCH,5.60096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,273,33,J4,71,Surface mount,/CHIP_RESET,5.20096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,274,33,J4,72,Surface mount,/T_SPI_CLK,5.20096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,275,33,J4,73,Surface mount,/D<4>,4.80096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,276,33,J4,74,Surface mount,/T_D<4>,4.80096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,277,33,J4,75,Surface mount,/D<3>,4.40096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,278,33,J4,76,Surface mount,/T_D<3>,4.40096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,279,33,J4,77,Surface mount,/D<2>,4.00096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,280,33,J4,78,Surface mount,/T_D<2>,4.00096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,281,33,J4,79,Surface mount,/D<1>,3.60096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,282,33,J4,8,Surface mount,/T_D<6>(2),18.00096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,283,33,J4,80,Surface mount,/T_D<1>,3.60096,2.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,284,33,J4,9,Surface mount,/READ(2),17.60096,4.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+asic-bottom,V17 · 14 Dec,285,33,J4,MP,Surface mount,,3.12596,2.21,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+asic-bottom,V17 · 14 Dec,286,33,J4,MP,Surface mount,,3.12596,4.92,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+asic-bottom,V17 · 14 Dec,287,33,J4,MP,Surface mount,,19.67596,2.21,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+asic-bottom,V17 · 14 Dec,288,33,J4,MP,Surface mount,,19.67596,4.92,180.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+asic-bottom,V17 · 14 Dec,289,34,U01_BCD1,AC_IN,Surface mount,/AC_IN,3.18416,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,290,34,U01_BCD1,AGND2,Surface mount,/AGND,0.84529,8.8344,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,291,34,U01_BCD1,AGND_1,Surface mount,/AGND,6.23216,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,292,34,U01_BCD1,BITL<1>,Surface mount,unconnected-(U01_BCD1-PadBITL<1>),2.57456,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,293,34,U01_BCD1,BITL<2>,Surface mount,unconnected-(U01_BCD1-PadBITL<2>),2.77776,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,294,34,U01_BCD1,BITL<3>,Surface mount,unconnected-(U01_BCD1-PadBITL<3>),2.98096,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,295,34,U01_BCD1,BITR<1>,Surface mount,unconnected-(U01_BCD1-PadBITR<1>),8.46736,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,296,34,U01_BCD1,BITR<2>,Surface mount,unconnected-(U01_BCD1-PadBITR<2>),8.67056,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,297,34,U01_BCD1,BITR<3>,Surface mount,unconnected-(U01_BCD1-PadBITR<3>),8.87376,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,298,34,U01_BCD1,CGEN_RST,Surface mount,/DVDD,3.79376,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,299,34,U01_BCD1,CLK32MHZ,Surface mount,/CLK32MHZ,9.48336,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,300,34,U01_BCD1,CLKH,Surface mount,/CLKH,0.84322,16.51486,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,301,34,U01_BCD1,DATAL<1>,Surface mount,/D<4>,2.16816,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,302,34,U01_BCD1,DATAL<2>,Surface mount,/D<3>,1.96496,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,303,34,U01_BCD1,DATAL<3>,Surface mount,/D<2>,1.76176,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,304,34,U01_BCD1,DATAL<4>,Surface mount,/D<1>,1.55856,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,305,34,U01_BCD1,DATAR<1>,Surface mount,/D<8>,10.29616,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,306,34,U01_BCD1,DATAR<2>,Surface mount,/D<7>,10.09296,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,307,34,U01_BCD1,DATAR<3>,Surface mount,/D<6>,9.88976,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,308,34,U01_BCD1,DATAR<4>,Surface mount,/D<5>,9.68656,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,309,34,U01_BCD1,DGND1,Surface mount,/DGND,3.59056,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,310,34,U01_BCD1,DGND2,Surface mount,/DGND,5.62256,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,311,34,U01_BCD1,DGND3,Surface mount,/DGND,10.70256,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,312,34,U01_BCD1,DGND4,Surface mount,/DGND,0.84529,8.428,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,313,34,U01_BCD1,DISC_OUT,Surface mount,unconnected-(U01_BCD1-PadDISC_OUT),10.39569,9.20886,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,314,34,U01_BCD1,EN_LDO,Surface mount,/DGND,1.35536,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,315,34,U01_BCD1,FPGA_CHBL,Surface mount,/STIM_CHB,7.45136,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,316,34,U01_BCD1,FPGA_CHBR,Surface mount,/STIM_CHB,7.65456,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,317,34,U01_BCD1,FPGA_CLK,Surface mount,/STIM_CLK,7.04496,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,318,34,U01_BCD1,FPGA_EN,Surface mount,/STIM_EN,7.24816,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,319,34,U01_BCD1,FPGA_START,Surface mount,/STIM_START,6.84176,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,320,34,U01_BCD1,IMP_TST,Surface mount,/IMP_TEST,4.40336,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,321,34,U01_BCD1,LAGND_1,Surface mount,/AGND,1.55856,9.444,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,322,34,U01_BCD1,LAGND_10,Surface mount,/AGND,1.55856,13.3048,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,323,34,U01_BCD1,LAGND_11,Surface mount,/AGND,1.55856,13.9144,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,324,34,U01_BCD1,LAGND_12,Surface mount,/AGND,1.55856,14.7272,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,325,34,U01_BCD1,LAGND_13,Surface mount,/AGND,1.55856,15.1336,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,326,34,U01_BCD1,LAGND_14,Surface mount,/AGND,1.55856,15.3368,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,327,34,U01_BCD1,LAGND_15,Surface mount,/AGND,1.55649,15.88252,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,328,34,U01_BCD1,LAGND_2,Surface mount,/AGND,1.55856,9.6472,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,329,34,U01_BCD1,LAGND_3,Surface mount,/AGND,1.55856,10.2568,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,330,34,U01_BCD1,LAGND_4,Surface mount,/AGND,1.55856,10.6632,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,331,34,U01_BCD1,LAGND_5,Surface mount,/AGND,1.55856,10.8664,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,332,34,U01_BCD1,LAGND_6,Surface mount,/AGND,1.55856,12.0856,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,333,34,U01_BCD1,LAGND_7,Surface mount,/AGND,1.55856,12.2888,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,334,34,U01_BCD1,LAGND_8,Surface mount,/AGND,1.55856,12.492,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,335,34,U01_BCD1,LAGND_9,Surface mount,/AGND,1.55856,13.1016,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,336,34,U01_BCD1,LDGND_1,Surface mount,/DGND,1.55856,9.8504,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,337,34,U01_BCD1,LDGND_10,Surface mount,/DGND,1.55856,14.9304,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,338,34,U01_BCD1,LDGND_11,Surface mount,/DGND,1.55649,15.60966,90.0,Front,F.Cu,Front,,,,Rectangle,0.2032,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,339,34,U01_BCD1,LDGND_12,Surface mount,/DGND,1.55649,16.08572,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,340,34,U01_BCD1,LDGND_13,Surface mount,/DGND,1.55649,16.28892,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,341,34,U01_BCD1,LDGND_2,Surface mount,/DGND,1.55856,10.0536,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,342,34,U01_BCD1,LDGND_3,Surface mount,/DGND,1.55856,10.46,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,343,34,U01_BCD1,LDGND_4,Surface mount,/DGND,1.55856,11.0696,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,344,34,U01_BCD1,LDGND_5,Surface mount,/DGND,1.55856,11.2728,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,345,34,U01_BCD1,LDGND_6,Surface mount,/DGND,1.55856,11.8824,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,346,34,U01_BCD1,LDGND_7,Surface mount,/DGND,1.55856,13.7112,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,347,34,U01_BCD1,LDGND_8,Surface mount,/DGND,1.55856,14.1176,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,348,34,U01_BCD1,LDGND_9,Surface mount,/DGND,1.55856,14.524,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,349,34,U01_BCD1,LDVDD_B1,Surface mount,/DVDD,0.84529,14.2192,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,350,34,U01_BCD1,LDVDD_B2,Surface mount,/DVDD,0.84529,16.26766,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,351,34,U01_BCD1,LDVDD_B3,Surface mount,/DVDD,0.84529,13.9144,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,352,34,U01_BCD1,LDVDD_T1,Surface mount,/DVDD,0.84529,9.444,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,353,34,U01_BCD1,LDVDD_T2,Surface mount,/DVDD,0.84529,12.35846,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,354,34,U01_BCD1,LDVDD_T3,Surface mount,/DVDD,1.55856,11.6792,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,355,34,U01_BCD1,LREF_GND1,Surface mount,/AGND,0.84529,10.6632,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,356,34,U01_BCD1,LREF_GND2,Surface mount,/AGND,0.84529,11.8824,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,357,34,U01_BCD1,LREF_GND3,Surface mount,/AGND,0.84529,13.508,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,358,34,U01_BCD1,LREF_GND4,Surface mount,/AGND,0.84529,15.032,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,359,34,U01_BCD1,LREF_VCM1,Surface mount,/REF_VCM,0.84529,10.46,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,360,34,U01_BCD1,LREF_VCM2,Surface mount,/REF_VCM,0.84529,11.6792,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,361,34,U01_BCD1,LREF_VCM3,Surface mount,/REF_VCM,0.84529,13.3048,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,362,34,U01_BCD1,LREF_VCM4,Surface mount,/REF_VCM,0.84529,15.23986,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,363,34,U01_BCD1,LREF_VDD1,Surface mount,/REF_VDD,0.84529,10.2568,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,364,34,U01_BCD1,LREF_VDD2,Surface mount,/REF_VDD,0.84529,11.476,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,365,34,U01_BCD1,LREF_VDD3,Surface mount,/REF_VDD,0.84529,13.1016,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,366,34,U01_BCD1,LREF_VDD4,Surface mount,/REF_VDD,0.84529,15.45486,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,367,34,U01_BCD1,LVDD_ADC1,Surface mount,/VDD_ADC,0.84529,10.0536,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,368,34,U01_BCD1,LVDD_ADC2,Surface mount,/VDD_ADC,0.84529,10.8664,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,369,34,U01_BCD1,LVDD_ADC3,Surface mount,/VDD_ADC,0.84529,14.8288,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,370,34,U01_BCD1,LVDD_ADC4,Surface mount,/VDD_ADC,0.84529,15.65806,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,371,34,U01_BCD1,LVDD_ADC5,Surface mount,/VDD_ADC,0.84529,12.7968,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,372,34,U01_BCD1,LVDD_DRIVER1,Surface mount,/VDD_DRIVER,0.84529,9.8504,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,373,34,U01_BCD1,LVDD_DRIVER2,Surface mount,/VDD_DRIVER,0.84529,11.2728,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,374,34,U01_BCD1,LVDD_DRIVER3,Surface mount,/VDD_DRIVER,0.84529,14.4224,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,375,34,U01_BCD1,LVDD_DRIVER4,Surface mount,/VDD_DRIVER,0.84529,15.86126,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,376,34,U01_BCD1,LVDD_DRIVER5,Surface mount,/VDD_DRIVER,0.84529,12.5936,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,377,34,U01_BCD1,LVDD_FE1,Surface mount,/VDD_FE,0.84529,9.6472,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,378,34,U01_BCD1,LVDD_FE2,Surface mount,/VDD_FE,0.84529,11.0696,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,379,34,U01_BCD1,LVDD_FE3,Surface mount,/VDD_FE,0.84529,14.6256,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,380,34,U01_BCD1,LVDD_FE4,Surface mount,/VDD_FE,0.84529,16.06446,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,381,34,U01_BCD1,M10_L,Surface mount,/VSS10,0.84529,9.0376,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,382,34,U01_BCD1,M10_R,Surface mount,/VSS10,11.10689,9.0376,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,383,34,U01_BCD1,P10_L,Surface mount,/VDD10,0.84529,9.2408,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,384,34,U01_BCD1,P10_R,Surface mount,/VDD10,11.10689,9.2408,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,385,34,U01_BCD1,RAGND_1,Surface mount,/AGND,10.39776,9.444,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,386,34,U01_BCD1,RAGND_10,Surface mount,/AGND,10.39776,13.3048,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,387,34,U01_BCD1,RAGND_11,Surface mount,/AGND,10.39776,13.9144,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,388,34,U01_BCD1,RAGND_12,Surface mount,/AGND,10.39776,14.7272,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,389,34,U01_BCD1,RAGND_13,Surface mount,/AGND,10.39776,15.1336,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,390,34,U01_BCD1,RAGND_14,Surface mount,/AGND,10.39776,15.3368,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,391,34,U01_BCD1,RAGND_15,Surface mount,/AGND,10.39569,15.88144,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,392,34,U01_BCD1,RAGND_2,Surface mount,/AGND,10.39776,9.6472,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,393,34,U01_BCD1,RAGND_3,Surface mount,/AGND,10.39776,10.2568,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,394,34,U01_BCD1,RAGND_4,Surface mount,/AGND,10.39776,10.6632,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,395,34,U01_BCD1,RAGND_5,Surface mount,/AGND,10.39776,10.8664,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,396,34,U01_BCD1,RAGND_6,Surface mount,/AGND,10.39776,12.0856,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,397,34,U01_BCD1,RAGND_7,Surface mount,/AGND,10.39776,12.2888,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,398,34,U01_BCD1,RAGND_8,Surface mount,/AGND,10.39776,12.492,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,399,34,U01_BCD1,RAGND_9,Surface mount,/AGND,10.39776,13.1016,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,400,34,U01_BCD1,RDGND_1,Surface mount,/DGND,10.39776,9.8504,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,401,34,U01_BCD1,RDGND_10,Surface mount,/DGND,10.39776,14.9304,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,402,34,U01_BCD1,RDGND_11,Surface mount,/DGND,10.39569,15.60966,90.0,Front,F.Cu,Front,,,,Rectangle,0.2032,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,403,34,U01_BCD1,RDGND_12,Surface mount,/DGND,10.39569,16.08464,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,404,34,U01_BCD1,RDGND_13,Surface mount,/DGND,10.39569,16.28784,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,405,34,U01_BCD1,RDGND_2,Surface mount,/DGND,10.39776,10.0536,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,406,34,U01_BCD1,RDGND_3,Surface mount,/DGND,10.39776,10.46,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,407,34,U01_BCD1,RDGND_4,Surface mount,/DGND,10.39776,11.0696,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,408,34,U01_BCD1,RDGND_5,Surface mount,/DGND,10.39776,11.2728,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,409,34,U01_BCD1,RDGND_6,Surface mount,/DGND,10.39776,11.8824,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,410,34,U01_BCD1,RDGND_7,Surface mount,/DGND,10.39776,13.7112,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,411,34,U01_BCD1,RDGND_8,Surface mount,/DGND,10.39776,14.1176,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,412,34,U01_BCD1,RDGND_9,Surface mount,/DGND,10.39776,14.524,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,413,34,U01_BCD1,RDVDD_B1,Surface mount,/DVDD,11.10689,14.2192,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,414,34,U01_BCD1,RDVDD_B2,Surface mount,/DVDD,11.10689,16.26752,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,415,34,U01_BCD1,RDVDD_B3,Surface mount,/DVDD,11.10689,13.9144,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,416,34,U01_BCD1,RDVDD_T1,Surface mount,/DVDD,11.10689,9.444,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,417,34,U01_BCD1,RDVDD_T2,Surface mount,/DVDD,11.10689,12.35846,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,418,34,U01_BCD1,RDVDD_T3,Surface mount,/DVDD,10.39776,11.6792,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,419,34,U01_BCD1,READ,Surface mount,/READ,10.49936,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,420,34,U01_BCD1,REF_1,Surface mount,/AGND,3.99696,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,421,34,U01_BCD1,REF_2,Surface mount,/AGND,4.20016,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,422,34,U01_BCD1,REF_3,Surface mount,/AGND,7.85776,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,423,34,U01_BCD1,REF_4,Surface mount,/AGND,8.06096,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,424,34,U01_BCD1,RREF_GND1,Surface mount,/AGND,11.10689,10.6632,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,425,34,U01_BCD1,RREF_GND2,Surface mount,/AGND,11.10689,11.8824,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,426,34,U01_BCD1,RREF_GND3,Surface mount,/AGND,11.10689,13.508,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,427,34,U01_BCD1,RREF_GND4,Surface mount,/AGND,11.10689,15.032,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,428,34,U01_BCD1,RREF_VCM1,Surface mount,/REF_VCM,11.10689,10.46,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,429,34,U01_BCD1,RREF_VCM2,Surface mount,/REF_VCM,11.10689,11.6792,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,430,34,U01_BCD1,RREF_VCM3,Surface mount,/REF_VCM,11.10689,13.3048,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,431,34,U01_BCD1,RREF_VCM4,Surface mount,/REF_VCM,11.10689,15.23986,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,432,34,U01_BCD1,RREF_VDD1,Surface mount,/REF_VDD,11.10689,10.2568,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,433,34,U01_BCD1,RREF_VDD2,Surface mount,/REF_VDD,11.10689,11.476,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,434,34,U01_BCD1,RREF_VDD3,Surface mount,/REF_VDD,11.10689,13.1016,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,435,34,U01_BCD1,RREF_VDD4,Surface mount,/REF_VDD,11.10642,15.45486,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,436,34,U01_BCD1,RRST_DIGITAL,Surface mount,/CHIP_RESET,10.39569,16.52406,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,437,34,U01_BCD1,RST_DRIVER,Surface mount,/CHIP_RESET,2.37136,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,438,34,U01_BCD1,RST_FEL,Surface mount,/FE_RESET,4.60656,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,439,34,U01_BCD1,RST_FER,Surface mount,/FE_RESET,8.26416,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,440,34,U01_BCD1,RVDD_ADC1,Surface mount,/VDD_ADC,11.10689,10.0536,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,441,34,U01_BCD1,RVDD_ADC2,Surface mount,/VDD_ADC,11.10689,10.8664,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,442,34,U01_BCD1,RVDD_ADC3,Surface mount,/VDD_ADC,11.10689,14.8288,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,443,34,U01_BCD1,RVDD_ADC4,Surface mount,/VDD_ADC,11.10642,15.65806,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,444,34,U01_BCD1,RVDD_ADC5,Surface mount,/VDD_ADC,11.10689,12.7968,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,445,34,U01_BCD1,RVDD_DRIVER1,Surface mount,/VDD_DRIVER,11.10689,9.8504,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,446,34,U01_BCD1,RVDD_DRIVER2,Surface mount,/VDD_DRIVER,11.10689,11.2728,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,447,34,U01_BCD1,RVDD_DRIVER3,Surface mount,/VDD_DRIVER,11.10689,14.4224,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,448,34,U01_BCD1,RVDD_DRIVER4,Surface mount,/VDD_DRIVER,11.10642,15.86126,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,449,34,U01_BCD1,RVDD_DRIVER5,Surface mount,/VDD_DRIVER,11.10689,12.5936,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,450,34,U01_BCD1,RVDD_FE1,Surface mount,/VDD_FE,11.10689,9.6472,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,451,34,U01_BCD1,RVDD_FE2,Surface mount,/VDD_FE,11.10689,11.0696,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,452,34,U01_BCD1,RVDD_FE3,Surface mount,/VDD_FE,11.10689,14.6256,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,453,34,U01_BCD1,RVDD_FE4,Surface mount,/VDD_FE,11.10642,16.06446,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,454,34,U01_BCD1,SPI_CLK,Surface mount,/SPI_CLK,4.80976,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,455,34,U01_BCD1,SPI_DINL,Surface mount,/SPI_DINL,5.21616,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,456,34,U01_BCD1,SPI_DINR,Surface mount,/SPI_DINR,5.41936,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,457,34,U01_BCD1,SPI_LATCH,Surface mount,/SPI_LATCH,5.01296,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,458,34,U01_BCD1,SPI_LDO_O,Surface mount,/DVDD,6.53696,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.2032,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,459,34,U01_BCD1,SPI_LDO_P,Surface mount,/DVDD,9.07696,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,460,34,U01_BCD1,SPI_LDO_P1,Surface mount,/DVDD,3.38736,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,461,34,U01_BCD1,SPI_LDO_P2,Surface mount,/DVDD,5.82576,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,462,34,U01_BCD1,SYNC,Surface mount,/SYNC,9.28016,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,463,34,U01_BCD1,VCM,Surface mount,/REF_VCM,0.84529,8.6312,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,464,34,U01_BCD1,VDD_CGEN,Surface mount,/VDD_CGEN,6.02896,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,465,35,U01_BCD2,AC_IN,Surface mount,/AC_IN,13.56983,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,466,35,U01_BCD2,AGND2,Surface mount,/AGND,11.23096,8.8344,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,467,35,U01_BCD2,AGND_1,Surface mount,/AGND,16.61783,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,468,35,U01_BCD2,BITL<1>,Surface mount,unconnected-(U01_BCD2-PadBITL<1>),12.96023,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,469,35,U01_BCD2,BITL<2>,Surface mount,unconnected-(U01_BCD2-PadBITL<2>),13.16343,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,470,35,U01_BCD2,BITL<3>,Surface mount,unconnected-(U01_BCD2-PadBITL<3>),13.36663,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,471,35,U01_BCD2,BITR<1>,Surface mount,unconnected-(U01_BCD2-PadBITR<1>),18.85303,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,472,35,U01_BCD2,BITR<2>,Surface mount,unconnected-(U01_BCD2-PadBITR<2>),19.05623,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,473,35,U01_BCD2,BITR<3>,Surface mount,unconnected-(U01_BCD2-PadBITR<3>),19.25943,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,474,35,U01_BCD2,CGEN_RST,Surface mount,/DVDD,14.17943,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,475,35,U01_BCD2,CLK32MHZ,Surface mount,/CLK32MHZ(2),19.86903,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,476,35,U01_BCD2,CLKH,Surface mount,/CLKH,11.22889,16.51486,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,477,35,U01_BCD2,DATAL<1>,Surface mount,/D<4>(2),12.55383,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,478,35,U01_BCD2,DATAL<2>,Surface mount,/D<3>(2),12.35063,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,479,35,U01_BCD2,DATAL<3>,Surface mount,/D<2>(2),12.14743,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,480,35,U01_BCD2,DATAL<4>,Surface mount,/D<1>(2),11.94423,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,481,35,U01_BCD2,DATAR<1>,Surface mount,/D<8>(2),20.68183,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,482,35,U01_BCD2,DATAR<2>,Surface mount,/D<7>(2),20.47863,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,483,35,U01_BCD2,DATAR<3>,Surface mount,/D<6>(2),20.27543,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,484,35,U01_BCD2,DATAR<4>,Surface mount,/D<5>(2),20.07223,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,485,35,U01_BCD2,DGND1,Surface mount,/DGND,13.97623,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,486,35,U01_BCD2,DGND2,Surface mount,/DGND,16.00823,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,487,35,U01_BCD2,DGND3,Surface mount,/DGND,21.08823,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,488,35,U01_BCD2,DGND4,Surface mount,/DGND,11.23096,8.428,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,489,35,U01_BCD2,DISC_OUT,Surface mount,unconnected-(U01_BCD2-PadDISC_OUT),20.78136,9.20886,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,490,35,U01_BCD2,EN_LDO,Surface mount,/DGND,11.74103,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,491,35,U01_BCD2,FPGA_CHBL,Surface mount,/STIM_CHB,17.83703,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,492,35,U01_BCD2,FPGA_CHBR,Surface mount,/STIM_CHB,18.04023,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,493,35,U01_BCD2,FPGA_CLK,Surface mount,/STIM_CLK,17.43063,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,494,35,U01_BCD2,FPGA_EN,Surface mount,/STIM_EN,17.63383,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,495,35,U01_BCD2,FPGA_START,Surface mount,/STIM_START,17.22743,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,496,35,U01_BCD2,IMP_TST,Surface mount,/IMP_TEST,14.78903,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,497,35,U01_BCD2,LAGND_1,Surface mount,/AGND,11.94423,9.444,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,498,35,U01_BCD2,LAGND_10,Surface mount,/AGND,11.94423,13.3048,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,499,35,U01_BCD2,LAGND_11,Surface mount,/AGND,11.94423,13.9144,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,500,35,U01_BCD2,LAGND_12,Surface mount,/AGND,11.94423,14.7272,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,501,35,U01_BCD2,LAGND_13,Surface mount,/AGND,11.94423,15.1336,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,502,35,U01_BCD2,LAGND_14,Surface mount,/AGND,11.94423,15.3368,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,503,35,U01_BCD2,LAGND_15,Surface mount,/AGND,11.94216,15.88252,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,504,35,U01_BCD2,LAGND_2,Surface mount,/AGND,11.94423,9.6472,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,505,35,U01_BCD2,LAGND_3,Surface mount,/AGND,11.94423,10.2568,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,506,35,U01_BCD2,LAGND_4,Surface mount,/AGND,11.94423,10.6632,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,507,35,U01_BCD2,LAGND_5,Surface mount,/AGND,11.94423,10.8664,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,508,35,U01_BCD2,LAGND_6,Surface mount,/AGND,11.94423,12.0856,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,509,35,U01_BCD2,LAGND_7,Surface mount,/AGND,11.94423,12.2888,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,510,35,U01_BCD2,LAGND_8,Surface mount,/AGND,11.94423,12.492,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,511,35,U01_BCD2,LAGND_9,Surface mount,/AGND,11.94423,13.1016,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,512,35,U01_BCD2,LDGND_1,Surface mount,/DGND,11.94423,9.8504,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,513,35,U01_BCD2,LDGND_10,Surface mount,/DGND,11.94423,14.9304,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,514,35,U01_BCD2,LDGND_11,Surface mount,/DGND,11.94216,15.60966,90.0,Front,F.Cu,Front,,,,Rectangle,0.2032,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,515,35,U01_BCD2,LDGND_12,Surface mount,/DGND,11.94216,16.08572,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,516,35,U01_BCD2,LDGND_13,Surface mount,/DGND,11.94216,16.28892,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,517,35,U01_BCD2,LDGND_2,Surface mount,/DGND,11.94423,10.0536,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,518,35,U01_BCD2,LDGND_3,Surface mount,/DGND,11.94423,10.46,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,519,35,U01_BCD2,LDGND_4,Surface mount,/DGND,11.94423,11.0696,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,520,35,U01_BCD2,LDGND_5,Surface mount,/DGND,11.94423,11.2728,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,521,35,U01_BCD2,LDGND_6,Surface mount,/DGND,11.94423,11.8824,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,522,35,U01_BCD2,LDGND_7,Surface mount,/DGND,11.94423,13.7112,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,523,35,U01_BCD2,LDGND_8,Surface mount,/DGND,11.94423,14.1176,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,524,35,U01_BCD2,LDGND_9,Surface mount,/DGND,11.94423,14.524,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,525,35,U01_BCD2,LDVDD_B1,Surface mount,/DVDD,11.23096,14.2192,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,526,35,U01_BCD2,LDVDD_B2,Surface mount,/DVDD,11.23096,16.26766,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,527,35,U01_BCD2,LDVDD_B3,Surface mount,/DVDD,11.23096,13.9144,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,528,35,U01_BCD2,LDVDD_T1,Surface mount,/DVDD,11.23096,9.444,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,529,35,U01_BCD2,LDVDD_T2,Surface mount,/DVDD,11.23096,12.35846,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,530,35,U01_BCD2,LDVDD_T3,Surface mount,/DVDD,11.94423,11.6792,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,531,35,U01_BCD2,LREF_GND1,Surface mount,/AGND,11.23096,10.6632,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,532,35,U01_BCD2,LREF_GND2,Surface mount,/AGND,11.23096,11.8824,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,533,35,U01_BCD2,LREF_GND3,Surface mount,/AGND,11.23096,13.508,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,534,35,U01_BCD2,LREF_GND4,Surface mount,/AGND,11.23096,15.032,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,535,35,U01_BCD2,LREF_VCM1,Surface mount,/REF_VCM,11.23096,10.46,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,536,35,U01_BCD2,LREF_VCM2,Surface mount,/REF_VCM,11.23096,11.6792,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,537,35,U01_BCD2,LREF_VCM3,Surface mount,/REF_VCM,11.23096,13.3048,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,538,35,U01_BCD2,LREF_VCM4,Surface mount,/REF_VCM,11.23096,15.23986,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,539,35,U01_BCD2,LREF_VDD1,Surface mount,/REF_VDD,11.23096,10.2568,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,540,35,U01_BCD2,LREF_VDD2,Surface mount,/REF_VDD,11.23096,11.476,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,541,35,U01_BCD2,LREF_VDD3,Surface mount,/REF_VDD,11.23096,13.1016,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,542,35,U01_BCD2,LREF_VDD4,Surface mount,/REF_VDD,11.23096,15.45486,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,543,35,U01_BCD2,LVDD_ADC1,Surface mount,/VDD_ADC,11.23096,10.0536,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,544,35,U01_BCD2,LVDD_ADC2,Surface mount,/VDD_ADC,11.23096,10.8664,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,545,35,U01_BCD2,LVDD_ADC3,Surface mount,/VDD_ADC,11.23096,14.8288,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,546,35,U01_BCD2,LVDD_ADC4,Surface mount,/VDD_ADC,11.23096,15.65806,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,547,35,U01_BCD2,LVDD_ADC5,Surface mount,/VDD_ADC,11.23096,12.7968,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,548,35,U01_BCD2,LVDD_DRIVER1,Surface mount,/VDD_DRIVER,11.23096,9.8504,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,549,35,U01_BCD2,LVDD_DRIVER2,Surface mount,/VDD_DRIVER,11.23096,11.2728,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,550,35,U01_BCD2,LVDD_DRIVER3,Surface mount,/VDD_DRIVER,11.23096,14.4224,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,551,35,U01_BCD2,LVDD_DRIVER4,Surface mount,/VDD_DRIVER,11.23096,15.86126,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,552,35,U01_BCD2,LVDD_DRIVER5,Surface mount,/VDD_DRIVER,11.23096,12.5936,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,553,35,U01_BCD2,LVDD_FE1,Surface mount,/VDD_FE,11.23096,9.6472,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,554,35,U01_BCD2,LVDD_FE2,Surface mount,/VDD_FE,11.23096,11.0696,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,555,35,U01_BCD2,LVDD_FE3,Surface mount,/VDD_FE,11.23096,14.6256,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,556,35,U01_BCD2,LVDD_FE4,Surface mount,/VDD_FE,11.23096,16.06446,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,557,35,U01_BCD2,M10_L,Surface mount,/VSS10,11.23096,9.0376,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,558,35,U01_BCD2,M10_R,Surface mount,/VSS10,21.49256,9.0376,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,559,35,U01_BCD2,P10_L,Surface mount,/VDD10,11.23096,9.2408,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,560,35,U01_BCD2,P10_R,Surface mount,/VDD10,21.49256,9.2408,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,561,35,U01_BCD2,RAGND_1,Surface mount,/AGND,20.78343,9.444,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,562,35,U01_BCD2,RAGND_10,Surface mount,/AGND,20.78343,13.3048,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,563,35,U01_BCD2,RAGND_11,Surface mount,/AGND,20.78343,13.9144,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,564,35,U01_BCD2,RAGND_12,Surface mount,/AGND,20.78343,14.7272,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,565,35,U01_BCD2,RAGND_13,Surface mount,/AGND,20.78343,15.1336,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,566,35,U01_BCD2,RAGND_14,Surface mount,/AGND,20.78343,15.3368,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,567,35,U01_BCD2,RAGND_15,Surface mount,/AGND,20.78136,15.88144,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,568,35,U01_BCD2,RAGND_2,Surface mount,/AGND,20.78343,9.6472,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,569,35,U01_BCD2,RAGND_3,Surface mount,/AGND,20.78343,10.2568,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,570,35,U01_BCD2,RAGND_4,Surface mount,/AGND,20.78343,10.6632,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,571,35,U01_BCD2,RAGND_5,Surface mount,/AGND,20.78343,10.8664,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,572,35,U01_BCD2,RAGND_6,Surface mount,/AGND,20.78343,12.0856,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,573,35,U01_BCD2,RAGND_7,Surface mount,/AGND,20.78343,12.2888,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,574,35,U01_BCD2,RAGND_8,Surface mount,/AGND,20.78343,12.492,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,575,35,U01_BCD2,RAGND_9,Surface mount,/AGND,20.78343,13.1016,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,576,35,U01_BCD2,RDGND_1,Surface mount,/DGND,20.78343,9.8504,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,577,35,U01_BCD2,RDGND_10,Surface mount,/DGND,20.78343,14.9304,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,578,35,U01_BCD2,RDGND_11,Surface mount,/DGND,20.78136,15.60966,90.0,Front,F.Cu,Front,,,,Rectangle,0.2032,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,579,35,U01_BCD2,RDGND_12,Surface mount,/DGND,20.78136,16.08464,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,580,35,U01_BCD2,RDGND_13,Surface mount,/DGND,20.78136,16.28784,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,581,35,U01_BCD2,RDGND_2,Surface mount,/DGND,20.78343,10.0536,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,582,35,U01_BCD2,RDGND_3,Surface mount,/DGND,20.78343,10.46,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,583,35,U01_BCD2,RDGND_4,Surface mount,/DGND,20.78343,11.0696,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,584,35,U01_BCD2,RDGND_5,Surface mount,/DGND,20.78343,11.2728,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,585,35,U01_BCD2,RDGND_6,Surface mount,/DGND,20.78343,11.8824,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,586,35,U01_BCD2,RDGND_7,Surface mount,/DGND,20.78343,13.7112,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,587,35,U01_BCD2,RDGND_8,Surface mount,/DGND,20.78343,14.1176,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,588,35,U01_BCD2,RDGND_9,Surface mount,/DGND,20.78343,14.524,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,589,35,U01_BCD2,RDVDD_B1,Surface mount,/DVDD,21.49256,14.2192,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,590,35,U01_BCD2,RDVDD_B2,Surface mount,/DVDD,21.49256,16.26752,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,591,35,U01_BCD2,RDVDD_B3,Surface mount,/DVDD,21.49256,13.9144,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,592,35,U01_BCD2,RDVDD_T1,Surface mount,/DVDD,21.49256,9.444,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,593,35,U01_BCD2,RDVDD_T2,Surface mount,/DVDD,21.49256,12.35846,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,594,35,U01_BCD2,RDVDD_T3,Surface mount,/DVDD,20.78343,11.6792,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,595,35,U01_BCD2,READ,Surface mount,/READ(2),20.88503,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,596,35,U01_BCD2,REF_1,Surface mount,/AGND,14.38263,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,597,35,U01_BCD2,REF_2,Surface mount,/AGND,14.58583,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,598,35,U01_BCD2,REF_3,Surface mount,/AGND,18.24343,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,599,35,U01_BCD2,REF_4,Surface mount,/AGND,18.44663,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,600,35,U01_BCD2,RREF_GND1,Surface mount,/AGND,21.49256,10.6632,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,601,35,U01_BCD2,RREF_GND2,Surface mount,/AGND,21.49256,11.8824,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,602,35,U01_BCD2,RREF_GND3,Surface mount,/AGND,21.49256,13.508,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,603,35,U01_BCD2,RREF_GND4,Surface mount,/AGND,21.49256,15.032,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,604,35,U01_BCD2,RREF_VCM1,Surface mount,/REF_VCM,21.49256,10.46,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,605,35,U01_BCD2,RREF_VCM2,Surface mount,/REF_VCM,21.49256,11.6792,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,606,35,U01_BCD2,RREF_VCM3,Surface mount,/REF_VCM,21.49256,13.3048,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,607,35,U01_BCD2,RREF_VCM4,Surface mount,/REF_VCM,21.49256,15.23986,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,608,35,U01_BCD2,RREF_VDD1,Surface mount,/REF_VDD,21.49256,10.2568,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,609,35,U01_BCD2,RREF_VDD2,Surface mount,/REF_VDD,21.49256,11.476,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,610,35,U01_BCD2,RREF_VDD3,Surface mount,/REF_VDD,21.49256,13.1016,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,611,35,U01_BCD2,RREF_VDD4,Surface mount,/REF_VDD,21.49209,15.45486,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,612,35,U01_BCD2,RRST_DIGITAL,Surface mount,/CHIP_RESET,20.78136,16.52406,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,613,35,U01_BCD2,RST_DRIVER,Surface mount,/CHIP_RESET,12.75703,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,614,35,U01_BCD2,RST_FEL,Surface mount,/FE_RESET,14.99223,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,615,35,U01_BCD2,RST_FER,Surface mount,/FE_RESET,18.64983,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,616,35,U01_BCD2,RVDD_ADC1,Surface mount,/VDD_ADC,21.49256,10.0536,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,617,35,U01_BCD2,RVDD_ADC2,Surface mount,/VDD_ADC,21.49256,10.8664,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,618,35,U01_BCD2,RVDD_ADC3,Surface mount,/VDD_ADC,21.49256,14.8288,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,619,35,U01_BCD2,RVDD_ADC4,Surface mount,/VDD_ADC,21.49209,15.65806,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,620,35,U01_BCD2,RVDD_ADC5,Surface mount,/VDD_ADC,21.49256,12.7968,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,621,35,U01_BCD2,RVDD_DRIVER1,Surface mount,/VDD_DRIVER,21.49256,9.8504,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,622,35,U01_BCD2,RVDD_DRIVER2,Surface mount,/VDD_DRIVER,21.49256,11.2728,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,623,35,U01_BCD2,RVDD_DRIVER3,Surface mount,/VDD_DRIVER,21.49256,14.4224,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,624,35,U01_BCD2,RVDD_DRIVER4,Surface mount,/VDD_DRIVER,21.49209,15.86126,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,625,35,U01_BCD2,RVDD_DRIVER5,Surface mount,/VDD_DRIVER,21.49256,12.5936,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,626,35,U01_BCD2,RVDD_FE1,Surface mount,/VDD_FE,21.49256,9.6472,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,627,35,U01_BCD2,RVDD_FE2,Surface mount,/VDD_FE,21.49256,11.0696,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,628,35,U01_BCD2,RVDD_FE3,Surface mount,/VDD_FE,21.49256,14.6256,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,629,35,U01_BCD2,RVDD_FE4,Surface mount,/VDD_FE,21.49209,16.06446,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,630,35,U01_BCD2,SPI_CLK,Surface mount,/SPI_CLK,15.19543,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,631,35,U01_BCD2,SPI_DINL,Surface mount,/SPI_DINL(2),15.60183,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,632,35,U01_BCD2,SPI_DINR,Surface mount,/SPI_DINR(2),15.80503,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,633,35,U01_BCD2,SPI_LATCH,Surface mount,/SPI_LATCH,15.39863,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,634,35,U01_BCD2,SPI_LDO_O,Surface mount,/DVDD,16.92263,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.2032,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,635,35,U01_BCD2,SPI_LDO_P,Surface mount,/DVDD,19.46263,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,636,35,U01_BCD2,SPI_LDO_P1,Surface mount,/DVDD,13.77303,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,637,35,U01_BCD2,SPI_LDO_P2,Surface mount,/DVDD,16.21143,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,638,35,U01_BCD2,SYNC,Surface mount,/SYNC(2),19.66583,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,639,35,U01_BCD2,VCM,Surface mount,/REF_VCM,11.23096,8.6312,90.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.254,0,0,,Yes,Yes
+asic-bottom,V17 · 14 Dec,640,35,U01_BCD2,VDD_CGEN,Surface mount,/VDD_CGEN,16.41463,7.92,0.0,Front,F.Cu,Front,,,,Rectangle,0.1016,0.635,0,0,,Yes,Yes

@@ -1,9 +1,33 @@
 import * as T from 'three';
-import {GLTFLoader} from '../wireless/vendor/GLTFLoader.js';
+import catalog from './lighting/models.mjs?v=5';
 import {OrbitControls} from '../wireless/vendor/OrbitControls.js';
 
 export async function show(host,id,src){
+ if(catalog[id]?.unit||catalog[id]?.shared){
+  try{return await (await import('./studio/unit.mjs?v=5.5')).viewUnit(host,id)}
+  catch(error){host.dataset.fallback='glb'}
+ }
+ const {GLTFLoader}=await import('../wireless/vendor/GLTFLoader.js');
  const root=(await new GLTFLoader().loadAsync(src)).scene;
+ if(['case','case-v20','case-v19','case-v10'].includes(id)){
+  // Use a separate instance for inspection so a failed light or geometry
+  // initialization leaves the original nodes available to the basic viewer.
+  const copy=root.clone(true);
+  copy.traverse(mesh=>{if(mesh.isMesh)mesh.geometry=mesh.geometry.clone()});
+  try{
+   const {showShell}=await import('./studio/shell.mjs?v=5.1');
+   return showShell(host,id,copy);
+  }catch(error){host.dataset.fallback='glb'}
+  if(id==='case-v19'){
+   const branch=new URLSearchParams(location.search).get('variant')==='step'?'step':'flat';
+   for(const child of [...root.children])if(child.name!==branch)root.remove(child);
+   if(!root.children.length)throw Error('No matching enclosure');
+   if(branch==='step')root.children[0].rotation.y=Math.PI;
+   root.updateMatrixWorld(true);
+  }
+  const separate=host.parentElement.querySelector('[data-pose=explode]');
+  if(separate&&['case-v19','case-v10'].includes(id))separate.hidden=true;
+ }
  const frame=new T.Group(),scene=new T.Scene(),camera=new T.OrthographicCamera(-2,2,2,-2,.01,50);
  const renderer=new T.WebGLRenderer({alpha:true,antialias:true});
  renderer.setPixelRatio(Math.min(2,devicePixelRatio||1));

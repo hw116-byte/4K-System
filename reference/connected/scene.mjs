@@ -1,114 +1,92 @@
+import {readPack,lighting} from '../lighting/geometry.mjs?v=5';
+import {createVisibility} from './visibility.mjs?v=4';
 import * as T from 'three';
 import {OrbitControls} from '../../wireless/vendor/OrbitControls.js';
-import {makeMarkers} from './markers.mjs';
+import {makeMarkers} from './markers.mjs?v=4';
+import {finishes} from '../lighting/materials.mjs?v=5';
+import {makeProbe} from '../studio/probe.mjs?v=5.7';
 
 const V=(...args)=>new T.Vector3(...args);
 const I=[1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1];
 const host=new Set(['hdmi','xem8310']);
 const deg=T.MathUtils.degToRad;
 
-// Only the public, positioned CAD meshes are in the packets. XYZ uses float32
-// throughout. Each physical instance owns its materials but shares mesh buffers.
-async function readPack(key,progress){
- const request=await fetch(new URL('./'+key+'-v3.bin',import.meta.url));
- if(!request.ok)throw Error('Unable to load the 3D data for '+key);
- const bytes=await request.arrayBuffer();
- const signature=new Uint8Array(bytes,0,2);
- const raw=signature[0]===31 && signature[1]===139?
-   await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer():bytes;
- const n=new DataView(raw).getUint32(0,true),start=4+n;
- const entries=JSON.parse(new TextDecoder().decode(new Uint8Array(raw,4,n)));
- const bank=new Map();
- for(const [id,finish,count,faces,p,ns,ix] of entries){
-  const arr=new Float32Array(raw,start+p,count*3),pos=new Float32Array(count*3);
-  for(let v=0;v<count;v++){
-   pos[3*v]=arr[v];pos[3*v+1]=arr[v+count];pos[3*v+2]=arr[v+2*count];
-  }
-  const geometry=new T.BufferGeometry();
-  geometry.setAttribute('position',new T.BufferAttribute(pos,3));
-  if(ns>=0)geometry.setAttribute('normal',new T.BufferAttribute(new Int16Array(raw,start+ns,3*count),3,true));
-  const Index=count>65535?Uint32Array:Uint16Array;
-  geometry.setIndex(new T.BufferAttribute(new Index(raw,start+ix,3*faces),1));
-  geometry.computeBoundingBox();geometry.computeBoundingSphere();
-  if(!bank.has(id))bank.set(id,[]);
-  bank.get(id).push({geometry,finish});
- }
- progress();
- return [...bank];
-}
 function corners(box){
  const points=[];
  for(let n=0;n<8;n++)points.push(V(...['x','y','z'].map((k,i)=>box[(n>>i)&1?'max':'min'][k])));
  return points;
 }
-function lighting(scene){
- scene.add(new T.HemisphereLight(0xf9fbff,0xe5eef8,1.7));
- function sun(x,y,z,color,power){
-  const l=new T.DirectionalLight(color,power);l.position.set(x,y,z);scene.add(l);return l;
- }
- const key=sun(-55,90,36,0xfffcf6,2.25);
- sun(50,32,-65,0xeff5ff,1.12);
- sun(12,-98,-23,0xffffff,2.75);
- sun(-18,-5,95,0xfffdfa,.55);
- scene.add(key.target);
- key.castShadow=true;
- key.shadow.mapSize.set(2048,2048);
- key.shadow.radius=2.8;
- key.shadow.bias=-.00028;
- return function(box){
-  const c=box.getCenter(V()),s=Math.max(4,box.getSize(V()).length()/2);
-  key.position.copy(c).addScaledVector(V(-.52,.84,.34),s*3);
-  key.target.position.copy(c);
-  key.shadow.normalBias=s*.00075;
-  Object.assign(key.shadow.camera,{near:s,far:s*5,left:-s,right:s,top:s,bottom:-s});
-  key.shadow.camera.updateProjectionMatrix();
- };
-}
 function softness(){
- const canvas=document.createElement('canvas');canvas.width=256;canvas.height=256;
- const g=canvas.getContext('2d'),r=g.createRadialGradient(128,128,0,128,128,128);
- for(const [stop,strength] of [[0,.9],[.48,.66],[.75,.28],[1,0]])r.addColorStop(stop,'rgba(255,255,255,'+strength+')');
- g.fillStyle=r;g.fillRect(0,0,256,256);
- const map=new T.CanvasTexture(canvas);
- const mesh=new T.Mesh(new T.PlaneGeometry(1,1),new T.MeshBasicMaterial({map,color:0x243a4e,transparent:true,depthWrite:false,opacity:.16}));
+ // The studio sweep is purely visual. Feather it before the canvas boundary,
+ // including after a user pan. Its plane always sits behind the hardware.
+ const uniforms={field:{value:new T.Vector2()},opacity:{value:0}};
+ const mat=new T.ShaderMaterial({uniforms,side:T.DoubleSide,transparent:true,depthWrite:false,
+  vertexShader:'varying vec2 xy; void main(){xy=uv*2.-1.;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+  fragmentShader:[
+   'varying vec2 xy; uniform vec2 field; uniform float opacity;',
+   'void main(){',
+   ' vec2 edge=min(gl_FragCoord.xy,field-gl_FragCoord.xy);',
+   ' float fade=smoothstep(0.,min(field.x,field.y)*.12,min(edge.x,edge.y));',
+   ' float r2=dot(xy,xy);',
+   ' float blur=(exp(-2.65*r2)-.07066)*(1.-smoothstep(.55,1.,r2));',
+   ' gl_FragColor=vec4(.013,.029,.048,opacity*fade*max(0.,blur));',
+   ' #include <colorspace_fragment>',
+   '}'
+  ].join('\n')
+ });
+ mat.forceSinglePass=true;
+ const mesh=new T.Mesh(new T.PlaneGeometry(1,1),mat);
  mesh.rotation.x=-Math.PI/2;
  mesh.renderOrder=-1;
  return mesh;
 }
-export async function create(ctx,ui){
+export function create(ctx,ui){
  const {canvas,viewport}=ui,three=ctx.key==='three',isB=ctx.key==='b';
  const renderer=new T.WebGLRenderer({canvas,antialias:true,alpha:true,powerPreference:'high-performance'});
  renderer.outputColorSpace=T.SRGBColorSpace;renderer.setClearColor(0,0);
  renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;
  renderer.shadowMap.autoUpdate=false;
  const scene=new T.Scene(),sun=lighting(scene),ray=new T.Raycaster();
+ const studio=finishes(renderer,canvas,invalidate);
  const cam=new T.OrthographicCamera(-1,1,1,-1,.1,3500);
- const cameraUpdate=()=>{modified=true;invalidate()};
- let done=0;
- const progress=()=>ui.progress(++done,ctx.files.length);
- const assets=new Map((await Promise.all(ctx.files.map(k=>readPack(k,progress)))).flat());
+ const cameraUpdate=()=>{if(moving)viewport.classList.add("turning");modified=true;invalidate()};
+ const inFlight=new Map(),loaded=new Set();
  const parts=new Map(),guides=[],shadows=[softness(),softness()];
  scene.add(...shadows);
  const byKey=key=>parts.get(key);
+ const isolate=key=>three&&key?.startsWith('flex')?'native-flex':key;
+ const selected=()=>byKey(isolate(state.board));
  function register({key,model,matrix=I,spread=0},plug=false){
   const node=new T.Group(),real=new T.Group();
   node.name=key;scene.add(node);node.add(real);
   real.matrixAutoUpdate=false;real.matrix.set(...matrix);
-  const materials=[],triangles=[],hull=[];
-  for(const {geometry,finish} of assets.get(model)){
-   const [r,g,b,metalness,roughness]=finish;
-   const mat=new T.MeshStandardMaterial({color:new T.Color(r,g,b),metalness,roughness,flatShading:!geometry.attributes.normal});
-   const m=new T.Mesh(geometry,mat);m.name=key;m.userData.pick=plug?'lead':key;
+  const bounds=new T.Box3();
+  node.visible=false;
+  parts.set(key,{key,model,node,real,materials:[],triangles:[],hull:[],spread,bounds,box:bounds.clone(),plug});
+ }
+ function populate(part,entries){
+  const {key,real,plug,materials,triangles,hull,bounds}=part;
+  if(triangles.length)return;
+  for(const [index,{geometry,finish}] of entries.entries()){
+   const mat=studio.make(part.model,index,geometry,finish);
+   const m=new T.Mesh(geometry,mat);m.name=key;m.userData.pick=plug?'lead':key;m.userData.batch=index;
    m.castShadow=true;m.receiveShadow=true;
-   real.add(m);materials.push(mat);triangles.push(m);
+   real.add(m);materials.push(mat);triangles.push(m);visibility.add(m);
    for(const point of corners(geometry.boundingBox))hull.push(point.applyMatrix4(real.matrix));
   }
-  const bounds=new T.Box3().setFromPoints(hull);
-  parts.set(key,{key,node,materials,triangles,hull,spread,bounds,box:bounds.clone(),plug});
+  bounds.setFromPoints(hull);part.box.copy(bounds);
  }
  for(const board of ctx.boards)register(board);
- register({key:'p3plug',model:'p3plug'},true);
- register({key:'j3plug',model:'j3plug',spread:byKey('frontend').spread},true);
+ // The free span bends in the assembly. All solo inspection uses the original
+ // flat CAD and its own material groups, with the real footprint coordinates.
+ if(three&&ctx.packets['site-flex']){
+  const [ox,oz]=ctx.probes['site-flex'].registration.xz;
+  register({key:'native-flex',model:'site-flex',matrix:[0,0,1,-oz-56.875, 0,1,0,0, -1,0,0,ox+6.4, 0,0,0,1]});
+ }
+ if(ctx.tethered){
+  register({key:'p3plug',model:'p3plug'},true);
+  register({key:'j3plug',model:'j3plug',spread:byKey('frontend').spread},true);
+ }
 
  // Mouth datums are in millimetres. Each Type D plug travels with its socket.
  const p3=V(-124,-3.216,-52),j3=V(-26.085,-3.216,-1);
@@ -121,6 +99,8 @@ export async function create(ctx,ui){
  }
  let state={},w=0,h=0,vertical=false,controls,modified=false,live=false,frame=0,hovered='',toFocus=[];
  const markers=makeMarkers(ctx,ui);
+ const visibility=createVisibility(renderer,scene,cam,parts,lead,[...shadows,...guides.map(v=>v.line)]);
+ let moving=false;
  const project=point=>{
   const v=point.clone().project(cam);
   return {x:(v.x+1)*w*.5,y:(1-v.y)*h*.5};
@@ -129,26 +109,87 @@ export async function create(ctx,ui){
   frame=0;
   if(!live||w<1||h<1)return;
   cam.updateMatrixWorld();
+  const above=cam.matrixWorld.elements[9];
+  for(const mesh of shadows){
+   if(!mesh.visible)continue;
+   const {top,bottom,opacity}=mesh.userData;
+   mesh.position.y=above>=0?bottom:top;
+   const {uniforms}=mesh.material;
+   uniforms.field.value.set(canvas.width,canvas.height);
+   uniforms.opacity.value=opacity*T.MathUtils.smoothstep(Math.abs(above),.025,.24);
+  }
   renderer.render(scene,cam);
-  if(state.labels && !state.board)markers.place(w,h,project,vertical);
+  const individual=selected();
+  studio.inspect(cam,individual?.real,individual?.model);
+  probe?.draw();
+  if(state.labels&&!state.board){
+   const visible=!moving&&visibility.lookup(w,h,[state.view,state.chip,state.spread].join(':'));
+   markers.place(w,h,project,vertical,visible);
+  }
   canvas.dataset.drawn='1';
  }
  function invalidate(){if(live&&!frame)frame=requestAnimationFrame(paint)}
+ // One visibility rule drives both the download plan and the displayed scene.
+ // Hidden positions exist immediately, but only requested mesh groups need buffers.
+ function selection(s){
+  const active=s.chip?new Set(ctx.signals[s.chip-1].lines[s.line].map(row=>row[0])):null;
+  return ({key,plug})=>s.board?key===isolate(s.board):
+   key==='native-flex'?false:
+   active?active.has(key):
+   s.view==='card-a'||s.view==='card-b'?key==='radio-logic'||key===s.view:
+   s.view==='carrier'?key.startsWith('direct-')||key==='router'||key==='daughter':
+   s.view==='head'&&!ctx.tethered?!key.startsWith('direct-'):
+   s.view==='host'?host.has(key):
+   s.view==='head'?!host.has(key)&&!plug:
+   s.view==='stack'?key==='frontend'||key==='site-ldo':
+   s.view==='link'?plug||key==='frontend'||key==='hdmi':true;
+ }
+ function fetchGroup(file){
+  if(!inFlight.has(file)){
+   const job=readPack(new URL(file,import.meta.url)).then(entries=>{
+    const packet=new Map(entries);
+    const required=file===ctx.frontPacket?['frontend']:Object.keys(ctx.packets).filter(id=>ctx.packets[id]===file);
+    if(required.some(id=>!packet.has(id)))throw Error('Incomplete geometry for '+file);
+    for(const p of parts.values())if(packet.has(p.model))populate(p,packet.get(p.model));
+    for(const model of packet.keys())loaded.add(model);
+   }).finally(()=>inFlight.delete(file));
+   inFlight.set(file,job);
+  }
+  return inFlight.get(file);
+ }
+ function prepare(s){
+  const needs=new Set([...parts.values()].filter(selection(s)).map(p=>p.model).filter(k=>!loaded.has(k)));
+  if(!needs.size)return null;
+  const files=new Set();
+  const common=ctx.packets.frontend;
+  for(const model of needs){
+   const file=ctx.packets[model];
+   if(!file)throw Error('Unknown assembly part');
+   // Full-system views still reuse the original shared host file with the Frontend.
+   // A signal or headstage view can use the small, identical Frontend on its own.
+   const compact=model==='frontend'&&ctx.frontPacket&&!inFlight.has(common)&&
+    ![...needs].some(id=>id!==model&&ctx.packets[id]===common);
+   files.add(compact?ctx.frontPacket:file);
+  }
+  return [...files].map(file=>{
+   const task=fetchGroup(file);
+   return file===ctx.frontPacket?task.catch(()=>fetchGroup(common)):task;
+  });
+ }
  function setPositions(){
   const s=state.board?0:state.spread/100;
-  const linkVisible=!state.board&&['system','link'].includes(state.view);
+  const linkVisible=ctx.tethered&&!state.board&&!state.chip&&['system','link'].includes(state.view);
+  const visible=selection(state);
   for(const a of parts.values()){
-   const {node,key}=a;
-   node.visible=state.board?key===state.board:
-    state.view==='host'?host.has(key):
-    state.view==='head'?!host.has(key)&&!a.plug:
-    state.view==='stack'?key==='frontend'||key==='site-ldo':
-    state.view==='link'?a.plug||key==='frontend'||key==='hdmi':true;
+   const {node}=a;
+   node.visible=visible(a);
+   if(node.visible&&!a.triangles.length)throw Error('Missing assembly part '+a.key);
    node.position.y=s*a.spread;
    a.box.copy(a.bounds).translate(node.position);
   }
   lead.visible=linkVisible;
-  if(s!==previousSpread){
+  studio.show([...parts.values()].filter(a=>a.node.visible).map(a=>a.model),selected()?.model||'');
+  if(ctx.tethered&&s!==previousSpread){
    const a=p3.clone().add(V(24.95,0,0)).add(byKey('p3plug').node.position);
    const b=j3.clone().add(V(-24.95,0,0)).add(byKey('j3plug').node.position);
    const path=new T.CubicBezierCurve3(a,a.clone().add(V(26,0,0)),b.clone().add(V(-26,0,0)),b);
@@ -158,7 +199,8 @@ export async function create(ctx,ui){
   }
   for(const {a,b,p,q,line} of guides){
    const x=byKey(a).node,y=byKey(b).node;
-   line.visible=x.visible&&y.visible&&s>.025;
+   // Assembly dashed lines indicate mating centres only. No drawn copper paths.
+   line.visible=!state.chip&&x.visible&&y.visible&&s>.025;
    if(!line.visible)continue;
    line.geometry.dispose();
    line.geometry=new T.BufferGeometry().setFromPoints([p.clone().add(x.position),q.clone().add(y.position)]);
@@ -176,16 +218,17 @@ export async function create(ctx,ui){
    const pos=lead.geometry.getAttribute('position');
    for(let i=0;i<pos.count;i+=10)toFocus.push(V().fromBufferAttribute(pos,i));
   }
-  if(!state.board&&state.view==='link'){
+  if(linkVisible&&state.view==='link'){
    toFocus=corners(new T.Box3(V(-139,Math.min(-10,j3.y+s*byKey('frontend').spread-6),-68),V(2,9,15)));
   }
   shadows.forEach((mesh,i)=>{
-   const b=foot[i];mesh.visible=!b.isEmpty()&&(state.board||state.view!=='link');
+   const b=foot[i];mesh.visible=!b.isEmpty()&&!!(state.board||state.chip||state.view!=='link');
    if(!mesh.visible)return;
    const dims=b.getSize(V()),c=b.getCenter(V());
-   mesh.position.set(c.x+dims.x*.025,b.min.y-Math.max(.35,dims.z*.036),c.z+dims.z*.04);
-   mesh.scale.set(dims.x*1.49,dims.z*1.55,1);
-   mesh.material.opacity=state.board.startsWith('flex')?.066:state.board?.17:.15-s*.06;
+   const offset=Math.max(.35,dims.z*.055);
+   mesh.userData={top:b.max.y+offset,bottom:b.min.y-offset,opacity:state.board.startsWith('flex')?.09:state.board?.225:.21-s*.072};
+   mesh.position.set(c.x+dims.x*.022,0,c.z+dims.z*.044);
+   mesh.scale.set(dims.x*1.62,dims.z*1.72,1);
   });
   scene.updateMatrixWorld(true);
   sun(all);renderer.shadowMap.needsUpdate=true;
@@ -199,10 +242,21 @@ function pose(){
    if(b==='frontend')return [-16,-49];
    if(b.startsWith('flex'))return [-10,39];
    if(b.startsWith('chip'))return [-22,49];
-   if(b.startsWith('j'))return [27,-46];
+   if(b==='direct-4k')return [114,52];
+   if(b==='direct-g')return [-23,56];
+   if(b==='daughter')return [-20,52];
+   if(b==='pcb512')return [17,-47];
+   if(b==='card-b')return [-15,-49];
+   if(b==='router'&&ctx.key==='direct4k')return [116,52];
+   if(b.startsWith('j')&&ctx.key==='direct4k')return [-78,51];
+   if(b.startsWith('j'))return [-156,-51];
    if(b==='site-ldo')return [16,58];
    return [19,50];
   }
+  if(ctx.key==='direct4k')return state.view==='head'&&!state.chip?[112,24]:[113,state.spread?29:41];
+  if(ctx.key==='direct')return [-25,state.spread?32:48];
+  if(ctx.key==='wireless')return [35,state.spread?26:36];
+  if(state.chip)return three?[7,43]:[22,24];
   switch(state.view){
    case'host':return [18,45];
    case'link':return [0,54];
@@ -214,7 +268,7 @@ function pose(){
  function fit(reset=true){
   if(!w||!h||!live)return;
   const b=state.board,view=state.view;
-  const upright=w/h<1.06&&(!b&&['system','link'].includes(view)||b&&b.startsWith('flex'));
+  const upright=w/h<1.06&&(!b&&ctx.tethered&&!state.chip&&['system','link'].includes(view)||b&&b.startsWith('flex'));
   const change=vertical!==!!upright;vertical=!!upright;
   if(reset||change||!controls){
    const [az,al]=pose(),a=deg(vertical?0:az),t=deg(al);
@@ -224,8 +278,11 @@ function pose(){
    if(controls){controls.removeEventListener('change',cameraUpdate);controls.dispose()}
    controls=new OrbitControls(cam,canvas);
    controls.enableDamping=false;controls.enablePan=true;controls.screenSpacePanning=true;
-   controls.zoomToCursor=true;controls.zoomSpeed=1.42;controls.minZoom=.38;controls.maxZoom=32;
+   controls.zoomToCursor=true;controls.zoomSpeed=1.42;controls.minZoom=.38;controls.maxZoom=b?64:32;
    controls.rotateSpeed=.78;controls.addEventListener('change',cameraUpdate);
+   moving=false;viewport.classList.remove('turning');
+   controls.addEventListener('start',()=>{moving=true});
+   controls.addEventListener('end',()=>{moving=false;viewport.classList.remove('turning');invalidate()});
    modified=false;
   }
   const direction=cam.position.clone().sub(controls.target).normalize();
@@ -237,7 +294,10 @@ function pose(){
   let mw=w*(b?.85:.90),mh=h*(b?.82:.84);
   if(hasLabels){
    if(vertical){mw=w-Math.min(w*.38,188);mh=h*.91}
-   else if(view==='head'||view==='stack'){
+   else if(w<560&&h>=235&&!(state.spread>=18&&!state.chip&&['a','b','direct4k'].includes(ctx.key))&&(state.chip||!ctx.tethered||view==='head'||view==='stack')){
+    mw=w*.90;mh=h-Math.min(h*.38,110);
+   }
+   else if(view==='head'||view==='stack'||state.chip||!ctx.tethered){
     const gutter=three?(w<560?148:312):(w<560?190:294);
     mw=w-Math.min(w*(three?.39:.455),gutter);mh=h-Math.min(h*.28,105);
    }else{
@@ -264,36 +324,108 @@ function pose(){
   fit(false);
  }
  // Return to the same orbit and zoom after opening a PCB, a drawing or its layout.
- let contextView=null,boardView=null;
+ let contextView=null,boardView=null,assemblyView=null,sourceBoardView=null;
  function saveCamera(){
   if(!live||!w||!h||!controls)return null;
-  return {key:state.board||state.view,position:cam.position.clone(),target:controls.target.clone(),
+  return {key:state.board||state.view,chip:state.chip,spread:state.spread,position:cam.position.clone(),target:controls.target.clone(),
    zoom:cam.zoom,top:cam.top,right:cam.right,w,h,vertical,modified};
  }
  function restore(saved){
-  if(!saved||saved.key!==(state.board||state.view)||vertical!==saved.vertical||w!==saved.w||h!==saved.h)return;
+  if(!saved||saved.key!==(state.board||state.view)||state.chip!==saved.chip||
+    (!state.board&&state.spread!==saved.spread)||vertical!==saved.vertical||w!==saved.w||h!==saved.h)return;
   Object.assign(cam,{zoom:saved.zoom,top:saved.top,bottom:-saved.top,left:-saved.right,right:saved.right});
   cam.position.copy(saved.position);controls.target.copy(saved.target);cam.lookAt(controls.target);
   cam.updateProjectionMatrix();controls.update();modified=saved.modified;
  }
+ let probe=null,inspected='',probeQuery='',focused=false;
+ function detach(){
+  if(!probe)return;
+  probe.dispose();probe=null;focused=false;inspected=probeQuery='';
+  for(const name of ['unit','vertices','triangles','bare'])delete canvas.dataset[name];
+ }
+ function inspect(point,side,span){
+  const p=selected();
+  if(!live||!p?.node.visible)return;
+  resize();
+  const world=p.real.matrixWorld;
+  const target=point.clone().applyMatrix4(world);
+  const normal=V(0,side?-1:1,0).transformDirection(world);
+  const long=p.model==='site-flex';
+  // Looking straight along the orbit's up axis would lose the azimuth.
+  // Use the board's local directions to keep the lettering upright when
+  // different copies of one PCB have opposing orientations in the stack.
+  const sky=(long&&!vertical?V(-1,0,0):V(0,0,-1)).transformDirection(world);
+  const pole=normal.dot(cam.up);
+  if(Math.abs(pole)>.99)normal.addScaledVector(sky,-Math.sign(pole)*.00035).normalize();
+  controls.target.copy(target);
+  cam.position.copy(target).addScaledVector(normal,1000);
+  cam.lookAt(target);controls.update();
+  modified=true;focused=true;fit(false);
+  const [dx,dy]=long&&vertical?[span[1],span[0]]:span;
+  const field=Math.max(4.1,dx*1.55,dy*1.55*w/Math.max(h,1),p.box.getSize(V()).length()*.037);
+  cam.zoom=T.MathUtils.clamp(2*cam.right/field,.65,controls.maxZoom);
+  cam.updateProjectionMatrix();controls.update();invalidate();
+ }
+ function attach(next){
+  const p=selected(),bridge=p&&ctx.probes?.[p.model];
+  if(!live||!bridge||ui.embed){detach();return}
+  if(probe&&inspected!==state.board)detach();
+  if(!probe){
+   const sum=f=>p.triangles.reduce((a,t)=>a+f(t.geometry),0);
+   canvas.dataset.unit=p.model;
+   canvas.dataset.vertices=sum(g=>g.attributes.position.count);
+   canvas.dataset.triangles=sum(g=>g.index.count/3);
+   canvas.dataset.bare='0';
+   inspected=state.board;
+   const bare=(hidden,surface)=>{
+    for(const t of p.triangles)t.visible=!hidden||surface.includes(t.userData.batch);
+    canvas.dataset.bare=hidden?'1':'0';
+    studio.unpopulated(p.model,hidden);
+    renderer.shadowMap.needsUpdate=true;invalidate();
+   };
+   const change=q=>{
+    probeQuery=q.toString();ui.selection(probeQuery);
+    if(!probeQuery&&focused){focused=false;resize();fit(true)}
+   };
+   probe=makeProbe({T,host:viewport,id:p.model,root:p.real,camera:cam,surface:canvas,tools:ui.tools,
+    inspect,requestDraw:invalidate,bare,
+    assembly:{viewer:ui.viewer,bridge,base:ui.base,embed:ui.embed,change,origin:ui.origin,neighbor:ui.neighbor}});
+  }
+  if(probeQuery!==(next.pick||'')){
+   probeQuery=next.pick||'';
+   if(probeQuery)probe.loadSelection(new URLSearchParams(probeQuery),!next.keepPose);
+   else probe.clear();
+  }
+ }
  function update(next,reset=false){
-  if(live&&!state.board&&next.board)contextView=saveCamera();
+  const entering=!state.chip&&next.chip,leaving=state.chip&&!next.chip;
+  if(entering){
+   assemblyView=state.board?contextView:saveCamera();
+   sourceBoardView=state.board?(live?saveCamera():boardView):null;
+   contextView=boardView=null;
+  }else if(leaving){
+   contextView=next.board?assemblyView:null;
+   boardView=next.board?sourceBoardView:null;
+  }else if(live&&!state.board&&next.board)contextView=saveCamera();
   if(live&&state.board===next.board&&state.board&&next.face!=='3d')boardView=saveCamera();
-  const changed=state.board!==next.board||state.view!==next.view;
+  const changed=state.board!==next.board||state.view!==next.view||state.chip!==next.chip;
+  if(changed||next.face!=='3d')detach();
   const old=state;state={...next};live=state.face==='3d';
-  if(!live){markers.clear();return}
+  if(!live){markers.clear();studio.inspect(cam,null,null);return}
   if(changed||old.spread!==state.spread||old.labels!==state.labels||old.face!==state.face){
    setPositions();hover('');
   }
   resize();
   if(changed||old.face!==state.face||reset||old.spread!==state.spread)fit(reset||changed||old.face!==state.face);
-  if(!state.board&&old.board){restore(contextView);contextView=null}
+  if(leaving){restore(state.board?sourceBoardView:assemblyView);assemblyView=sourceBoardView=null}
+  else if(!entering&&!state.board&&old.board){restore(contextView);contextView=null}
   else if(old.face!=='3d'&&state.board&&old.board===state.board){restore(boardView);boardView=null}
+  attach(next);
   invalidate();
  }
  function zoom(rate){
   if(!live)return;
-  cam.zoom=T.MathUtils.clamp(cam.zoom*rate,.38,32);
+  cam.zoom=T.MathUtils.clamp(cam.zoom*rate,controls.minZoom,controls.maxZoom);
   cam.updateProjectionMatrix();modified=true;invalidate();
  }
  function hover(key){
@@ -381,5 +513,7 @@ function pose(){
   cam.position.copy(target).addScaledVector(direction.normalize(),1000);
   cam.zoom=mag;cam.updateProjectionMatrix();controls.update();modified=true;invalidate();
  }
- return {update,hover,zoom,poseString,openPose,reset:()=>fit(true)};
+ return {update,hover,zoom,poseString,openPose,prepare,detach,showPin:q=>probe?.loadSelection(q),reset:()=>{
+  focused=false;if(probe)probe.clear();resize();fit(true);
+ }};
 }

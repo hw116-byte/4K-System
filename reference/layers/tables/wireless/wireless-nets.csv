@@ -1,0 +1,72 @@
+﻿Board,Revision,Net,Footprints with copper pads,Copper pads,Vias,Track segments,Zone layers,Zone layers with fill,Copper graphics,Copper layers with geometry
+wireless,V1,'+3V3,14,14,9,18,1,1,0,F.Cu | In1.Cu | In2.Cu | B.Cu
+wireless,V1,/+BATT,10,10,10,35,0,0,0,F.Cu | In1.Cu | In2.Cu | B.Cu
+wireless,V1,/CHG_STAT,2,2,0,2,0,0,0,F.Cu
+wireless,V1,/ESP_EN,4,4,0,4,0,0,0,F.Cu
+wireless,V1,/FB_3V3,3,3,0,3,0,0,0,F.Cu
+wireless,V1,/FB_5V,4,4,0,3,0,0,0,F.Cu
+wireless,V1,/HEAD_1V8,2,2,2,7,0,0,0,F.Cu | In1.Cu | In2.Cu | B.Cu
+wireless,V1,/HEAD_5V,7,7,0,11,0,0,0,F.Cu
+wireless,V1,/HEAD_5V_EN,3,3,2,14,0,0,0,F.Cu | In1.Cu | In2.Cu | B.Cu
+wireless,V1,/HEAD_MISO_N,4,5,2,9,0,0,0,F.Cu | In1.Cu | In2.Cu | B.Cu
+wireless,V1,/HEAD_MISO_P,4,5,2,13,0,0,0,F.Cu | In1.Cu | In2.Cu | B.Cu
+wireless,V1,/HEAD_MOSI_N,3,4,0,5,0,0,0,F.Cu
+wireless,V1,/HEAD_MOSI_P,3,4,0,5,0,0,0,F.Cu
+wireless,V1,/HEAD_SCLK_N,3,4,2,7,0,0,0,F.Cu | In1.Cu | In2.Cu | B.Cu
+wireless,V1,/HEAD_SCLK_P,3,4,2,9,0,0,0,F.Cu | In1.Cu | In2.Cu | B.Cu
+wireless,V1,/HEAD_SENSE,4,4,0,7,0,0,0,F.Cu
+wireless,V1,/PWR_ON,4,4,2,18,0,0,0,F.Cu | In1.Cu | In2.Cu | B.Cu
+wireless,V1,/SPI_MISO,2,2,2,3,0,0,0,F.Cu | In1.Cu | In2.Cu | B.Cu
+wireless,V1,/SPI_MOSI,2,2,0,1,0,0,0,F.Cu
+wireless,V1,/SPI_SCLK,2,2,0,4,0,0,0,F.Cu
+wireless,V1,/SW_5V,2,2,0,1,0,0,0,F.Cu
+wireless,V1,/USB_DN,3,4,2,12,0,0,0,F.Cu | In1.Cu | In2.Cu | B.Cu
+wireless,V1,/USB_DP,3,4,0,5,0,0,0,F.Cu
+wireless,V1,/VBAT_SENSE,4,4,0,5,0,0,0,F.Cu
+wireless,V1,/VBUS,6,9,5,16,0,0,0,F.Cu | In1.Cu | In2.Cu | B.Cu
+wireless,V1,GND,44,75,58,59,2,2,0,F.Cu | In1.Cu | In2.Cu | B.Cu
+wireless,V1,Net-(D1-A),2,2,0,1,0,0,0,F.Cu
+wireless,V1,Net-(D2-A),2,2,0,3,0,0,0,F.Cu
+wireless,V1,Net-(J1-TCK),2,2,2,9,0,0,0,F.Cu | In1.Cu | In2.Cu | B.Cu
+wireless,V1,Net-(J1-TDI),2,2,2,12,0,0,0,F.Cu | In1.Cu | In2.Cu | B.Cu
+wireless,V1,Net-(J1-TDO),2,2,2,4,0,0,0,F.Cu | In1.Cu | In2.Cu | B.Cu
+wireless,V1,Net-(J1-TMS),2,2,2,8,0,0,0,F.Cu | In1.Cu | In2.Cu | B.Cu
+wireless,V1,Net-(J2-CC1),2,2,0,4,0,0,0,F.Cu
+wireless,V1,Net-(J2-CC2),2,2,2,7,0,0,0,F.Cu | In1.Cu | In2.Cu | B.Cu
+wireless,V1,Net-(U2-IO2),1,2,0,1,0,0,0,F.Cu
+wireless,V1,Net-(U2-IO4),1,2,0,1,0,0,0,F.Cu
+wireless,V1,Net-(U6-IO0),3,3,2,7,0,0,0,F.Cu | In1.Cu | In2.Cu | B.Cu
+wireless,V1,Net-(U6-IO21),2,2,2,4,0,0,0,F.Cu | In1.Cu | In2.Cu | B.Cu
+wireless,V1,Net-(U6-IO47),2,2,0,1,0,0,0,F.Cu
+wireless,V1,Net-(U6-IO48),2,2,0,3,0,0,0,F.Cu
+wireless,V1,Net-(U6-RXD0),2,2,0,4,0,0,0,F.Cu
+wireless,V1,Net-(U6-TXD0),2,2,0,4,0,0,0,F.Cu
+wireless,V1,Net-(U7-PROG),2,2,0,4,0,0,0,F.Cu
+wireless,V1,Net-(U8-SW),2,2,0,2,0,0,0,F.Cu
+wireless,V1,unconnected-(J1-LANE_N-Pad5),1,1,0,0,0,0,0,F.Cu
+wireless,V1,unconnected-(J1-LANE_P-Pad3),1,1,0,0,0,0,0,F.Cu
+wireless,V1,unconnected-(J2-SBU1-PadA8),1,1,0,0,0,0,0,F.Cu
+wireless,V1,unconnected-(J2-SBU2-PadB8),1,1,0,0,0,0,0,F.Cu
+wireless,V1,unconnected-(SW1-C-Pad3),1,1,0,0,0,0,0,F.Cu
+wireless,V1,unconnected-(U6-IO1-Pad39),1,1,0,0,0,0,0,F.Cu
+wireless,V1,unconnected-(U6-IO14-Pad22),1,1,0,0,0,0,0,F.Cu
+wireless,V1,unconnected-(U6-IO15-Pad8),1,1,0,0,0,0,0,F.Cu
+wireless,V1,unconnected-(U6-IO16-Pad9),1,1,0,0,0,0,0,F.Cu
+wireless,V1,unconnected-(U6-IO17-Pad10),1,1,0,0,0,0,0,F.Cu
+wireless,V1,unconnected-(U6-IO18-Pad11),1,1,0,0,0,0,0,F.Cu
+wireless,V1,unconnected-(U6-IO2-Pad38),1,1,0,0,0,0,0,F.Cu
+wireless,V1,unconnected-(U6-IO3-Pad15),1,1,0,0,0,0,0,F.Cu
+wireless,V1,unconnected-(U6-IO35-Pad28),1,1,0,0,0,0,0,F.Cu
+wireless,V1,unconnected-(U6-IO36-Pad29),1,1,0,0,0,0,0,F.Cu
+wireless,V1,unconnected-(U6-IO37-Pad30),1,1,0,0,0,0,0,F.Cu
+wireless,V1,unconnected-(U6-IO38-Pad31),1,1,0,0,0,0,0,F.Cu
+wireless,V1,unconnected-(U6-IO39-Pad32),1,1,0,0,0,0,0,F.Cu
+wireless,V1,unconnected-(U6-IO40-Pad33),1,1,0,0,0,0,0,F.Cu
+wireless,V1,unconnected-(U6-IO41-Pad34),1,1,0,0,0,0,0,F.Cu
+wireless,V1,unconnected-(U6-IO42-Pad35),1,1,0,0,0,0,0,F.Cu
+wireless,V1,unconnected-(U6-IO45-Pad26),1,1,0,0,0,0,0,F.Cu
+wireless,V1,unconnected-(U6-IO46-Pad16),1,1,0,0,0,0,0,F.Cu
+wireless,V1,unconnected-(U6-IO5-Pad5),1,1,0,0,0,0,0,F.Cu
+wireless,V1,unconnected-(U6-IO6-Pad6),1,1,0,0,0,0,0,F.Cu
+wireless,V1,unconnected-(U6-IO7-Pad7),1,1,0,0,0,0,0,F.Cu
+wireless,V1,unconnected-(U6-IO8-Pad12),1,1,0,0,0,0,0,F.Cu

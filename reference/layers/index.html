@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Explore copper, mask openings, fabrication drawings and material stackups from the Neural Hardware PCB library. Find the exact footprint, pad or net in each board revision.">
+<title>PCB layers · Neural Hardware</title>
+<link rel="icon" href="../assets/mark.svg">
+<link rel="stylesheet" href="layers.css?v=5">
+<link rel="stylesheet" href="measure.css?v=5">
+<link rel="stylesheet" href="cut.css?v=5">
+<link rel="stylesheet" href="reveal.css?v=5.8">
+<script type="importmap">{"imports":{"three":"../../wireless/vendor/three.module.js"}}</script>
+<script type="module" src="layers.mjs?v=5.10"></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+ <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+ <symbol id="cross" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+ <symbol id="forward" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+ <symbol id="next" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+ <symbol id="back" viewBox="0 0 24 24"><path d="M20 12H5m6-6-6 6 6 6"/></symbol>
+ <symbol id="rotate" viewBox="0 0 24 24"><path d="M8 7H3V2m.4 5A8.5 8.5 0 1 1 4 17"/></symbol>
+ <symbol id="spin" viewBox="0 0 24 24"><rect x="3.5" y="10.5" height="10" width="12" rx="2"/><path d="M6 6 9 3m-3 3 3 3M6 6h8a6 6 0 0 1 6 6v4"/></symbol>
+ <symbol id="flip" viewBox="0 0 24 24"><path d="M12 3v3m0 4v4m0 4v3M8 5 2 19h6zm8 0 6 14h-6z"/></symbol>
+ <symbol id="closeup" viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5m-8 0H3v-5"/></symbol>
+ <symbol id="restore" viewBox="0 0 24 24"><path d="M8 4v5H3m18 0h-5V4m0 16v-5h5M3 15h5v5"/></symbol>
+ <symbol id="copy" viewBox="0 0 24 24"><path d="M6 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v2"/><rect x="8" y="8" width="13" height="13" rx="2"/></symbol>
+ <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M11 11h1.4v5.3M11 16.3h2.8m-1.7-9v.25" stroke-width="2"/></symbol>
+ <symbol id="number" viewBox="0 0 24 24"><path d="M5 8h15M4 16h15M10 4 7 20M17 4l-3 16"/></symbol>
+ <symbol id="find" viewBox="0 0 24 24"><circle cx="10.4" cy="10.4" r="6.9"/><path d="m15.3 15.3 5 5"/></symbol>
+ <symbol id="layers" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5zM2 12l10 5 10-5M2 16l10 5 10-5"/></symbol>
+ <symbol id="link" viewBox="0 0 24 24"><path d="M7 17 18 6H9m9 0v9"/></symbol>
+ <symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/></symbol>
+</svg>
+<a href="#rail" class="skip">Skip to board inspector</a>
+<header class="top">
+ <a class="brand" href="../../" aria-label="Neural Hardware home"><img width="25" height="25" src="../assets/mark.svg" alt=""><span>Neural Hardware</span></a>
+ <button id="switch" aria-haspopup="dialog" disabled><svg aria-hidden="true"><use href="#layers"/></svg><span>Choose board</span><svg aria-hidden="true"><use href="#down"/></svg></button>
+ <div class="top-end">
+  <button id="about" class="icon" title="Dimensions, sources and controls" aria-label="Dimensions, sources and controls" aria-haspopup="dialog" disabled><svg aria-hidden="true"><use href="#info"/></svg></button>
+  <a class="done" href="../boards/">Done</a>
+ </div>
+</header>
+<main>
+ <section id="stage" aria-label="Layer viewer">
+  <div class="intro">
+   <div><h1>PCB layers</h1><p id="description"></p></div>
+   <div class="tools">
+    <button class="icon" id="copy-link" title="Copy view link" aria-label="Copy link to this view"><svg aria-hidden="true"><use href="#copy"/></svg></button>
+    <button class="icon" id="expand" title="Enlarge view" aria-label="Enlarge view" aria-pressed="false"><svg aria-hidden="true"><use href="#closeup"/></svg></button>
+   </div>
+  </div>
+  <nav class="mode" aria-label="Artwork view">
+   <button data-view="stack" aria-pressed="true">Stack</button>
+   <button data-view="flat" aria-pressed="false">Single layer</button>
+   <button data-view="section" aria-pressed="false">Section</button>
+  </nav>
+  <div id="drawing">
+   <canvas aria-label="PCB copper stack" tabindex="0" aria-describedby="hint">The inspector lists all board layers in order.</canvas>
+   <div id="reveal-line" role="slider" aria-label="Assembled board coverage" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" aria-orientation="horizontal" aria-describedby="reveal-help" tabindex="0" hidden>
+    <span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m8.5 7-5 5 5 5M15.5 7l5 5-5 5"/></svg></span>
+   </div>
+   <div id="reveal-status" hidden role="status"></div>
+   <span id="reveal-help" hidden>Left shows the CAD assembly. Right shows the selected drawing. Drag the divider or use the arrow keys. Shift changes the split by 10 percent. Home and End show one view. Enter centers it.</span>
+   <div class="labels" aria-hidden="true" hidden></div>
+   <button id="navigator" aria-label="Board overview. Tap a location to center it or use the arrow keys to pan." title="Select an area to center it" hidden>
+    <canvas aria-hidden="true"></canvas><span></span>
+   </button>
+   <div class="ruler" hidden><span></span></div><div class="measure" hidden></div>
+   <div id="waiting" role="status">Opening board…</div>
+   <noscript>Use JavaScript to open the layer viewer or <a href="../boards/">browse the board library</a>.</noscript>
+  </div>
+  <div class="bottom">
+   <div class="drawing-actions">
+    <div class="paired-drawings" id="compare-drawings" role="group" aria-label="Drawings to compare" hidden>
+     <label><span>Left</span><strong></strong><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg><select id="against" aria-label="Drawing on the left"></select></label>
+     <span class="choose-gap" aria-hidden="true"></span>
+     <label><span>Right</span><strong></strong><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg><select id="primary" aria-label="Drawing on the right"></select></label>
+    </div>
+   <div id="controls">
+    <div class="bar" data-show="stack">
+     <label for="spread">Spread</label>
+     <input type="range" id="spread" min="0" max="100" value="78">
+     <button class="icon" id="labels" aria-label="Layer numbers" title="Layer numbers" aria-pressed="true"><svg aria-hidden="true"><use href="#number"/></svg></button>
+    </div>
+    <div class="bar" data-show="flat" hidden>
+     <button class="icon" id="reveal" aria-label="Compare layer with the CAD assembly" aria-controls="reveal-line" aria-keyshortcuts="c" aria-pressed="false" title="Compare layer with the CAD assembly (C)" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v20M9 5H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h4m6-14h4a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-4"/><path d="M9 7 5 11m4 2-4 4" stroke-width="1.4"/></svg><span>Compare</span></button>
+     <button class="icon" id="mirror" aria-label="View from back" title="View from back" aria-pressed="false"><svg aria-hidden="true"><use href="#flip"/></svg></button>
+     <button class="icon" id="spin-layer" aria-label="Turn clockwise 90 degrees" title="Turn clockwise 90 degrees"><svg aria-hidden="true"><use href="#spin"/></svg></button>
+    </div>
+    <div class="bar" data-show="flat stack">
+     <button id="out" class="icon" aria-label="Zoom out" title="Zoom out"><svg aria-hidden="true"><use href="#minus"/></svg></button>
+     <button id="fit" class="icon" aria-label="Reset view" title="Reset view"><svg aria-hidden="true"><use href="#rotate"/></svg></button>
+     <button id="in" class="icon" aria-label="Zoom in" title="Zoom in"><svg aria-hidden="true"><use href="#plus"/></svg></button>
+    </div>
+    <div class="key" data-show="section" hidden></div>
+   </div>
+   </div>
+   <p id="hint"></p>
+  </div>
+  <div id="toast" role="status" hidden></div>
+ </section>
+ <aside id="rail" tabindex="-1" aria-label="Board inspector">
+  <div class="rail-top">
+   <nav id="tabs" aria-label="Inspect by">
+    <button data-tab="layers" aria-pressed="true">Layers</button>
+    <button data-tab="parts" aria-pressed="false">Parts</button>
+    <button data-tab="nets" aria-pressed="false">Nets</button>
+   </nav>
+   <div id="focus"></div>
+   <div id="search-panel" hidden>
+    <label class="search"><svg aria-hidden="true"><use href="#find"/></svg><input type="search" id="filter" aria-label="Filter records" placeholder="Find a reference" autocomplete="off" autocorrect="off" spellcheck="false"></label>
+    <p id="matches" role="status"></p>
+   </div>
+  </div>
+  <div id="list" aria-label="Available records" tabindex="0"></div>
+  <footer>
+   <a id="board-link" href="../boards/">Board details <svg aria-hidden="true"><use href="#forward"/></svg></a>
+   <a id="native" href="../boards/" target="_blank" rel="noopener">Native layout <svg aria-hidden="true"><use href="#link"/></svg></a>
+  </footer>
+ </aside>
+</main>
+<dialog id="picker" aria-labelledby="choose-title">
+ <div class="modal-head"><h2 id="choose-title">Choose a board</h2><button class="icon close" aria-label="Close board list"><svg aria-hidden="true"><use href="#cross"/></svg></button></div>
+ <label class="search"><svg aria-hidden="true"><use href="#find"/></svg><input type="search" id="find-board" placeholder="Board, revision or layer count" aria-label="Filter boards" autocomplete="off" spellcheck="false"></label>
+ <div id="matches-boards" class="modal-scroll"></div>
+</dialog>
+<dialog id="details" aria-labelledby="details-title">
+ <div class="modal-head"><h2 id="details-title">Board details</h2><button class="icon close" aria-label="Close details"><svg aria-hidden="true"><use href="#cross"/></svg></button></div>
+ <div id="specs" class="modal-scroll"></div>
+</dialog>
+<dialog id="share" aria-labelledby="share-title">
+ <div class="modal-head"><h2 id="share-title">Copy this link</h2><button class="icon close" aria-label="Close link"><svg aria-hidden="true"><use href="#cross"/></svg></button></div>
+ <label class="search"><input type="text" readonly aria-label="Link to this view"></label>
+</dialog>
+<dialog id="failure" aria-labelledby="error-title">
+ <div class="modal-head"><h2 id="error-title">Couldn’t open this view</h2><button class="icon close" aria-label="Dismiss"><svg aria-hidden="true"><use href="#cross"/></svg></button></div>
+ <p></p><div class="options"><button id="again">Try again</button><a href="../boards/">Browse boards</a></div>
+</dialog>
+</body>
+</html>

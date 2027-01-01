@@ -1,0 +1,676 @@
+﻿Board,Revision,Pad index,Footprint index,Reference,Pad number,Type,Net,X mm,Y mm,Rotation deg,Copper face,Copper layers,Mask layers,Paste layers,Drill X mm,Drill Y mm,Copper shape,Land X mm,Land Y mm,Shape offset X mm,Shape offset Y mm,Corner radius mm,Do not populate,Excluded from BOM
+frame-a,V20 · LDO V51,0,0,C1,1,Surface mount,/VIN_3V3,43.95,51.88,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frame-a,V20 · LDO V51,1,0,C1,2,Surface mount,GND,42.05,51.88,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frame-a,V20 · LDO V51,2,1,C1001,1,Surface mount,/STIM_PRE_NEG,44.72,42.42,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frame-a,V20 · LDO V51,3,1,C1001,2,Surface mount,AGND,44.72,44.32,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frame-a,V20 · LDO V51,4,2,C1002,1,Surface mount,/ASIC_VSS10,38.05,41.895,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.15,1.8,0,0,0.25,No,No
+frame-a,V20 · LDO V51,5,2,C1002,2,Surface mount,AGND,38.05,44.845,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.15,1.8,0,0,0.25,No,No
+frame-a,V20 · LDO V51,6,3,C1003,1,Surface mount,Net-(U10-SET),35.85,44.945,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-a,V20 · LDO V51,7,3,C1003,2,Surface mount,AGND,35.85,43.395,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-a,V20 · LDO V51,8,4,C1004,1,Surface mount,/ASIC_VSS10,39.05,39.83,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frame-a,V20 · LDO V51,9,4,C1004,2,Surface mount,AGND,37.15,39.83,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frame-a,V20 · LDO V51,10,5,C11,1,Surface mount,/VIN_3V3,38.125,46.58,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-a,V20 · LDO V51,11,5,C11,2,Surface mount,GND,39.675,46.58,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-a,V20 · LDO V51,12,6,C14,1,Surface mount,/STIM_POS_12V,27.7,48.73,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frame-a,V20 · LDO V51,13,6,C14,2,Surface mount,GND,27.7,50.63,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frame-a,V20 · LDO V51,14,7,C15,1,Surface mount,/CAPP,30,49.255,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-a,V20 · LDO V51,15,7,C15,2,Surface mount,GND,30,50.805,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-a,V20 · LDO V51,16,8,C16,1,Surface mount,/RAMPP,33.5,51.8,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,17,8,C16,2,Surface mount,GND,33.5,52.76,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,18,9,C17,1,Surface mount,/RAMPN,35.12,52.48,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,19,9,C17,2,Surface mount,GND,36.08,52.48,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,20,10,C2,1,Surface mount,/VIN_3V3,45.4,51.4,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,21,10,C2,2,Surface mount,GND,45.4,52.36,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,22,11,C201,1,Surface mount,/VIN_3V3,30.95,30.355,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-a,V20 · LDO V51,23,11,C201,2,Surface mount,AGND,30.95,28.805,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-a,V20 · LDO V51,24,12,C202,1,Surface mount,/ASIC_VDD_FE,36.95,30.355,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-a,V20 · LDO V51,25,12,C202,2,Surface mount,AGND,36.95,28.805,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-a,V20 · LDO V51,26,13,C203,1,Surface mount,Net-(U2-SET),38.27,30.13,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,27,13,C203,2,Surface mount,AGND,39.23,30.13,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,28,14,C21,1,Surface mount,/STIM_NEG_12V,41.6,48.13,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frame-a,V20 · LDO V51,29,14,C21,2,Surface mount,GND,41.6,50.03,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frame-a,V20 · LDO V51,30,15,C3,1,Surface mount,/VIN_3V3,42.675,46.58,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-a,V20 · LDO V51,31,15,C3,2,Surface mount,GND,41.125,46.58,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-a,V20 · LDO V51,32,16,C301,1,Surface mount,/VIN_3V3,39.03,34.74,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,33,16,C301,2,Surface mount,AGND,38.07,34.74,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,34,17,C302,1,Surface mount,/ASIC_VDD_ADC,39.03,31.78,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,35,17,C302,2,Surface mount,AGND,38.07,31.78,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,36,18,C401,1,Surface mount,/VIN_3V3,35.38,29.14,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,37,18,C401,2,Surface mount,AGND,34.42,29.14,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,38,19,C402,1,Surface mount,/ASIC_VDD_DRIVER,35.38,26.18,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,39,19,C402,2,Surface mount,AGND,34.42,26.18,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,40,20,C501,1,Surface mount,/VIN_3V3,33.53,32.1,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,41,20,C501,2,Surface mount,GND,32.57,32.1,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,42,21,C502,1,Surface mount,/ASIC_DVDD,33.38,29.14,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,43,21,C502,2,Surface mount,GND,32.42,29.14,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,44,22,C51,1,Surface mount,/ASIC_VDD_FE,36.25,25.75,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,45,22,C51,2,Surface mount,AGND,36.25,26.71,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,46,23,C53,1,Surface mount,/ASIC_VDD_DRIVER,35.38,25.13,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,47,23,C53,2,Surface mount,AGND,34.42,25.13,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,48,24,C54,1,Surface mount,/ASIC_DVDD,33.38,24.63,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,49,24,C54,2,Surface mount,GND,32.42,24.63,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,50,25,C55,1,Surface mount,/ASIC_REF_VDD,37.45,25.75,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,51,25,C55,2,Surface mount,AGND,37.45,26.71,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,52,26,C56,1,Surface mount,/ASIC_VDD_CGEN,31.43,24.63,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,53,26,C56,2,Surface mount,AGND,30.47,24.63,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,54,27,C57,1,Surface mount,/ASIC_REF_VCM,34.3,25.25,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,55,27,C57,2,Surface mount,AGND,34.3,26.21,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,56,28,C601,1,Surface mount,/VIN_3V3,30.95,37.655,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-a,V20 · LDO V51,57,28,C601,2,Surface mount,AGND,30.95,36.105,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-a,V20 · LDO V51,58,29,C602,1,Surface mount,/ASIC_REF_VDD,36.95,37.655,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-a,V20 · LDO V51,59,29,C602,2,Surface mount,AGND,36.95,36.105,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-a,V20 · LDO V51,60,30,C603,1,Surface mount,Net-(U6-SET),38.27,37.43,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,61,30,C603,2,Surface mount,AGND,39.23,37.43,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,62,31,C701,1,Surface mount,/VIN_3V3,31.43,32.1,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,63,31,C701,2,Surface mount,AGND,30.47,32.1,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,64,32,C702,1,Surface mount,/ASIC_VDD_CGEN,31.43,29.14,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,65,32,C702,2,Surface mount,AGND,30.47,29.14,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,66,33,C801,1,Surface mount,/VIN_3V3,38.95,32.455,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-a,V20 · LDO V51,67,33,C801,2,Surface mount,AGND,38.95,34.005,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-a,V20 · LDO V51,68,34,C802,1,Surface mount,/ASIC_REF_VCM,32.95,32.455,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-a,V20 · LDO V51,69,34,C802,2,Surface mount,AGND,32.95,34.005,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-a,V20 · LDO V51,70,35,C803,1,Surface mount,Net-(U8-SET),31.63,33.78,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,71,35,C803,2,Surface mount,AGND,30.67,33.78,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.56,0.62,0,0,0.14,No,No
+frame-a,V20 · LDO V51,72,36,C901,1,Surface mount,/STIM_PRE_POS,24.985,44.32,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frame-a,V20 · LDO V51,73,36,C901,2,Surface mount,AGND,24.985,42.42,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1,1.45,0,0,0.25,No,No
+frame-a,V20 · LDO V51,74,37,C902,1,Surface mount,/ASIC_VDD10,31.655,44.845,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.15,1.8,0,0,0.25,No,No
+frame-a,V20 · LDO V51,75,37,C902,2,Surface mount,AGND,31.655,41.895,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,1.15,1.8,0,0,0.25,No,No
+frame-a,V20 · LDO V51,76,38,C903,1,Surface mount,Net-(U9-SET),33.85,44.945,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-a,V20 · LDO V51,77,38,C903,2,Surface mount,AGND,33.85,43.395,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+frame-a,V20 · LDO V51,78,39,D11,1,Surface mount,/CAPP,31.8,49.9,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.56,0.69,0,0,,No,No
+frame-a,V20 · LDO V51,79,39,D11,2,Surface mount,/SW_P,31.8,47.46,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.56,0.69,0,0,,No,No
+frame-a,V20 · LDO V51,80,40,D12,1,Surface mount,/SW_N,37.68,51.78,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.56,0.69,0,0,,No,No
+frame-a,V20 · LDO V51,81,40,D12,2,Surface mount,/STIM_NEG_12V,40.12,51.78,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.56,0.69,0,0,,No,No
+frame-a,V20 · LDO V51,82,41,FID1,,Surface mount,,12,3.85,0.0,Front,F.Cu,Front,,,,Circle,1,1,0,0,,No,Yes
+frame-a,V20 · LDO V51,83,42,FID2,,Surface mount,,58,3.85,0.0,Front,F.Cu,Front,,,,Circle,1,1,0,0,,No,Yes
+frame-a,V20 · LDO V51,84,43,FID3,,Surface mount,,12,66.15,0.0,Front,F.Cu,Front,,,,Circle,1,1,0,0,,No,Yes
+frame-a,V20 · LDO V51,85,44,FID4,,Surface mount,,12,3.85,0.0,Back,B.Cu,Back,,,,Circle,1,1,0,0,,No,Yes
+frame-a,V20 · LDO V51,86,45,FID5,,Surface mount,,58,3.85,0.0,Back,B.Cu,Back,,,,Circle,1,1,0,0,,No,Yes
+frame-a,V20 · LDO V51,87,46,FID6,,Surface mount,,12,66.15,0.0,Back,B.Cu,Back,,,,Circle,1,1,0,0,,No,Yes
+frame-a,V20 · LDO V51,88,47,J1,1,Surface mount,/ASIC8_DATA1,27.61,26.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,89,47,J1,10,Surface mount,/ASIC6_DATA6,24.9,28.08,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,90,47,J1,11,Surface mount,/ASIC8_DATA5,27.61,28.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,91,47,J1,12,Surface mount,/ASIC6_DATA5,24.9,28.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,92,47,J1,13,Surface mount,/ASIC8_CLK32MHz_Out,27.61,28.88,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,93,47,J1,14,Surface mount,GND,24.9,28.88,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,94,47,J1,15,Surface mount,GND,27.61,29.28,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,95,47,J1,16,Surface mount,/ASIC6_CLK32MHz_Out,24.9,29.28,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,96,47,J1,17,Surface mount,/ASIC8_SYNC,27.61,29.68,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,97,47,J1,18,Surface mount,/ASIC6_SYNC,24.9,29.68,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,98,47,J1,19,Surface mount,/ASIC8_SPI_DR,27.61,30.08,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,99,47,J1,2,Surface mount,/BOARD3_CLK,24.9,26.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,100,47,J1,20,Surface mount,/STIM_CHIP4_SPI_DR,24.9,30.08,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,101,47,J1,21,Surface mount,/ASIC8_SPI_DL,27.61,30.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,102,47,J1,22,Surface mount,/STIM_CHIP4_SPI_DL,24.9,30.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,103,47,J1,23,Surface mount,/ASIC8_DATA4,27.61,30.88,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,104,47,J1,24,Surface mount,/ASIC6_DATA4,24.9,30.88,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,105,47,J1,25,Surface mount,/ASIC8_DATA3,27.61,31.28,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,106,47,J1,26,Surface mount,/ASIC6_DATA3,24.9,31.28,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,107,47,J1,27,Surface mount,GND,27.61,31.68,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,108,47,J1,28,Surface mount,/ASIC6_DATA2,24.9,31.68,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,109,47,J1,29,Surface mount,/ASIC8_DATA2,27.61,32.08,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,110,47,J1,3,Surface mount,/ASIC8_READ,27.61,26.88,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,111,47,J1,30,Surface mount,GND,24.9,32.08,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,112,47,J1,31,Surface mount,/ASIC6_DATA1,27.61,32.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,113,47,J1,32,Surface mount,/VIN_5V,24.9,32.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,114,47,J1,33,Surface mount,/ASIC7_READ,27.61,32.88,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,115,47,J1,34,Surface mount,GND,24.9,32.88,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,116,47,J1,35,Surface mount,/ASIC7_DATA8,27.61,33.28,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,117,47,J1,36,Surface mount,/BOARD3_SPI_LATCH,24.9,33.28,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,118,47,J1,37,Surface mount,/ASIC7_DATA7,27.61,33.68,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,119,47,J1,38,Surface mount,/ASIC2_DATA8,24.9,33.68,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,120,47,J1,39,Surface mount,/ASIC3_DATA7,27.61,34.08,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,121,47,J1,4,Surface mount,/ASIC6_READ,24.9,26.88,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,122,47,J1,40,Surface mount,/ASIC2_READ,24.9,34.08,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,123,47,J1,41,Surface mount,GND,27.61,34.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,124,47,J1,42,Surface mount,/BOARD1_CLK,24.9,34.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,125,47,J1,43,Surface mount,/ASIC3_DATA8,27.61,34.88,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,126,47,J1,44,Surface mount,/ASIC4_DATA3,24.9,34.88,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,127,47,J1,45,Surface mount,/ASIC3_READ,27.61,35.28,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,128,47,J1,46,Surface mount,/ASIC4_DATA4,24.9,35.28,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,129,47,J1,47,Surface mount,/ASIC4_DATA1,27.61,35.68,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,130,47,J1,48,Surface mount,/ASIC4_SPI_DL,24.9,35.68,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,131,47,J1,49,Surface mount,/ASIC4_DATA2,27.61,36.08,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,132,47,J1,5,Surface mount,/ASIC8_DATA8,27.61,27.28,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,133,47,J1,50,Surface mount,GND,24.9,36.08,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,134,47,J1,51,Surface mount,/ASIC2_DATA2,27.61,36.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,135,47,J1,52,Surface mount,/ASIC4_SPI_DR,24.9,36.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,136,47,J1,53,Surface mount,/ASIC2_DATA3,27.61,36.88,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,137,47,J1,54,Surface mount,/ASIC4_SYNC,24.9,36.88,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,138,47,J1,55,Surface mount,/ASIC2_DATA4,27.61,37.28,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,139,47,J1,56,Surface mount,/ASIC4_CLK32MHz_Out,24.9,37.28,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,140,47,J1,57,Surface mount,/STIM_CHIP2_SPI_DL,27.61,37.68,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,141,47,J1,58,Surface mount,/ASIC4_DATA5,24.9,37.68,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,142,47,J1,59,Surface mount,/STIM_CHIP2_SPI_DR,27.61,38.08,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,143,47,J1,6,Surface mount,/ASIC6_DATA8,24.9,27.28,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,144,47,J1,60,Surface mount,/ASIC4_DATA6,24.9,38.08,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,145,47,J1,61,Surface mount,/ASIC2_SYNC,27.61,38.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,146,47,J1,62,Surface mount,/ASIC4_DATA7,24.9,38.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,147,47,J1,63,Surface mount,/ASIC2_CLK32MHz_Out,27.61,38.88,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,148,47,J1,64,Surface mount,/ASIC4_DATA8,24.9,38.88,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,149,47,J1,65,Surface mount,/ASIC2_DATA5,27.61,39.28,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,150,47,J1,66,Surface mount,GND,24.9,39.28,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,151,47,J1,67,Surface mount,/ASIC2_DATA6,27.61,39.68,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,152,47,J1,68,Surface mount,/ASIC4_READ,24.9,39.68,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,153,47,J1,69,Surface mount,/ASIC2_DATA7,27.61,40.08,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,154,47,J1,7,Surface mount,/ASIC8_DATA7,27.61,27.68,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,155,47,J1,70,Surface mount,/ASIC2_DATA1,24.9,40.08,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,156,47,J1,8,Surface mount,/ASIC6_DATA7,24.9,27.68,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,157,47,J1,9,Surface mount,/ASIC8_DATA6,27.61,28.08,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,158,47,J1,MP,Surface mount,,24.9,26.005,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+frame-a,V20 · LDO V51,159,47,J1,MP,Surface mount,,24.9,40.555,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+frame-a,V20 · LDO V51,160,47,J1,MP,Surface mount,,27.61,26.005,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+frame-a,V20 · LDO V51,161,47,J1,MP,Surface mount,,27.61,40.555,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+frame-a,V20 · LDO V51,162,48,J2,1,Surface mount,/STIM_CHB_SHARED,45.11,26.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,163,48,J2,10,Surface mount,/ASIC5_DATA5,42.4,28.08,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,164,48,J2,11,Surface mount,/ASIC5_DATA4,45.11,28.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,165,48,J2,12,Surface mount,/ASIC5_CLK32MHz_Out,42.4,28.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,166,48,J2,13,Surface mount,/BOARD3_SPI_CLK,45.11,28.88,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,167,48,J2,14,Surface mount,GND,42.4,28.88,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,168,48,J2,15,Surface mount,GND,45.11,29.28,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,169,48,J2,16,Surface mount,/ASIC7_DATA1,42.4,29.28,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,170,48,J2,17,Surface mount,/STIM_CHIP3_SPI_DL,45.11,29.68,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,171,48,J2,18,Surface mount,/ASIC7_DATA2,42.4,29.68,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,172,48,J2,19,Surface mount,/STIM_CHIP3_SPI_DR,45.11,30.08,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,173,48,J2,2,Surface mount,/ASIC5_READ,42.4,26.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,174,48,J2,20,Surface mount,/ASIC7_DATA3,42.4,30.08,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,175,48,J2,21,Surface mount,/ASIC1_DATA1,45.11,30.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,176,48,J2,22,Surface mount,/ASIC7_DATA4,42.4,30.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,177,48,J2,23,Surface mount,/ASIC3_DATA5,45.11,30.88,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,178,48,J2,24,Surface mount,/ASIC7_8_TOP_SPI_CLK,42.4,30.88,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,179,48,J2,25,Surface mount,/ASIC3_CLK32MHz_Out,45.11,31.28,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,180,48,J2,26,Surface mount,/ASIC7_8_TOP_SPI_LATCH,42.4,31.28,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,181,48,J2,27,Surface mount,GND,45.11,31.68,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,182,48,J2,28,Surface mount,/ASIC7_SPI_DL,42.4,31.68,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,183,48,J2,29,Surface mount,/ASIC3_SYNC,45.11,32.08,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,184,48,J2,3,Surface mount,/ASIC5_SYNC,45.11,26.88,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,185,48,J2,30,Surface mount,/ASIC7_SPI_DR,42.4,32.08,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,186,48,J2,31,Surface mount,/ASIC3_SPI_DR,45.11,32.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,187,48,J2,32,Surface mount,/ASIC7_SYNC,42.4,32.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,188,48,J2,33,Surface mount,/ASIC3_SPI_DL,45.11,32.88,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,189,48,J2,34,Surface mount,GND,42.4,32.88,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,190,48,J2,35,Surface mount,/ASIC3_4_TOP_SPI_LATCH,45.11,33.28,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,191,48,J2,36,Surface mount,/ASIC7_CLK32MHz_Out,42.4,33.28,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,192,48,J2,37,Surface mount,/ASIC3_4_TOP_SPI_CLK,45.11,33.68,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,193,48,J2,38,Surface mount,/ASIC7_DATA5,42.4,33.68,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,194,48,J2,39,Surface mount,/ASIC3_DATA4,45.11,34.08,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,195,48,J2,4,Surface mount,/ASIC5_DATA8,42.4,26.88,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,196,48,J2,40,Surface mount,/ASIC7_DATA6,42.4,34.08,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,197,48,J2,41,Surface mount,GND,45.11,34.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,198,48,J2,42,Surface mount,/ASIC3_DATA6,42.4,34.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,199,48,J2,43,Surface mount,/ASIC3_DATA3,45.11,34.88,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,200,48,J2,44,Surface mount,/STIM_CHIP1_SPI_DR,42.4,34.88,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,201,48,J2,45,Surface mount,/ASIC3_DATA2,45.11,35.28,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,202,48,J2,46,Surface mount,/STIM_CHIP1_SPI_DL,42.4,35.28,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,203,48,J2,47,Surface mount,/ASIC3_DATA1,45.11,35.68,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,204,48,J2,48,Surface mount,/BOARD1_SPI_LATCH,42.4,35.68,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,205,48,J2,49,Surface mount,/ASIC1_READ,45.11,36.08,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,206,48,J2,5,Surface mount,/ASIC5_DATA1,45.11,27.28,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,207,48,J2,50,Surface mount,GND,42.4,36.08,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,208,48,J2,51,Surface mount,/ASIC1_DATA8,45.11,36.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,209,48,J2,52,Surface mount,/BOARD1_SPI_CLK,42.4,36.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,210,48,J2,53,Surface mount,/ASIC1_DATA7,45.11,36.88,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,211,48,J2,54,Surface mount,/FE_RESET_SHARED,42.4,36.88,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,212,48,J2,55,Surface mount,/ASIC1_DATA6,45.11,37.28,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,213,48,J2,56,Surface mount,/IMP_TST_SHARED,42.4,37.28,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,214,48,J2,57,Surface mount,/ASIC1_DATA5,45.11,37.68,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,215,48,J2,58,Surface mount,/CHIP_RESET_SHARED,42.4,37.68,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,216,48,J2,59,Surface mount,/ASIC1_CLK32MHz_Out,45.11,38.08,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,217,48,J2,6,Surface mount,/ASIC5_DATA7,42.4,27.28,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,218,48,J2,60,Surface mount,/ASIC1_DATA4,42.4,38.08,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,219,48,J2,61,Surface mount,/ASIC1_SYNC,45.11,38.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,220,48,J2,62,Surface mount,/ASIC1_DATA3,42.4,38.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,221,48,J2,63,Surface mount,/STIM_EN_SHARED,45.11,38.88,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,222,48,J2,64,Surface mount,/ASIC1_DATA2,42.4,38.88,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,223,48,J2,65,Surface mount,/STIM_CLK_SHARED,45.11,39.28,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,224,48,J2,66,Surface mount,GND,42.4,39.28,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,225,48,J2,67,Surface mount,/STIM_START_SHARED,45.11,39.68,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,226,48,J2,68,Surface mount,/VIN_3V3,42.4,39.68,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,227,48,J2,69,Surface mount,/VIN_3V3,45.11,40.08,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,228,48,J2,7,Surface mount,/ASIC5_DATA2,45.11,27.68,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,229,48,J2,70,Surface mount,/VIN_3V3,42.4,40.08,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,230,48,J2,8,Surface mount,/ASIC5_DATA6,42.4,27.68,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,231,48,J2,9,Surface mount,/ASIC5_DATA3,45.11,28.08,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,232,48,J2,MP,Surface mount,,42.4,26.005,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+frame-a,V20 · LDO V51,233,48,J2,MP,Surface mount,,42.4,40.555,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+frame-a,V20 · LDO V51,234,48,J2,MP,Surface mount,,45.11,26.005,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+frame-a,V20 · LDO V51,235,48,J2,MP,Surface mount,,45.11,40.555,270.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+frame-a,V20 · LDO V51,236,49,J3,1,Surface mount,/ASIC_VDD_CGEN,26.983,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,237,49,J3,10,Surface mount,/ASIC8_DATA5,28.583,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,238,49,J3,11,Surface mount,/ASIC6_DATA8,28.983,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,239,49,J3,12,Surface mount,/ASIC8_CLK32MHz_Out,28.983,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,240,49,J3,13,Surface mount,/ASIC6_DATA7,29.383,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,241,49,J3,14,Surface mount,/ASIC8_SYNC,29.383,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,242,49,J3,15,Surface mount,/ASIC6_DATA6,29.783,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,243,49,J3,16,Surface mount,/ASIC8_SPI_DR,29.783,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,244,49,J3,17,Surface mount,/ASIC6_DATA5,30.183,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,245,49,J3,18,Surface mount,/ASIC8_SPI_DL,30.183,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,246,49,J3,19,Surface mount,/ASIC6_CLK32MHz_Out,30.583,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,247,49,J3,2,Surface mount,/ASIC8_READ,26.983,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,248,49,J3,20,Surface mount,/ASIC8_DATA4,30.583,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,249,49,J3,21,Surface mount,/ASIC6_SYNC,30.983,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,250,49,J3,22,Surface mount,/ASIC8_DATA3,30.983,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,251,49,J3,23,Surface mount,/STIM_CHIP4_SPI_DR,31.383,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,252,49,J3,24,Surface mount,/ASIC8_DATA2,31.383,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,253,49,J3,25,Surface mount,/STIM_CHIP4_SPI_DL,31.783,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,254,49,J3,26,Surface mount,/ASIC8_DATA1,31.783,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,255,49,J3,27,Surface mount,/ASIC6_DATA4,32.183,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,256,49,J3,28,Surface mount,/ASIC7_READ,32.183,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,257,49,J3,29,Surface mount,/ASIC6_DATA3,32.583,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,258,49,J3,3,Surface mount,GND,27.383,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,259,49,J3,30,Surface mount,/ASIC7_DATA8,32.583,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,260,49,J3,31,Surface mount,/ASIC6_DATA2,32.983,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,261,49,J3,32,Surface mount,/ASIC7_DATA7,32.983,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,262,49,J3,33,Surface mount,/ASIC6_DATA1,33.383,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,263,49,J3,34,Surface mount,/ASIC_DVDD,33.383,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,264,49,J3,35,Surface mount,/ASIC5_READ,33.783,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,265,49,J3,36,Surface mount,/ASIC_VDD10,33.783,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,266,49,J3,37,Surface mount,/ASIC5_DATA8,34.183,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,267,49,J3,38,Surface mount,/ASIC_VDD_DRIVER,34.183,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,268,49,J3,39,Surface mount,/ASIC5_DATA7,34.583,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,269,49,J3,4,Surface mount,/ASIC8_DATA8,27.383,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,270,49,J3,40,Surface mount,/ASIC_REF_VCM,34.583,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,271,49,J3,41,Surface mount,/ASIC5_DATA6,34.983,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,272,49,J3,42,Surface mount,AGND,34.983,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,273,49,J3,43,Surface mount,/ASIC5_DATA5,35.383,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,274,49,J3,44,Surface mount,AGND,35.383,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,275,49,J3,45,Surface mount,/ASIC5_CLK32MHz_Out,35.783,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,276,49,J3,46,Surface mount,GND,35.783,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,277,49,J3,47,Surface mount,/ASIC5_SYNC,36.183,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,278,49,J3,48,Surface mount,GND,36.183,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,279,49,J3,49,Surface mount,/STIM_CHB_SHARED,36.583,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,280,49,J3,5,Surface mount,GND,27.783,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,281,49,J3,50,Surface mount,/ASIC_VDD_FE,36.583,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,282,49,J3,51,Surface mount,/STIM_EN_SHARED,36.983,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,283,49,J3,52,Surface mount,/ASIC_REF_VDD,36.983,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,284,49,J3,53,Surface mount,/STIM_CLK_SHARED,37.383,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,285,49,J3,54,Surface mount,/ASIC_VSS10,37.383,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,286,49,J3,55,Surface mount,/STIM_START_SHARED,37.783,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,287,49,J3,56,Surface mount,/ASIC_VDD_ADC,37.783,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,288,49,J3,57,Surface mount,/STIM_CHIP3_SPI_DR,38.183,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,289,49,J3,58,Surface mount,/ASIC7_DATA6,38.183,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,290,49,J3,59,Surface mount,/STIM_CHIP3_SPI_DL,38.583,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,291,49,J3,6,Surface mount,/ASIC8_DATA7,27.783,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,292,49,J3,60,Surface mount,/ASIC7_DATA5,38.583,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,293,49,J3,61,Surface mount,/BOARD3_SPI_LATCH,38.983,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,294,49,J3,62,Surface mount,/ASIC7_CLK32MHz_Out,38.983,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,295,49,J3,63,Surface mount,/BOARD3_SPI_CLK,39.383,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,296,49,J3,64,Surface mount,/ASIC7_SYNC,39.383,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,297,49,J3,65,Surface mount,/FE_RESET_SHARED,39.783,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,298,49,J3,66,Surface mount,/ASIC7_SPI_DR,39.783,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,299,49,J3,67,Surface mount,/IMP_TST_SHARED,40.183,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,300,49,J3,68,Surface mount,/ASIC7_SPI_DL,40.183,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,301,49,J3,69,Surface mount,/ASIC_AC_IN,40.583,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,302,49,J3,7,Surface mount,/BOARD3_CLK,28.183,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,303,49,J3,70,Surface mount,/ASIC7_8_TOP_SPI_LATCH,40.583,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,304,49,J3,71,Surface mount,/CHIP_RESET_SHARED,40.983,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,305,49,J3,72,Surface mount,/ASIC7_8_TOP_SPI_CLK,40.983,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,306,49,J3,73,Surface mount,/ASIC5_DATA4,41.383,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,307,49,J3,74,Surface mount,/ASIC7_DATA4,41.383,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,308,49,J3,75,Surface mount,/ASIC5_DATA3,41.783,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,309,49,J3,76,Surface mount,/ASIC7_DATA3,41.783,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,310,49,J3,77,Surface mount,/ASIC5_DATA2,42.183,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,311,49,J3,78,Surface mount,/ASIC7_DATA2,42.183,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,312,49,J3,79,Surface mount,/ASIC5_DATA1,42.583,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,313,49,J3,8,Surface mount,/ASIC8_DATA6,28.183,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,314,49,J3,80,Surface mount,/ASIC7_DATA1,42.583,21.148,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,315,49,J3,9,Surface mount,/ASIC6_READ,28.583,18.438,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+frame-a,V20 · LDO V51,316,49,J3,MP,Surface mount,,26.508,18.438,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+frame-a,V20 · LDO V51,317,49,J3,MP,Surface mount,,26.508,21.148,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+frame-a,V20 · LDO V51,318,49,J3,MP,Surface mount,,43.058,18.438,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+frame-a,V20 · LDO V51,319,49,J3,MP,Surface mount,,43.058,21.148,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.35,0.66,0,0,,No,No
+frame-a,V20 · LDO V51,320,50,J4,1,Surface mount,/ASIC_VDD_CGEN,26.983,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,321,50,J4,10,Surface mount,/ASIC4_DATA5,28.583,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,322,50,J4,11,Surface mount,/ASIC2_DATA8,28.983,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,323,50,J4,12,Surface mount,/ASIC4_CLK32MHz_Out,28.983,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,324,50,J4,13,Surface mount,/ASIC2_DATA7,29.383,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,325,50,J4,14,Surface mount,/ASIC4_SYNC,29.383,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,326,50,J4,15,Surface mount,/ASIC2_DATA6,29.783,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,327,50,J4,16,Surface mount,/ASIC4_SPI_DR,29.783,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,328,50,J4,17,Surface mount,/ASIC2_DATA5,30.183,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,329,50,J4,18,Surface mount,/ASIC4_SPI_DL,30.183,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,330,50,J4,19,Surface mount,/ASIC2_CLK32MHz_Out,30.583,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,331,50,J4,2,Surface mount,/ASIC4_READ,26.983,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,332,50,J4,20,Surface mount,/ASIC4_DATA4,30.583,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,333,50,J4,21,Surface mount,/ASIC2_SYNC,30.983,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,334,50,J4,22,Surface mount,/ASIC4_DATA3,30.983,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,335,50,J4,23,Surface mount,/STIM_CHIP2_SPI_DR,31.383,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,336,50,J4,24,Surface mount,/ASIC4_DATA2,31.383,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,337,50,J4,25,Surface mount,/STIM_CHIP2_SPI_DL,31.783,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,338,50,J4,26,Surface mount,/ASIC4_DATA1,31.783,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,339,50,J4,27,Surface mount,/ASIC2_DATA4,32.183,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,340,50,J4,28,Surface mount,/ASIC3_READ,32.183,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,341,50,J4,29,Surface mount,/ASIC2_DATA3,32.583,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,342,50,J4,3,Surface mount,GND,27.383,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,343,50,J4,30,Surface mount,/ASIC3_DATA8,32.583,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,344,50,J4,31,Surface mount,/ASIC2_DATA2,32.983,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,345,50,J4,32,Surface mount,/ASIC3_DATA7,32.983,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,346,50,J4,33,Surface mount,/ASIC2_DATA1,33.383,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,347,50,J4,34,Surface mount,/ASIC_DVDD,33.383,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,348,50,J4,35,Surface mount,/ASIC1_READ,33.783,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,349,50,J4,36,Surface mount,/ASIC_VDD10,33.783,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,350,50,J4,37,Surface mount,/ASIC1_DATA8,34.183,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,351,50,J4,38,Surface mount,/ASIC_VDD_DRIVER,34.183,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,352,50,J4,39,Surface mount,/ASIC1_DATA7,34.583,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,353,50,J4,4,Surface mount,/ASIC4_DATA8,27.383,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,354,50,J4,40,Surface mount,/ASIC_REF_VCM,34.583,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,355,50,J4,41,Surface mount,/ASIC1_DATA6,34.983,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,356,50,J4,42,Surface mount,AGND,34.983,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,357,50,J4,43,Surface mount,/ASIC1_DATA5,35.383,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,358,50,J4,44,Surface mount,AGND,35.383,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,359,50,J4,45,Surface mount,/ASIC1_CLK32MHz_Out,35.783,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,360,50,J4,46,Surface mount,GND,35.783,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,361,50,J4,47,Surface mount,/ASIC1_SYNC,36.183,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,362,50,J4,48,Surface mount,GND,36.183,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,363,50,J4,49,Surface mount,/STIM_CHB_SHARED,36.583,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,364,50,J4,5,Surface mount,GND,27.783,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,365,50,J4,50,Surface mount,/ASIC_VDD_FE,36.583,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,366,50,J4,51,Surface mount,/STIM_EN_SHARED,36.983,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,367,50,J4,52,Surface mount,/ASIC_REF_VDD,36.983,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,368,50,J4,53,Surface mount,/STIM_CLK_SHARED,37.383,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,369,50,J4,54,Surface mount,/ASIC_VSS10,37.383,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,370,50,J4,55,Surface mount,/STIM_START_SHARED,37.783,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,371,50,J4,56,Surface mount,/ASIC_VDD_ADC,37.783,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,372,50,J4,57,Surface mount,/STIM_CHIP1_SPI_DR,38.183,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,373,50,J4,58,Surface mount,/ASIC3_DATA6,38.183,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,374,50,J4,59,Surface mount,/STIM_CHIP1_SPI_DL,38.583,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,375,50,J4,6,Surface mount,/ASIC4_DATA7,27.783,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,376,50,J4,60,Surface mount,/ASIC3_DATA5,38.583,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,377,50,J4,61,Surface mount,/BOARD1_SPI_LATCH,38.983,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,378,50,J4,62,Surface mount,/ASIC3_CLK32MHz_Out,38.983,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,379,50,J4,63,Surface mount,/BOARD1_SPI_CLK,39.383,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,380,50,J4,64,Surface mount,/ASIC3_SYNC,39.383,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,381,50,J4,65,Surface mount,/FE_RESET_SHARED,39.783,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,382,50,J4,66,Surface mount,/ASIC3_SPI_DR,39.783,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,383,50,J4,67,Surface mount,/IMP_TST_SHARED,40.183,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,384,50,J4,68,Surface mount,/ASIC3_SPI_DL,40.183,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,385,50,J4,69,Surface mount,/ASIC_AC_IN,40.583,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,386,50,J4,7,Surface mount,/BOARD1_CLK,28.183,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,387,50,J4,70,Surface mount,/ASIC3_4_TOP_SPI_LATCH,40.583,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,388,50,J4,71,Surface mount,/CHIP_RESET_SHARED,40.983,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,389,50,J4,72,Surface mount,/ASIC3_4_TOP_SPI_CLK,40.983,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,390,50,J4,73,Surface mount,/ASIC1_DATA4,41.383,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,391,50,J4,74,Surface mount,/ASIC3_DATA4,41.383,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,392,50,J4,75,Surface mount,/ASIC1_DATA3,41.783,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,393,50,J4,76,Surface mount,/ASIC3_DATA3,41.783,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,394,50,J4,77,Surface mount,/ASIC1_DATA2,42.183,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,395,50,J4,78,Surface mount,/ASIC3_DATA2,42.183,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,396,50,J4,79,Surface mount,/ASIC1_DATA1,42.583,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,397,50,J4,8,Surface mount,/ASIC4_DATA6,28.183,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,398,50,J4,80,Surface mount,/ASIC3_DATA1,42.583,21.338,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,399,50,J4,9,Surface mount,/ASIC2_READ,28.583,18.258,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.2,0.7,0,0,0.05,No,No
+frame-a,V20 · LDO V51,400,51,J7,1,Surface mount,AGND,44.2,51.23,0.0,Front,F.Cu,Front,Front,,,Rectangle,0.89,3.5,0,0,,No,No
+frame-a,V20 · LDO V51,401,52,JP1,1,Surface mount,/STIM_POS_12V,25.25,48.28,90.0,Back,B.Cu,Back,,,,Custom,,,0,0,,No,Yes
+frame-a,V20 · LDO V51,402,52,JP1,2,Surface mount,/STIM_PRE_POS,25.25,46.98,90.0,Back,B.Cu,Back,,,,Custom,,,0,0,,No,Yes
+frame-a,V20 · LDO V51,403,53,JP2,1,Surface mount,/STIM_NEG_12V,44.75,49.43,90.0,Back,B.Cu,Back,,,,Custom,,,0,0,,No,Yes
+frame-a,V20 · LDO V51,404,53,JP2,2,Surface mount,/STIM_PRE_NEG,44.75,48.13,90.0,Back,B.Cu,Back,,,,Custom,,,0,0,,No,Yes
+frame-a,V20 · LDO V51,405,54,L11,1,Surface mount,/VIN_3V3,28.725,46.83,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.55,1.6,0,0,0.1375,No,No
+frame-a,V20 · LDO V51,406,54,L11,2,Surface mount,/SW_P,30.175,46.83,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.55,1.6,0,0,0.1375,No,No
+frame-a,V20 · LDO V51,407,55,L12,1,Surface mount,/SW_N,38.85,48.455,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.55,1.6,0,0,0.1375,No,No
+frame-a,V20 · LDO V51,408,55,L12,2,Surface mount,GND,38.85,49.905,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.55,1.6,0,0,0.1375,No,No
+frame-a,V20 · LDO V51,409,56,MB1,,Non-plated hole,,29.13,16.4,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-a,V20 · LDO V51,410,56,MB1,,Non-plated hole,,30.08,16.4,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-a,V20 · LDO V51,411,56,MB1,,Non-plated hole,,31.03,16.4,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-a,V20 · LDO V51,412,56,MB1,,Non-plated hole,,31.98,16.4,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-a,V20 · LDO V51,413,56,MB1,,Non-plated hole,,32.93,16.4,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-a,V20 · LDO V51,414,57,MB2,,Non-plated hole,,36.9,53.6,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-a,V20 · LDO V51,415,57,MB2,,Non-plated hole,,37.85,53.6,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-a,V20 · LDO V51,416,57,MB2,,Non-plated hole,,38.8,53.6,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-a,V20 · LDO V51,417,57,MB2,,Non-plated hole,,39.75,53.6,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-a,V20 · LDO V51,418,57,MB2,,Non-plated hole,,40.7,53.6,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-a,V20 · LDO V51,419,58,MB3,,Non-plated hole,,23.46,37.569999,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-a,V20 · LDO V51,420,58,MB3,,Non-plated hole,,23.46,38.52,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-a,V20 · LDO V51,421,58,MB3,,Non-plated hole,,23.46,39.47,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-a,V20 · LDO V51,422,58,MB3,,Non-plated hole,,23.46,40.419999,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-a,V20 · LDO V51,423,58,MB3,,Non-plated hole,,23.46,41.37,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-a,V20 · LDO V51,424,59,MB4,,Non-plated hole,,46.539999,31.919999,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-a,V20 · LDO V51,425,59,MB4,,Non-plated hole,,46.539999,32.869999,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-a,V20 · LDO V51,426,59,MB4,,Non-plated hole,,46.539999,33.819999,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-a,V20 · LDO V51,427,59,MB4,,Non-plated hole,,46.539999,34.769999,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-a,V20 · LDO V51,428,59,MB4,,Non-plated hole,,46.539999,35.72,0.0,,,Front and back,,0.6,0.6,,,,,,,No,Yes
+frame-a,V20 · LDO V51,429,60,NT1,1,Surface mount,GND,41.95,40.08,270.0,Back,B.Cu,,,,,Circle,0.5,0.5,0,0,,No,Yes
+frame-a,V20 · LDO V51,430,60,NT1,2,Surface mount,AGND,41.95,41.08,270.0,Back,B.Cu,,,,,Circle,0.5,0.5,0,0,,No,Yes
+frame-a,V20 · LDO V51,431,61,R1001,1,Surface mount,Net-(U10-SET),36.36,41.57,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,432,61,R1001,2,Surface mount,AGND,35.34,41.57,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,433,62,R16,1,Surface mount,/FE_RESET_SHARED,43.1,37.08,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,434,62,R16,2,Surface mount,GND,43.1,38.1,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,435,63,R17,1,Surface mount,/IMP_TST_SHARED,42.05,37.48,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,436,63,R17,2,Surface mount,GND,42.05,38.5,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,437,64,R18,1,Surface mount,/BOARD1_SPI_LATCH,40.43,35.18,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,438,64,R18,2,Surface mount,GND,41.45,35.18,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,439,65,R19,1,Surface mount,/CHIP_RESET_SHARED,41,37.88,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,440,65,R19,2,Surface mount,/ASIC_DVDD,41,38.9,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,441,66,R2,1,Surface mount,/STIM_EN_SHARED,44.6,42.1,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,442,66,R2,2,Surface mount,GND,44.6,43.12,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,443,67,R20,1,Surface mount,/BOARD1_CLK,24.32,34.48,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,444,67,R20,2,Surface mount,GND,24.32,33.46,90.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,445,68,R201,1,Surface mount,Net-(U2-SET),38.24,29.03,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,446,68,R201,2,Surface mount,AGND,39.26,29.03,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,447,69,R21,1,Surface mount,/BOARD3_CLK,27.2,22.98,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,448,69,R21,2,Surface mount,GND,27.2,24,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,449,70,R22,1,Surface mount,/BOARD1_SPI_CLK,45.4,36.68,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,450,70,R22,2,Surface mount,GND,45.4,37.7,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,451,71,R23,1,Surface mount,/BOARD3_SPI_CLK,45.47,24.44,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,452,71,R23,2,Surface mount,GND,45.47,23.42,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,453,72,R24,1,Surface mount,/ASIC3_4_TOP_SPI_CLK,40.85,22.77,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,454,72,R24,2,Surface mount,GND,40.85,23.79,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,455,73,R25,1,Surface mount,/ASIC7_8_TOP_SPI_CLK,43.34,24.43,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,456,73,R25,2,Surface mount,GND,42.32,24.43,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,457,74,R26,1,Surface mount,/ASIC3_4_TOP_SPI_LATCH,39.75,22.77,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,458,74,R26,2,Surface mount,GND,39.75,23.79,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,459,75,R27,1,Surface mount,/ASIC7_8_TOP_SPI_LATCH,42.85,23.49,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,460,75,R27,2,Surface mount,GND,42.85,22.47,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,461,76,R28,1,Surface mount,/BOARD3_SPI_LATCH,24.9,18.92,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,462,76,R28,2,Surface mount,GND,24.9,17.9,90.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,463,77,R3,1,Surface mount,/STIM_START_SHARED,41.52,45.42,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,464,77,R3,2,Surface mount,GND,41.52,46.44,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,465,78,R4,1,Surface mount,/STIM_CHB_SHARED,45.25,21.48,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,466,78,R4,2,Surface mount,GND,45.25,22.5,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,467,79,R5,1,Surface mount,/STIM_CLK_SHARED,42.65,45.42,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,468,79,R5,2,Surface mount,GND,42.65,46.44,270.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,469,80,R6,1,Surface mount,/ASIC_AC_IN,45.4,17.22,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,470,80,R6,2,Surface mount,AGND,45.4,18.24,270.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,471,81,R601,1,Surface mount,Net-(U6-SET),38.24,36.33,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,472,81,R601,2,Surface mount,AGND,39.26,36.33,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,473,82,R801,1,Surface mount,Net-(U8-SET),31.66,32.68,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,474,82,R801,2,Surface mount,AGND,30.64,32.68,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,475,83,R802,1,Surface mount,/ASIC_REF_VCM,31.96,33.32,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,476,83,R802,2,Surface mount,AGND,30.94,33.32,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,477,84,R901,1,Surface mount,Net-(U9-SET),33.34,41.57,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,478,84,R901,2,Surface mount,AGND,34.36,41.57,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.54,0.64,0,0,0.135,No,No
+frame-a,V20 · LDO V51,479,85,TH1,,Non-plated hole,,5,5,0.0,,,Front and back,,2,2,,,,,,,No,Yes
+frame-a,V20 · LDO V51,480,86,TH2,,Non-plated hole,,65,5,0.0,,,Front and back,,2,2,,,,,,,No,Yes
+frame-a,V20 · LDO V51,481,87,TH3,,Non-plated hole,,5,65,0.0,,,Front and back,,2,2,,,,,,,No,Yes
+frame-a,V20 · LDO V51,482,88,TH4,,Non-plated hole,,65,65,0.0,,,Front and back,,2,2,,,,,,,No,Yes
+frame-a,V20 · LDO V51,483,89,TP1,1,Surface mount,/VIN_3V3,29.1,50.68,0.0,Front,F.Cu,Front,,,,Circle,1,1,0,0,,No,Yes
+frame-a,V20 · LDO V51,484,90,TP10,1,Surface mount,/VIN_5V,24.56,31.78,0.0,Back,B.Cu,Back,,,,Circle,1,1,0,0,,No,Yes
+frame-a,V20 · LDO V51,485,91,TP11,1,Surface mount,/ASIC_VDD_FE,35,31.4,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-a,V20 · LDO V51,486,92,TP12,1,Surface mount,/ASIC_VDD_ADC,39.1,25.48,180.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-a,V20 · LDO V51,487,93,TP14,1,Surface mount,/ASIC_DVDD,32.55,25.48,180.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-a,V20 · LDO V51,488,94,TP15,1,Surface mount,/ASIC_REF_VDD,37.05,31.4,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-a,V20 · LDO V51,489,95,TP16,1,Surface mount,/ASIC_VDD_CGEN,31.925,26.18,180.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-a,V20 · LDO V51,490,96,TP17,1,Surface mount,/ASIC_REF_VCM,32.95,33.32,0.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-a,V20 · LDO V51,491,97,TP2,1,Surface mount,/STIM_POS_12V,27.5,52.28,0.0,Front,F.Cu,Front,,,,Circle,1,1,0,0,,No,Yes
+frame-a,V20 · LDO V51,492,98,TP20,1,Surface mount,/ASIC4_SPI_DR,24.28,36.58,180.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-a,V20 · LDO V51,493,99,TP21,1,Surface mount,/ASIC4_SPI_DL,24.28,35.61,180.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-a,V20 · LDO V51,494,100,TP22,1,Surface mount,/ASIC4_DATA1,29.15,36.53,180.0,Back,B.Cu,Back,,,,Circle,0.8,0.8,0,0,,No,Yes
+frame-a,V20 · LDO V51,495,101,TP23,1,Surface mount,GND,32.2,51.88,180.0,Back,B.Cu,Back,,,,Circle,1,1,0,0,,No,Yes
+frame-a,V20 · LDO V51,496,102,TP24,1,Surface mount,/ASIC3_4_TOP_SPI_CLK,41.933,23.72,180.0,Back,B.Cu,Back,,,,Circle,0.8,0.8,0,0,,No,Yes
+frame-a,V20 · LDO V51,497,103,TP25,1,Surface mount,/STIM_START_SHARED,41.35,42.1,180.0,Front,F.Cu,Front,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-a,V20 · LDO V51,498,104,TP26,1,Surface mount,GND,25.4,52.28,180.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-a,V20 · LDO V51,499,105,TP27,1,Surface mount,/BOARD1_SPI_LATCH,40.43,34.23,180.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-a,V20 · LDO V51,500,106,TP28,1,Surface mount,/FE_RESET_SHARED,44.3,37.68,180.0,Back,B.Cu,Back,,,,Circle,0.6,0.6,0,0,,No,Yes
+frame-a,V20 · LDO V51,501,107,TP29,1,Surface mount,GND,30.6,52.28,180.0,Back,B.Cu,Back,,,,Circle,0.8,0.8,0,0,,No,Yes
+frame-a,V20 · LDO V51,502,108,TP3,1,Surface mount,/STIM_NEG_12V,41.6,52.28,0.0,Front,F.Cu,Front,,,,Circle,1,1,0,0,,No,Yes
+frame-a,V20 · LDO V51,503,109,TP30,1,Surface mount,AGND,30.75,25.18,180.0,Back,B.Cu,Back,,,,Circle,0.8,0.8,0,0,,No,Yes
+frame-a,V20 · LDO V51,504,110,TP31,1,Surface mount,AGND,30.75,26.58,180.0,Back,B.Cu,Back,,,,Circle,0.8,0.8,0,0,,No,Yes
+frame-a,V20 · LDO V51,505,111,TP32,1,Plated through hole,/STIM_CHB_SHARED,35.033,16.62,0.0,Front and back,F.Cu | In1.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frame-a,V20 · LDO V51,506,112,TP33,1,Plated through hole,/STIM_EN_SHARED,36.333,16.62,0.0,Front and back,F.Cu | In1.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frame-a,V20 · LDO V51,507,113,TP34,1,Plated through hole,/STIM_CLK_SHARED,37.633,16.62,0.0,Front and back,F.Cu | In1.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frame-a,V20 · LDO V51,508,114,TP35,1,Plated through hole,/STIM_START_SHARED,38.933,16.62,0.0,Front and back,F.Cu | In1.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frame-a,V20 · LDO V51,509,115,TP36,1,Plated through hole,GND,40.2,16.62,0.0,Front and back,F.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frame-a,V20 · LDO V51,510,116,TP37,1,Plated through hole,/ASIC_AC_IN,42.2,16.62,0.0,Front and back,F.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frame-a,V20 · LDO V51,511,117,TP38,1,Plated through hole,/STIM_POS_12V,26.75,53.38,0.0,Front and back,F.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frame-a,V20 · LDO V51,512,118,TP39,1,Plated through hole,GND,28.15,53.38,0.0,Front and back,F.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frame-a,V20 · LDO V51,513,119,TP4,1,Surface mount,/VIN_3V3,29.1,52.28,0.0,Front,F.Cu,Front,,,,Circle,1,1,0,0,,No,Yes
+frame-a,V20 · LDO V51,514,120,TP40,1,Plated through hole,/VIN_3V3,29.5,53.38,0.0,Front and back,F.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frame-a,V20 · LDO V51,515,121,TP41,1,Plated through hole,GND,34.45,53.38,0.0,Front and back,F.Cu | In2.Cu | In3.Cu | In4.Cu | In5.Cu | In6.Cu | In7.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frame-a,V20 · LDO V51,516,122,TP42,1,Plated through hole,/STIM_NEG_12V,42.6,53.38,0.0,Front and back,F.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frame-a,V20 · LDO V51,517,123,TP43,1,Plated through hole,AGND,46.32,43.48,0.0,Front and back,F.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frame-a,V20 · LDO V51,518,124,TP44,1,Plated through hole,/STIM_PRE_NEG,46.32,42.18,0.0,Front and back,F.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frame-a,V20 · LDO V51,519,125,TP45,1,Plated through hole,/VIN_3V3,46.32,50.33,0.0,Front and back,F.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frame-a,V20 · LDO V51,520,126,TP46,1,Plated through hole,/ASIC_VDD_CGEN,23.68,21.88,0.0,Front and back,F.Cu | In3.Cu | B.Cu,Front and back,,0.6,0.6,Circle,1.1,1.1,0,0,,No,Yes
+frame-a,V20 · LDO V51,521,127,TP5,1,Surface mount,GND,27.5,50.68,0.0,Front,F.Cu,Front,,,,Circle,1,1,0,0,,No,Yes
+frame-a,V20 · LDO V51,522,128,TP7,1,Surface mount,/ASIC_AC_IN,45.2,17.78,0.0,Front,F.Cu,Front,,,,Circle,1,1,0,0,,No,Yes
+frame-a,V20 · LDO V51,523,129,TP8,1,Surface mount,/STIM_PRE_POS,27.35,46.58,0.0,Back,B.Cu,Back,,,,Circle,1,1,0,0,,No,Yes
+frame-a,V20 · LDO V51,524,130,TP9,1,Surface mount,/STIM_PRE_NEG,45.5,49.23,0.0,Front,F.Cu,Front,,,,Circle,1,1,0,0,,No,Yes
+frame-a,V20 · LDO V51,525,131,U1,,Paste aperture,,34.64,48.52,180.0,,,,Back,,,,,,,,,No,No
+frame-a,V20 · LDO V51,526,131,U1,,Paste aperture,,34.64,49.24,180.0,,,,Back,,,,,,,,,No,No
+frame-a,V20 · LDO V51,527,131,U1,,Paste aperture,,35.36,48.52,180.0,,,,Back,,,,,,,,,No,No
+frame-a,V20 · LDO V51,528,131,U1,,Paste aperture,,35.36,49.24,180.0,,,,Back,,,,,,,,,No,No
+frame-a,V20 · LDO V51,529,131,U1,1,Surface mount,GND,36.4375,48.13,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.875,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,530,131,U1,10,Surface mount,/CAPP,33.5625,49.13,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.875,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,531,131,U1,11,Surface mount,/CAPP,33.5625,48.63,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.875,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,532,131,U1,12,Surface mount,/SW_P,33.5625,48.13,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.875,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,533,131,U1,13,Surface mount,GND,34.25,47.4425,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.875,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,534,131,U1,14,Surface mount,unconnected-(U1-VPP-Pad14),34.75,47.4425,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.875,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,535,131,U1,15,Surface mount,GND,35.25,47.4425,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.875,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,536,131,U1,16,Surface mount,GND,35.75,47.4425,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.875,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,537,131,U1,17,Surface mount,GND,35,48.88,180.0,Back,B.Cu,Back,,,,Rectangle,1.45,1.45,0,0,,No,No
+frame-a,V20 · LDO V51,538,131,U1,2,Surface mount,/STIM_NEG_12V,36.4375,48.63,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.875,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,539,131,U1,3,Surface mount,/SW_N,36.4375,49.13,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.875,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,540,131,U1,4,Surface mount,/SW_N,36.4375,49.63,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.875,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,541,131,U1,5,Surface mount,/VIN_3V3,35.75,50.3175,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.875,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,542,131,U1,6,Surface mount,/RAMPN,35.25,50.3175,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.875,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,543,131,U1,7,Surface mount,/RAMPP,34.75,50.3175,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.875,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,544,131,U1,8,Surface mount,/VIN_3V3,34.25,50.3175,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.25,0.875,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,545,131,U1,9,Surface mount,/STIM_POS_12V,33.5625,49.63,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.875,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,546,132,U10,,Paste aperture,,41.06,42.775,180.0,,,,Back,,,,,,,,,No,No
+frame-a,V20 · LDO V51,547,132,U10,,Paste aperture,,41.06,43.965,180.0,,,,Back,,,,,,,,,No,No
+frame-a,V20 · LDO V51,548,132,U10,,Paste aperture,,41.88,42.775,180.0,,,,Back,,,,,,,,,No,No
+frame-a,V20 · LDO V51,549,132,U10,,Paste aperture,,41.88,43.965,180.0,,,,Back,,,,,,,,,No,No
+frame-a,V20 · LDO V51,550,132,U10,1,Surface mount,/STIM_PRE_NEG,42.92,42.245,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,551,132,U10,10,Surface mount,/ASIC_VSS10,40.02,43.145,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,552,132,U10,11,Surface mount,/ASIC_VSS10,40.02,42.695,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,553,132,U10,12,Surface mount,/ASIC_VSS10,40.02,42.245,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,554,132,U10,13,Surface mount,/STIM_PRE_NEG,41.47,43.37,180.0,Back,B.Cu,Back,,,,Rectangle,1.65,2.38,0,0,,No,No
+frame-a,V20 · LDO V51,555,132,U10,2,Surface mount,/STIM_PRE_NEG,42.92,42.695,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,556,132,U10,3,Surface mount,/STIM_PRE_NEG,42.92,43.145,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,557,132,U10,4,Surface mount,unconnected-(U10-PG-Pad4),42.92,43.595,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,558,132,U10,5,Surface mount,/STIM_PRE_NEG,42.92,44.045,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,559,132,U10,6,Surface mount,AGND,42.92,44.495,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,560,132,U10,7,Surface mount,unconnected-(U10-VIOC-Pad7),40.02,44.495,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,561,132,U10,8,Surface mount,Net-(U10-SET),40.02,44.045,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,562,132,U10,9,Surface mount,AGND,40.02,43.595,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,563,133,U2,,Paste aperture,,33.54,28.985,0.0,,,,Back,,,,,,,,,No,No
+frame-a,V20 · LDO V51,564,133,U2,,Paste aperture,,33.54,30.175,0.0,,,,Back,,,,,,,,,No,No
+frame-a,V20 · LDO V51,565,133,U2,,Paste aperture,,34.36,28.985,0.0,,,,Back,,,,,,,,,No,No
+frame-a,V20 · LDO V51,566,133,U2,,Paste aperture,,34.36,30.175,0.0,,,,Back,,,,,,,,,No,No
+frame-a,V20 · LDO V51,567,133,U2,1,Surface mount,/VIN_3V3,32.5,30.58,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,568,133,U2,10,Surface mount,/ASIC_VDD_FE,35.4,30.58,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,569,133,U2,11,Surface mount,AGND,33.95,29.58,0.0,Back,B.Cu,Back,,,,Rectangle,1.65,2.38,0,0,,No,No
+frame-a,V20 · LDO V51,570,133,U2,2,Surface mount,/VIN_3V3,32.5,30.08,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,571,133,U2,3,Surface mount,/VIN_3V3,32.5,29.58,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,572,133,U2,4,Surface mount,unconnected-(U2-PG-Pad4),32.5,29.08,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,573,133,U2,5,Surface mount,AGND,32.5,28.58,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,574,133,U2,6,Surface mount,/VIN_3V3,35.4,28.58,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,575,133,U2,7,Surface mount,Net-(U2-SET),35.4,29.08,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,576,133,U2,8,Surface mount,AGND,35.4,29.58,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,577,133,U2,9,Surface mount,/ASIC_VDD_FE,35.4,30.08,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,578,134,U3,,Mask opening,,38.225,32.83,270.0,,,Front,,,,,,,,,,No,No
+frame-a,V20 · LDO V51,579,134,U3,,Paste aperture,,38.225,32.83,270.0,,,,Front,,,,,,,,,No,No
+frame-a,V20 · LDO V51,580,134,U3,,Mask opening,,38.225,33.69,270.0,,,Front,,,,,,,,,,No,No
+frame-a,V20 · LDO V51,581,134,U3,,Paste aperture,,38.225,33.69,270.0,,,,Front,,,,,,,,,No,No
+frame-a,V20 · LDO V51,582,134,U3,,Mask opening,,38.875,32.83,270.0,,,Front,,,,,,,,,,No,No
+frame-a,V20 · LDO V51,583,134,U3,,Paste aperture,,38.875,32.83,270.0,,,,Front,,,,,,,,,No,No
+frame-a,V20 · LDO V51,584,134,U3,,Mask opening,,38.875,33.69,270.0,,,Front,,,,,,,,,,No,No
+frame-a,V20 · LDO V51,585,134,U3,,Paste aperture,,38.875,33.69,270.0,,,,Front,,,,,,,,,No,No
+frame-a,V20 · LDO V51,586,134,U3,1,Surface mount,/ASIC_VDD_ADC,38.875,32.83,270.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+frame-a,V20 · LDO V51,587,134,U3,2,Surface mount,AGND,38.225,32.83,270.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+frame-a,V20 · LDO V51,588,134,U3,3,Surface mount,/VIN_3V3,38.225,33.69,270.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+frame-a,V20 · LDO V51,589,134,U3,4,Surface mount,/VIN_3V3,38.875,33.69,270.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+frame-a,V20 · LDO V51,590,134,U3,5,Surface mount,AGND,38.55,33.26,315.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.58,0.58,0,0,0.145,No,No
+frame-a,V20 · LDO V51,591,135,U4,,Mask opening,,34.575,27.23,270.0,,,Front,,,,,,,,,,No,No
+frame-a,V20 · LDO V51,592,135,U4,,Paste aperture,,34.575,27.23,270.0,,,,Front,,,,,,,,,No,No
+frame-a,V20 · LDO V51,593,135,U4,,Mask opening,,34.575,28.09,270.0,,,Front,,,,,,,,,,No,No
+frame-a,V20 · LDO V51,594,135,U4,,Paste aperture,,34.575,28.09,270.0,,,,Front,,,,,,,,,No,No
+frame-a,V20 · LDO V51,595,135,U4,,Mask opening,,35.225,27.23,270.0,,,Front,,,,,,,,,,No,No
+frame-a,V20 · LDO V51,596,135,U4,,Paste aperture,,35.225,27.23,270.0,,,,Front,,,,,,,,,No,No
+frame-a,V20 · LDO V51,597,135,U4,,Mask opening,,35.225,28.09,270.0,,,Front,,,,,,,,,,No,No
+frame-a,V20 · LDO V51,598,135,U4,,Paste aperture,,35.225,28.09,270.0,,,,Front,,,,,,,,,No,No
+frame-a,V20 · LDO V51,599,135,U4,1,Surface mount,/ASIC_VDD_DRIVER,35.225,27.23,270.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+frame-a,V20 · LDO V51,600,135,U4,2,Surface mount,AGND,34.575,27.23,270.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+frame-a,V20 · LDO V51,601,135,U4,3,Surface mount,/VIN_3V3,34.575,28.09,270.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+frame-a,V20 · LDO V51,602,135,U4,4,Surface mount,/VIN_3V3,35.225,28.09,270.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+frame-a,V20 · LDO V51,603,135,U4,5,Surface mount,AGND,34.9,27.66,315.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.58,0.58,0,0,0.145,No,No
+frame-a,V20 · LDO V51,604,136,U5,,Mask opening,,32.575,30.19,270.0,,,Front,,,,,,,,,,No,No
+frame-a,V20 · LDO V51,605,136,U5,,Paste aperture,,32.575,30.19,270.0,,,,Front,,,,,,,,,No,No
+frame-a,V20 · LDO V51,606,136,U5,,Mask opening,,32.575,31.05,270.0,,,Front,,,,,,,,,,No,No
+frame-a,V20 · LDO V51,607,136,U5,,Paste aperture,,32.575,31.05,270.0,,,,Front,,,,,,,,,No,No
+frame-a,V20 · LDO V51,608,136,U5,,Mask opening,,33.225,30.19,270.0,,,Front,,,,,,,,,,No,No
+frame-a,V20 · LDO V51,609,136,U5,,Paste aperture,,33.225,30.19,270.0,,,,Front,,,,,,,,,No,No
+frame-a,V20 · LDO V51,610,136,U5,,Mask opening,,33.225,31.05,270.0,,,Front,,,,,,,,,,No,No
+frame-a,V20 · LDO V51,611,136,U5,,Paste aperture,,33.225,31.05,270.0,,,,Front,,,,,,,,,No,No
+frame-a,V20 · LDO V51,612,136,U5,1,Surface mount,/ASIC_DVDD,33.225,30.19,270.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+frame-a,V20 · LDO V51,613,136,U5,2,Surface mount,GND,32.575,30.19,270.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+frame-a,V20 · LDO V51,614,136,U5,3,Surface mount,/VIN_3V3,32.575,31.05,270.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+frame-a,V20 · LDO V51,615,136,U5,4,Surface mount,/VIN_3V3,33.225,31.05,270.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+frame-a,V20 · LDO V51,616,136,U5,5,Surface mount,GND,32.9,30.62,315.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.58,0.58,0,0,0.145,No,No
+frame-a,V20 · LDO V51,617,137,U6,,Paste aperture,,33.54,36.285,0.0,,,,Back,,,,,,,,,No,No
+frame-a,V20 · LDO V51,618,137,U6,,Paste aperture,,33.54,37.475,0.0,,,,Back,,,,,,,,,No,No
+frame-a,V20 · LDO V51,619,137,U6,,Paste aperture,,34.36,36.285,0.0,,,,Back,,,,,,,,,No,No
+frame-a,V20 · LDO V51,620,137,U6,,Paste aperture,,34.36,37.475,0.0,,,,Back,,,,,,,,,No,No
+frame-a,V20 · LDO V51,621,137,U6,1,Surface mount,/VIN_3V3,32.5,37.88,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,622,137,U6,10,Surface mount,/ASIC_REF_VDD,35.4,37.88,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,623,137,U6,11,Surface mount,AGND,33.95,36.88,0.0,Back,B.Cu,Back,,,,Rectangle,1.65,2.38,0,0,,No,No
+frame-a,V20 · LDO V51,624,137,U6,2,Surface mount,/VIN_3V3,32.5,37.38,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,625,137,U6,3,Surface mount,/VIN_3V3,32.5,36.88,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,626,137,U6,4,Surface mount,unconnected-(U6-PG-Pad4),32.5,36.38,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,627,137,U6,5,Surface mount,AGND,32.5,35.88,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,628,137,U6,6,Surface mount,/VIN_3V3,35.4,35.88,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,629,137,U6,7,Surface mount,Net-(U6-SET),35.4,36.38,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,630,137,U6,8,Surface mount,AGND,35.4,36.88,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,631,137,U6,9,Surface mount,/ASIC_REF_VDD,35.4,37.38,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,632,138,U7,,Mask opening,,30.625,30.19,270.0,,,Front,,,,,,,,,,No,No
+frame-a,V20 · LDO V51,633,138,U7,,Paste aperture,,30.625,30.19,270.0,,,,Front,,,,,,,,,No,No
+frame-a,V20 · LDO V51,634,138,U7,,Mask opening,,30.625,31.05,270.0,,,Front,,,,,,,,,,No,No
+frame-a,V20 · LDO V51,635,138,U7,,Paste aperture,,30.625,31.05,270.0,,,,Front,,,,,,,,,No,No
+frame-a,V20 · LDO V51,636,138,U7,,Mask opening,,31.275,30.19,270.0,,,Front,,,,,,,,,,No,No
+frame-a,V20 · LDO V51,637,138,U7,,Paste aperture,,31.275,30.19,270.0,,,,Front,,,,,,,,,No,No
+frame-a,V20 · LDO V51,638,138,U7,,Mask opening,,31.275,31.05,270.0,,,Front,,,,,,,,,,No,No
+frame-a,V20 · LDO V51,639,138,U7,,Paste aperture,,31.275,31.05,270.0,,,,Front,,,,,,,,,No,No
+frame-a,V20 · LDO V51,640,138,U7,1,Surface mount,/ASIC_VDD_CGEN,31.275,30.19,270.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+frame-a,V20 · LDO V51,641,138,U7,2,Surface mount,AGND,30.625,30.19,270.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+frame-a,V20 · LDO V51,642,138,U7,3,Surface mount,/VIN_3V3,30.625,31.05,270.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+frame-a,V20 · LDO V51,643,138,U7,4,Surface mount,/VIN_3V3,31.275,31.05,270.0,Front,F.Cu,,,,,Custom,,,0,0,,No,No
+frame-a,V20 · LDO V51,644,138,U7,5,Surface mount,AGND,30.95,30.62,315.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.58,0.58,0,0,0.145,No,No
+frame-a,V20 · LDO V51,645,139,U8,,Paste aperture,,35.54,32.635,180.0,,,,Back,,,,,,,,,No,No
+frame-a,V20 · LDO V51,646,139,U8,,Paste aperture,,35.54,33.825,180.0,,,,Back,,,,,,,,,No,No
+frame-a,V20 · LDO V51,647,139,U8,,Paste aperture,,36.36,32.635,180.0,,,,Back,,,,,,,,,No,No
+frame-a,V20 · LDO V51,648,139,U8,,Paste aperture,,36.36,33.825,180.0,,,,Back,,,,,,,,,No,No
+frame-a,V20 · LDO V51,649,139,U8,1,Surface mount,/VIN_3V3,37.4,32.23,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,650,139,U8,10,Surface mount,/ASIC_REF_VCM,34.5,32.23,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,651,139,U8,11,Surface mount,AGND,35.95,33.23,180.0,Back,B.Cu,Back,,,,Rectangle,1.65,2.38,0,0,,No,No
+frame-a,V20 · LDO V51,652,139,U8,2,Surface mount,/VIN_3V3,37.4,32.73,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,653,139,U8,3,Surface mount,/VIN_3V3,37.4,33.23,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,654,139,U8,4,Surface mount,unconnected-(U8-PG-Pad4),37.4,33.73,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,655,139,U8,5,Surface mount,AGND,37.4,34.23,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,656,139,U8,6,Surface mount,/VIN_3V3,34.5,34.23,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,657,139,U8,7,Surface mount,Net-(U8-SET),34.5,33.73,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,658,139,U8,8,Surface mount,AGND,34.5,33.23,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,659,139,U8,9,Surface mount,/ASIC_REF_VCM,34.5,32.73,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,660,140,U9,,Paste aperture,,27.825,42.775,0.0,,,,Back,,,,,,,,,No,No
+frame-a,V20 · LDO V51,661,140,U9,,Paste aperture,,27.825,43.965,0.0,,,,Back,,,,,,,,,No,No
+frame-a,V20 · LDO V51,662,140,U9,,Paste aperture,,28.645,42.775,0.0,,,,Back,,,,,,,,,No,No
+frame-a,V20 · LDO V51,663,140,U9,,Paste aperture,,28.645,43.965,0.0,,,,Back,,,,,,,,,No,No
+frame-a,V20 · LDO V51,664,140,U9,1,Surface mount,/STIM_PRE_POS,26.785,44.37,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,665,140,U9,10,Surface mount,/ASIC_VDD10,29.685,44.37,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,666,140,U9,11,Surface mount,AGND,28.235,43.37,0.0,Back,B.Cu,Back,,,,Rectangle,1.65,2.38,0,0,,No,No
+frame-a,V20 · LDO V51,667,140,U9,2,Surface mount,/STIM_PRE_POS,26.785,43.87,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,668,140,U9,3,Surface mount,/STIM_PRE_POS,26.785,43.37,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,669,140,U9,4,Surface mount,unconnected-(U9-PG-Pad4),26.785,42.87,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,670,140,U9,5,Surface mount,AGND,26.785,42.37,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,671,140,U9,6,Surface mount,/STIM_PRE_POS,29.685,42.37,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,672,140,U9,7,Surface mount,Net-(U9-SET),29.685,42.87,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,673,140,U9,8,Surface mount,AGND,29.685,43.37,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+frame-a,V20 · LDO V51,674,140,U9,9,Surface mount,/ASIC_VDD10,29.685,43.87,0.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No

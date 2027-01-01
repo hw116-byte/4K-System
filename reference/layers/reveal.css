@@ -1,0 +1,64 @@
+/* One divider in drawing coordinates. Its handle stays away from a selected
+   pad at centre, and remains reachable with either view fully open. */
+#reveal{width:auto;min-width:38px;border-radius:32px;font-size:13px;font-weight:510;gap:6px;padding:0 13px}
+#reveal[aria-pressed=true]{background:#006edb;color:white}
+#reveal[aria-busy=true]{background:#dcecff;color:#005bad}
+#drawing:is([data-face],[data-against]){container-name:comparison;container-type:inline-size}
+#reveal-line{position:absolute;top:0;bottom:0;width:17px;transform:translateX(-50%);cursor:ew-resize;touch-action:none;user-select:none;-webkit-user-select:none;z-index:2}
+#reveal-line::before{content:"";position:absolute;left:calc(50% - 1px);width:2px;top:0;bottom:0;border-radius:1px;background:#fff;box-shadow:0 0 0 1px #10152321,0 2px 6px #10152350}
+#reveal-line span{position:absolute;left:50%;top:32%;width:41px;height:41px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.98);color:#1c242e;box-shadow:0 1px 4px #00132920,0 3px 20px #00183032,0 0 0 1px #00102714;transform:translate(-50%,-50%);transition:box-shadow .17s,background .17s,color .17s}
+#reveal-line span svg{width:22px;height:22px;stroke-width:1.8}
+#reveal-line[data-drag] span,#reveal-line:focus-visible span{background:#0071e3;color:white;box-shadow:0 0 0 3px white,0 0 0 5px #0071e3,0 5px 15px #0003}
+#reveal-line:focus-visible{outline:none}
+#reveal-status{position:absolute;inset:12px auto auto 50%;transform:translateX(-50%);background:#fffffff5;box-shadow:0 1px 7px #0213281c;border-radius:22px;font-size:14px;color:var(--ink);white-space:nowrap;padding:9px 14px;pointer-events:none}
+#drawing:is([data-face],[data-against]) :is(#navigator,.measure,.ruler){z-index:3}
+@media(hover:hover){#reveal-line:hover span{color:#06c;box-shadow:0 0 0 2px #0071e3,0 4px 17px #001a303a}}
+@container viewport (max-width:575px){
+ #reveal{min-width:0;width:37px;padding:0}
+ #reveal span{display:none}
+}
+@container viewport (max-width:410px){
+ #reveal-line span{width:35px;height:35px}
+ #reveal-line span svg{width:20px;height:20px}
+}
+@container viewport (max-width:370px){
+ #reveal{width:34px}
+ #controls{gap:6px}
+}
+@media(prefers-reduced-motion:reduce){
+ #reveal-line span{transition:none}
+}
+/* Keep the live sampling canvas in the document for WebKit. It is copied
+   into the visible layer canvas using the same registered coordinates. */
+#drawing .reveal-source{position:absolute;top:0;left:0;width:1px;height:1px;visibility:hidden;pointer-events:none}
+
+/* Both drawings stay in the same native board frame. Keep the selectors
+   outside the canvas so that board edges and the navigator stay accessible. */
+.drawing-actions{display:flex;align-items:center;justify-content:center;gap:10px}
+.paired-drawings{display:flex;align-items:center;height:46px;padding:2px;border-radius:30px;box-shadow:inset 0 0 0 1px #e3e6e9,0 5px 20px #2032480d;background:#fff}
+.paired-drawings label{display:flex;align-items:center;justify-content:center;gap:7px;height:40px;min-width:134px;padding:0 11px 0 15px;border-radius:30px;position:relative;line-height:1.1}
+.paired-drawings label>span{font-size:12px;color:var(--soft)}
+.paired-drawings label>strong{font-size:14px;font-weight:560;letter-spacing:-.02em;white-space:nowrap}
+.paired-drawings svg{width:16px;height:16px;color:#06c;stroke-width:2}
+.paired-drawings label:focus-within{outline:3px solid #0071e3;outline-offset:1px}
+.paired-drawings select{font:inherit;position:absolute;inset:0;width:100%;height:100%;cursor:pointer;opacity:0}
+.choose-gap{width:1px;height:21px;background:#d6d6da;flex:none}
+@media(hover:hover){.paired-drawings label:hover{background:#f3f7fc;color:#06c}}
+@container viewport (max-width:855px){
+ .drawing-actions{flex-direction:column;gap:8px}
+ .paired-drawings{height:42px}
+ .paired-drawings label{height:37px}
+}
+@container viewport (max-width:400px){
+ .paired-drawings label{min-width:125px;padding-inline:9px 7px;gap:4px}
+ .paired-drawings label>strong{font-size:13px}
+ .paired-drawings svg{width:14px;height:14px}
+}
+@container viewport (max-width:355px){
+ .paired-drawings label{min-width:111px}
+ .paired-drawings label>span{display:none}
+}
+@media(max-width:800px){
+ body:not(.wide) #stage.comparing{height:clamp(498px,calc(62svh + 45px),775px)}
+ body:not(.wide) #stage.comparing.measuring{height:clamp(607px,calc(62svh + 153px),865px)}
+}

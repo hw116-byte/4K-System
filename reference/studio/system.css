@@ -1,0 +1,227 @@
+/* All photographs keep their calibrated crop. Selection never masks the board being inspected. */
+body:has([data-showroom]){--content:1240px}
+.product-intro,.assembly-feature{--ink:#1d1d1f;--dim:#54545a;--blue:#0066c9}
+.product-intro{background:radial-gradient(ellipse 63% 93% at 74% 54%,#f8f9fb,white 84%);isolation:isolate}
+.product-intro .rangehero{width:min(90%,1320px);margin:0 auto;grid-template-columns:41.5% 58.5%;gap:0;min-height:min(675px,68svh);padding:clamp(34px,4.3vw,75px) 0}
+.product-intro .rangeintro{padding-left:2.5%;position:relative;z-index:1}
+.product-intro .rangeintro h1{color:var(--ink);font-size:clamp(41px,4.38vw,69px);font-weight:635;letter-spacing:-.036em;line-height:1.065;text-wrap:balance;max-width:100%}
+.product-intro .rangeintro h2{max-width:14.3em;margin:20px 0 15px;font-size:clamp(25px,2.18vw,36px);font-weight:560;letter-spacing:-.023em;line-height:1.155}
+.product-intro .rangeintro p{font-size:clamp(17px,1.38vw,21px);max-width:22.5em;letter-spacing:-.014em;color:#5d5d65;text-wrap:pretty}
+.product-intro .rangeintro p:first-child{font-size:clamp(15px,1.13vw,18px);font-weight:530;letter-spacing:-.014em;max-width:100%;color:var(--dim);margin:0 0 13px}
+.product-intro .rangeintro .calls{gap:23px;margin:28px 0 0}
+.product-intro .rangeintro .calls .btn{min-height:46px;padding:11px 24px;font-size:17px}
+.product-intro .calls .forward,.assembly-feature .calls .forward{font-size:17px;min-height:40px;color:var(--blue)}
+.product-intro .rangeintro .variant-links{margin:16px 0 0}
+.product-intro .rangeintro .variant-links .forward{font-size:15px;min-height:33px;color:var(--blue)}
+.product-intro .showcase{width:100%;min-width:0}
+.product-intro .showcase-views{height:clamp(383px,33.25vw,535px)}
+.product-intro .showcase-views .photo{object-fit:contain;filter:none;margin:0;max-width:100%}
+.product-intro .showcase-views figcaption{margin:4px auto 0;max-width:min(88%,36em);min-height:2.9em;color:#606066;font-size:13.5px;line-height:1.45;letter-spacing:-.003em;text-wrap:balance}
+.showcase-tools{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:13px;width:100%}
+.showcase-tools .switchset{margin:0;background:#e9e9ed;padding:4px}
+.showcase-tools .switchset :is(a,button){font-size:14px;font-weight:510;padding:8px 16px;min-height:36px;white-space:nowrap}
+.showcase-tools .inspect-photo{width:44px;height:44px;background:#e9e9ed}
+.showcase-tools .inspect-photo:hover{background:#dedee3}
+.product-intro+.numbers{max-width:1200px;margin-inline:auto;padding:clamp(30px,2.8vw,48px) 0 clamp(42px,3.6vw,62px)}
+.product-intro+.numbers b{letter-spacing:-.032em;font-size:clamp(31px,3.15vw,49px)}
+.product-intro+.numbers span{font-size:16px;line-height:1.25;color:#606065}
+html:has(.assembly-feature){scroll-padding-top:60px}
+@media(max-width:760px){html:has(.assembly-feature){scroll-padding-top:82px}}
+.assembly-feature{--ah:clamp(432px,41.2vw,625px);background:#f5f5f7;color:var(--ink)}
+.assembly-inner{width:min(91%,1320px);margin:0 auto;padding:clamp(54px,5.15vw,87px) 0 clamp(44px,4.65vw,80px)}
+.assembly-title,.assembly-controls,.instance-files,.instance-paths,.pick-arrows,.pick-select,.instance-place{display:flex;align-items:center}
+.assembly-title{justify-content:space-between;gap:18px;margin:0 3% clamp(24px,2.9vw,50px)}
+.assembly-title h2{font-weight:625;line-height:1.08;font-size:clamp(38px,3.85vw,60px);letter-spacing:-.033em;text-wrap:balance}
+.assembly-tabs.switchset{margin:0;background:#e6e6eb;flex:0 0 auto}
+.assembly-tabs.switchset button{font-size:14px;min-height:36px;padding:8px 16px;font-weight:515}
+.assembly-grid{display:grid;grid-template-columns:57% minmax(0,1fr);align-items:start;gap:5.5%}
+.assembly-visual{min-width:0}
+.assembly-photos,.assembly-shot{position:relative;width:100%;height:var(--ah)}
+.assembly-shot{display:grid;place-items:center;min-width:0}
+.assembly-feature [hidden],.product-intro [hidden]{display:none!important}
+.instance-plane{width:min(100%,calc(var(--ah) * var(--ratio)));aspect-ratio:var(--ratio);position:relative;isolation:isolate;container-type:inline-size}
+.instance-plane>.photo,.instance-plane>canvas,.spots{display:block;margin:0;position:absolute;inset:0;width:100%;height:100%;max-width:100%;max-height:100%}
+.instance-plane>.photo{object-fit:fill;filter:none;user-select:none;-webkit-user-drag:none}
+.instance-plane>canvas,.spots{pointer-events:none}
+.assembly-shot.has-hit .instance-plane{cursor:pointer}
+.pick-spot{display:grid;place-items:center;position:absolute;border:0;border-radius:50%;pointer-events:auto;translate:-50% -50%;padding:0;background:transparent;color:#242427;width:clamp(24px,calc(95cqw * var(--distance)),44px);aspect-ratio:1}
+.pick-spot span{position:relative;display:block;width:clamp(18px,calc(84cqw * var(--distance)),27px);aspect-ratio:1;border-radius:50%;background:#fffffff5;box-shadow:0 0 0 1px #06080a19,0 2px 9px #08090a33;transition:scale .18s,background .18s,color .18s}
+.pick-spot span:before,.pick-spot span:after{content:"";position:absolute;top:50%;left:50%;height:1.65px;width:46%;background:currentColor;border-radius:2px;transform:translate(-50%,-50%)}
+.pick-spot span:after{transform:translate(-50%,-50%) rotate(90deg)}
+.pick-spot:is([aria-pressed="true"],[data-peek],:focus-visible){color:#fff;z-index:3}
+.pick-spot:is([aria-pressed="true"],[data-peek],:focus-visible) span{background:#0071e3;box-shadow:0 0 0 2px white,0 3px 12px #0003;scale:1.08}
+.pick-spot[aria-pressed="true"] span:after{opacity:0}
+.assembly-feature[data-active]:not([data-active="all"]) .pick-spot:not([data-peek],[aria-pressed=true],:focus-visible) span{opacity:.79}
+.assembly-hint{height:29px;display:flex;align-items:center;justify-content:center;text-align:center;margin-top:12px;line-height:1.3;color:#626268;font-size:14px;letter-spacing:-.01em}
+.assembly-hint.picked{color:#1d1d1f;font-weight:550}
+.assembly-panel{padding:clamp(0px,calc(var(--ah) * .5 - 185px),104px) 6% 0 0;min-width:0}
+.assembly-controls{gap:17px;justify-content:space-between;padding-bottom:20px;margin-bottom:31px;border-bottom:1px solid #d4d4d8}
+.pick-select{font-weight:540;letter-spacing:-.013em;font-size:18px;gap:8px;position:relative;line-height:1.25;min-width:0;min-height:43px;color:#26262a}
+.pick-select span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pick-select svg{width:18px;height:18px;rotate:90deg;flex:none;color:#696970}
+.pick-select select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font:inherit}
+.pick-select:has(select:focus-visible),.assembly-feature :is(a,button):focus-visible{outline:3px solid #137fea;outline-offset:3px;border-radius:7px}
+.pick-arrows{gap:9px}
+.pick-arrows button{border:0;width:42px;height:42px;color:#26262a;display:grid;place-items:center;background:#e6e6eb;border-radius:50%}
+.pick-arrows button:hover{background:#dcdce2}
+.pick-arrows button:active{background:#cfcfd6}
+.pick-arrows svg{width:21px;height:21px}
+.pick-arrows [data-step="-1"] svg{rotate:180deg}
+.assembly-info{min-height:315px}
+.instance-place{font-size:15px;line-height:1.3;letter-spacing:-.009em;color:#62626a;font-weight:545;flex-wrap:wrap;gap:4px 12px}
+.instance-place i{width:1px;height:1em;background:#bdbdc3}
+.assembly-info h3{font-weight:620;font-size:clamp(32px,2.95vw,47px);letter-spacing:-.031em;line-height:1.095;margin:11px 0 15px;text-wrap:balance}
+.instance-copy{color:#525258;font-size:clamp(17px,1.37vw,21px);letter-spacing:-.012em;line-height:1.4;max-width:23.5em;text-wrap:pretty}
+.instance-files,.instance-paths{gap:9px 20px;flex-wrap:wrap}
+.instance-paths{margin-top:12px;color:#59595f;font-size:15px}
+.instance-files{margin-top:10px}
+.assembly-feature .instance-paths .forward,.assembly-feature .instance-files .forward{font-size:15px;min-height:34px;color:var(--blue)}
+.assembly-feature .instance-files .icon{width:16px;height:16px}
+.assembly-info .calls{margin-top:23px;gap:10px 20px}
+.assembly-info .calls .btn{min-height:44px;padding:10px 21px}
+.assembly-feature .calls .forward{font-size:16px}
+@media(min-width:781px){
+ .assembly-feature:is([data-assembly="three"],[data-assembly="direct"],[data-assembly="direct4k"]){--ah:clamp(408px,36vw,538px)}
+}
+@media(max-width:1110px){
+ .product-intro .rangehero{width:92%}
+ .product-intro .rangeintro{padding:0}
+ .product-intro .rangeintro .calls{gap:17px}
+ .product-intro .rangeintro .calls :is(.btn,.forward){font-size:16px}
+ .product-intro .showcase-views{height:clamp(326px,37vw,412px)}
+ .showcase-tools .switchset :is(a,button){padding-inline:12px}
+ .assembly-grid{grid-template-columns:54% minmax(0,1fr);gap:5%}
+ .assembly-title{margin:0 1% 36px}
+ .assembly-tabs.switchset button{font-size:13px;padding-inline:13px}
+ .assembly-panel{padding-right:1%}
+ .assembly-controls{margin-bottom:23px;padding-bottom:14px}
+ .assembly-info h3{font-size:32px}
+ .assembly-info .calls{gap:9px 16px}
+ .assembly-info .calls .btn{font-size:15px;padding-inline:18px}
+ .assembly-feature .calls .forward{font-size:15px}
+}
+@media(min-width:781px) and (max-width:950px){
+ .product-intro .rangehero{grid-template-columns:44% 56%;min-height:0}
+ .product-intro .rangeintro h1{font-size:4.7vw}
+ .product-intro .rangeintro h2{font-size:23px}
+ .product-intro .rangeintro p{font-size:16px}
+ .product-intro .rangeintro p:first-child{font-size:14px}
+ .product-intro .rangeintro .calls .btn{padding-inline:18px}
+ .product-intro .rangeintro .calls :is(.btn,.forward){font-size:15px}
+ .product-intro .showcase-tools .switchset :is(button,a){font-size:12.5px;padding-inline:9px}
+ .showcase-tools .inspect-photo{width:40px;height:40px}
+ .assembly-title h2{font-size:35px}
+ .assembly-tabs.switchset button{font-size:12px;padding-inline:10px}
+ .assembly-grid{gap:4%;grid-template-columns:52% minmax(0,1fr)}
+ .assembly-controls{gap:9px}
+ .pick-select{font-size:16px}
+ .pick-arrows button{width:38px;height:38px}
+ .assembly-panel{padding:0}
+ .assembly-info{min-height:346px}
+}
+@media(max-width:780px){
+ .product-intro .rangehero{display:flex;flex-direction:column;width:100%;gap:18px;padding:35px 0 40px;min-height:0;text-align:center}
+ .product-intro .rangeintro{display:contents}
+ .product-intro .rangeintro p:first-child{order:1;font-size:14px;margin:0}
+ .product-intro .rangeintro h1{order:2;font-size:clamp(39px,8.8vw,58px);margin:-9px auto 0}
+ .product-intro .rangeintro h2{order:3;font-size:clamp(21px,4.3vw,26px);margin:-5px auto 0;max-width:min(17em,91vw)}
+ .product-intro .showcase{order:4;width:min(96%,610px)}
+ .product-intro .showcase-views{height:clamp(269px,72vw,422px)}
+ .product-intro .showcase-views figcaption{font-size:13px;line-height:1.37;min-height:3.03em;max-width:90%;margin:8px auto 0}
+ .product-intro .rangeintro p:not(:first-child){order:5;max-width:min(27em,88vw);font-size:17px;margin:4px auto 0;text-wrap:balance}
+ .product-intro .rangeintro .calls{order:6;justify-content:center;margin:1px auto 0;gap:18px}
+ .product-intro .rangeintro .variant-links{order:7;justify-content:center;margin:-9px auto 0}
+ .product-intro .rangeintro .variant-links .forward{font-size:14.5px}
+ .product-intro .rangeintro .calls :is(.btn,.forward){font-size:16px}
+ .showcase-tools{margin-top:9px;gap:10px}
+ .showcase-tools .switchset :is(button,a){font-size:13.5px;padding:7px 11px;min-height:34px}
+ .showcase-tools .inspect-photo{width:42px;height:42px}
+ .product-intro+.numbers{padding:24px 0 29px}
+ .product-intro+.numbers b{font-size:clamp(23px,5vw,35px)}
+ .product-intro+.numbers span{font-size:14px;margin:4px auto 0;max-width:8em}
+ .assembly-feature{--ah:min(79vw,469px)}
+ .assembly-feature[data-assembly="three"]{--ah:min(69vw,439px)}
+ .assembly-feature:is([data-assembly="direct"],[data-assembly="direct4k"]){--ah:min(63vw,420px)}
+ .assembly-inner{width:94%;padding:43px 0 42px}
+ .assembly-title{flex-direction:column;align-items:center;margin:0 1% 22px;gap:18px}
+ .assembly-title h2{font-size:clamp(31px,6.6vw,42px);text-align:center}
+ .assembly-grid{display:block}
+ .assembly-hint{display:none}
+ .assembly-panel{padding:0;width:min(91%,510px);margin:19px auto 0}
+ .assembly-controls{margin-bottom:21px;padding-bottom:12px}
+ .pick-select{font-size:16.5px}
+ .pick-arrows button{width:40px;height:40px}
+ .assembly-info{min-height:0}
+ .assembly-info h3{font-size:clamp(29px,6.5vw,38px);margin:9px 0 11px}
+ .instance-copy{font-size:17px}
+ .instance-place{font-size:14px}
+ .assembly-info .calls{margin-top:18px}
+ .assembly-feature .instance-files .forward,.assembly-feature .instance-paths .forward{font-size:14.5px}
+}
+@media(max-width:459px){
+ [data-showroom="three"] .showcase-tools .switchset :is(button,a){padding-inline:7px}
+ [data-showroom="three"] .showcase-tools{gap:7px}
+ .product-intro .rangehero{padding:30px 0 34px;gap:16px}
+ .product-intro .rangeintro h1{font-size:clamp(34px,9.2vw,42px)}
+ .product-intro .rangeintro h2{font-size:21px;max-width:15em}
+ .product-intro .showcase-views{height:clamp(255px,74vw,338px)}
+ .product-intro .showcase-views figcaption{min-height:3.2em}
+ .showcase-tools .switchset :is(button,a){padding:6px 10px;font-size:12.75px;min-height:33px}
+ .showcase-tools .inspect-photo{width:41px;height:41px}
+ .product-intro .numbers span{font-size:13px}
+ .assembly-tabs.switchset button{padding-inline:12px}
+ .assembly-title h2{font-size:clamp(30px,7.65vw,36px)}
+ .assembly-inner{padding:33px 0 39px}
+ .assembly-title{gap:15px;margin-bottom:17px}
+ .assembly-panel{margin-top:13px}
+}
+@media(max-width:389px){
+ .showcase-tools{gap:6px}
+ .showcase-tools .switchset :is(button,a){padding:6px 8px;font-size:12px}
+ .product-intro .rangeintro p:not(:first-child){font-size:16px}
+ .product-intro .rangeintro .calls{gap:14px}
+ .product-intro .rangeintro .calls .btn{padding:10px 18px}
+ .assembly-tabs.switchset button{font-size:12px;padding-inline:10px}
+ .assembly-inner{padding-top:32px}
+ .assembly-panel{width:94%}
+ .assembly-info .calls{gap:9px 12px}
+ .assembly-info .calls .btn{padding-inline:15px}
+}
+@media(max-width:350px){
+ [data-showroom="three"] .showcase-tools .switchset :is(button,a){padding-inline:5px}
+ .showcase-tools .switchset :is(button,a){padding-inline:6px;font-size:11.75px}
+ .showcase-tools .switchset .three-open svg{display:none}
+ .product-intro .rangeintro h1{font-size:32px}
+ .product-intro .rangeintro h2{font-size:19px}
+ .product-intro .rangeintro .calls :is(.btn,.forward){font-size:15px}
+ .assembly-tabs.switchset button{font-size:11.75px;padding-inline:8px}
+ .assembly-controls{gap:10px}
+ .pick-arrows{gap:6px}
+ .pick-arrows button{width:37px;height:37px}
+ .assembly-info .calls{gap:8px 10px}
+ .assembly-info .calls .btn{font-size:14px;padding-inline:13px}
+ .assembly-feature .calls .forward{font-size:14px}
+ .instance-place{font-size:13px}
+ .instance-copy{font-size:16px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .product-intro .showcase-views figure:not([hidden]),.assembly-info article:not([hidden]){animation:uncover .25s ease-out}
+ @keyframes uncover{from{opacity:.4}to{opacity:1}}
+}
+@media(forced-colors:active){
+ .pick-spot span,.pick-arrows button{border:1px solid ButtonText}
+ .pick-spot span:before,.pick-spot span:after{forced-color-adjust:none;background:ButtonText}
+ .pick-select{border:1px solid ButtonText}
+}
+@media print{
+ .assembly-title h2{font-size:28px}
+ .assembly-feature{background:white;break-inside:avoid}
+ .assembly-inner{padding:16px 0}
+ .assembly-grid{display:grid;grid-template-columns:50% 46%;gap:4%}
+ .assembly-feature .assembly-controls,.assembly-feature .spots,.assembly-feature canvas,.assembly-feature .assembly-tabs,.assembly-feature .assembly-hint,.assembly-feature :is(.calls,.instance-files,.instance-paths),.showcase-tools{display:none}
+ .assembly-feature .assembly-panel{width:100%;padding-right:0}
+ .assembly-feature .assembly-info{min-height:0}
+ .assembly-feature .instance-copy{font-size:14px}
+ .assembly-feature .assembly-info h3{font-size:22px}
+ .assembly-feature .assembly-photos,.assembly-feature .assembly-shot{--ah:220px}
+}

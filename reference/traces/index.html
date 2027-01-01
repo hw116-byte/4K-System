@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Inspect the copper in an individual PCB net. Follow tracks, pads, filled zones and via spans in three dimensions, using the saved KiCad geometry.">
+<title>3D copper · Neural Hardware</title>
+<link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+<link rel="stylesheet" href="../layers/layers.css?v=5">
+<link rel="stylesheet" href="trace.css?v=5">
+<script type="importmap">{"imports":{"three":"../../wireless/vendor/three.module.js"}}</script>
+<script type="module" src="trace.mjs?v=5.2"></script>
+</head>
+<body>
+<svg class="symbols" width="0" height="0" aria-hidden="true">
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+ <symbol id="cross" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+ <symbol id="fold" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+ <symbol id="copy-mark" viewBox="0 0 24 24"><path d="M6 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v2"/><rect x="8" y="8" width="13" height="13" rx="2"/></symbol>
+ <symbol id="layers" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5zM2 12l10 5 10-5M2 16l10 5 10-5"/></symbol>
+ <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+ <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+ <symbol id="restore" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.35-5.65L4 9m0-6v6h6"/></symbol>
+ <symbol id="aim" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/></symbol>
+ <symbol id="magnify" viewBox="0 0 24 24"><circle cx="10.4" cy="10.4" r="6.9"/><path d="m15.5 15.5 5.5 5.5"/></symbol>
+ <symbol id="marks" viewBox="0 0 24 24"><path d="M2 4h10l10 10-8 8L2 10z"/><circle cx="7.5" cy="8.1" r="1.2"/></symbol>
+ <symbol id="expand" viewBox="0 0 24 24"><path d="M3.5 9V4h5m7 0h5v5m0 6v5h-5m-7 0h-5v-5"/></symbol>
+ <symbol id="shrink" viewBox="0 0 24 24"><path d="M3.5 9h5V4m7 0v5h5m0 6h-5v5m-7 0v-5h-5"/></symbol>
+</svg>
+<a class="skip" href="#trace-rail">Skip to the net inspector</a>
+<header class="top">
+ <a class="brand" href="../../" aria-label="Neural Hardware home"><img src="../assets/mark.svg" alt="" width="25" height="25"><span>Neural Hardware</span></a>
+ <button id="switch" aria-haspopup="dialog" disabled><svg aria-hidden="true"><use href="#layers"/></svg><span>Board library</span><svg aria-hidden="true"><use href="#fold"/></svg></button>
+ <a class="done" href="../boards/">Done</a>
+</header>
+<main id="trace-app">
+ <section id="trace-stage" aria-labelledby="trace-name">
+  <header class="trace-heading"><div><h1 id="trace-name">3D copper</h1><p id="trace-board">Reading the PCB…</p></div>
+   <div class="trace-commands">
+    <button type="button" id="trace-copy" class="icon" title="Copy link" aria-label="Copy link to this view"><svg aria-hidden="true"><use href="#copy-mark"/></svg></button>
+    <button type="button" id="trace-full" class="icon" aria-label="Expand viewer" title="Expand viewer" aria-pressed="false"><svg aria-hidden="true"><use href="#expand"/></svg></button>
+   </div>
+  </header>
+  <div class="trace-poses" role="group" aria-label="Camera presets">
+   <button data-pose="angle" aria-pressed="true">3D</button>
+   <button data-pose="front" aria-pressed="false">Front</button>
+   <button data-pose="edge" aria-pressed="false">Edge</button>
+   <button data-pose="board" aria-pressed="false">On board</button>
+  </div>
+  <div id="trace-scene">
+   <canvas id="trace-3d" tabindex="0" aria-label="Interactive copper net" aria-describedby="trace-help" aria-keyshortcuts="ArrowRight ArrowLeft ArrowDown ArrowUp Home + -"></canvas>
+   <div id="names"></div>
+   <div id="trace-scale" hidden><span></span><i></i></div>
+   <p id="trace-busy" role="status">Building the model…</p>
+   <div id="trace-failure" role="alert" hidden><h2>3D unavailable</h2><p></p><button type="button" id="trace-reload">Try again</button><a href="../layers/">Inspect flat layers</a></div>
+   <div id="trace-message" role="status" hidden></div>
+  </div>
+  <div class="trace-footer">
+   <div id="trace-focus" hidden><div><b></b><span></span></div><button class="focus-zoom icon" title="Focus" aria-label="Focus on selection"><svg aria-hidden="true"><use href="#aim"/></svg></button><a id="trace-item" href="../layers/">Details</a><button type="button" id="trace-clear" class="icon" aria-label="Clear selection" title="Clear selection"><svg aria-hidden="true"><use href="#cross"/></svg></button></div>
+   <div class="trace-tools">
+    <label id="trace-spacing"><span>Separate</span><input type="range" id="lift" aria-label="Separate layers" min="0" max="100" step="1" value="0"></label>
+    <div class="trace-zoom"><button type="button" class="icon" id="trace-out" aria-label="Zoom out" title="Zoom out"><svg aria-hidden="true"><use href="#minus"/></svg></button><button type="button" class="icon" id="trace-reset" aria-label="Reset view" title="Reset view"><svg aria-hidden="true"><use href="#restore"/></svg></button><button id="trace-in" class="icon" type="button" aria-label="Zoom in" title="Zoom in"><svg aria-hidden="true"><use href="#plus"/></svg></button></div>
+    <button type="button" id="trace-marks" class="icon" title="Contact labels" aria-label="Show contact labels" aria-pressed="true"><svg aria-hidden="true"><use href="#marks"/></svg><span>Labels</span></button>
+   </div>
+   <p id="trace-help">Drag to rotate. Scroll to zoom. Right-drag to pan.</p>
+  </div>
+ </section>
+ <aside id="trace-rail" tabindex="-1" aria-label="Net inspector">
+  <nav class="trace-tabs" aria-label="Inspect">
+   <button data-tab="path" aria-pressed="true">Path</button>
+   <button data-tab="layers" aria-pressed="false">Layers</button>
+   <button data-tab="nets" aria-pressed="false">Nets</button>
+  </nav>
+  <div id="trace-cards">
+   <div id="profile-intro"></div>
+   <label class="trace-find" hidden><svg aria-hidden="true"><use href="#magnify"/></svg><input type="search" autocomplete="off" spellcheck="false" autocapitalize="none" id="net-find" placeholder="Find a net or contact" aria-label="Find a net by name or contact"></label>
+   <div id="trace-items"></div>
+  </div>
+  <footer class="trace-links"><a id="flat-link" href="../layers/"><svg aria-hidden="true"><use href="#layers"/></svg>Layer viewer</a><button type="button" id="trace-info" aria-haspopup="dialog">About this view</button></footer>
+ </aside>
+</main>
+<dialog id="trace-library" aria-labelledby="lib-title"><div class="modal-head"><h2 id="lib-title">Board library</h2><button type="button" class="icon close" aria-label="Close"><svg aria-hidden="true"><use href="#cross"/></svg></button></div><label class="trace-find"><svg aria-hidden="true"><use href="#magnify"/></svg><input type="search" id="board-find" autocomplete="off" spellcheck="false" placeholder="Search boards" aria-label="Find a board"></label><div id="trace-choices"></div></dialog>
+<dialog id="trace-notes" aria-labelledby="notes-title"><div class="modal-head"><h2 id="notes-title">About this view</h2><button type="button" class="icon close" aria-label="Close"><svg aria-hidden="true"><use href="#cross"/></svg></button></div><div id="notes-copy"></div></dialog>
+<dialog id="trace-share" aria-labelledby="share-title"><div class="modal-head"><h2 id="share-title">Copy link</h2><button type="button" class="icon close" aria-label="Close"><svg aria-hidden="true"><use href="#cross"/></svg></button></div><input id="trace-url" type="text" readonly aria-label="Link to this net"></dialog>
+<noscript>This viewer needs JavaScript. <a href="../boards/">Open the board library</a>.</noscript>
+</body>
+</html>

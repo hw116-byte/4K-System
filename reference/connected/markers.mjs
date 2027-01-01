@@ -28,6 +28,45 @@ export function makeMarkers(ctx,ui){
    labels.append(el);dot.setAttribute('r','4.1');group.append(line,dot);lines.append(group);
    data.push({id,el,group,line,dot,pos,side,dx,name,mini});
   };
+  // A label identifies a complete physical board, never an inferred track or pad.
+  if(state.chip){
+   const path=ctx.signals[state.chip-1].lines[state.line];
+   path.forEach(([id],i)=>{
+    const part=ctx.boards.find(t=>t.key===id);
+    const title=({'frontend':'Frontend', 'ldo-a':'LDO V51','ldo-b':'LDO V22',
+     'site-ldo':'LDO V5','direct-4k':'Carrier V18','direct-g':'Carrier V6',
+     'daughter':'512 LDO','radio-logic':'Logic', 'site-flex':'Flex V4','pcb512':'PCB 512',
+     'asic-bottom':'Inner','asic-top':'Outer'})[part.part]||part.name;
+    const side=ctx.key==='direct'?(i===0?'right':'left'):ctx.key==='wireless'?(i?'right':'left'):
+     id.startsWith('j')||id.startsWith('chip')?'right':id.startsWith('flex')?'top':'left';
+    const at=id==='direct-g'?offset(id,12,1.6,16):center(id);
+    if(id.startsWith('flex'))at.y=parts.get(id).box.max.y-1;
+    add(id,(i+1)+' · '+title,at,side,0,(i+1)+' · '+title.replace(/ V\d+$/,''));
+   });
+   return;
+  }
+  if(!ctx.tethered){
+   const label=(id,title,side,dy=0,small='',at=center(id))=>{
+    if(parts.get(id).node.visible)add(id,title,at,side,dy,small);
+   };
+   if(ctx.key==='direct4k'){
+    label('direct-4k','Carrier V18','left',54,'V18',offset('direct-4k',14,0,29));
+    label('router','Router V6','left',-56);
+    if(state.spread>=18){
+     for(const [id,title,dy] of [['j3-outer','J3 · Outer',-22],['j3-inner','J3 · Inner',-9],
+        ['j4-inner','J4 · Inner',9],['j4-outer','J4 · Outer',22]])label(id,title,'right',dy);
+    }else if(state.view!=='carrier')add('@separate','4 ASIC boards',center('j3-outer'),'right',-20,'4 boards');
+   }else if(ctx.key==='direct'){
+    label('direct-g','Carrier V6','right',-20,'V6',offset('direct-g',12,1.6,16));
+    label('daughter','512 LDO','left',-48);
+    label('pcb512','PCB 512','left',54);
+   }else{
+    label('radio-logic','Logic board','left',-28,'Logic',offset('radio-logic',-3,1,-8));
+    label('card-a','J2 · Card A','right',-42,'Card A');
+    label('card-b','J3 · Card B','right',42,'Card B');
+   }
+   return;
+  }
   const port=cable.j3.clone().add(parts.get('frontend').node.position);
   switch(state.view){
    case 'system':
@@ -67,7 +106,7 @@ export function makeMarkers(ctx,ui){
    }
   }
  }
- function place(w,h,project,vertical){
+ function place(w,h,project,vertical,visible){
   if(!data.length)return;
   const small=w<560||h<250;
   const pad=small?6:11;
@@ -77,7 +116,10 @@ export function makeMarkers(ctx,ui){
    if(item.el.textContent!==txt)item.el.textContent=txt;
   }
   for(const item of data){
-   const p=project(item.pos);
+   const target=({'@pins':'lead','@head':three?'chip2':'j4-outer','@separate':ctx.tethered?'j4-outer':'j3-outer'})[item.id]||item.id;
+   const point=project(item.pos);
+   const p=visible?visible(target,point):point;
+   if(!p){item.el.hidden=true;item.group.style.display='none';continue}
    const outside=p.x<-1||p.x>w+1||p.y<-1||p.y>h+1;
    const side=vertical?({top:'right',bottom:'left'}[item.side]||item.side):item.side;
    if(outside){item.el.hidden=true;item.group.style.display='none';continue}
@@ -98,6 +140,24 @@ export function makeMarkers(ctx,ui){
     }
    }
    spots.push({...item,p,side,width,height,x,y});
+  }
+  // Portrait leaves more room above and below the stack. Sort the actual
+  // projected centres, then split the label rows by available space.
+  if(w<560&&h>=235&&!vertical&&!(state.spread>=18&&!state.chip&&['a','b','direct4k'].includes(ctx.key))&&(state.chip||!ctx.tethered||state.view==='head'||state.view==='stack')){
+   const ordered=[...spots].sort((a,b)=>a.p.y-b.p.y);
+   const need=items=>items.reduce((sum,item)=>sum+item.width+7,2*pad-7);
+   let best=Infinity,split=0;
+   for(let i=0;i<=ordered.length;i++){
+    const up=ordered.slice(0,i),down=ordered.slice(i);
+    const widthCost=100*(Math.max(need(up)-w,0)+Math.max(need(down)-w,0));
+    const score=widthCost+Math.abs(i-ordered.length/2)*h*.25+up.reduce((s,item)=>s+item.p.y,0)+down.reduce((s,item)=>s+h-item.p.y,0);
+    if(score<best){best=score;split=i}
+   }
+   ordered.forEach((o,i)=>{
+    o.side=i<split?'top':'bottom';
+    o.x=o.p.x;
+    o.y=i<split?pad+o.height*.5+2:h-pad-o.height*.5-2;
+   });
   }
   // Pack each edge in projection order. Shorter labels and a collision check
   // keep links tappable as the model is turned, panned or viewed in portrait.

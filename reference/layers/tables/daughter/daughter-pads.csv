@@ -1,0 +1,420 @@
+﻿Board,Revision,Pad index,Footprint index,Reference,Pad number,Type,Net,X mm,Y mm,Rotation deg,Copper face,Copper layers,Mask layers,Paste layers,Drill X mm,Drill Y mm,Copper shape,Land X mm,Land Y mm,Shape offset X mm,Shape offset Y mm,Corner radius mm,Do not populate,Excluded from BOM
+daughter,PCB V1 · assembly V2,0,0,C1,1,Surface mount,Net-(U1-SET),11.395,16.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,1,0,C1,2,Surface mount,/AGND,9.845,16.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,2,1,C10,1,Surface mount,/VDD10,17.1225,21.01,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,3,1,C10,2,Surface mount,/AGND,15.5725,21.01,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,4,2,C11,1,Surface mount,Net-(U3-SET),11.535,22.705,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,5,2,C11,2,Surface mount,/AGND,9.985,22.705,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,6,3,C12,1,Surface mount,/VDD_DRIVER,11.385,17.705,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,7,3,C12,2,Surface mount,/AGND,9.835,17.705,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,8,4,C13,1,Surface mount,3V3,1.3575,7.955,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,9,4,C13,2,Surface mount,/AGND,2.9075,7.955,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,10,5,C14,1,Surface mount,/AGND,1.245,14.415,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,11,5,C14,2,Surface mount,/INPUT_VSS10,2.795,14.415,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,12,6,C15,1,Surface mount,Net-(U4-SET),5.755,12.95,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,13,6,C15,2,Surface mount,/AGND,4.205,12.95,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,14,7,C16,1,Surface mount,/DVDD,5.8575,7.955,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,15,7,C16,2,Surface mount,/AGND,4.3075,7.955,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,16,8,C17,1,Surface mount,3V3,5.975,4.68,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,17,8,C17,2,Surface mount,/AGND,7.525,4.68,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,18,9,C18,1,Surface mount,Net-(U9-SET),5.795,19.415,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,19,9,C18,2,Surface mount,/INPUT_VSS10,4.245,19.415,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,20,10,C19,1,Surface mount,Net-(U5-SET),11.3325,9.705,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,21,10,C19,2,Surface mount,/AGND,9.7825,9.705,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,22,11,C2,1,Surface mount,/INPUT_VDD10,12.6225,21.01,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,23,11,C2,2,Surface mount,/AGND,14.1725,21.01,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,24,12,C20,1,Surface mount,/REF_VDD,10.5,4.68,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,25,12,C20,2,Surface mount,/AGND,8.95,4.68,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,26,13,C21,1,Surface mount,3V3,12.5725,14.505,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,27,13,C21,2,Surface mount,/AGND,14.1225,14.505,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,28,14,C22,1,Surface mount,Net-(U6-SET),17.1725,19.505,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,29,14,C22,2,Surface mount,/AGND,15.6225,19.505,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,30,15,C23,1,Surface mount,/VSS10,5.795,14.415,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,31,15,C23,2,Surface mount,/INPUT_VSS10,4.245,14.415,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,32,16,C24,1,Surface mount,/VDD_CGEN,17.0725,14.505,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,33,16,C24,2,Surface mount,/AGND,15.5225,14.505,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,34,17,C25,1,Surface mount,3V3,12.6625,8.06,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,35,17,C25,2,Surface mount,/AGND,14.2125,8.06,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,36,18,C26,,Paste aperture,,4.435,33.53,180.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,37,18,C26,,Paste aperture,,5.125,33.53,180.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,38,18,C26,1,Surface mount,/REF_VDD,5.1,33.53,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,39,18,C26,2,Surface mount,/AGND,4.46,33.53,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,40,19,C27,1,Surface mount,Net-(U7-SET),17.1125,13.06,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,41,19,C27,2,Surface mount,/AGND,15.5625,13.06,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,42,20,C28,1,Surface mount,/REF_VCM,17.2125,8.06,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,43,20,C28,2,Surface mount,/AGND,15.6625,8.06,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,44,21,C29,,Paste aperture,,4.435,34.23,180.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,45,21,C29,,Paste aperture,,5.125,34.23,180.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,46,21,C29,1,Surface mount,/VDD_FE,5.1,34.23,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,47,21,C29,2,Surface mount,/AGND,4.46,34.23,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,48,22,C3,1,Surface mount,3V3,6.795,11.21,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,49,22,C3,2,Surface mount,/AGND,8.345,11.21,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,50,23,C30,,Paste aperture,,4.435,34.93,180.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,51,23,C30,,Paste aperture,,5.125,34.93,180.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,52,23,C30,1,Surface mount,/VDD_FE,5.1,34.93,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,53,23,C30,2,Surface mount,/AGND,4.46,34.93,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,54,24,C31,,Paste aperture,,4.435,36.33,180.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,55,24,C31,,Paste aperture,,5.125,36.33,180.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,56,24,C31,1,Surface mount,/VDD_ADC,5.1,36.33,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,57,24,C31,2,Surface mount,/AGND,4.46,36.33,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,58,25,C32,,Paste aperture,,13.4094,36.5236,0.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,59,25,C32,,Paste aperture,,14.0994,36.5236,0.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,60,25,C32,1,Surface mount,/VDD_ADC,13.4344,36.5236,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,61,25,C32,2,Surface mount,/AGND,14.0744,36.5236,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,62,26,C33,,Paste aperture,,13.4194,33.7236,0.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,63,26,C33,,Paste aperture,,14.1094,33.7236,0.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,64,26,C33,1,Surface mount,/REF_VDD,13.4444,33.7236,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,65,26,C33,2,Surface mount,/AGND,14.0844,33.7236,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,66,27,C34,,Paste aperture,,13.3894,37.2236,0.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,67,27,C34,,Paste aperture,,14.0794,37.2236,0.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,68,27,C34,1,Surface mount,/VDD_DRIVER,13.4144,37.2236,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,69,27,C34,2,Surface mount,/AGND,14.0544,37.2236,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,70,28,C35,,Paste aperture,,4.435,37.73,180.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,71,28,C35,,Paste aperture,,5.125,37.73,180.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,72,28,C35,1,Surface mount,/VDD_DRIVER,5.1,37.73,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,73,28,C35,2,Surface mount,/AGND,4.46,37.73,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,74,29,C36,,Paste aperture,,4.435,37.03,180.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,75,29,C36,,Paste aperture,,5.125,37.03,180.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,76,29,C36,1,Surface mount,/VDD_DRIVER,5.1,37.03,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,77,29,C36,2,Surface mount,/AGND,4.46,37.03,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,78,30,C37,,Paste aperture,,13.3894,37.9236,0.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,79,30,C37,,Paste aperture,,14.0794,37.9236,0.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,80,30,C37,1,Surface mount,/VDD_DRIVER,13.4144,37.9236,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,81,30,C37,2,Surface mount,/AGND,14.0544,37.9236,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,82,31,C38,,Paste aperture,,4.435,35.63,180.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,83,31,C38,,Paste aperture,,5.125,35.63,180.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,84,31,C38,1,Surface mount,/VDD_ADC,5.1,35.63,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,85,31,C38,2,Surface mount,/AGND,4.46,35.63,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,86,32,C39,,Paste aperture,,13.4094,35.8236,0.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,87,32,C39,,Paste aperture,,14.0994,35.8236,0.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,88,32,C39,1,Surface mount,/VDD_ADC,13.4344,35.8236,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,89,32,C39,2,Surface mount,/AGND,14.0744,35.8236,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,90,33,C4,1,Surface mount,/VDD_FE,11.345,11.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,91,33,C4,2,Surface mount,/AGND,9.795,11.21,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,92,34,C40,,Paste aperture,,13.3994,35.1236,0.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,93,34,C40,,Paste aperture,,14.0894,35.1236,0.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,94,34,C40,1,Surface mount,/VDD_FE,13.4244,35.1236,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,95,34,C40,2,Surface mount,/AGND,14.0644,35.1236,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,96,35,C41,,Paste aperture,,13.3994,34.4236,0.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,97,35,C41,,Paste aperture,,14.0894,34.4236,0.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,98,35,C41,1,Surface mount,/VDD_FE,13.4244,34.4236,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,99,35,C41,2,Surface mount,/AGND,14.0644,34.4236,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,100,36,C42,,Paste aperture,,13.4194,32.9736,0.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,101,36,C42,,Paste aperture,,14.1094,32.9736,0.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,102,36,C42,1,Surface mount,/REF_VDD,13.4444,32.9736,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,103,36,C42,2,Surface mount,/AGND,14.0844,32.9736,0.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,104,37,C43,,Paste aperture,,4.435,32.83,180.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,105,37,C43,,Paste aperture,,5.125,32.83,180.0,,,,Back,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,106,37,C43,1,Surface mount,/REF_VDD,5.1,32.83,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,107,37,C43,2,Surface mount,/AGND,4.46,32.83,180.0,Back,B.Cu,Back,,,,Rounded rectangle,0.46,0.4,0,0,0.1,No,No
+daughter,PCB V1 · assembly V2,108,38,C5,1,Surface mount,3V3,1.295,20.92,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,109,38,C5,2,Surface mount,/DGND,2.845,20.92,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,110,39,C6,1,Surface mount,Net-(U2-SET),5.575,25.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,111,39,C6,2,Surface mount,/DGND,4.025,25.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,112,40,C7,1,Surface mount,Net-(U8-SET),17.15,26.01,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,113,40,C7,2,Surface mount,/AGND,15.6,26.01,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,114,41,C8,1,Surface mount,/VDD_ADC,5.795,20.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,115,41,C8,2,Surface mount,/DGND,4.245,20.92,180.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,116,42,C9,1,Surface mount,3V3,6.885,17.705,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,117,42,C9,2,Surface mount,/AGND,8.435,17.705,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,118,43,J1,1,Surface mount,3V3,16.6,23.375,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,119,43,J1,10,Surface mount,/D<4>,15,26.085,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,120,43,J1,11,Surface mount,unconnected-(J1-Pin_11-Pad11),14.6,23.375,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,121,43,J1,12,Surface mount,/CLKH,14.6,26.085,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,122,43,J1,13,Surface mount,unconnected-(J1-Pin_13-Pad13),14.2,23.375,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,123,43,J1,14,Surface mount,/CHIP_RESET,14.2,26.085,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,124,43,J1,15,Surface mount,unconnected-(J1-Pin_15-Pad15),13.8,23.375,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,125,43,J1,16,Surface mount,unconnected-(J1-Pin_16-Pad16),13.8,26.085,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,126,43,J1,17,Surface mount,unconnected-(J1-Pin_17-Pad17),13.4,23.375,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,127,43,J1,18,Surface mount,/IMP_TEST,13.4,26.085,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,128,43,J1,19,Surface mount,unconnected-(J1-Pin_19-Pad19),13,23.375,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,129,43,J1,2,Surface mount,3V3,16.6,26.085,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,130,43,J1,20,Surface mount,/FE_RESET,13,26.085,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,131,43,J1,21,Surface mount,unconnected-(J1-Pin_21-Pad21),12.6,23.375,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,132,43,J1,22,Surface mount,/SPI_CLK,12.6,26.085,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,133,43,J1,23,Surface mount,unconnected-(J1-Pin_23-Pad23),12.2,23.375,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,134,43,J1,24,Surface mount,/SPI_LATCH,12.2,26.085,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,135,43,J1,25,Surface mount,unconnected-(J1-Pin_25-Pad25),11.8,23.375,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,136,43,J1,26,Surface mount,/SPI_DINL,11.8,26.085,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,137,43,J1,27,Surface mount,/STIM_START,11.4,23.375,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,138,43,J1,28,Surface mount,/SPI_DINR,11.4,26.085,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,139,43,J1,29,Surface mount,/STIM_CLK,11,23.375,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,140,43,J1,3,Surface mount,unconnected-(J1-Pin_3-Pad3),16.2,23.375,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,141,43,J1,30,Surface mount,unconnected-(J1-Pin_30-Pad30),11,26.085,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,142,43,J1,31,Surface mount,/STIM_EN,10.6,23.375,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,143,43,J1,32,Surface mount,unconnected-(J1-Pin_32-Pad32),10.6,26.085,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,144,43,J1,33,Surface mount,/STIM_CHB,10.2,23.375,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,145,43,J1,34,Surface mount,/SYNC,10.2,26.085,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,146,43,J1,35,Surface mount,unconnected-(J1-Pin_35-Pad35),9.8,23.375,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,147,43,J1,36,Surface mount,/CLK32MHZ,9.8,26.085,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,148,43,J1,37,Surface mount,unconnected-(J1-Pin_37-Pad37),9.4,23.375,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,149,43,J1,38,Surface mount,/D<5>,9.4,26.085,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,150,43,J1,39,Surface mount,unconnected-(J1-Pin_39-Pad39),9,23.375,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,151,43,J1,4,Surface mount,/D<1>,16.2,26.085,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,152,43,J1,40,Surface mount,/D<6>,9,26.085,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,153,43,J1,41,Surface mount,unconnected-(J1-Pin_41-Pad41),8.6,23.375,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,154,43,J1,42,Surface mount,/D<7>,8.6,26.085,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,155,43,J1,43,Surface mount,unconnected-(J1-Pin_43-Pad43),8.2,23.375,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,156,43,J1,44,Surface mount,/D<8>,8.2,26.085,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,157,43,J1,45,Surface mount,unconnected-(J1-Pin_45-Pad45),7.8,23.375,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,158,43,J1,46,Surface mount,/READ,7.8,26.085,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,159,43,J1,47,Surface mount,unconnected-(J1-Pin_47-Pad47),7.4,23.375,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,160,43,J1,48,Surface mount,unconnected-(J1-Pin_48-Pad48),7.4,26.085,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,161,43,J1,49,Surface mount,/DGND,7,23.375,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,162,43,J1,5,Surface mount,unconnected-(J1-Pin_5-Pad5),15.8,23.375,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,163,43,J1,50,Surface mount,/DGND,7,26.085,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,164,43,J1,6,Surface mount,/D<2>,15.8,26.085,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,165,43,J1,7,Surface mount,unconnected-(J1-Pin_7-Pad7),15.4,23.375,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,166,43,J1,8,Surface mount,/D<3>,15.4,26.085,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,167,43,J1,9,Surface mount,unconnected-(J1-Pin_9-Pad9),15,23.375,180.0,Back,B.Cu,Back,Back,,,Rounded rectangle,0.23,0.66,0,0,0.0575,No,No
+daughter,PCB V1 · assembly V2,168,43,J1,MP,Surface mount,,6.525,23.375,180.0,Back,B.Cu,Back,Back,,,Rectangle,0.35,0.66,0,0,,No,No
+daughter,PCB V1 · assembly V2,169,43,J1,MP,Surface mount,,6.525,26.085,180.0,Back,B.Cu,Back,Back,,,Rectangle,0.35,0.66,0,0,,No,No
+daughter,PCB V1 · assembly V2,170,43,J1,MP,Surface mount,,17.075,23.375,180.0,Back,B.Cu,Back,Back,,,Rectangle,0.35,0.66,0,0,,No,No
+daughter,PCB V1 · assembly V2,171,43,J1,MP,Surface mount,,17.075,26.085,180.0,Back,B.Cu,Back,Back,,,Rectangle,0.35,0.66,0,0,,No,No
+daughter,PCB V1 · assembly V2,172,44,J10,1,Plated through hole,/D<2>,14.025,44.905,270.0,Front and back,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu,Front and back,,0.5,0.5,Rectangle,0.85,0.85,0,0,,Yes,No
+daughter,PCB V1 · assembly V2,173,45,J11,1,Plated through hole,/D<3>,12.8,44.905,270.0,Front and back,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu,Front and back,,0.5,0.5,Rectangle,0.85,0.85,0,0,,Yes,No
+daughter,PCB V1 · assembly V2,174,46,J12,1,Plated through hole,/D<4>,11.575,44.905,270.0,Front and back,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu,Front and back,,0.5,0.5,Rectangle,0.85,0.85,0,0,,Yes,No
+daughter,PCB V1 · assembly V2,175,47,J13,1,Plated through hole,/SYNC,10.35,44.905,270.0,Front and back,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu,Front and back,,0.5,0.5,Rectangle,0.85,0.85,0,0,,Yes,No
+daughter,PCB V1 · assembly V2,176,48,J14,1,Plated through hole,/CLK32MHZ,9.125,44.905,270.0,Front and back,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu,Front and back,,0.5,0.5,Rectangle,0.85,0.85,0,0,,Yes,No
+daughter,PCB V1 · assembly V2,177,49,J19,,Surface mount,,3.275,4.625,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.66,0.35,0,0,,No,No
+daughter,PCB V1 · assembly V2,178,49,J19,,Surface mount,,3.275,7.335,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.66,0.35,0,0,,No,No
+daughter,PCB V1 · assembly V2,179,49,J19,,Surface mount,,8.625,4.625,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.66,0.35,0,0,,No,No
+daughter,PCB V1 · assembly V2,180,49,J19,,Surface mount,,8.625,7.335,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.66,0.35,0,0,,No,No
+daughter,PCB V1 · assembly V2,181,49,J19,1,Surface mount,unconnected-(J19-Pin_1-Pad1),8.15,7.335,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.66,0.23,0,0,,No,No
+daughter,PCB V1 · assembly V2,182,49,J19,10,Surface mount,unconnected-(J19-Pin_10-Pad10),4.55,7.335,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.66,0.23,0,0,,No,No
+daughter,PCB V1 · assembly V2,183,49,J19,11,Surface mount,unconnected-(J19-Pin_11-Pad11),4.15,7.335,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.66,0.23,0,0,,No,No
+daughter,PCB V1 · assembly V2,184,49,J19,12,Surface mount,unconnected-(J19-Pin_12-Pad12),3.75,7.335,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.66,0.23,0,0,,No,No
+daughter,PCB V1 · assembly V2,185,49,J19,13,Surface mount,unconnected-(J19-Pin_13-Pad13),8.15,4.625,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.66,0.23,0,0,,No,No
+daughter,PCB V1 · assembly V2,186,49,J19,14,Surface mount,unconnected-(J19-Pin_14-Pad14),7.75,4.625,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.66,0.23,0,0,,No,No
+daughter,PCB V1 · assembly V2,187,49,J19,15,Surface mount,unconnected-(J19-Pin_15-Pad15),7.35,4.625,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.66,0.23,0,0,,No,No
+daughter,PCB V1 · assembly V2,188,49,J19,16,Surface mount,unconnected-(J19-Pin_16-Pad16),6.95,4.625,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.66,0.23,0,0,,No,No
+daughter,PCB V1 · assembly V2,189,49,J19,17,Surface mount,unconnected-(J19-Pin_17-Pad17),6.55,4.625,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.66,0.23,0,0,,No,No
+daughter,PCB V1 · assembly V2,190,49,J19,18,Surface mount,unconnected-(J19-Pin_18-Pad18),6.15,4.625,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.66,0.23,0,0,,No,No
+daughter,PCB V1 · assembly V2,191,49,J19,19,Surface mount,unconnected-(J19-Pin_19-Pad19),5.75,4.625,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.66,0.23,0,0,,No,No
+daughter,PCB V1 · assembly V2,192,49,J19,2,Surface mount,unconnected-(J19-Pin_2-Pad2),7.75,7.335,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.66,0.23,0,0,,No,No
+daughter,PCB V1 · assembly V2,193,49,J19,20,Surface mount,unconnected-(J19-Pin_20-Pad20),5.35,4.625,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.66,0.23,0,0,,No,No
+daughter,PCB V1 · assembly V2,194,49,J19,21,Surface mount,unconnected-(J19-Pin_21-Pad21),4.95,4.625,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.66,0.23,0,0,,No,No
+daughter,PCB V1 · assembly V2,195,49,J19,22,Surface mount,unconnected-(J19-Pin_22-Pad22),4.55,4.625,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.66,0.23,0,0,,No,No
+daughter,PCB V1 · assembly V2,196,49,J19,23,Surface mount,unconnected-(J19-Pin_23-Pad23),4.15,4.625,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.66,0.23,0,0,,No,No
+daughter,PCB V1 · assembly V2,197,49,J19,24,Surface mount,unconnected-(J19-Pin_24-Pad24),3.75,4.625,90.0,Back,B.Cu,Back,Back,,,Rectangle,0.66,0.23,0,0,,No,No
+daughter,PCB V1 · assembly V2,198,49,J19,3,Surface mount,unconnected-(J19-Pin_3-Pad3),7.35,7.335,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.66,0.23,0,0,,No,No
+daughter,PCB V1 · assembly V2,199,49,J19,4,Surface mount,unconnected-(J19-Pin_4-Pad4),6.95,7.335,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.66,0.23,0,0,,No,No
+daughter,PCB V1 · assembly V2,200,49,J19,5,Surface mount,unconnected-(J19-Pin_5-Pad5),6.55,7.335,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.66,0.23,0,0,,No,No
+daughter,PCB V1 · assembly V2,201,49,J19,6,Surface mount,unconnected-(J19-Pin_6-Pad6),6.15,7.335,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.66,0.23,0,0,,No,No
+daughter,PCB V1 · assembly V2,202,49,J19,7,Surface mount,unconnected-(J19-Pin_7-Pad7),5.75,7.335,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.66,0.23,0,0,,No,No
+daughter,PCB V1 · assembly V2,203,49,J19,8,Surface mount,unconnected-(J19-Pin_8-Pad8),5.35,7.335,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.66,0.23,0,0,,No,No
+daughter,PCB V1 · assembly V2,204,49,J19,9,Surface mount,unconnected-(J19-Pin_9-Pad9),4.95,7.335,270.0,Back,B.Cu,Back,Back,,,Rectangle,0.66,0.23,0,0,,No,No
+daughter,PCB V1 · assembly V2,205,50,J2,1,Surface mount,/READ,4.35,42.19,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,206,50,J2,10,Surface mount,/VDD_ADC,5.95,39.11,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,207,50,J2,11,Surface mount,/CLK32MHZ,6.35,42.19,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,208,50,J2,12,Surface mount,/VDD_FE,6.35,39.11,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,209,50,J2,13,Surface mount,/SYNC,6.75,42.19,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,210,50,J2,14,Surface mount,/DVDD,6.75,39.11,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,211,50,J2,15,Surface mount,/STIM_CHB,7.15,42.19,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,212,50,J2,16,Surface mount,/DVDD,7.15,39.11,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,213,50,J2,17,Surface mount,/STIM_EN,7.55,42.19,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,214,50,J2,18,Surface mount,/REF_VDD,7.55,39.11,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,215,50,J2,19,Surface mount,/STIM_CLK,7.95,42.19,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,216,50,J2,2,Surface mount,/DISC_OUT,4.35,39.11,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,217,50,J2,20,Surface mount,/AGND,7.95,39.11,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,218,50,J2,21,Surface mount,/STIM_START,8.35,42.19,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,219,50,J2,22,Surface mount,/AGND,8.35,39.11,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,220,50,J2,23,Surface mount,/AGND,8.75,42.19,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,221,50,J2,24,Surface mount,/DGND,8.75,39.11,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,222,50,J2,25,Surface mount,/VDD_CGEN,9.15,42.19,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,223,50,J2,26,Surface mount,/DGND,9.15,39.11,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,224,50,J2,27,Surface mount,/SPI_DINR,9.55,42.19,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,225,50,J2,28,Surface mount,/DGND,9.55,39.11,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,226,50,J2,29,Surface mount,/SPI_DINL,9.95,42.19,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,227,50,J2,3,Surface mount,/D<8>,4.75,42.19,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,228,50,J2,30,Surface mount,/DGND,9.95,39.11,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,229,50,J2,31,Surface mount,/SPI_LATCH,10.35,42.19,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,230,50,J2,32,Surface mount,/AGND,10.35,39.11,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,231,50,J2,33,Surface mount,/SPI_CLK,10.75,42.19,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,232,50,J2,34,Surface mount,/AGND,10.75,39.11,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,233,50,J2,35,Surface mount,/FE_RESET,11.15,42.19,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,234,50,J2,36,Surface mount,/REF_VDD,11.15,39.11,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,235,50,J2,37,Surface mount,/IMP_TEST,11.55,42.19,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,236,50,J2,38,Surface mount,/VDD_FE,11.55,39.11,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,237,50,J2,39,Surface mount,/AC_IN,11.95,42.19,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,238,50,J2,4,Surface mount,/AGND,4.75,39.11,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,239,50,J2,40,Surface mount,/REF_VCM,11.95,39.11,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,240,50,J2,41,Surface mount,/CHIP_RESET,12.35,42.19,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,241,50,J2,42,Surface mount,/VDD_ADC,12.35,39.11,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,242,50,J2,43,Surface mount,/D<4>,12.75,42.19,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,243,50,J2,44,Surface mount,/VDD_DRIVER,12.75,39.11,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,244,50,J2,45,Surface mount,/D<3>,13.15,42.19,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,245,50,J2,46,Surface mount,/VDD10,13.15,39.11,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,246,50,J2,47,Surface mount,/D<2>,13.55,42.19,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,247,50,J2,48,Surface mount,/AGND,13.55,39.11,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,248,50,J2,49,Surface mount,/D<1>,13.95,42.19,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,249,50,J2,5,Surface mount,/D<7>,5.15,42.19,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,250,50,J2,50,Surface mount,/CLKH,13.95,39.11,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,251,50,J2,6,Surface mount,/VSS10,5.15,39.11,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,252,50,J2,7,Surface mount,/D<6>,5.55,42.19,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,253,50,J2,8,Surface mount,/VDD_DRIVER,5.55,39.11,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,254,50,J2,9,Surface mount,/D<5>,5.95,42.19,0.0,Back,B.Cu,Back,Back,,,Rectangle,0.2,0.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,255,51,J3,1,Plated through hole,/D<5>,7.9,44.905,270.0,Front and back,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu,Front and back,,0.5,0.5,Rectangle,0.85,0.85,0,0,,Yes,No
+daughter,PCB V1 · assembly V2,256,52,J4,1,Plated through hole,/D<6>,6.675,44.905,270.0,Front and back,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu,Front and back,,0.5,0.5,Rectangle,0.85,0.85,0,0,,Yes,No
+daughter,PCB V1 · assembly V2,257,53,J5,1,Plated through hole,/D<7>,5.45,44.905,270.0,Front and back,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu,Front and back,,0.5,0.5,Rectangle,0.85,0.85,0,0,,Yes,No
+daughter,PCB V1 · assembly V2,258,54,J6,1,Plated through hole,/D<8>,4.225,44.905,270.0,Front and back,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu,Front and back,,0.5,0.5,Rectangle,0.85,0.85,0,0,,Yes,No
+daughter,PCB V1 · assembly V2,259,55,J7,1,Plated through hole,/READ,3,44.905,270.0,Front and back,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu,Front and back,,0.5,0.5,Rectangle,0.85,0.85,0,0,,Yes,No
+daughter,PCB V1 · assembly V2,260,56,J8,1,Plated through hole,/INPUT_VSS10,3.07,1.46,90.0,Front and back,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu,Front and back,,1.02,1.02,Rectangle,1.7,1.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,261,56,J8,2,Plated through hole,/INPUT_VDD10,5.61,1.46,90.0,Front and back,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu,Front and back,,1.02,1.02,Circle,1.7,1.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,262,56,J8,3,Plated through hole,/DGND,8.15,1.46,90.0,Front and back,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu,Front and back,,1.02,1.02,Circle,1.7,1.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,263,56,J8,4,Plated through hole,/AGND,10.69,1.46,90.0,Front and back,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu,Front and back,,1.02,1.02,Circle,1.7,1.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,264,56,J8,5,Plated through hole,/AC_IN,13.23,1.46,90.0,Front and back,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu,Front and back,,1.02,1.02,Circle,1.7,1.7,0,0,,No,No
+daughter,PCB V1 · assembly V2,265,57,J9,1,Plated through hole,/D<1>,15.25,44.905,270.0,Front and back,F.Cu | In1.Cu | In2.Cu | In3.Cu | In4.Cu | B.Cu,Front and back,,0.5,0.5,Rectangle,0.85,0.85,0,0,,Yes,No
+daughter,PCB V1 · assembly V2,266,58,R1,1,Surface mount,Net-(U7-SET),12.5625,13.06,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,267,58,R1,2,Surface mount,/AGND,14.1125,13.06,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,268,59,R2,1,Surface mount,Net-(U6-SET),12.6225,19.505,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,269,59,R2,2,Surface mount,/AGND,14.1725,19.505,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,270,60,R3,1,Surface mount,Net-(U4-SET),1.255,12.95,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,271,60,R3,2,Surface mount,/AGND,2.805,12.95,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,272,61,R4,1,Surface mount,Net-(U1-SET),6.895,16.21,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,273,61,R4,2,Surface mount,/AGND,8.445,16.21,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,274,62,R5,1,Surface mount,Net-(U2-SET),1.075,25.92,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,275,62,R5,2,Surface mount,/DGND,2.625,25.92,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,276,63,R6,1,Surface mount,Net-(U3-SET),7.035,22.705,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,277,63,R6,2,Surface mount,/AGND,8.585,22.705,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,278,64,R7,1,Surface mount,Net-(U5-SET),6.7825,9.705,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,279,64,R7,2,Surface mount,/AGND,8.3325,9.705,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,280,65,R8,1,Surface mount,Net-(U9-SET),1.295,19.415,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,281,65,R8,2,Surface mount,/INPUT_VSS10,2.845,19.415,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,282,66,R9,1,Surface mount,Net-(U8-SET),12.65,26.01,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,283,66,R9,2,Surface mount,/AGND,14.2,26.01,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.9,0.95,0,0,0.225,No,No
+daughter,PCB V1 · assembly V2,284,67,U1,,Paste aperture,,8.6975,13.115,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,285,67,U1,,Paste aperture,,8.6975,14.305,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,286,67,U1,,Paste aperture,,9.5175,13.115,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,287,67,U1,,Paste aperture,,9.5175,14.305,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,288,67,U1,1,Surface mount,3V3,7.6575,12.71,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,289,67,U1,10,Surface mount,/VDD_FE,10.5575,12.71,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,290,67,U1,11,Surface mount,/AGND,9.1075,13.71,0.0,Front,F.Cu,Front,,,,Rectangle,1.65,2.38,0,0,,No,No
+daughter,PCB V1 · assembly V2,291,67,U1,2,Surface mount,3V3,7.6575,13.21,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,292,67,U1,3,Surface mount,3V3,7.6575,13.71,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,293,67,U1,4,Surface mount,unconnected-(U1-PG-Pad4),7.6575,14.21,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,294,67,U1,5,Surface mount,/AGND,7.6575,14.71,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,295,67,U1,6,Surface mount,3V3,10.5575,14.71,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,296,67,U1,7,Surface mount,Net-(U1-SET),10.5575,14.21,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,297,67,U1,8,Surface mount,/AGND,10.5575,13.71,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,298,67,U1,9,Surface mount,/VDD_FE,10.5575,13.21,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,299,68,U2,,Paste aperture,,2.39,22.815,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,300,68,U2,,Paste aperture,,2.39,24.005,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,301,68,U2,,Paste aperture,,3.21,22.815,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,302,68,U2,,Paste aperture,,3.21,24.005,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,303,68,U2,1,Surface mount,3V3,1.35,22.41,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,304,68,U2,10,Surface mount,/VDD_ADC,4.25,22.41,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,305,68,U2,11,Surface mount,/DGND,2.8,23.41,0.0,Front,F.Cu,Front,,,,Rectangle,1.65,2.38,0,0,,No,No
+daughter,PCB V1 · assembly V2,306,68,U2,2,Surface mount,3V3,1.35,22.91,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,307,68,U2,3,Surface mount,3V3,1.35,23.41,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,308,68,U2,4,Surface mount,unconnected-(U2-PG-Pad4),1.35,23.91,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,309,68,U2,5,Surface mount,/DGND,1.35,24.41,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,310,68,U2,6,Surface mount,3V3,4.25,24.41,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,311,68,U2,7,Surface mount,Net-(U2-SET),4.25,23.91,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,312,68,U2,8,Surface mount,/DGND,4.25,23.41,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,313,68,U2,9,Surface mount,/VDD_ADC,4.25,22.91,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,314,69,U3,,Paste aperture,,8.75,19.61,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,315,69,U3,,Paste aperture,,8.75,20.8,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,316,69,U3,,Paste aperture,,9.57,19.61,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,317,69,U3,,Paste aperture,,9.57,20.8,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,318,69,U3,1,Surface mount,3V3,7.71,19.205,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,319,69,U3,10,Surface mount,/VDD_DRIVER,10.61,19.205,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,320,69,U3,11,Surface mount,/AGND,9.16,20.205,0.0,Front,F.Cu,Front,,,,Rectangle,1.65,2.38,0,0,,No,No
+daughter,PCB V1 · assembly V2,321,69,U3,2,Surface mount,3V3,7.71,19.705,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,322,69,U3,3,Surface mount,3V3,7.71,20.205,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,323,69,U3,4,Surface mount,unconnected-(U3-PG-Pad4),7.71,20.705,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,324,69,U3,5,Surface mount,/AGND,7.71,21.205,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,325,69,U3,6,Surface mount,3V3,10.61,21.205,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,326,69,U3,7,Surface mount,Net-(U3-SET),10.61,20.705,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,327,69,U3,8,Surface mount,/AGND,10.61,20.205,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,328,69,U3,9,Surface mount,/VDD_DRIVER,10.61,19.705,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,329,70,U4,,Paste aperture,,3.16,9.86,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,330,70,U4,,Paste aperture,,3.16,11.05,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,331,70,U4,,Paste aperture,,3.98,9.86,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,332,70,U4,,Paste aperture,,3.98,11.05,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,333,70,U4,1,Surface mount,3V3,2.12,9.455,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,334,70,U4,10,Surface mount,/DVDD,5.02,9.455,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,335,70,U4,11,Surface mount,/AGND,3.57,10.455,0.0,Front,F.Cu,Front,,,,Rectangle,1.65,2.38,0,0,,No,No
+daughter,PCB V1 · assembly V2,336,70,U4,2,Surface mount,3V3,2.12,9.955,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,337,70,U4,3,Surface mount,3V3,2.12,10.455,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,338,70,U4,4,Surface mount,unconnected-(U4-PG-Pad4),2.12,10.955,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,339,70,U4,5,Surface mount,/AGND,2.12,11.455,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,340,70,U4,6,Surface mount,3V3,5.02,11.455,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,341,70,U4,7,Surface mount,Net-(U4-SET),5.02,10.955,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,342,70,U4,8,Surface mount,/AGND,5.02,10.455,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,343,70,U4,9,Surface mount,/DVDD,5.02,9.955,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,344,71,U5,,Paste aperture,,8.5475,6.61,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,345,71,U5,,Paste aperture,,8.5475,7.8,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,346,71,U5,,Paste aperture,,9.3675,6.61,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,347,71,U5,,Paste aperture,,9.3675,7.8,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,348,71,U5,1,Surface mount,3V3,7.5075,6.205,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,349,71,U5,10,Surface mount,/REF_VDD,10.4075,6.205,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,350,71,U5,11,Surface mount,/AGND,8.9575,7.205,0.0,Front,F.Cu,Front,,,,Rectangle,1.65,2.38,0,0,,No,No
+daughter,PCB V1 · assembly V2,351,71,U5,2,Surface mount,3V3,7.5075,6.705,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,352,71,U5,3,Surface mount,3V3,7.5075,7.205,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,353,71,U5,4,Surface mount,unconnected-(U5-PG-Pad4),7.5075,7.705,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,354,71,U5,5,Surface mount,/AGND,7.5075,8.205,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,355,71,U5,6,Surface mount,3V3,10.4075,8.205,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,356,71,U5,7,Surface mount,Net-(U5-SET),10.4075,7.705,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,357,71,U5,8,Surface mount,/AGND,10.4075,7.205,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,358,71,U5,9,Surface mount,/REF_VDD,10.4075,6.705,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,359,72,U6,,Paste aperture,,14.375,16.41,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,360,72,U6,,Paste aperture,,14.375,17.6,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,361,72,U6,,Paste aperture,,15.195,16.41,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,362,72,U6,,Paste aperture,,15.195,17.6,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,363,72,U6,1,Surface mount,3V3,13.335,16.005,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,364,72,U6,10,Surface mount,/VDD_CGEN,16.235,16.005,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,365,72,U6,11,Surface mount,/AGND,14.785,17.005,0.0,Front,F.Cu,Front,,,,Rectangle,1.65,2.38,0,0,,No,No
+daughter,PCB V1 · assembly V2,366,72,U6,2,Surface mount,3V3,13.335,16.505,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,367,72,U6,3,Surface mount,3V3,13.335,17.005,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,368,72,U6,4,Surface mount,unconnected-(U6-PG-Pad4),13.335,17.505,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,369,72,U6,5,Surface mount,/AGND,13.335,18.005,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,370,72,U6,6,Surface mount,3V3,16.235,18.005,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,371,72,U6,7,Surface mount,Net-(U6-SET),16.235,17.505,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,372,72,U6,8,Surface mount,/AGND,16.235,17.005,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,373,72,U6,9,Surface mount,/VDD_CGEN,16.235,16.505,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,374,73,U7,,Paste aperture,,14.515,9.965,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,375,73,U7,,Paste aperture,,14.515,11.155,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,376,73,U7,,Paste aperture,,15.335,9.965,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,377,73,U7,,Paste aperture,,15.335,11.155,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,378,73,U7,1,Surface mount,3V3,13.475,9.56,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,379,73,U7,10,Surface mount,/REF_VCM,16.375,9.56,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,380,73,U7,11,Surface mount,/AGND,14.925,10.56,0.0,Front,F.Cu,Front,,,,Rectangle,1.65,2.38,0,0,,No,No
+daughter,PCB V1 · assembly V2,381,73,U7,2,Surface mount,3V3,13.475,10.06,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,382,73,U7,3,Surface mount,3V3,13.475,10.56,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,383,73,U7,4,Surface mount,unconnected-(U7-PG-Pad4),13.475,11.06,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,384,73,U7,5,Surface mount,/AGND,13.475,11.56,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,385,73,U7,6,Surface mount,3V3,16.375,11.56,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,386,73,U7,7,Surface mount,Net-(U7-SET),16.375,11.06,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,387,73,U7,8,Surface mount,/AGND,16.375,10.56,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,388,73,U7,9,Surface mount,/REF_VCM,16.375,10.06,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,389,74,U8,,Paste aperture,,14.4775,22.905,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,390,74,U8,,Paste aperture,,14.4775,24.095,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,391,74,U8,,Paste aperture,,15.2975,22.905,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,392,74,U8,,Paste aperture,,15.2975,24.095,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,393,74,U8,1,Surface mount,/INPUT_VDD10,13.4375,22.5,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,394,74,U8,10,Surface mount,/VDD10,16.3375,22.5,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,395,74,U8,11,Surface mount,/AGND,14.8875,23.5,0.0,Front,F.Cu,Front,,,,Rectangle,1.65,2.38,0,0,,No,No
+daughter,PCB V1 · assembly V2,396,74,U8,2,Surface mount,/INPUT_VDD10,13.4375,23,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,397,74,U8,3,Surface mount,/INPUT_VDD10,13.4375,23.5,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,398,74,U8,4,Surface mount,unconnected-(U8-PG-Pad4),13.4375,24,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,399,74,U8,5,Surface mount,/AGND,13.4375,24.5,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,400,74,U8,6,Surface mount,/INPUT_VDD10,16.3375,24.5,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,401,74,U8,7,Surface mount,Net-(U8-SET),16.3375,24,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,402,74,U8,8,Surface mount,/AGND,16.3375,23.5,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,403,74,U8,9,Surface mount,/VDD10,16.3375,23,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,404,75,U9,,Paste aperture,,3.06,16.32,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,405,75,U9,,Paste aperture,,3.06,17.51,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,406,75,U9,,Paste aperture,,3.88,16.32,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,407,75,U9,,Paste aperture,,3.88,17.51,0.0,,,,Front,,,,,,,,,No,No
+daughter,PCB V1 · assembly V2,408,75,U9,1,Surface mount,/AGND,2.02,15.915,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,409,75,U9,10,Surface mount,/VSS10,4.92,15.915,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,410,75,U9,11,Surface mount,/INPUT_VSS10,3.47,16.915,0.0,Front,F.Cu,Front,,,,Rectangle,1.65,2.38,0,0,,No,No
+daughter,PCB V1 · assembly V2,411,75,U9,2,Surface mount,/AGND,2.02,16.415,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,412,75,U9,3,Surface mount,/AGND,2.02,16.915,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,413,75,U9,4,Surface mount,unconnected-(U9-PG-Pad4),2.02,17.415,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,414,75,U9,5,Surface mount,/INPUT_VSS10,2.02,17.915,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,415,75,U9,6,Surface mount,/AGND,4.92,17.915,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,416,75,U9,7,Surface mount,Net-(U9-SET),4.92,17.415,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,417,75,U9,8,Surface mount,/INPUT_VSS10,4.92,16.915,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No
+daughter,PCB V1 · assembly V2,418,75,U9,9,Surface mount,/VSS10,4.92,16.415,0.0,Front,F.Cu,Front,Front,,,Rounded rectangle,0.85,0.25,0,0,0.0625,No,No

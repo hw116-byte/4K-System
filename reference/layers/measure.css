@@ -1,0 +1,137 @@
+/* A two-point planar dimension is projected from the same transform as the drawing. */
+#stage{container:viewport / inline-size}
+#tape{border-radius:24px}
+.measuring .measure{max-width:calc(100% - 115px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#stage.measuring #drawing>canvas:not(.drag){cursor:crosshair}
+#dimension-line{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:hidden;stroke-linecap:round}
+#dimension-line .base{stroke:white;stroke-width:4.8}
+#dimension-line .axis{stroke:#006ddd;stroke-width:2.5}
+#dimension-line .delta{stroke:white;stroke-width:1.55;stroke-dasharray:3 4;filter:drop-shadow(0 0 1px #06254288)}
+#dimension-line .tip{--spot:#0069d7;stroke:white;stroke-width:1.9;fill:var(--spot);filter:drop-shadow(0 1px 2px #0a264551)}
+#dimension-line .tip path{stroke:var(--spot);stroke-width:2}
+#dimension-line .tip.free{--spot:#9c4f11}
+#dimension-line .tip.off-layer{--spot:#53586a}
+#dimension-line .tip.off-layer circle:first-of-type{fill:white;stroke:#53586a;stroke-dasharray:2.6 2}
+#dimension-line text{stroke:none;fill:white;text-anchor:middle;font-size:12px;font-weight:650}
+#dimension-line .preview circle{stroke-dasharray:3.5 2}
+#tape,#snap,#measure-clear{font-size:13px;font-weight:515;gap:6px;padding:0 14px;width:auto;min-width:38px;min-height:37px}
+#tape[aria-pressed=true],#snap[aria-pressed=true]{background:#006edb;color:white}
+#snap{padding:0 12px}
+#distance{display:grid;align-items:center;grid-template-columns:minmax(0,1fr) minmax(176px,auto) auto;gap:12px;align-self:center;width:min(900px,calc(100% - 44px));margin:2px auto 13px;font-size:13px;flex:none;min-width:0}
+#distance button{border-radius:16px}
+#distance .endpoints{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;min-width:0}
+#distance [data-spot]{display:flex;gap:9px;padding:10px 11px;min-width:0;text-align:left;background:white;box-shadow:inset 0 0 0 1px #e6e6eb}
+#distance [data-spot].waiting{box-shadow:inset 0 0 0 1.7px #0071e3}
+#distance [data-spot] i{font-style:normal;display:grid;place-items:center;flex:none;width:23px;height:23px;color:white;background:#006edb;border-radius:50%;font-size:13px;font-weight:600}
+#distance [data-spot].waiting i{background:#ebf4ff;color:#06c}
+#distance [data-spot].off-layer i{background:#53586a}
+#distance [data-spot] span{display:block;flex:1;min-width:0}
+#distance [data-spot] svg{width:14px;height:14px;color:#737379}
+#distance b,#distance small{font-weight:550;display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;line-height:1.24}
+#distance b{font-size:14px}
+#distance small{font-weight:420;color:#606066;font-size:12px;margin-top:4px;font-variant-numeric:tabular-nums}
+#result{display:block;line-height:1.12;padding:7px 8px;max-width:100%;white-space:nowrap}
+#result:disabled{opacity:1}
+#result span{font-size:22px;font-weight:620;letter-spacing:-.026em;font-variant-numeric:tabular-nums;color:var(--blue)}
+#result:disabled span{color:var(--ink)}
+#result.pending span{color:#4c5158}
+#distance #result small{white-space:pre}
+.point-actions{display:flex;align-items:center;flex:none;gap:2px}
+#distance .point-actions button{border-radius:24px}
+#measure-clear{color:#06c;padding:0 9px}
+#measure-clear:disabled{color:var(--soft)}
+#measure-fit{width:38px;height:38px}
+#distance button:focus-visible{outline-offset:2px}
+.visually-clipped{position:absolute;clip-path:inset(50%);overflow:hidden;width:1px;height:1px;white-space:nowrap}
+#stage.measuring .bottom{margin-bottom:max(13px,env(safe-area-inset-bottom));gap:9px}
+#stage.measuring #hint{font-size:12.5px}
+.measure-dialog{width:min(536px,calc(100vw - 28px));padding:27px}
+.measure-dialog[open]{max-height:min(724px,91dvh)}
+.measure-dialog .modal-head{margin-bottom:17px}
+.pin-source,#units{display:flex;background:#ebebef;gap:2px;flex:none;padding:3px;border-radius:24px;align-items:center;align-self:center;margin-bottom:18px}
+.pin-source button,#units button{border-radius:19px;color:#42464c;font-weight:510;font-size:14px;line-height:1.18;min-height:36px;padding:6px 17px}
+.pin-source button[aria-pressed=true],#units button[aria-pressed=true]{background:white;color:#1d1d1f;box-shadow:0 1px 4px #1d243a14}
+#anchor-pick{display:flex;flex-direction:column;min-height:128px;gap:10px}
+.anchor-filter,.axis-entry{display:flex;gap:10px;align-items:center}
+.anchor-filter input,.anchor-filter select,.axis-entry input,#measure-copy{color:var(--ink);font:inherit;font-size:16px;min-width:0;min-height:44px;background:white;border-radius:13px;border:1px solid #b9bec4;padding:8px 12px}
+.anchor-filter input{flex:1;width:0}
+.anchor-filter select{font-size:14px}
+.anchor-filter select:focus-visible{outline:3px solid #2283e9;outline-offset:2px}
+#anchor-count{font-size:13px;color:var(--soft);margin:2px 0}
+#anchor-list{display:block;min-height:0;overflow-y:auto;margin:0 -9px;padding:4px;scrollbar-width:thin;overscroll-behavior:contain}
+#anchor-list button{width:100%;display:grid;gap:5px 16px;align-items:center;border-radius:12px;text-align:left;grid-template-columns:minmax(0,1fr) auto;padding:12px;line-height:1.2}
+#anchor-list b{font-weight:580;overflow-wrap:anywhere;min-width:0}
+#anchor-list span{font-size:13px;color:#595a61;font-weight:450}
+#anchor-list span:first-of-type{grid-area:2 / 1 / 3 / 2;overflow-wrap:anywhere}
+#anchor-list span:last-child{grid-area:1 / 2 / 3 / 3;font-variant-numeric:tabular-nums;text-align:right}
+.measure-dialog .point-alt{border-top:1px solid var(--hair);padding:10px 0 0;margin-top:11px;align-self:stretch;text-align:center}
+.point-alt button,.read-tools button{font-size:15px;font-weight:520;color:#06c;min-height:39px}
+.measure-dialog button.point-main{background:var(--accent);color:white;line-height:1.25;min-height:42px;padding:10px 18px;border-radius:24px}
+.measure-note,#measurement-source{font-size:14px;color:#54565c;letter-spacing:-.013em;line-height:1.42}
+.axis-entry{margin-top:20px}
+.axis-entry label{flex:1;min-width:0;font-size:13px;font-weight:530}
+.axis-entry input{width:100%;margin-top:6px;font-size:16px;font-weight:450}
+#coordinate-pick [role=alert]{margin:12px 0;color:#b32722;font-size:14px}
+#coordinate-pick button{display:flex;margin:18px auto 6px}
+.read-panel{min-height:0;overflow:auto;overscroll-behavior:contain}
+.read-panel #units{margin:15px auto;width:max-content}
+.read-panel #units button{min-width:60px}
+#measured-data{margin:12px 0 18px}
+#measured-data div{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start;gap:18px;padding:12px 0;border-bottom:1px solid var(--hair);font-size:14px;line-height:1.35}
+#measured-data dt{color:var(--soft)}
+#measured-data dd{text-align:right;font-weight:530;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.read-tools{padding-top:18px;display:flex;justify-content:space-between;align-items:center;gap:9px;flex-wrap:wrap}
+#measure-copy{display:block;width:100%;margin-top:12px;min-height:87px;font-size:14px}
+@media(hover:hover){
+ #anchor-list button:hover,#distance [data-spot]:hover,#distance #result:enabled:hover{background:#edf5ff}
+ #measure-clear:enabled:hover,#switch-ends:hover,.point-alt button:hover{text-decoration:underline}
+}
+@container viewport (max-width:810px){
+ #distance{grid-template-columns:minmax(0,1fr) minmax(148px,auto);gap:5px 16px;width:min(650px,calc(100% - 37px))}
+ #distance .endpoints{grid-column:1/-1}
+ #distance .point-actions{grid-row:2;grid-column:2;justify-content:end}
+ #distance #result{text-align:left;padding:5px}
+ #result span{font-size:20px}
+ #distance #result small{white-space:pre-wrap;text-overflow:clip;font-size:11px}
+ #distance [data-spot]{padding:8px 12px}
+}
+@container viewport (max-width:530px){
+ #distance{width:calc(100% - 24px);margin:0 12px 6px;gap:3px 6px;grid-template-columns:minmax(0,1fr) auto}
+ #distance [data-spot] svg{display:none}
+ #distance [data-spot]{padding:8px;gap:7px}
+ #distance b{font-size:13px}
+ #distance [data-spot] small{font-size:11px}
+ #distance #result{padding-block:4px}
+ #distance #result span{font-size:18px}
+ #snap{padding:0 10px;gap:4px}
+ #measure-clear{padding:0 6px}
+ #distance .point-actions button{font-size:12px}
+ #stage.measuring #hint{font-size:12px}
+}
+@container viewport (max-width:410px){
+ #tape span,#snap span{display:none}
+ #tape,#snap{width:37px;min-width:34px;padding:0}
+ #distance [data-spot] i{width:20px;height:20px;font-size:12px}
+ #distance [data-spot] small{font-size:10.5px}
+}
+@media(max-width:800px){
+ body:not(.wide) #stage.measuring{height:clamp(562px,calc(62svh + 108px),820px)}
+ body.wide #stage.measuring{min-height:455px}
+}
+@media(max-width:540px){
+ .measure-dialog{padding:18px}
+ #anchor-list button{display:flex;gap:4px;flex-direction:column;align-items:flex-start;padding:11px}
+ #anchor-list span:last-child{font-size:12px;text-align:left}
+ .anchor-filter{gap:6px}
+ .anchor-filter select{width:110px;padding-inline:7px;font-size:15px}
+ .anchor-filter input{font-size:16px;padding-inline:9px}
+ .pin-source button{font-size:13px;padding:5px 13px}
+ #measured-data div{font-size:13px;gap:13px}
+ #measurement-details .measure-note,.read-tools button{font-size:13px}
+ .measure-dialog button.point-main{padding-inline:13px}
+}
+@media(max-height:540px){
+ #choose-point[open]{display:block;overflow:auto}
+ #anchor-list{max-height:176px}
+ .measure-dialog .modal-head{margin-bottom:12px}
+}

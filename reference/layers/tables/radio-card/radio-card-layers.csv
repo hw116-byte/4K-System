@@ -1,0 +1,22 @@
+﻿Board,Revision,Order,Layer,Layer name,Ply,Kind,Type,Material,Thickness mm,Front depth mm,Back depth mm,Relative permittivity,Loss tangent,Copper pad lands,Via lands,Track segments,Filled zone layers,Copper graphics
+radio-card,V1,1,F.Mask,F.Mask,,mask,Top Solder Mask,,0.01,0,0.01,,,,,,,
+radio-card,V1,2,F.Cu,F.Cu,,copper,copper,,0.035,0.01,0.045,,,447,519,929,556,1
+radio-card,V1,3,dielectric 1,,,dielectric,prepreg,FR4,0.06,0.045,0.105,4.5,0.02,,,,,
+radio-card,V1,4,In1.Cu,In1.Cu,,copper,copper,,0.0175,0.105,0.1225,,,0,272,0,1,0
+radio-card,V1,5,dielectric 2,,,dielectric,core,FR4,0.05,0.1225,0.1725,4.5,0.02,,,,,
+radio-card,V1,6,In2.Cu,In2.Cu,,copper,copper,,0.0175,0.1725,0.19,,,0,105,0,1,0
+radio-card,V1,7,dielectric 3,,,dielectric,prepreg,FR4,0.1,0.19,0.29,4.5,0.02,,,,,
+radio-card,V1,8,In3.Cu,In3.Cu,,copper,copper,,0.0175,0.29,0.3075,,,0,105,14,1,0
+radio-card,V1,9,dielectric 4,,,dielectric,core,FR4,0.05,0.3075,0.3575,4.5,0.02,,,,,
+radio-card,V1,10,In4.Cu,In4.Cu,,copper,copper,,0.0175,0.3575,0.375,,,0,107,30,1,0
+radio-card,V1,11,dielectric 5,,,dielectric,prepreg,FR4,0.05,0.375,0.425,4.5,0.02,,,,,
+radio-card,V1,12,In5.Cu,In5.Cu,,copper,copper,,0.0175,0.425,0.4425,,,0,110,0,3,0
+radio-card,V1,13,dielectric 6,,,dielectric,core,FR4,0.05,0.4425,0.4925,4.5,0.02,,,,,
+radio-card,V1,14,In6.Cu,In6.Cu,,copper,copper,,0.0175,0.4925,0.51,,,0,107,0,3,0
+radio-card,V1,15,dielectric 7,,,dielectric,prepreg,FR4,0.1,0.51,0.61,4.5,0.02,,,,,
+radio-card,V1,16,In7.Cu,In7.Cu,,copper,copper,,0.0175,0.61,0.6275,,,0,141,186,24,0
+radio-card,V1,17,dielectric 8,,,dielectric,core,FR4,0.05,0.6275,0.6775,4.5,0.02,,,,,
+radio-card,V1,18,In8.Cu,In8.Cu,,copper,copper,,0.0175,0.6775,0.695,,,0,134,0,1,0
+radio-card,V1,19,dielectric 9,,,dielectric,prepreg,FR4,0.06,0.695,0.755,4.5,0.02,,,,,
+radio-card,V1,20,B.Cu,B.Cu,,copper,copper,,0.035,0.755,0.79,,,144,378,384,129,0
+radio-card,V1,21,B.Mask,B.Mask,,mask,Bottom Solder Mask,,0.01,0.79,0.8,,,,,,,

@@ -1,0 +1,24 @@
+﻿Board,Revision,Footprint index,Reference,Value,Part number,Package,Face,X mm,Y mm,Rotation deg,Pad objects,Do not populate,Excluded from BOM,Box left mm,Box top mm,Box width mm,Box height mm
+breakout,V5,0,C1,10uF 25V,CL21A106KAYNNNE,C_0805_2012Metric,Front,43.4,11.55,-90.0,2,No,No,42.395,9.825,2.01,3.45
+breakout,V5,1,C2,10uF 25V,CL21A106KAYNNNE,C_0805_2012Metric,Front,40.6,19.35,-90.0,2,No,No,39.595,17.625,2.01,3.45
+breakout,V5,2,C3,10uF 25V,CL21A106KAYNNNE,C_0805_2012Metric,Front,57.5,15.35,-90.0,2,No,No,56.495,13.625,2.01,3.45
+breakout,V5,3,D1,SS34,SS34,D_SMA,Front,40.6,12.6,90.0,2,No,No,38.825,9.075,3.55,7.095
+breakout,V5,4,D2,green,KT-0805G,LED_0805_2012Metric,Front,47.5,22.5,90.0,2,No,No,46.48,20.795,2.04,3.45
+breakout,V5,5,D3,red,NCD0805R1,LED_0805_2012Metric,Front,85.6,95.6,180.0,2,No,No,83.895,94.58,3.45,2.04
+breakout,V5,6,D4,SS34,SS34,D_SMA,Front,54.5,16.4,90.0,2,No,No,52.725,12.875,3.55,7.095
+breakout,V5,7,H1,M3,,MountingHole_3.2mm_M3,Front,3.5,8,0.0,1,No,Yes,0.025,4.525,6.95,6.95
+breakout,V5,8,H2,M3,,MountingHole_3.2mm_M3,Front,92.5,8,0.0,1,No,Yes,89.025,4.525,6.95,6.95
+breakout,V5,9,H3,M3,,MountingHole_3.2mm_M3,Front,3.5,94.5,0.0,1,No,Yes,0.025,91.025,6.95,6.95
+breakout,V5,10,H4,M3,,MountingHole_3.2mm_M3,Front,92.5,94.5,0.0,1,No,Yes,89.025,91.025,6.95,6.95
+breakout,V5,11,J1,DF40C-70DP-0.4V(51),DF40C-70DP-0.4V(51),Hirose_DF40C-70DP-0.4V_2x35-1MP_P0.4mm,Front,39.255,49,-90.0,74,No,No,37.04,40.705,4.675,16.59
+breakout,V5,12,J2,DF40C-70DP-0.4V(51),DF40C-70DP-0.4V(51),Hirose_DF40C-70DP-0.4V_2x35-1MP_P0.4mm,Front,56.755,49,-90.0,74,No,No,54.54,40.705,4.675,16.59
+breakout,V5,13,J3,2x35 2.54 mm header,YXY-PZ2.54-2X35PIN-DIP,PinHeader_2x35_P2.54mm_Vertical,Front,18.2,5.82,0.0,70,No,No,16.405,4.025,6.14,89.95
+breakout,V5,14,J4,2x35 2.54 mm header,YXY-PZ2.54-2X35PIN-DIP,PinHeader_2x35_P2.54mm_Vertical,Front,75.27,5.82,0.0,70,No,No,73.475,4.025,6.14,89.95
+breakout,V5,15,J5,USB-C 5 V in,TYPE-C-31-M-12,USB_C_Receptacle_HRO_TYPE-C-31-M-12,Front,48,3.65,180.0,22,No,No,42.655,-0.525,10.69,9.47
+breakout,V5,16,J6,5 V bench in,PZ254V-11-02P,PinHeader_1x02_P2.54mm_Vertical,Front,54.5,11,90.0,2,No,No,52.705,9.205,6.14,3.59
+breakout,V5,17,J7,GND posts,PZ2.54-1X4P-H25,PinHeader_1x04_P2.54mm_Vertical,Front,6,2.2,90.0,4,No,No,4.205,0.405,11.21,3.59
+breakout,V5,18,J8,GND posts,PZ2.54-1X4P-H25,PinHeader_1x04_P2.54mm_Vertical,Front,90.01,2.2,-90.0,4,No,No,80.595,0.405,11.21,3.59
+breakout,V5,19,R1,5.1k,0603WAF5101T5E,R_0603_1608Metric,Front,49.25,12.5,-90.0,2,No,No,48.495,10.995,1.51,3.01
+breakout,V5,20,R2,5.1k,0603WAF5101T5E,R_0603_1608Metric,Front,46.25,12.5,-90.0,2,No,No,45.495,10.995,1.51,3.01
+breakout,V5,21,R3,1k,0603WAF1001T5E,R_0603_1608Metric,Front,47.5,19.225,-90.0,2,No,No,46.745,17.72,1.51,3.01
+breakout,V5,22,R4,1k,0603WAF1001T5E,R_0603_1608Metric,Front,82,95.6,0.0,2,No,No,80.495,94.845,3.01,1.51
